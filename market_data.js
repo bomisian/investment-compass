@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
     },
     {
+      "headline": "Turnout down sharply at largely peaceful marches across France - Reuters",
+      "summary": "Turnout down sharply at largely peaceful marches across France Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
+      "datetime": 1795891853,
+      "headlineKo": "프랑스 전역의 평화로운 행진에서 투표율 급락 - Reuters",
+      "summaryKo": "프랑스 전역의 평화로운 행진에서 투표율 급감 - 로이터통신"
+    },
+    {
       "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
       "summary": "Indian police disperse protest outside Meta offices with water cannon Reuters",
       "source": "Reuters",
@@ -253,6 +262,24 @@ const MARKET_DATA = {
       "datetime": 1795891760,
       "headlineKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위 해산 - 로이터 통신",
       "summaryKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위를 해산하다 - 최신"
+    },
+    {
+      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+      "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+      "datetime": 1795889769,
+      "headlineKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - Reuters",
+      "summaryKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - 최신"
+    },
+    {
+      "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
+      "summary": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "datetime": 1795885423,
+      "headlineKo": "이란 리알은 제재와 봉쇄로 인해 미국 달러 대비 300만 리얄 가까이 하락 - Reuters",
+      "summaryKo": "이란 리알은 제재와 봉쇄로 인해 미국 달러 대비 300만 달러 가까이 하락 - Reuters"
     },
     {
       "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
@@ -264,6 +291,15 @@ const MARKET_DATA = {
       "summaryKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 최신"
     },
     {
+      "headline": "Student-led protest against government turns violent in Albania - Reuters",
+      "summary": "Student-led protest against government turns violent in Albania Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+      "datetime": 1795884481,
+      "headlineKo": "알바니아에서 정부에 반대하는 학생 주도 시위가 폭력적으로 변하다 - 로이터 통신",
+      "summaryKo": "알바니아에서 정부에 반대하는 학생 주도 시위가 폭력적으로 변하다 - 로이터"
+    },
+    {
       "headline": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
       "summary": "Armed individuals exit ship off Yemen with crew safe, says UK agency Reuters",
       "source": "Reuters",
@@ -271,6 +307,15 @@ const MARKET_DATA = {
       "datetime": 1795876547,
       "headlineKo": "무장한 사람들이 승무원 안전을 가지고 예멘에서 탈출했다고 영국 기관이 밝혔습니다 - 로이터 통신",
       "summaryKo": "영국 기관인 로이터는 무장한 사람들이 승무원 안전을 가지고 예멘에서 배를 빠져나간다고 말했습니다."
+    },
+    {
+      "headline": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
+      "summary": "Afghanistan school blast kills 7 students, injures up to 99 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+      "datetime": 1795875938,
+      "headlineKo": "아프가니스탄 학교 폭발로 학생 7명 사망, 최대 99명 부상 - 로이터 통신",
+      "summaryKo": "아프가니스탄 학교 폭발로 학생 7명 사망, 최대 99명 부상 - 중앙일보"
     },
     {
       "headline": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
@@ -282,79 +327,34 @@ const MARKET_DATA = {
       "summaryKo": "많은 미국인들이 건강 데이터를 수집하기 위해 스마트워치나 피트니스 트래커를 사용하고 있으며, 의사들은 이 장치가 점점 더 연례 검진의 일부가 되고 있다고 말합니다."
     },
     {
-      "headline": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
-      "summary": "Weather, supply uncertainties may accelerate India inflation, report says Reuters",
+      "headline": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
+      "summary": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
-      "datetime": 1795856743,
-      "headlineKo": "날씨, 공급 불확실성으로 인해 인도 인플레이션이 가속화될 수 있다고 보고서에 나와 있음 - Reuters",
-      "summaryKo": "날씨와 공급 불확실성으로 인해 인도 인플레이션이 가속화될 수 있다고 로이터 통신이 보도했습니다."
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
+      "datetime": 1795863943,
+      "headlineKo": "Bukele는 팬을 확보했지만 엘살바도르가 아이티에 배치된 후 한 달에 거의 결과를 얻지 못했습니다. - Reuters",
+      "summaryKo": "Bukele는 팬을 확보했지만 엘살바도르의 아이티 배치에 대해 한 달에 거의 결과를 얻지 못했습니다."
     },
     {
-      "headline": "Explosion reported at school in Afghanistan, official says - Reuters",
-      "summary": "Explosion reported at school in Afghanistan, official says Reuters",
+      "headline": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
+      "summary": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
-      "datetime": 1795853125,
-      "headlineKo": "아프가니스탄 학교에서 폭발이 보고됐다고 관계자가 밝혔습니다 - 로이터 통신",
-      "summaryKo": "아프가니스탄 학교에서 폭발이 보고됐다고 관계자가 로이터 통신에 말했다."
-    },
-    {
-      "headline": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
-      "summary": "Iran's flogging of singer was warning from anxious hardliners, insiders say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
-      "datetime": 1795850040,
-      "headlineKo": "이란의 가수 채찍질은 불안한 강경파들의 경고였다고 내부자들은 말한다 - 로이터",
-      "summaryKo": "이란의 가수 채찍질은 불안한 강경파들의 경고였다고 내부자들은 말했습니다."
-    },
-    {
-      "headline": "US military repelled drones at UK airbase this month, FT reports - Reuters",
-      "summary": "US military repelled drones at UK airbase this month, FT reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVBLa19DdUlDcGg5RVY2bjFfYS1QYXJRQmE0Z1ZfNm02WmI5RnBhcEhKSGdRR01XdUJhandJSzQ0SEF5bWRlZlBUbUJPbVJLbjROSUozYnJseGhLekl6bEhTTU5tbEVQMWtCU3Z1YzJiTTZNcnBrdVNYQ3ZudHpLVFREbWhkcUNWSVQ0bHdCVUF5RU0?oc=5",
-      "datetime": 1795843080,
-      "headlineKo": "FT는 이번 달 영국 공군기지에서 미군이 드론을 격퇴했다고 보도했다.",
-      "summaryKo": "FT는 이번 달 영국 공군기지에서 미군이 드론을 격퇴했다고 로이터 통신이 보도했다."
-    },
-    {
-      "headline": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
-      "summary": "Son of Hamas chief survives Israeli strike, Hamas says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXhxUTlzbVROVWJBME9JOGtIQnZUczNMMXdBTUV0QlByWWRCWThyeXlfcDA0T2MyaHlVbFlFSW0wbkpjbGd1WXVjQkZQaDNuZFM1VFkxaU9fN2lXUGtwa0xmQ0xHZHVaYko0M3FfVmdmd0l1LUpJOVhrNF9vTzk2OUJ0bVB4MU9JNnFCWFdESncyd0NBbHJodGpyUlRLNXRRRjhDYXJTRQ?oc=5",
-      "datetime": 1795821996,
-      "headlineKo": "하마스 추장의 아들, 이스라엘 공격에서 살아남았다고 하마스가 밝혔습니다 - 로이터 통신",
-      "summaryKo": "하마스 추장의 아들, 이스라엘 공습에서 살아남았다"
-    },
-    {
-      "headline": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-      "summary": "US disables ship trying to leave Iran, as Tehran vows to confront blockade Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
-      "datetime": 1795810017,
-      "headlineKo": "테헤란이 봉쇄에 맞서겠다고 다짐함에 따라 미국은이란을 떠나려는 선박을 무력화시켰다 - 로이터 통신",
-      "summaryKo": "테헤란이 봉쇄에 맞서겠다고 다짐하자 미국은이란을 떠나려는 선박을 무력화시켰다 - 최신"
-    },
-    {
-      "headline": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-      "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "datetime": 1795805180,
-      "headlineKo": "Jensen Huang의 복귀는 AI 불안감을 완화하는 데 거의 도움이 되지 않았습니다. 우리는 약점을 이용하여 구매했습니다.",
-      "summaryKo": "Jensen Huang의 복귀는 일시적인 AI 랠리를 촉발시켰지만 지속적인 시장 변동성은 우리에게 현금을 투입할 수 있는 또 다른 기회를 제공했습니다."
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
+      "datetime": 1795858690,
+      "headlineKo": "리비아에서 러시아 선박에 대한 우크라이나의 공격은 파트너와 조율되지 않았다고 Zelenskiy는 말했습니다 - Reuters",
+      "summaryKo": "리비아에서 러시아 선박에 대한 우크라이나의 공격은 파트너와 조율되지 않았다고 Zelenskiy는 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795897344.0877964,
+  "_news_last_success_at": 1795901180.902707,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795897333.798688,
-  "_updated_label": "2026-11-29 05:22",
-  "_last_attempt_at": 1795897333.798688,
-  "_last_success_at": 1795897333.798688,
+  "_fetched_at": 1795901164.9773834,
+  "_updated_label": "2026-11-29 06:26",
+  "_last_attempt_at": 1795901164.9773834,
+  "_last_success_at": 1795901164.9773834,
   "_collection_status": "ok",
   "_collection_errors": []
 };
