@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
     },
     {
+      "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+      "summary": "Indian police disperse protest outside Meta offices with water cannon Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+      "datetime": 1795891760,
+      "headlineKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위 해산 - 로이터 통신",
+      "summaryKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위를 해산하다 - 최신"
+    },
+    {
       "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
       "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic Reuters",
       "source": "Reuters",
@@ -271,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1795870802,
       "headlineKo": "의사, 환자, 그리고 스마트워치: 진료 예약 시 제3의 목소리에 대해 의사들이 생각하는 것",
       "summaryKo": "많은 미국인들이 건강 데이터를 수집하기 위해 스마트워치나 피트니스 트래커를 사용하고 있으며, 의사들은 이 장치가 점점 더 연례 검진의 일부가 되고 있다고 말합니다."
+    },
+    {
+      "headline": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+      "summary": "Weather, supply uncertainties may accelerate India inflation, report says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+      "datetime": 1795856743,
+      "headlineKo": "날씨, 공급 불확실성으로 인해 인도 인플레이션이 가속화될 수 있다고 보고서에 나와 있음 - Reuters",
+      "summaryKo": "날씨와 공급 불확실성으로 인해 인도 인플레이션이 가속화될 수 있다고 로이터 통신이 보도했습니다."
     },
     {
       "headline": "Explosion reported at school in Afghanistan, official says - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795805180,
       "headlineKo": "Jensen Huang의 복귀는 AI 불안감을 완화하는 데 거의 도움이 되지 않았습니다. 우리는 약점을 이용하여 구매했습니다.",
       "summaryKo": "Jensen Huang의 복귀는 일시적인 AI 랠리를 촉발시켰지만 지속적인 시장 변동성은 우리에게 현금을 투입할 수 있는 또 다른 기회를 제공했습니다."
-    },
-    {
-      "headline": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction - Reuters",
-      "summary": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0xwNFVEWnAyNUxEdzNWcUR2X2tPbDZtLTZyTUNKMFY0VlpIaHFMV2ZuT2ZfeEJCcHpjQk9JU1dyeEpRZDZQSnJIbWRGWEZqZEJfQnZyYmNadGJneDNhUnVoUVFYOC1PZXVydXFQOFVvdFVDTjN4QjhhRU5WbTdEZzZCTkFfd2ZtdmZTVWw0YWhhYTFLU05iZUpNMFR3dk9uUXZnLTQxUUxrYW1rM1RBZDBwYk9FWFJscWF2MS1CN2xjY3FYWHc?oc=5",
-      "datetime": 1795804016,
-      "headlineKo": "케냐의 기아 숭배 지도자, 최근 유죄판결을 받아 123명을 살해한 혐의로 유죄 판결 - 로이터",
-      "summaryKo": "케냐 기아종교 지도자, 123명 살해 혐의로 최근 유죄판결 - 로이터"
-    },
-    {
-      "headline": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally - Reuters",
-      "summary": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
-      "datetime": 1795799774,
-      "headlineKo": "영국 FTSE 100, 광부와 은행 반등으로 8개월 만에 최대 주간 상승세 기록 - Reuters",
-      "summaryKo": "영국의 FTSE 100은 광부와 은행이 랠리를 펼치면서 8개월 만에 가장 큰 주간 상승률을 기록했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795893583.1336012,
+  "_news_last_success_at": 1795897344.0877964,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795893574.5306437,
-  "_updated_label": "2026-11-29 04:20",
-  "_last_attempt_at": 1795893574.5306437,
-  "_last_success_at": 1795893574.5306437,
+  "_fetched_at": 1795897333.798688,
+  "_updated_label": "2026-11-29 05:22",
+  "_last_attempt_at": 1795897333.798688,
+  "_last_success_at": 1795897333.798688,
   "_collection_status": "ok",
   "_collection_errors": []
 };
