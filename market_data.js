@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+      "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+      "datetime": 1795897887,
+      "headlineKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - Reuters",
+      "summaryKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - 최신"
+    },
+    {
+      "headline": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+      "summary": "Iran urges Iraq to reject US interference in cross-border trade Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
+      "datetime": 1795894406,
+      "headlineKo": "이란, 이라크에 국경 간 무역에 대한 미국의 간섭 거부 촉구 - 로이터",
+      "summaryKo": "이란, 이라크에 국경 간 무역에 대한 미국의 간섭 거부 촉구 - 최신"
+    },
+    {
+      "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
+      "summary": "Eight countries urge Palestinian Authority to hold elections by early 2027 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
+      "datetime": 1795894230,
+      "headlineKo": "8개국, 팔레스타인 당국에 2027년 초까지 선거 실시 촉구 - 로이터 통신",
+      "summaryKo": "8개국, 팔레스타인 당국에 2027년 초까지 선거 실시 촉구"
+    },
+    {
       "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
       "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters",
       "source": "Reuters",
@@ -264,13 +291,13 @@ const MARKET_DATA = {
       "summaryKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위를 해산하다 - 최신"
     },
     {
-      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
-      "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+      "headline": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
+      "summary": "Greece retrieves two dead migrants, rescues 41 near Crete Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
-      "datetime": 1795889769,
-      "headlineKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - Reuters",
-      "summaryKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWdvQy0tbTFzc1NpOThzZHp6T1lkRE9QM0J6QjRHMEx4MkY2cTBJMHowNG9NQlpURE1uRlp3dEo1QVpHLUxWdHhrQkNmTUEwSnI4dEl0YktpOG8zNEJ2OWZScFlNeUNTNlUtTTRTdFRjSkdCYVZhVGNORkZzS21XSHZYUHEwNWc1aXNZY2ZFb2c5QVNwdlhNS2ZNREtJYU0?oc=5",
+      "datetime": 1795886188,
+      "headlineKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근서 41명 구출 - 로이터 통신",
+      "summaryKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근에서 41명 구출 - 로이터"
     },
     {
       "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795875938,
       "headlineKo": "아프가니스탄 학교 폭발로 학생 7명 사망, 최대 99명 부상 - 로이터 통신",
       "summaryKo": "아프가니스탄 학교 폭발로 학생 7명 사망, 최대 99명 부상 - 중앙일보"
-    },
-    {
-      "headline": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "datetime": 1795870802,
-      "headlineKo": "의사, 환자, 그리고 스마트워치: 진료 예약 시 제3의 목소리에 대해 의사들이 생각하는 것",
-      "summaryKo": "많은 미국인들이 건강 데이터를 수집하기 위해 스마트워치나 피트니스 트래커를 사용하고 있으며, 의사들은 이 장치가 점점 더 연례 검진의 일부가 되고 있다고 말합니다."
-    },
-    {
-      "headline": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
-      "summary": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
-      "datetime": 1795863943,
-      "headlineKo": "Bukele는 팬을 확보했지만 엘살바도르가 아이티에 배치된 후 한 달에 거의 결과를 얻지 못했습니다. - Reuters",
-      "summaryKo": "Bukele는 팬을 확보했지만 엘살바도르의 아이티 배치에 대해 한 달에 거의 결과를 얻지 못했습니다."
-    },
-    {
-      "headline": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
-      "summary": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
-      "datetime": 1795858690,
-      "headlineKo": "리비아에서 러시아 선박에 대한 우크라이나의 공격은 파트너와 조율되지 않았다고 Zelenskiy는 말했습니다 - Reuters",
-      "summaryKo": "리비아에서 러시아 선박에 대한 우크라이나의 공격은 파트너와 조율되지 않았다고 Zelenskiy는 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795901180.902707,
+  "_news_last_success_at": 1795904966.1900678,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795901164.9773834,
-  "_updated_label": "2026-11-29 06:26",
-  "_last_attempt_at": 1795901164.9773834,
-  "_last_success_at": 1795901164.9773834,
+  "_fetched_at": 1795904952.796345,
+  "_updated_label": "2026-11-29 07:29",
+  "_last_attempt_at": 1795904952.796345,
+  "_last_success_at": 1795904952.796345,
   "_collection_status": "ok",
   "_collection_errors": []
 };
