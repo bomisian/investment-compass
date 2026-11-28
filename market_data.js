@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+      "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+      "datetime": 1795905316,
+      "headlineKo": "네타냐후, 권력 상실 위기에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터 통신",
+      "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
+    },
+    {
       "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
       "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
       "source": "Reuters",
@@ -244,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1795897887,
       "headlineKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - Reuters",
       "summaryKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - 최신"
+    },
+    {
+      "headline": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
+      "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "datetime": 1795894482,
+      "headlineKo": "이란 리알은 인플레이션과 제재로 인해 달러당 300만 달러에 가까운 최저치를 기록했습니다. - Reuters",
+      "summaryKo": "이란 리알은 인플레이션과 제재로 인해 달러당 300만 달러에 가까운 최저치를 기록했습니다."
     },
     {
       "headline": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
@@ -262,15 +280,6 @@ const MARKET_DATA = {
       "datetime": 1795894230,
       "headlineKo": "8개국, 팔레스타인 당국에 2027년 초까지 선거 실시 촉구 - 로이터 통신",
       "summaryKo": "8개국, 팔레스타인 당국에 2027년 초까지 선거 실시 촉구"
-    },
-    {
-      "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
-      "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
-      "datetime": 1795892079,
-      "headlineKo": "네타냐후, 권력 상실 위기에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터 통신",
-      "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
     },
     {
       "headline": "Turnout down sharply at largely peaceful marches across France - Reuters",
@@ -298,15 +307,6 @@ const MARKET_DATA = {
       "datetime": 1795886188,
       "headlineKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근서 41명 구출 - 로이터 통신",
       "summaryKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근에서 41명 구출 - 로이터"
-    },
-    {
-      "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
-      "summary": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "datetime": 1795885423,
-      "headlineKo": "이란 리알은 제재와 봉쇄로 인해 미국 달러 대비 300만 리얄 가까이 하락 - Reuters",
-      "summaryKo": "이란 리알은 제재와 봉쇄로 인해 미국 달러 대비 300만 달러 가까이 하락 - Reuters"
     },
     {
       "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795904966.1900678,
+  "_news_last_success_at": 1795909099.0018787,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795904952.796345,
-  "_updated_label": "2026-11-29 07:29",
-  "_last_attempt_at": 1795904952.796345,
-  "_last_success_at": 1795904952.796345,
+  "_fetched_at": 1795909090.823385,
+  "_updated_label": "2026-11-29 08:38",
+  "_last_attempt_at": 1795909090.823385,
+  "_last_success_at": 1795909090.823385,
   "_collection_status": "ok",
   "_collection_errors": []
 };
