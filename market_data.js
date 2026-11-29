@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3668.5,
+      "current": 3639.60009765625,
       "prevClose": 3535.800048828125,
-      "changeAbs": 132.699951171875,
-      "changePct": 3.7530388975433135,
-      "pctRank": 75.75516693163752,
+      "changeAbs": 103.800048828125,
+      "changePct": 2.9356877480254457,
+      "pctRank": 75.59618441971384,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -31.02248669974329,
-      "ma20": 3853.234973144531,
-      "ma60": 4111.551647949219,
-      "chg1m": -383.10009765625,
-      "chg3m": -861.39990234375,
-      "chg1mPct": -9.455525926111608,
-      "chg3mPct": -19.015870569194377,
+      "drawdown1y": -31.56588138375369,
+      "ma20": 3851.7899780273438,
+      "ma60": 4111.069982910156,
+      "chg1m": -412.0,
+      "chg3m": -890.2998046875,
+      "chg1mPct": -10.168821948600796,
+      "chg3mPct": -19.653851605569976,
       "lastDate": "2026-11-27",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+      "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+      "datetime": 1795967847,
+      "headlineKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 거부했습니다-로이터",
+      "summaryKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 거부했습니다."
+    },
+    {
+      "headline": "4 big things we're watching in the stock market in the week ahead",
+      "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "datetime": 1795967359,
+      "headlineKo": "앞으로 일주일 동안 주식 시장에서 주목해야 할 4가지 주요 사항",
+      "summaryKo": "주식은 2026년 마지막 달에 접어들면서 금요일의 모멘텀을 기반으로 상승할 것으로 보입니다."
+    },
+    {
       "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
       "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
       "source": "Reuters",
@@ -244,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1795964291,
       "headlineKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 - Reuters",
       "summaryKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 Reuters"
-    },
-    {
-      "headline": "Israel's Eisenkot downplays unity government option after meeting Netanyahu - Reuters",
-      "summary": "Israel's Eisenkot downplays unity government option after meeting Netanyahu Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-      "datetime": 1795963701,
-      "headlineKo": "이스라엘 아이젠코트, 네타냐후 회담 후 통합 정부 옵션 무시 - 로이터 통신",
-      "summaryKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 무시했습니다."
     },
     {
       "headline": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795944815,
       "headlineKo": "이 “북-중 정상회담은 바람직하지만 예측하기 어렵다” - 로이터 통신",
       "summaryKo": "이 “북-중 정상회담은 바람직하지만 예측하기 어렵다” - 로이터"
-    },
-    {
-      "headline": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
-      "summary": "Pakistan deploys troops in Saudi Arabia, army says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
-      "datetime": 1795942783,
-      "headlineKo": "파키스탄, 사우디아라비아에 군대 배치",
-      "summaryKo": "파키스탄, 사우디아라비아에 군대 배치"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795966745.5220244,
+  "_news_last_success_at": 1795970506.0988688,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795966730.4414928,
-  "_updated_label": "2026-11-30 00:39",
-  "_last_attempt_at": 1795966730.4414928,
-  "_last_success_at": 1795966730.4414928,
+  "_fetched_at": 1795970496.743063,
+  "_updated_label": "2026-11-30 01:42",
+  "_last_attempt_at": 1795970496.743063,
+  "_last_success_at": 1795970496.743063,
   "_collection_status": "ok",
   "_collection_errors": []
 };
