@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+      "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "datetime": 1795964291,
+      "headlineKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 - Reuters",
+      "summaryKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 Reuters"
+    },
+    {
+      "headline": "Israel's Eisenkot downplays unity government option after meeting Netanyahu - Reuters",
+      "summary": "Israel's Eisenkot downplays unity government option after meeting Netanyahu Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+      "datetime": 1795963701,
+      "headlineKo": "이스라엘 아이젠코트, 네타냐후 회담 후 통합 정부 옵션 무시 - 로이터 통신",
+      "summaryKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 무시했습니다."
+    },
+    {
       "headline": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
       "summary": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
       "source": "CNBC",
@@ -273,13 +291,22 @@ const MARKET_DATA = {
       "summaryKo": "이란 최고지도자, 정보부에 전면 개편 명령 - 중앙일보"
     },
     {
-      "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
-      "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
+      "headline": "Swiss voters likely to accept looser rules on arms exports - Reuters",
+      "summary": "Swiss voters likely to accept looser rules on arms exports Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "datetime": 1795951757,
-      "headlineKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 - Reuters",
-      "summaryKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 Reuters"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
+      "datetime": 1795953969,
+      "headlineKo": "스위스 유권자들은 무기 수출에 대한 완화된 규정을 받아들일 것 같습니다 - Reuters",
+      "summaryKo": "스위스 유권자들은 무기 수출에 대한 완화된 규정을 받아들일 것 같습니다 - 최신"
+    },
+    {
+      "headline": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says - Reuters",
+      "summary": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0NwbTFZQ2U2cGc0YlhTWTBDQU9QeERiMDFyRWd3eW9PSTF5Rmc2Z0tNcFF6cjJaYm9ONWJPdHlZYUJ2MEh2WnE2azJibHhfWmF0SDcwdkNJcURJWUs4YXNmZXA3aGdGQTcyOUgtQWNqZkw1Uy1RY1k2Und0Z0NHd25CV05nVXluMzZmRXZTWmFNcHVTZmFrbzFXVldIS1M3dExwcEo1UFhpZWJyWnVzUk9uU0V0eHJ0UGs0?oc=5",
+      "datetime": 1795953704,
+      "headlineKo": "탄핵 재판에서 두테르테 필리핀 부통령이 증언할 것이라고 변호사가 밝혔습니다.",
+      "summaryKo": "탄핵 재판에서 두테르테 필리핀 부통령이 증언할 것이라고 변호사가 밝혔습니다."
     },
     {
       "headline": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' - Reuters",
@@ -300,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 올라오면 예멘 전쟁은 '내일' 끝날 수 있다고 로이터 통신에서 밝혔습니다."
     },
     {
+      "headline": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
+      "summary": "South Korea's Lee says North Korea-China summit hard to predict, though desirable Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
+      "datetime": 1795944815,
+      "headlineKo": "이 “북-중 정상회담은 바람직하지만 예측하기 어렵다” - 로이터 통신",
+      "summaryKo": "이 “북-중 정상회담은 바람직하지만 예측하기 어렵다” - 로이터"
+    },
+    {
       "headline": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
       "summary": "Pakistan deploys troops in Saudi Arabia, army says Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795942783,
       "headlineKo": "파키스탄, 사우디아라비아에 군대 배치",
       "summaryKo": "파키스탄, 사우디아라비아에 군대 배치"
-    },
-    {
-      "headline": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
-      "summary": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjlkX0JTWGVEOG80WjBPTnBfR2paWDluRWFjcWtuYjI3dnFjQlpjRFZEeHM4enZJNEM0a0V6STVLMlpTdV9wUXRPWnlLT1RxYXBLd3VsRXFlU2dVVGR4Z1FXVWdueXdvZUtFbEEtWGlqbFVYdEtVZ0Q1WkUxbjhqUGlrYmVIbmR5b1dDVmtkUXB6M2lZZmtwRGhBZWplcDR0VzJCbDhRdWVQY2dpZ1kzMjM1c04yMllVQzFIRmIzQkFKaGlB?oc=5",
-      "datetime": 1795940510,
-      "headlineKo": "미얀마군 공격으로 라카인주와 카야주에서 수십 명이 사망했다고 주민들이 말했습니다.",
-      "summaryKo": "미얀마군 공격으로 라카인주와 카야주에서 수십 명이 사망했다고 주민들이 말했습니다."
-    },
-    {
-      "headline": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
-      "summary": "Brazil police arrest former Banco Master CEO, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGpuamo3SW5sUWdGT3lmMndWbDlaaDRTazVhbF9ZcGh3MUc4b0h2dnpqMWV3U0RySklGdkptQ25yRC1zcDhpT2V0UGxaQmU5SGd2SVc1T0FsWWZxUjZhNTZZMU04NXo5UVhLWi1YUkVkTTZIRUhya1VKcC1wOTJpb19RRlhPX3dfaXdySVJOdkt0aHlDcEhuWloxckZrLXdISDktVjN0WFZMamxNOGc?oc=5",
-      "datetime": 1795914360,
-      "headlineKo": "브라질 경찰이 전 방코 마스터 CEO를 체포했다고 소식통이 전했습니다.",
-      "summaryKo": "브라질 경찰, 방코 마스터 전 CEO 체포"
-    },
-    {
-      "headline": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
-      "summary": "Iran used Starlink in attacks on US forces, Washington Post reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-      "datetime": 1795908420,
-      "headlineKo": "이란이 미군 공격에 스타링크를 사용했다고 워싱턴포스트(WP)가 보도했다.",
-      "summaryKo": "이란이 미군 공격에 스타링크를 사용했다고 워싱턴포스트(WP)가 로이터 통신을 통해 보도했다."
-    },
-    {
-      "headline": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
-      "summary": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
-      "datetime": 1795905835,
-      "headlineKo": "사우디아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 로이터 통신",
-      "summaryKo": "사우디 아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795962835.6019158,
+  "_news_last_success_at": 1795966745.5220244,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795962822.236557,
-  "_updated_label": "2026-11-29 23:34",
-  "_last_attempt_at": 1795962822.236557,
-  "_last_success_at": 1795962822.236557,
+  "_fetched_at": 1795966730.4414928,
+  "_updated_label": "2026-11-30 00:39",
+  "_last_attempt_at": 1795966730.4414928,
+  "_last_success_at": 1795966730.4414928,
   "_collection_status": "ok",
   "_collection_errors": []
 };
