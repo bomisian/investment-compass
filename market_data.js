@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+      "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "datetime": 1795940913,
+      "headlineKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 - Reuters",
+      "summaryKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 Reuters"
+    },
+    {
       "headline": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
       "summary": "Brazil police arrest former Banco Master CEO, sources say Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795886554,
       "headlineKo": "영국 연금국은 사이버 공격이 서비스에 영향을 미치고 지불에는 영향을 미치지 않는다고 말했습니다 - Reuters",
       "summaryKo": "영국 연금국은 사이버 공격이 서비스에 영향을 미치고 지불은 영향을 받지 않는다고 말했습니다 - 최신"
-    },
-    {
-      "headline": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
-      "summary": "Greece retrieves two dead migrants, rescues 41 near Crete Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWdvQy0tbTFzc1NpOThzZHp6T1lkRE9QM0J6QjRHMEx4MkY2cTBJMHowNG9NQlpURE1uRlp3dEo1QVpHLUxWdHhrQkNmTUEwSnI4dEl0YktpOG8zNEJ2OWZScFlNeUNTNlUtTTRTdFRjSkdCYVZhVGNORkZzS21XSHZYUHEwNWc1aXNZY2ZFb2c5QVNwdlhNS2ZNREtJYU0?oc=5",
-      "datetime": 1795886188,
-      "headlineKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근서 41명 구출 - 로이터 통신",
-      "summaryKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근에서 41명 구출 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795943518.1562414,
+  "_news_last_success_at": 1795947275.71052,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795943509.7617953,
-  "_updated_label": "2026-11-29 18:12",
-  "_last_attempt_at": 1795943509.7617953,
-  "_last_success_at": 1795943509.7617953,
+  "_fetched_at": 1795947266.661514,
+  "_updated_label": "2026-11-29 19:15",
+  "_last_attempt_at": 1795947266.661514,
+  "_last_success_at": 1795947266.661514,
   "_collection_status": "ok",
   "_collection_errors": []
 };
