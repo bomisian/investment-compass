@@ -95,23 +95,23 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 104.01000213623047,
-      "prevClose": 103.66999816894531,
-      "changeAbs": 0.34000396728515625,
-      "changePct": 0.32796756370253854,
-      "pctRank": 66.10978520286396,
+      "current": 104.03500366210938,
+      "prevClose": 104.01000213623047,
+      "changeAbs": 0.02500152587890625,
+      "changePct": 0.02403761692664874,
+      "pctRank": 66.45468998410175,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 104.31999969482422,
-      "drawdown1y": -0.2971602372513482,
-      "ma20": 102.9325008392334,
-      "ma60": 101.73483352661133,
-      "chg1m": 1.8199996948242188,
-      "chg3m": 4.310005187988281,
-      "chg1mPct": 1.7809958423944368,
-      "chg3mPct": 4.322974242642914,
-      "lastDate": "2026-11-27",
-      "bars": 1257,
+      "drawdown1y": -0.2731940505641961,
+      "ma20": 103.04025115966797,
+      "ma60": 101.81875025431314,
+      "chg1m": 1.9950027465820312,
+      "chg3m": 4.605003356933594,
+      "chg1mPct": 1.9551183150552611,
+      "chg3mPct": 4.631402336115534,
+      "lastDate": "2026-11-29",
+      "bars": 1258,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
       "unit": "",
@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "datetime": 1795988276,
+      "headlineKo": "엔비디아까지 끌어올린 금요일 시장 랠리가 전환점으로 보이는 이유",
+      "summaryKo": "우리를 이곳으로 데려온 운명과 우울함에 대해 다시 생각하게 만드는 몇 가지 일이 일어났습니다."
+    },
+    {
       "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
       "summary": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795954951,
       "headlineKo": "이란 최고지도자, 정보부 개편 명령 - 로이터",
       "summaryKo": "이란 최고지도자, 정보부에 전면 개편 명령 - 중앙일보"
-    },
-    {
-      "headline": "Swiss voters likely to accept looser rules on arms exports - Reuters",
-      "summary": "Swiss voters likely to accept looser rules on arms exports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
-      "datetime": 1795953969,
-      "headlineKo": "스위스 유권자들은 무기 수출에 대한 완화된 규정을 받아들일 것 같습니다 - Reuters",
-      "summaryKo": "스위스 유권자들은 무기 수출에 대한 완화된 규정을 받아들일 것 같습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795989336.9785678,
+  "_news_last_success_at": 1795993112.4590366,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795989327.8772085,
-  "_updated_label": "2026-11-30 06:56",
-  "_last_attempt_at": 1795989327.8772085,
-  "_last_success_at": 1795989327.8772085,
+  "_fetched_at": 1795993104.5722308,
+  "_updated_label": "2026-11-30 07:58",
+  "_last_attempt_at": 1795993104.5722308,
+  "_last_success_at": 1795993104.5722308,
   "_collection_status": "ok",
   "_collection_errors": []
 };

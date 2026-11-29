@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-11-29T07:35:42+09:00",
+  "generatedAt": "2026-11-30T07:35:42+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-11-29 07:30"
+      "detail": "2026-11-30 07:28"
     },
     {
       "key": "public_verify",
@@ -18,7 +18,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 5분 전부터)"
+      "detail": "대기 중(다음 주기, 8분 전부터)"
     },
     {
       "key": "loop_count",
@@ -42,13 +42,13 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-11-29 07:29 생성 → 거래일 2026-11-27 (최신 거래일 기준, 놓친 거래일 0개)"
+      "detail": "2026-11-30 07:27 생성 → 거래일 2026-11-27 (최신 거래일 기준, 놓친 거래일 0개)"
     },
     {
       "key": "eps",
       "status": "red",
       "label": "EPS 수집",
-      "detail": "COHR 45일째(기준 14일)"
+      "detail": "COHR 46일째(기준 14일)"
     },
     {
       "key": "data_audit",
@@ -90,7 +90,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "WDC(37일), FIX(38일), BE(38일), HUBB(33일), STX(33일), GEV(32일), HUBB(32일), VRT(32일), MSFT(32일), GOOGL(32일), KLAC(32일), VRT(32일), GOOGL(31일), PWR(31일), EME(31일), AMZN(31일), INTC(31일), KLAC(31일), SNDK(31일), STX(31일), AMZN(30일), INTC(30일), SNDK(30일), MRVL(27일), LITE(27일), AAPL(27일), PLTR(27일), PLTR(26일), AAPL(26일), ETN(26일), AMD(26일), ANET(26일), LITE(26일), MOD(26일), AMD(25일), ANET(25일), MOD(25일), QCOM(25일), ARM(25일), COHR(25일), EME(31일), VST(23일), CEG(20일), VST(20일), CEG(20일), TSM(19일), TSM(17일), TSM(16일), AMAT(17일), NVDA(12일), ARM(6일) — approve_evidence.py 실행 필요"
+      "detail": "WDC(38일), FIX(39일), BE(39일), HUBB(34일), STX(34일), GEV(33일), HUBB(33일), VRT(33일), MSFT(33일), GOOGL(33일), KLAC(33일), VRT(33일), GOOGL(32일), PWR(32일), EME(32일), AMZN(32일), INTC(32일), KLAC(32일), SNDK(32일), STX(32일), AMZN(31일), INTC(31일), SNDK(31일), MRVL(28일), LITE(28일), AAPL(28일), PLTR(28일), PLTR(27일), AAPL(27일), ETN(27일), AMD(27일), ANET(27일), LITE(27일), MOD(27일), AMD(26일), ANET(26일), MOD(26일), QCOM(26일), ARM(26일), COHR(26일), EME(32일), VST(24일), CEG(21일), VST(21일), CEG(21일), TSM(20일), TSM(18일), TSM(17일), AMAT(18일), NVDA(13일), ARM(7일) — approve_evidence.py 실행 필요"
     },
     {
       "key": "target_consensus_freshness",
@@ -138,7 +138,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-11-29 07:28 KST 정상 갱신(실패 0개)"
+      "detail": "2026-11-30 07:26 KST 정상 갱신(실패 0개)"
     }
   ]
 };
