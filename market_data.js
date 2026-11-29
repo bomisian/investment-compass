@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
+      "summary": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
+      "datetime": 1795973961,
+      "headlineKo": "요르단 파기법원, 치명적인 교회 공격 가해자에 대해 사형 선고 유지 - 로이터 통신",
+      "summaryKo": "요르단 파기법원, 치명적인 교회 공격 가해자에 대해 사형 선고 유지 - 최신"
+    },
+    {
       "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
       "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795949052,
       "headlineKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 나오면 예멘 전쟁은 '내일' 끝날 수 있다고 말했습니다 - 로이터 통신",
       "summaryKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 올라오면 예멘 전쟁은 '내일' 끝날 수 있다고 로이터 통신에서 밝혔습니다."
-    },
-    {
-      "headline": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-      "summary": "South Korea's Lee says North Korea-China summit hard to predict, though desirable Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
-      "datetime": 1795944815,
-      "headlineKo": "이 “북-중 정상회담은 바람직하지만 예측하기 어렵다” - 로이터 통신",
-      "summaryKo": "이 “북-중 정상회담은 바람직하지만 예측하기 어렵다” - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795978056.1578026,
+  "_news_last_success_at": 1795981818.0654402,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795978047.2804475,
-  "_updated_label": "2026-11-30 03:48",
-  "_last_attempt_at": 1795978047.2804475,
-  "_last_success_at": 1795978047.2804475,
+  "_fetched_at": 1795981809.3845,
+  "_updated_label": "2026-11-30 04:50",
+  "_last_attempt_at": 1795981809.3845,
+  "_last_success_at": 1795981809.3845,
   "_collection_status": "ok",
   "_collection_errors": []
 };
