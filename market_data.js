@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
+      "summary": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+      "datetime": 1795960081,
+      "headlineKo": "나는 커플을 연구하는 심리학자입니다. 가장 행복한 관계에 있는 사람들은 상황을 악화시키는 4가지 유형의 사과를 피하고 대신 이렇게 합니다.",
+      "summaryKo": "심리학자 마크 트래버스(Mark Travers)는 좋은 사과는 무조건적이고, 정당성 없이 이루어지며, 파트너의 중심을 잡고 실제 행동 변화가 뒤따른다고 말합니다."
+    },
+    {
       "headline": "Netflix's gaming strategy is maturing. Will it pay off?",
       "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
       "source": "CNBC",
@@ -255,6 +264,15 @@ const MARKET_DATA = {
       "summaryKo": "부모들은 자녀에게 스마트폰을 주어야 할 연령에 대해 스트레스를 받을 수 있습니다. 아이비 리그의 한 정신과 의사는 그들이 화면에 얼마나 많은 시간을 보내는지도 마찬가지로 우려할 만한 것이라고 말합니다."
     },
     {
+      "headline": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
+      "summary": "Iran's supreme leader orders intelligence ministry overhaul Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
+      "datetime": 1795954951,
+      "headlineKo": "이란 최고지도자, 정보부 개편 명령 - 로이터",
+      "summaryKo": "이란 최고지도자, 정보부에 전면 개편 명령 - 중앙일보"
+    },
+    {
       "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
       "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
       "source": "Reuters",
@@ -271,6 +289,33 @@ const MARKET_DATA = {
       "datetime": 1795950342,
       "headlineKo": "연합군이 '군사적 대응'을 시작하자 후티 반군, 사우디 홍해 항구 위협 - 로이터",
       "summaryKo": "연합군이 '군사적 대응'을 시작하자 후티 반군, 사우디 홍해 항구 위협 - 최신"
+    },
+    {
+      "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+      "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+      "datetime": 1795949052,
+      "headlineKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 나오면 예멘 전쟁은 '내일' 끝날 수 있다고 말했습니다 - 로이터 통신",
+      "summaryKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 올라오면 예멘 전쟁은 '내일' 끝날 수 있다고 로이터 통신에서 밝혔습니다."
+    },
+    {
+      "headline": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+      "summary": "Pakistan deploys troops in Saudi Arabia, army says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+      "datetime": 1795942783,
+      "headlineKo": "파키스탄, 사우디아라비아에 군대 배치",
+      "summaryKo": "파키스탄, 사우디아라비아에 군대 배치"
+    },
+    {
+      "headline": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
+      "summary": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjlkX0JTWGVEOG80WjBPTnBfR2paWDluRWFjcWtuYjI3dnFjQlpjRFZEeHM4enZJNEM0a0V6STVLMlpTdV9wUXRPWnlLT1RxYXBLd3VsRXFlU2dVVGR4Z1FXVWdueXdvZUtFbEEtWGlqbFVYdEtVZ0Q1WkUxbjhqUGlrYmVIbmR5b1dDVmtkUXB6M2lZZmtwRGhBZWplcDR0VzJCbDhRdWVQY2dpZ1kzMjM1c04yMllVQzFIRmIzQkFKaGlB?oc=5",
+      "datetime": 1795940510,
+      "headlineKo": "미얀마군 공격으로 라카인주와 카야주에서 수십 명이 사망했다고 주민들이 말했습니다.",
+      "summaryKo": "미얀마군 공격으로 라카인주와 카야주에서 수십 명이 사망했다고 주민들이 말했습니다."
     },
     {
       "headline": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
@@ -298,63 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795905835,
       "headlineKo": "사우디아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 로이터 통신",
       "summaryKo": "사우디 아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 최신"
-    },
-    {
-      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
-      "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
-      "datetime": 1795897887,
-      "headlineKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - Reuters",
-      "summaryKo": "UN 보고관 Albanese가 코스타리카의 입국 금지 이후 멕시코에 도착 - 최신"
-    },
-    {
-      "headline": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
-      "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "datetime": 1795894482,
-      "headlineKo": "이란 리알은 인플레이션과 제재로 인해 달러당 300만 달러에 가까운 최저치를 기록했습니다. - Reuters",
-      "summaryKo": "이란 리알은 인플레이션과 제재로 인해 달러당 300만 달러에 가까운 최저치를 기록했습니다."
-    },
-    {
-      "headline": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
-      "summary": "Iran urges Iraq to reject US interference in cross-border trade Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
-      "datetime": 1795894406,
-      "headlineKo": "이란, 이라크에 국경 간 무역에 대한 미국의 간섭 거부 촉구 - 로이터",
-      "summaryKo": "이란, 이라크에 국경 간 무역에 대한 미국의 간섭 거부 촉구 - 최신"
-    },
-    {
-      "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
-      "summary": "Eight countries urge Palestinian Authority to hold elections by early 2027 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
-      "datetime": 1795894230,
-      "headlineKo": "8개국, 팔레스타인 당국에 2027년 초까지 선거 실시 촉구 - 로이터 통신",
-      "summaryKo": "8개국, 팔레스타인 당국에 2027년 초까지 선거 실시 촉구"
-    },
-    {
-      "headline": "Turnout down sharply at largely peaceful marches across France - Reuters",
-      "summary": "Turnout down sharply at largely peaceful marches across France Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
-      "datetime": 1795891853,
-      "headlineKo": "프랑스 전역의 평화로운 행진에서 투표율 급락 - Reuters",
-      "summaryKo": "프랑스 전역의 평화로운 행진에서 투표율 급감 - 로이터통신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795959062.7243168,
+  "_news_last_success_at": 1795962835.6019158,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795959053.0644867,
-  "_updated_label": "2026-11-29 22:31",
-  "_last_attempt_at": 1795959053.0644867,
-  "_last_success_at": 1795959053.0644867,
+  "_fetched_at": 1795962822.236557,
+  "_updated_label": "2026-11-29 23:34",
+  "_last_attempt_at": 1795962822.236557,
+  "_last_success_at": 1795962822.236557,
   "_collection_status": "ok",
   "_collection_errors": []
 };
