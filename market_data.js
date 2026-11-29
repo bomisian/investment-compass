@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
+      "summary": "Iran used Starlink in attacks on US forces, Washington Post reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
+      "datetime": 1795908668,
+      "headlineKo": "이란이 미군 공격에 스타링크를 사용했다고 워싱턴포스트(WP)가 보도했다.",
+      "summaryKo": "이란이 미군 공격에 스타링크를 사용했다고 워싱턴포스트(WP)가 로이터 통신을 통해 보도했다."
+    },
+    {
+      "headline": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "summary": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+      "datetime": 1795905835,
+      "headlineKo": "사우디아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 로이터 통신",
+      "summaryKo": "사우디 아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 최신"
+    },
+    {
       "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
       "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters",
       "source": "Reuters",
@@ -244,6 +262,15 @@ const MARKET_DATA = {
       "datetime": 1795905316,
       "headlineKo": "네타냐후, 권력 상실 위기에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터 통신",
       "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
+    },
+    {
+      "headline": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
+      "summary": "Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+      "datetime": 1795899238,
+      "headlineKo": "포클랜드 인근에서 영국의 석유 활동을 중단하려는 아르헨티나의 시도가 국제 법원에서 기각되었습니다 - Reuters",
+      "summaryKo": "포클랜드 인근에서 영국의 석유 활동을 중단하려는 아르헨티나의 시도가 국제 법원에서 거부되었습니다."
     },
     {
       "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
@@ -300,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위를 해산하다 - 최신"
     },
     {
+      "headline": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
+      "summary": "UK pensions department says cyberattack hit services, payments unaffected Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+      "datetime": 1795886554,
+      "headlineKo": "영국 연금국은 사이버 공격이 서비스에 영향을 미치고 지불에는 영향을 미치지 않는다고 말했습니다 - Reuters",
+      "summaryKo": "영국 연금국은 사이버 공격이 서비스에 영향을 미치고 지불은 영향을 받지 않는다고 말했습니다 - 최신"
+    },
+    {
       "headline": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
       "summary": "Greece retrieves two dead migrants, rescues 41 near Crete Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795886188,
       "headlineKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근서 41명 구출 - 로이터 통신",
       "summaryKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근에서 41명 구출 - 로이터"
-    },
-    {
-      "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
-      "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-      "datetime": 1795885357,
-      "headlineKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 로이터",
-      "summaryKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 최신"
-    },
-    {
-      "headline": "Student-led protest against government turns violent in Albania - Reuters",
-      "summary": "Student-led protest against government turns violent in Albania Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
-      "datetime": 1795884481,
-      "headlineKo": "알바니아에서 정부에 반대하는 학생 주도 시위가 폭력적으로 변하다 - 로이터 통신",
-      "summaryKo": "알바니아에서 정부에 반대하는 학생 주도 시위가 폭력적으로 변하다 - 로이터"
-    },
-    {
-      "headline": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
-      "summary": "Armed individuals exit ship off Yemen with crew safe, says UK agency Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5",
-      "datetime": 1795876547,
-      "headlineKo": "무장한 사람들이 승무원 안전을 가지고 예멘에서 탈출했다고 영국 기관이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "영국 기관인 로이터는 무장한 사람들이 승무원 안전을 가지고 예멘에서 배를 빠져나간다고 말했습니다."
-    },
-    {
-      "headline": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
-      "summary": "Afghanistan school blast kills 7 students, injures up to 99 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
-      "datetime": 1795875938,
-      "headlineKo": "아프가니스탄 학교 폭발로 학생 7명 사망, 최대 99명 부상 - 로이터 통신",
-      "summaryKo": "아프가니스탄 학교 폭발로 학생 7명 사망, 최대 99명 부상 - 중앙일보"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795909099.0018787,
+  "_news_last_success_at": 1795912912.6692853,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795909090.823385,
-  "_updated_label": "2026-11-29 08:38",
-  "_last_attempt_at": 1795909090.823385,
-  "_last_success_at": 1795909090.823385,
+  "_fetched_at": 1795912898.53407,
+  "_updated_label": "2026-11-29 09:42",
+  "_last_attempt_at": 1795912898.53407,
+  "_last_success_at": 1795912898.53407,
   "_collection_status": "ok",
   "_collection_errors": []
 };
