@@ -241,7 +241,7 @@ const MARKET_DATA = {
       "summary": "Iran used Starlink in attacks on US forces, Washington Post reports Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-      "datetime": 1795908668,
+      "datetime": 1795908420,
       "headlineKo": "이란이 미군 공격에 스타링크를 사용했다고 워싱턴포스트(WP)가 보도했다.",
       "summaryKo": "이란이 미군 공격에 스타링크를 사용했다고 워싱턴포스트(WP)가 로이터 통신을 통해 보도했다."
     },
@@ -262,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1795905316,
       "headlineKo": "네타냐후, 권력 상실 위기에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터 통신",
       "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
-    },
-    {
-      "headline": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
-      "summary": "Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
-      "datetime": 1795899238,
-      "headlineKo": "포클랜드 인근에서 영국의 석유 활동을 중단하려는 아르헨티나의 시도가 국제 법원에서 기각되었습니다 - Reuters",
-      "summaryKo": "포클랜드 인근에서 영국의 석유 활동을 중단하려는 아르헨티나의 시도가 국제 법원에서 거부되었습니다."
     },
     {
       "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1795886188,
       "headlineKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근서 41명 구출 - 로이터 통신",
       "summaryKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근에서 41명 구출 - 로이터"
+    },
+    {
+      "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
+      "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+      "datetime": 1795885357,
+      "headlineKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 로이터",
+      "summaryKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795916669.1351926,
+  "_news_last_success_at": 1795920433.0248804,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795916662.0192664,
-  "_updated_label": "2026-11-29 10:44",
-  "_last_attempt_at": 1795916662.0192664,
-  "_last_success_at": 1795916662.0192664,
+  "_fetched_at": 1795920424.7934437,
+  "_updated_label": "2026-11-29 11:47",
+  "_last_attempt_at": 1795920424.7934437,
+  "_last_success_at": 1795920424.7934437,
   "_collection_status": "ok",
   "_collection_errors": []
 };
