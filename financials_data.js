@@ -5528,16 +5528,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1795983700.1250134,
-    "_updated_label": "2026-11-30 05:21"
+    "_fetched_at": 1795985558.794674,
+    "_updated_label": "2026-11-30 05:52"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1795983700.1250134,
-    "_updated_label": "2026-11-30 05:21"
+    "_fetched_at": 1795985558.794674,
+    "_updated_label": "2026-11-30 05:52"
   },
   "ORCL": {
     "annual": [
@@ -13014,7 +13014,7 @@ const FINANCIALS_DATA = {
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
     "_fetched_at": 1795721693.7861152,
-    "_updated_label": "2026-11-29 05:22",
+    "_updated_label": "2026-11-30 05:52",
     "_data_quality_version": 16,
     "_collection_status": "ok",
     "_quarterly_eps_history": [
@@ -13041,7 +13041,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1795897326.3798072,
+    "_yahoo_verified_at": 1795985558.8176868,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "PWR": {
@@ -16270,7 +16270,7 @@ const FINANCIALS_DATA = {
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
     "_fetched_at": 1795635969.499446,
-    "_updated_label": "2026-11-29 05:22",
+    "_updated_label": "2026-11-30 05:52",
     "_data_quality_version": 16,
     "_collection_status": "ok",
     "_quarterly_eps_history": [
@@ -16297,7 +16297,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1795897326.3798072,
+    "_yahoo_verified_at": 1795985558.8176868,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "BE": {

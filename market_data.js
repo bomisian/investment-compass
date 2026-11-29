@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+      "summary": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+      "datetime": 1795983233,
+      "headlineKo": "예멘 후티 반군, 사우디아라비아 제다 항구 공격 주장 - 로이터 통신",
+      "summaryKo": "예멘 후티 반군이 사우디아라비아의 제다 항구를 공격했다고 밝혔습니다."
+    },
+    {
+      "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+      "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+      "datetime": 1795978829,
+      "headlineKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 나오면 예멘 전쟁은 '내일' 끝날 수 있다고 말했습니다 - 로이터 통신",
+      "summaryKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 올라오면 예멘 전쟁은 '내일' 끝날 수 있다고 로이터 통신에서 밝혔습니다."
+    },
+    {
       "headline": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
       "summary": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795953704,
       "headlineKo": "탄핵 재판에서 두테르테 필리핀 부통령이 증언할 것이라고 변호사가 밝혔습니다.",
       "summaryKo": "탄핵 재판에서 두테르테 필리핀 부통령이 증언할 것이라고 변호사가 밝혔습니다."
-    },
-    {
-      "headline": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' - Reuters",
-      "summary": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-      "datetime": 1795950342,
-      "headlineKo": "연합군이 '군사적 대응'을 시작하자 후티 반군, 사우디 홍해 항구 위협 - 로이터",
-      "summaryKo": "연합군이 '군사적 대응'을 시작하자 후티 반군, 사우디 홍해 항구 위협 - 최신"
-    },
-    {
-      "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
-      "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-      "datetime": 1795949052,
-      "headlineKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 나오면 예멘 전쟁은 '내일' 끝날 수 있다고 말했습니다 - 로이터 통신",
-      "summaryKo": "사우디 주도 연합군 관계자는 후티 반군이 테이블에 올라오면 예멘 전쟁은 '내일' 끝날 수 있다고 로이터 통신에서 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795981818.0654402,
+  "_news_last_success_at": 1795985574.8981905,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795981809.3845,
-  "_updated_label": "2026-11-30 04:50",
-  "_last_attempt_at": 1795981809.3845,
-  "_last_success_at": 1795981809.3845,
+  "_fetched_at": 1795985566.124602,
+  "_updated_label": "2026-11-30 05:53",
+  "_last_attempt_at": 1795985566.124602,
+  "_last_success_at": 1795985566.124602,
   "_collection_status": "ok",
   "_collection_errors": []
 };
