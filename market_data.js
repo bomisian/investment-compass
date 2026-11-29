@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "datetime": 1795957201,
+      "headlineKo": "넷플릭스의 게임 전략은 성숙해지고 있다. 성과가 있을까요?",
+      "summaryKo": "Netflix는 더 강력한 참여도, 유지율, 게임에서 더 명확한 보상을 추구하면서 게임 분야에 대한 추진 범위를 4가지 영역으로 좁혔습니다."
+    },
+    {
+      "headline": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "summary": "Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "datetime": 1795957201,
+      "headlineKo": "집에서 아이들의 스마트폰 사용을 제한하고 정신과 의사가 알려주는 아이들을 더 행복하고 성공적으로 키우는 방법",
+      "summaryKo": "부모들은 자녀에게 스마트폰을 주어야 할 연령에 대해 스트레스를 받을 수 있습니다. 아이비 리그의 한 정신과 의사는 그들이 화면에 얼마나 많은 시간을 보내는지도 마찬가지로 우려할 만한 것이라고 말합니다."
+    },
+    {
       "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
       "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
       "source": "Reuters",
@@ -282,15 +300,6 @@ const MARKET_DATA = {
       "summaryKo": "사우디 아라비아, 후티 반군이 리야드 공항과 에너지 시설을 공격했다고 주장하자 미사일 요격 - 최신"
     },
     {
-      "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
-      "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
-      "datetime": 1795905316,
-      "headlineKo": "네타냐후, 권력 상실 위기에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터 통신",
-      "summaryKo": "네타냐후, 권력 상실 위험에 처해 라이벌 아이젠코트에게 단결 호소 - 로이터"
-    },
-    {
       "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
       "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795891853,
       "headlineKo": "프랑스 전역의 평화로운 행진에서 투표율 급락 - Reuters",
       "summaryKo": "프랑스 전역의 평화로운 행진에서 투표율 급감 - 로이터통신"
-    },
-    {
-      "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
-      "summary": "Indian police disperse protest outside Meta offices with water cannon Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
-      "datetime": 1795891760,
-      "headlineKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위 해산 - 로이터 통신",
-      "summaryKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위를 해산하다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795955068.554115,
+  "_news_last_success_at": 1795959062.7243168,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795955059.3924084,
-  "_updated_label": "2026-11-29 21:24",
-  "_last_attempt_at": 1795955059.3924084,
-  "_last_success_at": 1795955059.3924084,
+  "_fetched_at": 1795959053.0644867,
+  "_updated_label": "2026-11-29 22:31",
+  "_last_attempt_at": 1795959053.0644867,
+  "_last_success_at": 1795959053.0644867,
   "_collection_status": "ok",
   "_collection_errors": []
 };
