@@ -241,9 +241,18 @@ const MARKET_DATA = {
       "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-      "datetime": 1795967847,
+      "datetime": 1795973219,
       "headlineKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 거부했습니다-로이터",
       "summaryKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 거부했습니다."
+    },
+    {
+      "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+      "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "datetime": 1795973216,
+      "headlineKo": "OPEC+는 균열이 발생하면서 주요 2027년 결정을 진전시키지 못함 - Reuters",
+      "summaryKo": "균열이 발생함에 따라 OPEC+는 2027년 주요 결정에 대한 진전을 이루지 못했습니다."
     },
     {
       "headline": "4 big things we're watching in the stock market in the week ahead",
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1795967359,
       "headlineKo": "앞으로 일주일 동안 주식 시장에서 주목해야 할 4가지 주요 사항",
       "summaryKo": "주식은 2026년 마지막 달에 접어들면서 금요일의 모멘텀을 기반으로 상승할 것으로 보입니다."
-    },
-    {
-      "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
-      "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "datetime": 1795965444,
-      "headlineKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 - Reuters",
-      "summaryKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 Reuters"
     },
     {
       "headline": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795974260.9063334,
+  "_news_last_success_at": 1795978056.1578026,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795974253.8780954,
-  "_updated_label": "2026-11-30 02:44",
-  "_last_attempt_at": 1795974253.8780954,
-  "_last_success_at": 1795974253.8780954,
+  "_fetched_at": 1795978047.2804475,
+  "_updated_label": "2026-11-30 03:48",
+  "_last_attempt_at": 1795978047.2804475,
+  "_last_success_at": 1795978047.2804475,
   "_collection_status": "ok",
   "_collection_errors": []
 };
