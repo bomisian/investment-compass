@@ -241,9 +241,18 @@ const MARKET_DATA = {
       "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "datetime": 1795940913,
+      "datetime": 1795951757,
       "headlineKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 - Reuters",
       "summaryKo": "OPEC+, 이란 전쟁에도 불구하고 석유 생산량 유지 예정, 생산능력 균열 지속 Reuters"
+    },
+    {
+      "headline": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' - Reuters",
+      "summary": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+      "datetime": 1795950342,
+      "headlineKo": "연합군이 '군사적 대응'을 시작하자 후티 반군, 사우디 홍해 항구 위협 - 로이터",
+      "summaryKo": "연합군이 '군사적 대응'을 시작하자 후티 반군, 사우디 홍해 항구 위협 - 최신"
     },
     {
       "headline": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795891760,
       "headlineKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위 해산 - 로이터 통신",
       "summaryKo": "인도 경찰, 물대포로 메타 사무실 밖에서 시위를 해산하다 - 최신"
-    },
-    {
-      "headline": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
-      "summary": "UK pensions department says cyberattack hit services, payments unaffected Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
-      "datetime": 1795886554,
-      "headlineKo": "영국 연금국은 사이버 공격이 서비스에 영향을 미치고 지불에는 영향을 미치지 않는다고 말했습니다 - Reuters",
-      "summaryKo": "영국 연금국은 사이버 공격이 서비스에 영향을 미치고 지불은 영향을 받지 않는다고 말했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795951059.9916654,
+  "_news_last_success_at": 1795955068.554115,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795951052.5906742,
-  "_updated_label": "2026-11-29 20:18",
-  "_last_attempt_at": 1795951052.5906742,
-  "_last_success_at": 1795951052.5906742,
+  "_fetched_at": 1795955059.3924084,
+  "_updated_label": "2026-11-29 21:24",
+  "_last_attempt_at": 1795955059.3924084,
+  "_last_success_at": 1795955059.3924084,
   "_collection_status": "ok",
   "_collection_errors": []
 };
