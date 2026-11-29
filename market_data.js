@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "예멘 후티 반군이 사우디아라비아의 제다 항구를 공격했다고 밝혔습니다."
     },
     {
+      "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+      "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "datetime": 1795979632,
+      "headlineKo": "OPEC+는 균열이 발생하면서 주요 2027년 결정을 진전시키지 못함 - Reuters",
+      "summaryKo": "균열이 발생함에 따라 OPEC+는 2027년 주요 결정에 대한 진전을 이루지 못했습니다."
+    },
+    {
       "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
       "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
       "source": "Reuters",
@@ -273,15 +282,6 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘의 아이젠코트는 네타냐후를 만난 후 통합 정부 옵션을 거부했습니다."
     },
     {
-      "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
-      "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "datetime": 1795973216,
-      "headlineKo": "OPEC+는 균열이 발생하면서 주요 2027년 결정을 진전시키지 못함 - Reuters",
-      "summaryKo": "균열이 발생함에 따라 OPEC+는 2027년 주요 결정에 대한 진전을 이루지 못했습니다."
-    },
-    {
       "headline": "4 big things we're watching in the stock market in the week ahead",
       "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
       "source": "CNBC",
@@ -289,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1795967359,
       "headlineKo": "앞으로 일주일 동안 주식 시장에서 주목해야 할 4가지 주요 사항",
       "summaryKo": "주식은 2026년 마지막 달에 접어들면서 금요일의 모멘텀을 기반으로 상승할 것으로 보입니다."
+    },
+    {
+      "headline": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
+      "summary": "Iran presses for border security as Iraqi security official visits Tehran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
+      "datetime": 1795962944,
+      "headlineKo": "이란, 이라크 보안 관리가 테헤란을 방문함에 따라 국경 보안 압박 - 로이터 통신",
+      "summaryKo": "이란, 이라크 보안 관리 테헤란 방문에 국경 보안 압박 - 로이터"
     },
     {
       "headline": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795953969,
       "headlineKo": "스위스 유권자들은 무기 수출에 대한 완화된 규정을 받아들일 것 같습니다 - Reuters",
       "summaryKo": "스위스 유권자들은 무기 수출에 대한 완화된 규정을 받아들일 것 같습니다 - 최신"
-    },
-    {
-      "headline": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says - Reuters",
-      "summary": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0NwbTFZQ2U2cGc0YlhTWTBDQU9QeERiMDFyRWd3eW9PSTF5Rmc2Z0tNcFF6cjJaYm9ONWJPdHlZYUJ2MEh2WnE2azJibHhfWmF0SDcwdkNJcURJWUs4YXNmZXA3aGdGQTcyOUgtQWNqZkw1Uy1RY1k2Und0Z0NHd25CV05nVXluMzZmRXZTWmFNcHVTZmFrbzFXVldIS1M3dExwcEo1UFhpZWJyWnVzUk9uU0V0eHJ0UGs0?oc=5",
-      "datetime": 1795953704,
-      "headlineKo": "탄핵 재판에서 두테르테 필리핀 부통령이 증언할 것이라고 변호사가 밝혔습니다.",
-      "summaryKo": "탄핵 재판에서 두테르테 필리핀 부통령이 증언할 것이라고 변호사가 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795985574.8981905,
+  "_news_last_success_at": 1795989336.9785678,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795985566.124602,
-  "_updated_label": "2026-11-30 05:53",
-  "_last_attempt_at": 1795985566.124602,
-  "_last_success_at": 1795985566.124602,
+  "_fetched_at": 1795989327.8772085,
+  "_updated_label": "2026-11-30 06:56",
+  "_last_attempt_at": 1795989327.8772085,
+  "_last_success_at": 1795989327.8772085,
   "_collection_status": "ok",
   "_collection_errors": []
 };
