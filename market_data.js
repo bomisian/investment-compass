@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
+      "summary": "Brazil police arrest former Banco Master CEO, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGpuamo3SW5sUWdGT3lmMndWbDlaaDRTazVhbF9ZcGh3MUc4b0h2dnpqMWV3U0RySklGdkptQ25yRC1zcDhpT2V0UGxaQmU5SGd2SVc1T0FsWWZxUjZhNTZZMU04NXo5UVhLWi1YUkVkTTZIRUhya1VKcC1wOTJpb19RRlhPX3dfaXdySVJOdkt0aHlDcEhuWloxckZrLXdISDktVjN0WFZMamxNOGc?oc=5",
+      "datetime": 1795914360,
+      "headlineKo": "브라질 경찰이 전 방코 마스터 CEO를 체포했다고 소식통이 전했습니다.",
+      "summaryKo": "브라질 경찰, 방코 마스터 전 CEO 체포"
+    },
+    {
       "headline": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
       "summary": "Iran used Starlink in attacks on US forces, Washington Post reports Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1795886188,
       "headlineKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근서 41명 구출 - 로이터 통신",
       "summaryKo": "그리스, 죽은 이주민 2명 구출, 크레타 인근에서 41명 구출 - 로이터"
-    },
-    {
-      "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
-      "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-      "datetime": 1795885357,
-      "headlineKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 로이터",
-      "summaryKo": "국경없는의사회 자선단체, 가자지구 병원 밖에서 직원 2명 사망한 이스라엘 드론 공격 규탄 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1795939749.5141044,
+  "_news_last_success_at": 1795943518.1562414,
   "fgi": {
     "score": 24.8857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1795939742.1093345,
-  "_updated_label": "2026-11-29 17:09",
-  "_last_attempt_at": 1795939742.1093345,
-  "_last_success_at": 1795939742.1093345,
+  "_fetched_at": 1795943509.7617953,
+  "_updated_label": "2026-11-29 18:12",
+  "_last_attempt_at": 1795943509.7617953,
+  "_last_success_at": 1795943509.7617953,
   "_collection_status": "ok",
   "_collection_errors": []
 };
