@@ -1683,8 +1683,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1795954029.5013673,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796027090.9557354,
+    "_updated_label": "2026-11-30"
   },
   "INTC": {
     "transactions": [
@@ -1697,8 +1697,8 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1795954029.5013673,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796027090.9557354,
+    "_updated_label": "2026-11-30"
   },
   "TSM": {
     "transactions": [
@@ -1863,13 +1863,13 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1795954029.5013673,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796027090.9557354,
+    "_updated_label": "2026-11-30"
   },
   "ASML": {
     "transactions": [],
-    "_fetched_at": 1795954029.5013673,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796027090.9557354,
+    "_updated_label": "2026-11-30"
   },
   "AMAT": {
     "transactions": [
@@ -1890,8 +1890,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1795954029.5013673,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796027090.9557354,
+    "_updated_label": "2026-11-30"
   },
   "LRCX": {
     "transactions": [
