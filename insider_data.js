@@ -537,8 +537,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1795959047.494831,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796032743.8370972,
+    "_updated_label": "2026-11-30"
   },
   "AAPL": {
     "transactions": [
@@ -703,8 +703,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1795959047.494831,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796032743.8370972,
+    "_updated_label": "2026-11-30"
   },
   "TSLA": {
     "transactions": [
@@ -755,8 +755,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1795959047.494831,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796032743.8370972,
+    "_updated_label": "2026-11-30"
   },
   "CRM": {
     "transactions": [
@@ -3305,8 +3305,8 @@ const INSIDER_DATA = {
   },
   "EME": {
     "transactions": [],
-    "_fetched_at": 1795959047.494831,
-    "_updated_label": "2026-11-29"
+    "_fetched_at": 1796032743.8370972,
+    "_updated_label": "2026-11-30"
   },
   "FIX": {
     "transactions": [],
