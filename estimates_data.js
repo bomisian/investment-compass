@@ -19648,8 +19648,8 @@ const ESTIMATES_DATA = {
     "financialCurrency": "USD",
     "ttmRevenue": 71776002048,
     "ttmNetIncome": 18736001024,
-    "_fetched_at": 1795929891.523887,
-    "_updated_label": "2026-11-29 14:24",
+    "_fetched_at": 1796016950.7149036,
+    "_updated_label": "2026-11-30 14:35",
     "_history": [
       {
         "date": "2026-08-10",
@@ -20900,6 +20900,18 @@ const ESTIMATES_DATA = {
       {
         "date": "2026-11-29",
         "fetchedAt": 1795929891.523887,
+        "targetMean": 236.184,
+        "analystCount": 40,
+        "eps0": 8.15047,
+        "endDate0": "2027-05-31",
+        "eps1": 11.05881,
+        "revenue1": 131818019210,
+        "epsGrowth1": 0.3568,
+        "revenueGrowth1": 0.45720002
+      },
+      {
+        "date": "2026-11-30",
+        "fetchedAt": 1796016950.7149036,
         "targetMean": 236.184,
         "analystCount": 40,
         "eps0": 8.15047,
@@ -32736,8 +32748,8 @@ const ESTIMATES_DATA = {
     "financialCurrency": "USD",
     "ttmRevenue": 14481999872,
     "ttmNetIncome": 9912999936,
-    "_fetched_at": 1795929891.523887,
-    "_updated_label": "2026-11-29 14:24",
+    "_fetched_at": 1796016950.7149036,
+    "_updated_label": "2026-11-30 14:35",
     "_history": [
       {
         "date": "2026-08-10",
@@ -33988,6 +34000,18 @@ const ESTIMATES_DATA = {
       {
         "date": "2026-11-29",
         "fetchedAt": 1795929891.523887,
+        "targetMean": 591.0833,
+        "analystCount": 24,
+        "eps0": 24.68757,
+        "endDate0": "2027-06-30",
+        "eps1": 39.80817,
+        "revenue1": 29674438910,
+        "epsGrowth1": 0.6125,
+        "revenueGrowth1": 0.39349997
+      },
+      {
+        "date": "2026-11-30",
+        "fetchedAt": 1796016950.7149036,
         "targetMean": 591.0833,
         "analystCount": 24,
         "eps0": 24.68757,
