@@ -1,6 +1,6 @@
 // 자동 생성 파일 - tripod_signal_telegram.py 실행 시마다 갱신됨. 직접 수정하지 마세요.
 const TRIPOD_SIGNAL_DATA = {
-  "updated_at": "2026-11-30T08:25:18.896570+00:00",
+  "updated_at": "2026-11-30T08:57:02.952076+00:00",
   "current": {
     "date": "2026-11-27",
     "ndx": 26726.390625,
