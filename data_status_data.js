@@ -72,9 +72,9 @@ const DATA_STATUS = {
     "secFilings": {
       "label": "SEC 공식 공시",
       "status": "ok",
-      "lastAttemptAt": 1796065703.7318876,
-      "lastSuccessAt": 1796065703.7318876,
-      "lastPartialSuccessAt": 1796065703.7318876,
+      "lastAttemptAt": 1796065761.4201832,
+      "lastSuccessAt": 1796065761.4201832,
+      "lastPartialSuccessAt": 1796065761.4201832,
       "lastFetchedAt": 1796065703.7318876,
       "oldestFetchedAt": 1796065703.7318876,
       "dataAsOfLabel": "2026-11-25",
@@ -89,10 +89,10 @@ const DATA_STATUS = {
     "events": {
       "label": "중요 이벤트",
       "status": "ok",
-      "lastAttemptAt": 1796065721.344769,
-      "lastSuccessAt": 1796065721.344769,
-      "lastFetchedAt": 1796065721.344769,
-      "oldestFetchedAt": 1796065721.344769,
+      "lastAttemptAt": 1796065785.0302885,
+      "lastSuccessAt": 1796065785.0302885,
+      "lastFetchedAt": 1796065785.0302885,
+      "oldestFetchedAt": 1796065785.0302885,
       "dataAsOfLabel": "2026-12-01",
       "expectedItems": 1,
       "availableItems": 1,
@@ -105,10 +105,10 @@ const DATA_STATUS = {
     "eventAnalysis": {
       "label": "뉴스 반영 기업분석",
       "status": "ok",
-      "lastAttemptAt": 1796065721.3741915,
-      "lastSuccessAt": 1796065721.3741915,
-      "lastFetchedAt": 1796065721.3741915,
-      "oldestFetchedAt": 1796065721.3741915,
+      "lastAttemptAt": 1796065785.059415,
+      "lastSuccessAt": 1796065785.059415,
+      "lastFetchedAt": 1796065785.059415,
+      "oldestFetchedAt": 1796065785.059415,
       "dataAsOfLabel": "2026-12-01",
       "expectedItems": 39,
       "availableItems": 39,
@@ -121,9 +121,9 @@ const DATA_STATUS = {
     "market": {
       "label": "시장환경",
       "status": "ok",
-      "lastAttemptAt": 1796065721.657955,
-      "lastSuccessAt": 1796065721.657955,
-      "lastPartialSuccessAt": 1796065721.657955,
+      "lastAttemptAt": 1796065785.3486679,
+      "lastSuccessAt": 1796065785.3486679,
+      "lastPartialSuccessAt": 1796065785.3486679,
       "lastFetchedAt": 1796065721.6587656,
       "oldestFetchedAt": 1796065721.6587656,
       "warningAfterHours": 6,
@@ -138,9 +138,9 @@ const DATA_STATUS = {
     "prices": {
       "label": "가격·차트",
       "status": "ok",
-      "lastAttemptAt": 1796065766.0645673,
-      "lastSuccessAt": 1796065766.0645673,
-      "lastPartialSuccessAt": 1796065766.0645673,
+      "lastAttemptAt": 1796065785.350385,
+      "lastSuccessAt": 1796065785.350385,
+      "lastPartialSuccessAt": 1796065785.350385,
       "lastFetchedAt": 1796034657.686798,
       "oldestFetchedAt": 1796034657.686798,
       "warningAfterHours": 6,
@@ -155,9 +155,9 @@ const DATA_STATUS = {
     "sigma": {
       "label": "시그마(옵션 IV)",
       "status": "partial",
-      "lastAttemptAt": 1796065766.1444256,
+      "lastAttemptAt": 1796065785.427858,
       "lastSuccessAt": 1795194748.9384415,
-      "lastPartialSuccessAt": 1796065766.1444256,
+      "lastPartialSuccessAt": 1796065785.427858,
       "lastFetchedAt": 1796054458.0066826,
       "oldestFetchedAt": 1795791663.278682,
       "warningAfterHours": 6,
@@ -178,8 +178,8 @@ const DATA_STATUS = {
     "businessAnalysis": {
       "label": "기업분석",
       "status": "delayed",
-      "lastAttemptAt": 1796065766.2233276,
-      "lastSuccessAt": 1796065766.2233276,
+      "lastAttemptAt": 1796065785.5042734,
+      "lastSuccessAt": 1796065785.5042734,
       "lastFetchedAt": 1795990314.3998382,
       "oldestFetchedAt": 1795990314.3998382,
       "dataAsOfLabel": "2026-11-30 07:11",
@@ -225,10 +225,10 @@ const DATA_STATUS = {
       "lastError": null
     }
   },
-  "generatedAt": 1796065766.2233276,
+  "generatedAt": 1796065785.5042734,
   "timezoneGuide": {
     "collector": "Asia/Seoul",
     "market": "America/New_York"
   },
-  "buildGeneratedAt": "2026-12-01 04:09:26"
+  "buildGeneratedAt": "2026-12-01 04:09:45"
 };
