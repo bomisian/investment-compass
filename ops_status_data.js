@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-01T07:35:42+09:00",
+  "generatedAt": "2026-12-02T07:35:49+09:00",
   "items": [
     {
       "key": "last_success",
-      "status": "green",
+      "status": "red",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-01 07:29"
+      "detail": "2026-12-01 08:32 (23.1시간 전, 기준 3시간)"
     },
     {
       "key": "public_verify",
@@ -16,15 +16,15 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "loop_progress",
-      "status": "green",
+      "status": "red",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 6분 전부터)"
+      "detail": "'generate_dashboard_connection' 단계에서 1353분째 멈춤(기준 45분)"
     },
     {
       "key": "loop_count",
-      "status": "green",
+      "status": "red",
       "label": "루프 개수",
-      "detail": "실행 중(정상) - watchdog_loop.bat 자신의 잠금으로 중복 실행은 별도 방지됨"
+      "detail": "꺼져 있음 - watchdog 루프가 돌고 있지 않음"
     },
     {
       "key": "scheduler",
@@ -36,19 +36,19 @@ const OPS_STATUS_DATA = {
       "key": "compass_asof",
       "status": "green",
       "label": "나침반 피드 기준일",
-      "detail": "2026-11-30 (최신 거래일 기준, 놓친 거래일 0개)"
+      "detail": "2026-12-01 (최신 거래일 기준, 놓친 거래일 0개)"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-01 07:28 생성 → 거래일 2026-11-30 (최신 거래일 기준, 놓친 거래일 0개)"
+      "detail": "2026-12-02 07:01 생성 → 거래일 2026-12-01 (최신 거래일 기준, 놓친 거래일 0개)"
     },
     {
       "key": "eps",
       "status": "red",
       "label": "EPS 수집",
-      "detail": "COHR 47일째(기준 14일)"
+      "detail": "COHR 48일째(기준 14일)"
     },
     {
       "key": "data_audit",
@@ -90,7 +90,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "WDC(39일), FIX(40일), BE(40일), HUBB(35일), STX(35일), GEV(34일), HUBB(34일), VRT(34일), MSFT(34일), GOOGL(34일), KLAC(34일), VRT(34일), GOOGL(33일), PWR(33일), EME(33일), AMZN(33일), INTC(33일), KLAC(33일), SNDK(33일), STX(33일), AMZN(32일), INTC(32일), SNDK(32일), MRVL(29일), LITE(29일), AAPL(29일), PLTR(29일), PLTR(28일), AAPL(28일), ETN(28일), AMD(28일), ANET(28일), LITE(28일), MOD(28일), AMD(27일), ANET(27일), MOD(27일), QCOM(27일), ARM(27일), COHR(27일), EME(33일), VST(25일), CEG(22일), VST(22일), CEG(22일), TSM(21일), TSM(19일), TSM(18일), AMAT(19일), NVDA(14일), ARM(8일) — approve_evidence.py 실행 필요"
+      "detail": "WDC(40일), FIX(41일), BE(41일), HUBB(36일), STX(36일), GEV(35일), HUBB(35일), VRT(35일), MSFT(35일), GOOGL(35일), KLAC(35일), VRT(35일), GOOGL(34일), PWR(34일), EME(34일), AMZN(34일), INTC(34일), KLAC(34일), SNDK(34일), STX(34일), AMZN(33일), INTC(33일), SNDK(33일), MRVL(30일), LITE(30일), AAPL(30일), PLTR(30일), PLTR(29일), AAPL(29일), ETN(29일), AMD(29일), ANET(29일), LITE(29일), MOD(29일), AMD(28일), ANET(28일), MOD(28일), QCOM(28일), ARM(28일), COHR(28일), EME(34일), VST(26일), CEG(23일), VST(23일), CEG(23일), TSM(22일), TSM(20일), TSM(19일), AMAT(20일), NVDA(15일), ARM(9일) — approve_evidence.py 실행 필요"
     },
     {
       "key": "target_consensus_freshness",
@@ -102,7 +102,7 @@ const OPS_STATUS_DATA = {
       "key": "quarterly_cashflow_gap",
       "status": "yellow",
       "label": "최신 분기 현금흐름(OCF·CAPEX·FCF)",
-      "detail": "3거래일 넘게 빈 종목: NVDA Q4'26(ocf·capex·fcf 없음, 2026-11-20부터 5거래일), AMAT Q4'26(ocf·capex·fcf 없음, 2026-11-15부터 10거래일)"
+      "detail": "3거래일 넘게 빈 종목: NVDA Q4'26(ocf·capex·fcf 없음, 2026-11-20부터 6거래일), AMAT Q4'26(ocf·capex·fcf 없음, 2026-11-15부터 11거래일)"
     },
     {
       "key": "ttm_eps_rule",
@@ -132,13 +132,13 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "yellow",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-11-18(기대 2026-11-30, 7거래일 뒤처짐) / 39종목 확정 봉 준비됨(엔진 실행 실패 가능 - buy_signal.log 확인)"
+      "detail": "마지막 성공 세션 2026-11-18(기대 2026-12-01, 8거래일 뒤처짐) / 39종목 확정 봉 준비됨(엔진 실행 실패 가능 - buy_signal.log 확인)"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-01 07:27 KST 정상 갱신(실패 0개)"
+      "detail": "2026-12-02 07:00 KST 정상 갱신(실패 0개)"
     }
   ]
 };
