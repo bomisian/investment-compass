@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796238588.0048397,
+  "generatedAt": 1796241656.8310847,
   "events": [
     {
       "id": "0a7d950f1d70edf42c87",
@@ -1585,13 +1585,15 @@ const EVENT_DATA = {
       ]
     },
     {
-      "id": "f8807aaec66d1fc17281",
+      "id": "df8e39e62854128f46e3",
       "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
+      "eventType": "dilution_warrant",
+      "eventLabel": "워런트·신주·희석 가능성",
       "primaryTicker": "GOOGL",
       "relatedTickers": [
-        "GOOGL"
+        "GOOGL",
+        "QQQ",
+        "SPY"
       ],
       "relatedEntities": [
         {
@@ -1600,15 +1602,15 @@ const EVENT_DATA = {
           "verification": "headline_or_analysis"
         }
       ],
-      "importance": "medium",
+      "importance": "high",
       "sourceReliability": {
         "level": "medium",
         "score": 65,
         "kind": "reported",
         "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
       },
-      "direction": "mixed",
-      "expectedHorizon": "중기·장기",
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
       "impactProbability": "보통",
       "verificationStatus": "needs_confirmation",
       "headline": "Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red",
@@ -1621,30 +1623,43 @@ const EVENT_DATA = {
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "경고: AI 지출로 인해 Alphabet의 여유 현금 흐름이 적자로 전환되었습니다."
+        "경고: AI 지출로 인해 Alphabet의 여유 현금 흐름이 적자로 전환되었습니다 | The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 7,414.17 +0.1% +9.97 DJI 51,326.12 +0.8% +390.79 NASDAQ 24,7",
+        "회사는 기존 주주들에게 중요한 외부 자본 조달을 통해 부분적으로 AI 구축에 자금을 지원하고 있습니다.",
+        "알파벳보다 더 좋아하는 주식 10개 › 수년 동안 알파벳( GOOGL -2.46% )( GOOG -2.49% )은 현금 지급기였습니다."
       ],
-      "marketInterpretation": [],
+      "marketInterpretation": [
+        "신주·워런트는 회사 자금을 늘리지만 기존 주주의 지분과 주당 이익을 희석할 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 2.46%, 2.49%, $42.3 billion — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "GOOGL의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
       "aiInference": [
-        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
+        "GOOGL에 대한 주식 희석 · 주당가치 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
       ],
       "unverified": [
         "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
       ],
       "beginnerExplanation": [
-        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
+        "회사 전체 가치는 같아도 주식 수가 늘면 한 주가 차지하는 몫이 줄 수 있습니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
       ],
       "whyItMatters": [
-        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
+        "신주·워런트는 회사 자금을 늘리지만 기존 주주의 지분과 주당 이익을 희석할 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 2.46%, 2.49%, $42.3 billion — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "GOOGL의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
         {
           "ticker": "GOOGL",
-          "direction": "mixed",
-          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
-          "basis": "rule"
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
         }
       ],
-      "watch": []
+      "watch": [
+        "신규 주식 수·행사가격",
+        "조달 자금 사용처",
+        "완전희석 주식수와 EPS"
+      ]
     },
     {
       "id": "2865520b8e382ed36eeb",
@@ -16992,7 +17007,7 @@ const EVENT_DATA = {
               "variancePct": 0.17,
               "actualEndDate": "2026-10-31",
               "source": "SEC Company Facts",
-              "settledAt": 1796238571.1095688,
+              "settledAt": 1796241628.5026615,
               "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
             }
           },
@@ -18038,6 +18053,7 @@ const EVENT_DATA = {
       "e970246d5ff60645f3df",
       "59aecf9e8d8947c27a0f",
       "76b6e3a4ef1fb8845995",
+      "df8e39e62854128f46e3",
       "c307744511be40467681",
       "94a9124fcd3d6a91bf8c",
       "fdb1aa654084f51f2e85",
@@ -18139,6 +18155,7 @@ const EVENT_DATA = {
       "59aecf9e8d8947c27a0f",
       "04b3199c68219cf5ca1f",
       "76b6e3a4ef1fb8845995",
+      "df8e39e62854128f46e3",
       "c307744511be40467681",
       "94a9124fcd3d6a91bf8c",
       "cc160a0f3a47065386a3",
@@ -18284,7 +18301,7 @@ const EVENT_DATA = {
       "50e3cba3c4ab88d1156b",
       "3354f3f6112b6524c5dc",
       "76b6e3a4ef1fb8845995",
-      "f8807aaec66d1fc17281",
+      "df8e39e62854128f46e3",
       "c307744511be40467681",
       "46a32e23d9ec3d4df076",
       "bf0c9eebdd23a3597097",
