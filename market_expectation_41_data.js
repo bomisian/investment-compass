@@ -278,11 +278,11 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.9333,
+      "composite_internal_ref": 0.8667,
       "support_summary": [
-        "총매출 $2,739.3M, +37% YoY (데이터센터 $2,171.5M, 79%, +46% YoY)",
-        "비GAAP 영업이익 $1,003.2M, +103.6% YoY(마진 36.6%, +180bp); GAAP 영업이익 $459.7M, +58.5% YoY",
-        "상반기(H1) OCF $1,244.3M, +56.6% YoY"
+        "CEO: \"AI 관련 수주가 매우 견고하며 FY2027 하반기로 갈수록 성장이 가속될 것\"; 데이터센터 매출 +46% YoY; Q3 FY2027 매출 가이던스 $3,150M±5%(약 +36% YoY)",
+        "[자동] Q4'26 매출 $3.16B, 전년 동기 대비 +52.1%",
+        "[자동] Q4'26 영업이익 $0.64B, 전년 동기 대비 +80.0%"
       ],
       "caution_summary": [
         "반대방향 A/B급 증거 없음(세그먼트 분류가 이번 분기부터 2분류로 축소돼 과거 5분류 추세와 직접 비교 불가하다는 점만 counter_evidence로 기록 — 참고용)"
@@ -294,8 +294,8 @@ const MARKET_EXPECTATION_41 = {
         "새 2분류 세그먼트 기준으로 1~2개 분기 추세가 축적되면 재평가",
         "중국向 출하 비중이 수출규제로 인해 급격히 변화하는 경우"
       ],
-      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 0건",
-      "evidence_auto_count": 0,
+      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 4건(2026-10-31 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-07",
       "stale_financial_axes": [],
       "primary_etf": "SMH",

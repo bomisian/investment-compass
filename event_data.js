@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796213534.1718345,
+  "generatedAt": 1796216457.418364,
   "events": [
     {
       "id": "74784760a9984ad9803e",
@@ -12853,7 +12853,20 @@ const EVENT_DATA = {
             "targetPeriod": "third quarter 2027",
             "status": "available",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-            "outcome": null
+            "outcome": {
+              "status": "met",
+              "metric": "revenue",
+              "period": "Q4'26",
+              "actual": 3.1552,
+              "low": 2.9925,
+              "high": 3.3075,
+              "unit": "billion",
+              "variancePct": 0.17,
+              "actualEndDate": "2026-10-31",
+              "source": "SEC Company Facts",
+              "settledAt": 1796216424.5504553,
+              "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
+            }
           },
           {
             "filingDate": "2026-12-01",
