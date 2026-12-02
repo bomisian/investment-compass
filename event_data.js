@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796248820.6634355,
+  "generatedAt": 1796252420.458242,
   "events": [
     {
       "id": "0a7d950f1d70edf42c87",
@@ -17007,7 +17007,7 @@ const EVENT_DATA = {
               "variancePct": 0.17,
               "actualEndDate": "2026-10-31",
               "source": "SEC Company Facts",
-              "settledAt": 1796248819.7708597,
+              "settledAt": 1796252419.6377616,
               "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
             }
           },
