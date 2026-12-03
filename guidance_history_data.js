@@ -43,7 +43,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 0.22,
         "actualEndDate": "2025-01-26",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -259,7 +259,7 @@ const GUIDANCE_HISTORY_DATA = {
       }
     },
     {
-      "capturedAt": 1796238571.1095688,
+      "capturedAt": 1796299879.5469382,
       "filingDate": "2026-11-12",
       "accessionNumber": "0001628280-26-073360",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
@@ -359,7 +359,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 4.38,
         "actualEndDate": "2025-03-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -402,7 +402,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 1.96,
         "actualEndDate": "2025-06-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -445,7 +445,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.36,
         "actualEndDate": "2025-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -488,7 +488,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.41,
         "actualEndDate": "2025-12-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -531,7 +531,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.01,
         "actualEndDate": "2026-03-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -574,7 +574,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.31,
         "actualEndDate": "2026-06-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -618,7 +618,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.06,
         "actualEndDate": "2026-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -751,7 +751,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 1.84,
         "actualEndDate": "2025-03-29",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -881,7 +881,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 0.42,
         "actualEndDate": "2026-03-28",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -954,7 +954,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 1.01,
         "actualEndDate": "2026-09-26",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -1115,7 +1115,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -73.01,
         "actualEndDate": "2026-01-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -1152,7 +1152,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -75.8,
         "actualEndDate": "2026-04-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -1189,7 +1189,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 0.31,
         "actualEndDate": "2026-07-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -1239,6 +1239,43 @@ const GUIDANCE_HISTORY_DATA = {
             "unit": "billion"
           }
         ]
+      }
+    },
+    {
+      "capturedAt": 1796299879.5469382,
+      "filingDate": "2026-12-02",
+      "accessionNumber": "0001108524-26-000258",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+      "guidance": {
+        "status": "available",
+        "metrics": [
+          {
+            "metric": "revenue",
+            "low": 12.14,
+            "high": 12.29,
+            "unit": "billion"
+          },
+          {
+            "metric": "eps",
+            "low": 1.42,
+            "high": 1.44,
+            "unit": "USD/share",
+            "basis": "gaap_or_unspecified"
+          },
+          {
+            "metric": "eps",
+            "low": 1.42,
+            "high": 1.44,
+            "unit": "USD/share",
+            "basis": "non_gaap"
+          }
+        ],
+        "targetPeriod": "third quarter 2027",
+        "comparison": "no_prior_guidance"
+      },
+      "comparison": {
+        "status": "unavailable",
+        "reason": "같은 대상기간의 이전 공식 가이던스 없음"
       }
     }
   ],
@@ -1328,7 +1365,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 1.08,
         "actualEndDate": "2025-05-03",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -1505,12 +1542,12 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 0.17,
         "actualEndDate": "2026-10-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
     {
-      "capturedAt": 1796238571.1095688,
+      "capturedAt": 1796299879.5469382,
       "filingDate": "2026-12-01",
       "accessionNumber": "0001104659-26-133339",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
@@ -1582,7 +1619,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 4.05,
         "actualEndDate": "2024-12-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -1717,7 +1754,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.38,
         "actualEndDate": "2026-03-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -1754,7 +1791,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.19,
         "actualEndDate": "2026-06-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -1791,7 +1828,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.36,
         "actualEndDate": "2026-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2020,7 +2057,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 7.0,
         "actualEndDate": "2026-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2089,7 +2126,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 6.28,
         "actualEndDate": "2025-09-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2127,7 +2164,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 6.98,
         "actualEndDate": "2025-12-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2165,7 +2202,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 4.62,
         "actualEndDate": "2026-03-28",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2203,7 +2240,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.9,
         "actualEndDate": "2026-09-26",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2441,7 +2478,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.2,
         "actualEndDate": "2026-09-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -2963,7 +3000,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.1,
         "actualEndDate": "2025-03-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3127,7 +3164,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.31,
         "actualEndDate": "2026-06-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3179,7 +3216,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.4,
         "actualEndDate": "2026-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3256,7 +3293,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 5.61,
         "actualEndDate": "2025-06-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3322,7 +3359,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 16.35,
         "actualEndDate": "2026-01-02",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3359,7 +3396,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 29.35,
         "actualEndDate": "2026-04-03",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3396,7 +3433,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 12.06,
         "actualEndDate": "2026-07-03",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3447,7 +3484,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 4.56,
         "actualEndDate": "2026-10-02",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3529,7 +3566,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -43.98,
         "actualEndDate": "2024-12-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -3801,7 +3838,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.95,
         "actualEndDate": "2024-12-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3838,7 +3875,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 2.81,
         "actualEndDate": "2025-03-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3875,7 +3912,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 5.86,
         "actualEndDate": "2025-12-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -3918,7 +3955,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 10.84,
         "actualEndDate": "2026-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -4056,7 +4093,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -72.69,
         "actualEndDate": "2025-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -4093,7 +4130,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -69.98,
         "actualEndDate": "2025-12-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -4130,7 +4167,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -79.01,
         "actualEndDate": "2026-03-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -4167,7 +4204,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -75.32,
         "actualEndDate": "2026-06-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -4333,7 +4370,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 219.89,
         "actualEndDate": "2024-12-31",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       },
       "quarantined": true,
@@ -5052,7 +5089,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 1.09,
         "actualEndDate": "2024-12-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5119,7 +5156,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 1.83,
         "actualEndDate": "2025-06-27",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5163,7 +5200,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 5.16,
         "actualEndDate": "2025-10-03",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5207,7 +5244,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 4.63,
         "actualEndDate": "2026-01-02",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5251,7 +5288,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 7.31,
         "actualEndDate": "2026-04-03",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5295,7 +5332,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 5.19,
         "actualEndDate": "2026-07-03",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5340,7 +5377,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": 3.24,
         "actualEndDate": "2026-10-02",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
       }
     },
@@ -5614,7 +5651,7 @@ const GUIDANCE_HISTORY_DATA = {
         "variancePct": -72.63,
         "actualEndDate": "2026-09-30",
         "source": "SEC Company Facts",
-        "settledAt": 1796256035.683918,
+        "settledAt": 1796299879.5469382,
         "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
       }
     },
@@ -6520,16 +6557,39 @@ const GUIDANCE_LAST_CHECK_DATA = {
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm"
   },
   "CRM": {
-    "checkedAt": 1791641765.2567627,
-    "filingDate": "2026-08-26",
-    "accessionNumber": "0001108524-26-000187",
+    "checkedAt": 1796299879.5469382,
+    "filingDate": "2026-12-02",
+    "accessionNumber": "0001108524-26-000258",
     "guidanceStatus": "available",
-    "targetPeriod": "second quarter 2027",
+    "targetPeriod": "third quarter 2027",
+    "metrics": [
+      {
+        "metric": "revenue",
+        "low": 12.14,
+        "high": 12.29,
+        "unit": "billion"
+      },
+      {
+        "metric": "eps",
+        "low": 1.42,
+        "high": 1.44,
+        "unit": "USD/share",
+        "basis": "gaap_or_unspecified"
+      },
+      {
+        "metric": "eps",
+        "low": 1.42,
+        "high": 1.44,
+        "unit": "USD/share",
+        "basis": "non_gaap"
+      }
+    ],
+    "rawPeriodPhrase": null,
     "exhibitStatus": "available",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm"
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
   },
   "NVDA": {
-    "checkedAt": 1796238571.1095688,
+    "checkedAt": 1796299879.5469382,
     "filingDate": "2026-11-17",
     "accessionNumber": "0001045810-26-000088",
     "guidanceStatus": "unavailable",
@@ -6540,7 +6600,7 @@ const GUIDANCE_LAST_CHECK_DATA = {
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
   },
   "MRVL": {
-    "checkedAt": 1796238571.1095688,
+    "checkedAt": 1796299879.5469382,
     "filingDate": "2026-12-01",
     "accessionNumber": "0001104659-26-133339",
     "guidanceStatus": "available",
@@ -6573,7 +6633,7 @@ const GUIDANCE_LAST_CHECK_DATA = {
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
   },
   "AMAT": {
-    "checkedAt": 1796238571.1095688,
+    "checkedAt": 1796299879.5469382,
     "filingDate": "2026-11-12",
     "accessionNumber": "0001628280-26-073360",
     "guidanceStatus": "available",
