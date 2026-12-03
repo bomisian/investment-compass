@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796299898.9350107,
+  "generatedAt": 1796302866.1938589,
   "events": [
     {
       "id": "735f9be23a813d7f4049",
@@ -13557,7 +13557,7 @@ const EVENT_DATA = {
               "variancePct": -73.01,
               "actualEndDate": "2026-01-31",
               "source": "SEC Company Facts",
-              "settledAt": 1796299879.5469382,
+              "settledAt": 1796302835.6963172,
               "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
             }
           },
@@ -13577,7 +13577,7 @@ const EVENT_DATA = {
               "variancePct": -75.8,
               "actualEndDate": "2026-04-30",
               "source": "SEC Company Facts",
-              "settledAt": 1796299879.5469382,
+              "settledAt": 1796302835.6963172,
               "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
             }
           },
@@ -13597,7 +13597,7 @@ const EVENT_DATA = {
               "variancePct": 0.31,
               "actualEndDate": "2026-07-31",
               "source": "SEC Company Facts",
-              "settledAt": 1796299879.5469382,
+              "settledAt": 1796302835.6963172,
               "notice": "SEC 검증 매출만 비교했습니다. EPS는 현재 출처가 혼합돼 사후 판정에서 제외합니다."
             }
           },
@@ -13606,7 +13606,20 @@ const EVENT_DATA = {
             "targetPeriod": "second quarter 2027",
             "status": "available",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
-            "outcome": null
+            "outcome": {
+              "status": "uncertain_period_match",
+              "metric": "revenue",
+              "period": "Q4'26",
+              "actual": 11.63,
+              "low": 46.1,
+              "high": 46.4,
+              "unit": "billion",
+              "variancePct": -74.85,
+              "actualEndDate": "2026-10-31",
+              "source": "SEC Company Facts",
+              "settledAt": 1796302835.6963172,
+              "notice": "실제 매출과 가이던스 중앙값 차이가 비정상적으로 커서(±40%p 초과), 대상 분기 추정이 틀렸을 가능성이 있습니다 - met/missed로 단정하지 않았습니다."
+            }
           },
           {
             "filingDate": "2026-12-02",

@@ -1108,14 +1108,14 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.68,
+      "composite_internal_ref": 0.36,
       "support_summary": [
-        "OCF $1.269B, YoY +71%",
-        "총매출 $11.345B, YoY +11%; 구독매출 $10.820B(+12%)",
-        "비GAAP 영업마진 34.1%(GAAP 20.5%, 격차 13.6%p)"
+        "[자동] Q4'26 영업이익 $2.66B, 전년 동기 대비 +21.4%",
+        "RPO $66.3B(+11%), cRPO $33.5B(+14% CC); 가이던스 $200M 상향(FY27 매출 $46.1~46.4B); CEO: 'AI가 플랫폼 전 영역에서 가치를 창출 중'",
+        "[자동] Q4'26 매출 $11.63B, 전년 동기 대비 +13.4%"
       ],
       "caution_summary": [
-        "이번 증거셋에서는 반대방향 A/B급 증거 없음(GAAP-비GAAP 마진 격차는 counter_evidence로 기록 — 참고용)"
+        "[자동] Q4'26 잉여현금흐름 $1.47B, 전년 동기 대비 -32.7%"
       ],
       "next_change_condition": [
         "지지 근거 중 하나라도 공식적으로 철회·악화되거나, 구조위험 조건이 나오면 결론이 바뀐다.",
@@ -1124,8 +1124,8 @@ const MARKET_EXPECTATION_41 = {
         "매출성장률이 추가로 둔화/가속되는 경우",
         "목표가 상향/하향 비율, EPS 수정추세 확보 시"
       ],
-      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 1건(2026-07-31 분기)",
-      "evidence_auto_count": 1,
+      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 4건(2026-10-31 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-07",
       "stale_financial_axes": [],
       "primary_etf": "IGV",
