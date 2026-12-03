@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-03T07:35:50+09:00",
+  "generatedAt": "2026-12-04T07:35:49+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "red",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-01 08:32 (47.1시간 전, 기준 3시간)"
+      "detail": "2026-12-01 08:32 (71.1시간 전, 기준 3시간)"
     },
     {
       "key": "public_verify",
@@ -18,7 +18,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "red",
       "label": "루프 진행",
-      "detail": "'generate_dashboard_connection' 단계에서 2793분째 멈춤(기준 45분)"
+      "detail": "'generate_dashboard_connection' 단계에서 4233분째 멈춤(기준 45분)"
     },
     {
       "key": "loop_count",
@@ -36,19 +36,19 @@ const OPS_STATUS_DATA = {
       "key": "compass_asof",
       "status": "green",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-02 (최신 거래일 기준, 놓친 거래일 0개)"
+      "detail": "2026-12-03 (최신 거래일 기준, 놓친 거래일 0개)"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-03 07:01 생성 → 거래일 2026-12-02 (최신 거래일 기준, 놓친 거래일 0개)"
+      "detail": "2026-12-04 07:01 생성 → 거래일 2026-12-03 (최신 거래일 기준, 놓친 거래일 0개)"
     },
     {
       "key": "eps",
       "status": "red",
       "label": "EPS 수집",
-      "detail": "COHR 49일째(기준 14일)"
+      "detail": "COHR 50일째(기준 14일)"
     },
     {
       "key": "data_audit",
@@ -90,7 +90,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "WDC(41일), FIX(42일), BE(42일), HUBB(37일), STX(37일), GEV(36일), HUBB(36일), VRT(36일), MSFT(36일), GOOGL(36일), KLAC(36일), VRT(36일), GOOGL(35일), PWR(35일), EME(35일), AMZN(35일), INTC(35일), KLAC(35일), SNDK(35일), STX(35일), AMZN(34일), INTC(34일), SNDK(34일), MRVL(31일), LITE(31일), AAPL(31일), PLTR(31일), PLTR(30일), AAPL(30일), ETN(30일), AMD(30일), ANET(30일), LITE(30일), MOD(30일), AMD(29일), ANET(29일), MOD(29일), QCOM(29일), ARM(29일), COHR(29일), EME(35일), VST(27일), CEG(24일), VST(24일), CEG(24일), TSM(23일), TSM(21일), TSM(20일), AMAT(21일), NVDA(16일), ARM(10일), MRVL(2일) — approve_evidence.py 실행 필요"
+      "detail": "WDC(42일), FIX(43일), BE(43일), HUBB(38일), STX(38일), GEV(37일), HUBB(37일), VRT(37일), MSFT(37일), GOOGL(37일), KLAC(37일), VRT(37일), GOOGL(36일), PWR(36일), EME(36일), AMZN(36일), INTC(36일), KLAC(36일), SNDK(36일), STX(36일), AMZN(35일), INTC(35일), SNDK(35일), MRVL(32일), LITE(32일), AAPL(32일), PLTR(32일), PLTR(31일), AAPL(31일), ETN(31일), AMD(31일), ANET(31일), LITE(31일), MOD(31일), AMD(30일), ANET(30일), MOD(30일), QCOM(30일), ARM(30일), COHR(30일), EME(36일), VST(28일), CEG(25일), VST(25일), CEG(25일), TSM(24일), TSM(22일), TSM(21일), AMAT(22일), NVDA(17일), ARM(11일), MRVL(3일), CRM(1일) — approve_evidence.py 실행 필요"
     },
     {
       "key": "target_consensus_freshness",
@@ -102,7 +102,7 @@ const OPS_STATUS_DATA = {
       "key": "quarterly_cashflow_gap",
       "status": "yellow",
       "label": "최신 분기 현금흐름(OCF·CAPEX·FCF)",
-      "detail": "3거래일 넘게 빈 종목: NVDA Q4'26(ocf·capex·fcf 없음, 2026-11-20부터 7거래일), AMAT Q4'26(ocf·capex·fcf 없음, 2026-11-15부터 12거래일)"
+      "detail": "3거래일 넘게 빈 종목: NVDA Q4'26(ocf·capex·fcf 없음, 2026-11-20부터 8거래일), AMAT Q4'26(ocf·capex·fcf 없음, 2026-11-15부터 13거래일)"
     },
     {
       "key": "ttm_eps_rule",
@@ -132,13 +132,13 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "yellow",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-11-18(기대 2026-12-02, 9거래일 뒤처짐) / 39종목 확정 봉 준비됨(엔진 실행 실패 가능 - buy_signal.log 확인)"
+      "detail": "마지막 성공 세션 2026-11-18(기대 2026-12-03, 10거래일 뒤처짐) / 39종목 확정 봉 준비됨(엔진 실행 실패 가능 - buy_signal.log 확인)"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-03 07:00 KST 정상 갱신(실패 0개)"
+      "detail": "2026-12-04 07:00 KST 정상 갱신(실패 0개)"
     }
   ]
 };
