@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "미 육군은 이날 오후 2시 니달 하산을 총살해 처형했다. 토요일 텍사스주 포트후드에서 EST. 대법원은 형 집행을 연기해 달라는 그의 요청을 기각했습니다."
     },
     {
+      "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
+      "summary": "Hezbollah chief vows more protests against Lebanese government Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
+      "datetime": 1796499414,
+      "headlineKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 시위 약속 - 로이터 통신",
+      "summaryKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 항의 맹세 - 최신"
+    },
+    {
       "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
       "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
       "source": "CNBC",
@@ -262,24 +271,6 @@ const MARKET_DATA = {
       "datetime": 1796497092,
       "headlineKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주·남아프리카 국적자 - 로이터 통신",
       "summaryKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카 국적자 - 최신"
-    },
-    {
-      "headline": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters",
-      "summary": "What to know about Fort Hood shooter Nidal Hasan's execution in US Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
-      "datetime": 1796492174,
-      "headlineKo": "포트후드 총격범 니달 하산(Nidal Hasan)의 미국 처형에 대해 알아야 할 사항 - 로이터 통신",
-      "summaryKo": "미국에서 Fort Hood 총격범 Nidal Hasan의 처형에 대해 알아야 할 사항 Reuters"
-    },
-    {
-      "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
-      "summary": "Hezbollah chief vows more protests against Lebanese government Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
-      "datetime": 1796490739,
-      "headlineKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 시위 약속 - 로이터 통신",
-      "summaryKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 항의 맹세 - 최신"
     },
     {
       "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1796473588,
       "headlineKo": "UKMTO는 UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 맞았다고 밝혔습니다 - 로이터 통신",
       "summaryKo": "UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 피격됐다고 UKMTO가 로이터 통신을 통해 밝혔습니다."
+    },
+    {
+      "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "datetime": 1796472001,
+      "headlineKo": "Jensen Huang의 워싱턴에서의 고발로 인해 오픈 소스 AI 개발자가 위기에 처해 있습니다.",
+      "summaryKo": "Nvidia의 Jensen Huang은 오픈 소스 AI의 챔피언이었습니다. 그의 스캔들로 인해 커뮤니티는 기술의 미래에 대해 우려하게 되었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796504460.760147,
+  "_news_last_success_at": 1796508028.9651272,
   "fgi": {
     "score": 39.8571428571429,
     "rating": "fear"
   },
-  "_fetched_at": 1796504448.0385838,
-  "_updated_label": "2026-12-06 06:01",
-  "_last_attempt_at": 1796504448.0385838,
-  "_last_success_at": 1796504448.0385838,
+  "_fetched_at": 1796508020.8617392,
+  "_updated_label": "2026-12-06 07:00",
+  "_last_attempt_at": 1796508020.8617392,
+  "_last_success_at": 1796508020.8617392,
   "_collection_status": "ok",
   "_collection_errors": []
 };
