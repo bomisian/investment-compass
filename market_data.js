@@ -237,6 +237,42 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters",
+      "summary": "What to know about Fort Hood shooter Nidal Hasan's execution in US Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
+      "datetime": 1796492174,
+      "headlineKo": "포트후드 총격범 니달 하산(Nidal Hasan)의 미국 처형에 대해 알아야 할 사항 - 로이터 통신",
+      "summaryKo": "미국에서 Fort Hood 총격범 Nidal Hasan의 처형에 대해 알아야 할 사항 Reuters"
+    },
+    {
+      "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
+      "summary": "Saudi-led coalition launches response as Houthis threaten Riyadh sites Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+      "datetime": 1796487322,
+      "headlineKo": "후티 반군이 리야드 지역을 위협하자 사우디 주도 연합군 대응 개시 - 로이터 통신",
+      "summaryKo": "후티 반군이 리야드 지역을 위협함에 따라 사우디 주도 연합군이 대응 개시 - 최신"
+    },
+    {
+      "headline": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
+      "summary": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "datetime": 1796484586,
+      "headlineKo": "무장세력, 군이 경비하는 파키스탄 금광에서 5명 사살, 외국 인질 억류, 950명 구출 - 로이터 통신",
+      "summaryKo": "무장세력이 군이 지키고 있는 배릭의 파키스탄 금광에서 5명을 사살하고 외국 인질을 억류했으며 950명을 구출했습니다."
+    },
+    {
+      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "datetime": 1796484222,
+      "headlineKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다."
+    },
+    {
       "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
       "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
       "source": "CNBC",
@@ -246,15 +282,6 @@ const MARKET_DATA = {
       "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
     },
     {
-      "headline": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters",
-      "summary": "What to know about Fort Hood shooter Nidal Hasan's execution in US Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
-      "datetime": 1796482608,
-      "headlineKo": "포트후드 총격범 니달 하산(Nidal Hasan)의 미국 처형에 대해 알아야 할 사항 - 로이터 통신",
-      "summaryKo": "미국에서 Fort Hood 총격범 Nidal Hasan의 처형에 대해 알아야 할 사항 Reuters"
-    },
-    {
       "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
       "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
       "source": "Reuters",
@@ -262,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1796480447,
       "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
       "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
+    },
+    {
+      "headline": "US Supreme Court clears way for Fort Hood shooter's execution - Reuters",
+      "summary": "US Supreme Court clears way for Fort Hood shooter's execution Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
+      "datetime": 1796479470,
+      "headlineKo": "미국 대법원, 포트 후드 총격범 처형에 길 열어 - 로이터 통신",
+      "summaryKo": "미국 대법원, 포트 후드 총격범 처형에 대한 길 열어 - 최신"
     },
     {
       "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
@@ -282,15 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "Otter, Zoom 및 Granola의 AI를 사용하면 업무 회의를 쉽게 녹음하고 기록할 수 있습니다. 동의, 개인 정보 보호, 생체 인식 및 고용법 위험이 과소평가될 수 있습니다."
     },
     {
-      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "datetime": 1796477654,
-      "headlineKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다."
-    },
-    {
       "headline": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
       "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
       "source": "CNBC",
@@ -300,13 +327,13 @@ const MARKET_DATA = {
       "summaryKo": "대학을 졸업한 후 키라 벨라는 세계 여행을 떠났습니다. 그 후 그녀는 일본에 정착하여 사업을 시작하고 집을 구입했습니다."
     },
     {
-      "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-      "summary": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region Reuters",
+      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
+      "summary": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
-      "datetime": 1796475333,
-      "headlineKo": "사우디아라비아가 예멘 후티 반군이 리야드 지역을 향해 발사한 탄도미사일을 파괴했다고 밝혔습니다.",
-      "summaryKo": "사우디아라비아, 리야드 지역을 향해 예멘 후티 반군이 발사한 탄도미사일을 파괴했다고 밝혔습니다."
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+      "datetime": 1796473588,
+      "headlineKo": "UKMTO는 UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 맞았다고 밝혔습니다 - 로이터 통신",
+      "summaryKo": "UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 피격됐다고 UKMTO가 로이터 통신을 통해 밝혔습니다."
     },
     {
       "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796472001,
       "headlineKo": "Jensen Huang의 워싱턴에서의 고발로 인해 오픈 소스 AI 개발자가 위기에 처해 있습니다.",
       "summaryKo": "Nvidia의 Jensen Huang은 오픈 소스 AI의 챔피언이었습니다. 그의 스캔들로 인해 커뮤니티는 기술의 미래에 대해 우려하게 되었습니다."
-    },
-    {
-      "headline": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
-      "summary": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "datetime": 1796463279,
-      "headlineKo": "무장세력, 파키스탄 배릭 금광서 5명 사살, 외국 인질 억류, 950명 구출 - 로이터 통신",
-      "summaryKo": "무장세력, 파키스탄 배릭 금광서 5명 사살, 외국인 인질 억류, 950명 구출 - 로이터 통신"
-    },
-    {
-      "headline": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
-      "summary": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
-      "datetime": 1796461826,
-      "headlineKo": "이란군, 미국 F-16 추락의 책임은 아군 탓, 메흐는 이란 전투기 격추 주장 철회 - 로이터 통신",
-      "summaryKo": "이란군은 미국 F-16 추락의 책임을 아군 사격으로 지목하고 메흐는 이란이 전투기를 격추시켰다는 주장을 철회했다"
-    },
-    {
-      "headline": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
-      "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-      "datetime": 1796454073,
-      "headlineKo": "미 육군, 포트후드 총격범 니달 하산 처형 준비 - 로이터 통신",
-      "summaryKo": "미 육군, 포트후드 총격범 니달 하산 처형 준비 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796493638.0844223,
+  "_news_last_success_at": 1796497709.914997,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796493629.1458058,
-  "_updated_label": "2026-12-06 03:01",
-  "_last_attempt_at": 1796493629.1458058,
-  "_last_success_at": 1796493629.1458058,
+  "_fetched_at": 1796497695.6622202,
+  "_updated_label": "2026-12-06 04:08",
+  "_last_attempt_at": 1796497695.6622202,
+  "_last_success_at": 1796497695.6622202,
   "_collection_status": "ok",
   "_collection_errors": []
 };
