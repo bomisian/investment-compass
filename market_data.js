@@ -246,6 +246,24 @@ const MARKET_DATA = {
       "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
     },
     {
+      "headline": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters",
+      "summary": "What to know about Fort Hood shooter Nidal Hasan's execution in US Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
+      "datetime": 1796482608,
+      "headlineKo": "포트후드 총격범 니달 하산(Nidal Hasan)의 미국 처형에 대해 알아야 할 사항 - 로이터 통신",
+      "summaryKo": "미국에서 Fort Hood 총격범 Nidal Hasan의 처형에 대해 알아야 할 사항 Reuters"
+    },
+    {
+      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+      "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+      "datetime": 1796480447,
+      "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
+      "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
+    },
+    {
       "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
       "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796454073,
       "headlineKo": "미 육군, 포트후드 총격범 니달 하산 처형 준비 - 로이터 통신",
       "summaryKo": "미 육군, 포트후드 총격범 니달 하산 처형 준비 - 로이터"
-    },
-    {
-      "headline": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
-      "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
-      "datetime": 1796450842,
-      "headlineKo": "중국 푸젠성 고속도로 터널에서 트럭 화재로 26명이 사망했다고 CCTV가 보도했습니다.",
-      "summaryKo": "중국 푸젠성 고속도로 터널에서 트럭 화재로 26명이 사망했다고 CCTV가 보도했습니다."
-    },
-    {
-      "headline": "Trump appoints Michael Waltz as White House press secretary - Reuters",
-      "summary": "Trump appoints Michael Waltz as White House press secretary Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
-      "datetime": 1796448048,
-      "headlineKo": "트럼프, 백악관 대변인에 마이클 왈츠 임명 - 로이터",
-      "summaryKo": "트럼프, 백악관 대변인에 마이클 왈츠 임명 - 중앙일보"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796490027.4990182,
+  "_news_last_success_at": 1796493638.0844223,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796490020.2981422,
-  "_updated_label": "2026-12-06 02:00",
-  "_last_attempt_at": 1796490020.2981422,
-  "_last_success_at": 1796490020.2981422,
+  "_fetched_at": 1796493629.1458058,
+  "_updated_label": "2026-12-06 03:01",
+  "_last_attempt_at": 1796493629.1458058,
+  "_last_success_at": 1796493629.1458058,
   "_collection_status": "ok",
   "_collection_errors": []
 };
