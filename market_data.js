@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
     },
     {
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "datetime": 1796479428,
+      "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
+      "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
+    },
+    {
       "headline": "AI notetakers are spreading at work. The legal risks are growing",
       "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
       "source": "CNBC",
@@ -309,15 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "이란군은 미국 F-16 추락의 책임을 아군 사격으로 지목하고 메흐는 이란이 전투기를 격추시켰다는 주장을 철회했다"
     },
     {
-      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "datetime": 1796460729,
-      "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
-      "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
-    },
-    {
       "headline": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
       "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters",
       "source": "Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796486430.3335059,
+  "_news_last_success_at": 1796490027.4990182,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796486421.3609471,
-  "_updated_label": "2026-12-06 01:00",
-  "_last_attempt_at": 1796486421.3609471,
-  "_last_success_at": 1796486421.3609471,
+  "_fetched_at": 1796490020.2981422,
+  "_updated_label": "2026-12-06 02:00",
+  "_last_attempt_at": 1796490020.2981422,
+  "_last_success_at": 1796490020.2981422,
   "_collection_status": "ok",
   "_collection_errors": []
 };
