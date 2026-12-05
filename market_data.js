@@ -237,13 +237,13 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-      "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
-      "datetime": 1796480447,
-      "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
-      "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
+      "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+      "datetime": 1796482801,
+      "headlineKo": "나는 사촌에게 청구되지 않은 자금이 '250달러 이상' 있다고 말했습니다. 그 금액은 거의 30,000달러였습니다. 이제 내 열정은 잃어버린 돈을 가진 사람들을 다시 만나는 것입니다",
+      "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
     },
     {
       "headline": "AI notetakers are spreading at work. The legal risks are growing",
@@ -271,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1796475989,
       "headlineKo": "일본 시골에서 버려진 집을 12,000달러에 샀습니다: '떠나고 싶지 않은 장소와 느낌을 찾았습니다'",
       "summaryKo": "대학을 졸업한 후 키라 벨라는 세계 여행을 떠났습니다. 그 후 그녀는 일본에 정착하여 사업을 시작하고 집을 구입했습니다."
+    },
+    {
+      "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+      "summary": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+      "datetime": 1796475333,
+      "headlineKo": "사우디아라비아가 예멘 후티 반군이 리야드 지역을 향해 발사한 탄도미사일을 파괴했다고 밝혔습니다.",
+      "summaryKo": "사우디아라비아, 리야드 지역을 향해 예멘 후티 반군이 발사한 탄도미사일을 파괴했다고 밝혔습니다."
     },
     {
       "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796448048,
       "headlineKo": "트럼프, 백악관 대변인에 마이클 왈츠 임명 - 로이터",
       "summaryKo": "트럼프, 백악관 대변인에 마이클 왈츠 임명 - 중앙일보"
-    },
-    {
-      "headline": "Trump touts US industrial revival at defense forum - Reuters",
-      "summary": "Trump touts US industrial revival at defense forum Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
-      "datetime": 1796437183,
-      "headlineKo": "트럼프, 국방 포럼에서 미국 산업 부흥 선전 - 로이터 통신",
-      "summaryKo": "트럼프, 국방 포럼에서 미국 산업 부흥 선전 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796482950.0600326,
+  "_news_last_success_at": 1796486430.3335059,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796482940.6948085,
-  "_updated_label": "2026-12-06 00:02",
-  "_last_attempt_at": 1796482940.6948085,
-  "_last_success_at": 1796482940.6948085,
+  "_fetched_at": 1796486421.3609471,
+  "_updated_label": "2026-12-06 01:00",
+  "_last_attempt_at": 1796486421.3609471,
+  "_last_success_at": 1796486421.3609471,
   "_collection_status": "ok",
   "_collection_errors": []
 };
