@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Militants take hostages at Barrick mining project in Pakistan - Reuters",
+      "summary": "Militants take hostages at Barrick mining project in Pakistan Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "datetime": 1796424595,
+      "headlineKo": "파키스탄 배릭(Barrick) 광산 프로젝트에서 무장세력이 인질을 잡았습니다. - 로이터 통신",
+      "summaryKo": "파키스탄 배릭(Barrick) 광산 프로젝트에서 무장세력이 인질을 잡았습니다."
+    },
+    {
       "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
       "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796405915,
       "headlineKo": "암호화가 가장 중요한 것을 보호하는 방법: 시각화",
       "summaryKo": "인공 지능 모델의 발전으로 인해 보안 문제가 커지는 가운데 암호화 및 양자 보안에 대해 설명합니다."
-    },
-    {
-      "headline": "Vanguard developing target-date fund with private assets for 401(k) savers",
-      "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-      "datetime": 1796405800,
-      "headlineKo": "Vanguard는 401(k) 저축자를 위한 개인 자산으로 목표 날짜 펀드를 개발하고 있습니다.",
-      "summaryKo": "Vanguard는 Blackstone과 함께 개인 자산을 사용하여 목표 날짜 투자를 개발하고 있으며 수수료, 성과 및 유동성에 대한 의문을 제기하고 있습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796425231.8684614,
+  "_news_last_success_at": 1796428842.26791,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796425224.857803,
-  "_updated_label": "2026-12-05 08:01",
-  "_last_attempt_at": 1796425224.857803,
-  "_last_success_at": 1796425224.857803,
+  "_fetched_at": 1796428833.1730404,
+  "_updated_label": "2026-12-05 09:01",
+  "_last_attempt_at": 1796428833.1730404,
+  "_last_success_at": 1796428833.1730404,
   "_collection_status": "ok",
   "_collection_errors": []
 };
