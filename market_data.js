@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "datetime": 1796472001,
+      "headlineKo": "Jensen Huang의 워싱턴에서의 고발로 인해 오픈 소스 AI 개발자가 위기에 처해 있습니다.",
+      "summaryKo": "Nvidia의 Jensen Huang은 오픈 소스 AI의 챔피언이었습니다. 그의 스캔들로 인해 커뮤니티는 기술의 미래에 대해 우려하게 되었습니다."
+    },
+    {
       "headline": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
       "summary": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters",
       "source": "Reuters",
@@ -314,7 +323,8 @@ const MARKET_DATA = {
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
       "datetime": 1796429360,
-      "headlineKo": "이란 대통령, 이란은 미국과 대화할 준비가 돼 있다고 말했습니다 - 로이터"
+      "headlineKo": "이란 대통령, 이란은 미국과 대화할 준비가 돼 있다고 말했습니다 - 로이터",
+      "summaryKo": "이란 대통령, 이란은 미국과 대화할 준비가 돼 있다고 밝혔습니다."
     },
     {
       "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
@@ -322,7 +332,8 @@ const MARKET_DATA = {
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
       "datetime": 1796425232,
-      "headlineKo": "사우디아라비아가 예멘 후티 반군이 리야드 지역을 향해 발사한 탄도미사일을 파괴했다고 밝혔습니다."
+      "headlineKo": "사우디아라비아가 예멘 후티 반군이 리야드 지역을 향해 발사한 탄도미사일을 파괴했다고 밝혔습니다.",
+      "summaryKo": "사우디아라비아, 리야드 지역을 향해 예멘 후티 반군이 발사한 탄도미사일을 파괴했다고 밝혔습니다."
     },
     {
       "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
@@ -332,26 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796421605,
       "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
       "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
-    },
-    {
-      "headline": "Trump says he does not think Putin will attend G20 summit - Reuters",
-      "summary": "Trump says he does not think Putin will attend G20 summit Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmJRcG1NM051UGxJaEhTYnJDYnpFXzctWWdJWlNFa2U3VlAxS0tKV0ljaE9FeFpXTUczNndaVnRYVkFJU1ZhMVVsU3hSNDVPSXRETEJMb3BldXdkNzlucENBS3V6TFVBYkxReWpMcDh2clZSYWwzSTlkNjBfVGl3amhiSWNQNlppaVgxU0JsNjB5THZYZ2lEUlhtVDBCZ3Zl?oc=5",
-      "datetime": 1796421390,
-      "headlineKo": "트럼프 “푸틴이 G20 정상회담에 참석하지 않을 것 같아요” - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796472735.6565533,
+  "_news_last_success_at": 1796479329.3494692,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796472713.7910933,
-  "_updated_label": "2026-12-05 21:12",
-  "_last_attempt_at": 1796472713.7910933,
-  "_last_success_at": 1796472713.7910933,
+  "_fetched_at": 1796479319.1865764,
+  "_updated_label": "2026-12-05 23:02",
+  "_last_attempt_at": 1796479319.1865764,
+  "_last_success_at": 1796479319.1865764,
   "_collection_status": "ok",
   "_collection_errors": []
 };
