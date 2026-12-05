@@ -26,21 +26,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "us10y": {
-      "current": 5.022000312805176,
+      "current": 5.021999835968018,
       "prevClose": 5.076000213623047,
-      "changeAbs": -0.053999900817871094,
-      "changePct": -1.0638277885202867,
+      "changeAbs": -0.0540003776550293,
+      "changePct": -1.0638371824749386,
       "pctRank": 97.45019920318725,
       "min5y": 1.4019999504089355,
       "max5y": 5.310999870300293,
       "high1y": 5.310999870300293,
-      "drawdown1y": -5.441528234847737,
-      "ma20": 4.998600029945374,
-      "ma60": 5.059550007184346,
-      "chg1m": 0.12800025939941406,
-      "chg3m": 0.23800039291381836,
-      "chg1mPct": 2.6154527585331344,
-      "chg3mPct": 4.9749246843470525,
+      "drawdown1y": -5.441537213141279,
+      "ma20": 4.998600006103516,
+      "ma60": 5.059549999237061,
+      "chg1m": 0.12799978256225586,
+      "chg3m": 0.23799991607666016,
+      "chg1mPct": 2.6154430152320924,
+      "chg3mPct": 4.9749147170149834,
       "lastDate": "2026-12-04",
       "bars": 1255,
       "symbol": "^TNX",
@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 83.06999969482422,
+      "current": 83.1500015258789,
       "prevClose": 84.36000061035156,
-      "changeAbs": -1.2900009155273438,
-      "changePct": -1.5291618138858236,
-      "pctRank": 66.82577565632458,
+      "changeAbs": -1.2099990844726562,
+      "changePct": -1.4343279702681522,
+      "pctRank": 66.9848846459825,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -26.454181550009316,
-      "ma20": 85.09700050354004,
-      "ma60": 92.66183369954427,
-      "chg1m": -5.0500030517578125,
-      "chg3m": -8.410003662109375,
-      "chg1mPct": -5.7308248914616495,
-      "chg3mPct": -9.193269953538923,
+      "drawdown1y": -26.38335212706444,
+      "ma20": 85.10100059509277,
+      "ma60": 92.66316706339518,
+      "chg1m": -4.970001220703125,
+      "chg3m": -8.330001831054688,
+      "chg1mPct": -5.640037523598352,
+      "chg3mPct": -9.105817146237923,
       "lastDate": "2026-12-04",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 104.94499969482422,
+      "current": 104.9000015258789,
       "prevClose": 105.04000091552734,
-      "changeAbs": -0.095001220703125,
-      "changePct": -0.09044289782472918,
-      "pctRank": 76.53142402545744,
+      "changeAbs": -0.1399993896484375,
+      "changePct": -0.13328197679760526,
+      "pctRank": 76.45186953062849,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.04000091552734,
-      "drawdown1y": -0.09044289782472736,
-      "ma20": 103.70125045776368,
-      "ma60": 102.2194169362386,
-      "chg1m": 3.43499755859375,
-      "chg3m": 5.784996032714844,
-      "chg1mPct": 3.383900587435558,
-      "chg3mPct": 5.834001431088474,
+      "drawdown1y": -0.13328197679760567,
+      "ma20": 103.69900054931641,
+      "ma60": 102.21866696675619,
+      "chg1m": 3.3899993896484375,
+      "chg3m": 5.739997863769531,
+      "chg1mPct": 3.339571784363597,
+      "chg3mPct": 5.788622077232613,
       "lastDate": "2026-12-04",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3820.10009765625,
+      "current": 3783.300048828125,
       "prevClose": 3770.89990234375,
-      "changeAbs": 49.2001953125,
-      "changePct": 1.304733527451108,
-      "pctRank": 77.10651828298887,
+      "changeAbs": 12.400146484375,
+      "changePct": 0.3288378584822117,
+      "pctRank": 76.94753577106518,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -28.172003463433025,
-      "ma20": 3780.2199829101564,
-      "ma60": 4048.411649576823,
-      "chg1m": -252.89990234375,
-      "chg3m": -656.5,
-      "chg1mPct": -6.209180023170881,
-      "chg3mPct": -14.665147336786111,
+      "drawdown1y": -28.863941819025797,
+      "ma20": 3778.37998046875,
+      "ma60": 4047.7983154296876,
+      "chg1m": -289.699951171875,
+      "chg3m": -693.300048828125,
+      "chg1mPct": -7.112692147603118,
+      "chg3mPct": -15.48720086011494,
       "lastDate": "2026-12-04",
       "bars": 1258,
       "symbol": "GC=F",
@@ -187,7 +187,7 @@ const MARKET_DATA = {
       "digits": 0
     }
   },
-  "yieldSpread": 0.8040003776550293,
+  "yieldSpread": 0.8039999008178711,
   "sector": {
     "groups": {
       "빅테크·SW": {
@@ -215,10 +215,10 @@ const MARKET_DATA = {
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 5.914344657680393,
-        "ret3m": -15.2462103541105,
-        "ret6m": -17.187318245992543,
-        "ret1y": 18.158459627800493,
+        "ret1m": 5.9107369712482205,
+        "ret3m": -15.249097263319712,
+        "ret6m": -17.190139036597827,
+        "ret1y": 18.154434878622073,
         "winRate": null,
         "count": 12
       }
@@ -237,13 +237,92 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-      "summary": "Militants take hostages at Barrick mining project in Pakistan Reuters",
+      "headline": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
+      "summary": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "datetime": 1796424595,
-      "headlineKo": "파키스탄 배릭(Barrick) 광산 프로젝트에서 무장세력이 인질을 잡았습니다. - 로이터 통신",
-      "summaryKo": "파키스탄 배릭(Barrick) 광산 프로젝트에서 무장세력이 인질을 잡았습니다."
+      "datetime": 1796463279,
+      "headlineKo": "무장세력, 파키스탄 배릭 금광서 5명 사살, 외국 인질 억류, 950명 구출 - 로이터 통신",
+      "summaryKo": "무장세력, 파키스탄 배릭 금광서 5명 사살, 외국인 인질 억류, 950명 구출 - 로이터 통신"
+    },
+    {
+      "headline": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+      "summary": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+      "datetime": 1796461826,
+      "headlineKo": "이란군, 미국 F-16 추락의 책임은 아군 탓, 메흐는 이란 전투기 격추 주장 철회 - 로이터 통신",
+      "summaryKo": "이란군은 미국 F-16 추락의 책임을 아군 사격으로 지목하고 메흐는 이란이 전투기를 격추시켰다는 주장을 철회했다"
+    },
+    {
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "datetime": 1796460729,
+      "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
+      "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
+    },
+    {
+      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "datetime": 1796456994,
+      "headlineKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다."
+    },
+    {
+      "headline": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
+      "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+      "datetime": 1796454073,
+      "headlineKo": "미 육군, 포트후드 총격범 니달 하산 처형 준비 - 로이터 통신",
+      "summaryKo": "미 육군, 포트후드 총격범 니달 하산 처형 준비 - 로이터"
+    },
+    {
+      "headline": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
+      "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+      "datetime": 1796450842,
+      "headlineKo": "중국 푸젠성 고속도로 터널에서 트럭 화재로 26명이 사망했다고 CCTV가 보도했습니다.",
+      "summaryKo": "중국 푸젠성 고속도로 터널에서 트럭 화재로 26명이 사망했다고 CCTV가 보도했습니다."
+    },
+    {
+      "headline": "Trump appoints Michael Waltz as White House press secretary - Reuters",
+      "summary": "Trump appoints Michael Waltz as White House press secretary Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
+      "datetime": 1796448048,
+      "headlineKo": "트럼프, 백악관 대변인에 마이클 왈츠 임명 - 로이터",
+      "summaryKo": "트럼프, 백악관 대변인에 마이클 왈츠 임명 - 중앙일보"
+    },
+    {
+      "headline": "Trump touts US industrial revival at defense forum - Reuters",
+      "summary": "Trump touts US industrial revival at defense forum Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
+      "datetime": 1796437183,
+      "headlineKo": "트럼프, 국방 포럼에서 미국 산업 부흥 선전 - 로이터 통신",
+      "summaryKo": "트럼프, 국방 포럼에서 미국 산업 부흥 선전 - 로이터"
+    },
+    {
+      "headline": "Iranian president says Iran is ready for dialogue with US - Reuters",
+      "summary": "Iranian president says Iran is ready for dialogue with US Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+      "datetime": 1796429360,
+      "headlineKo": "이란 대통령, 이란은 미국과 대화할 준비가 돼 있다고 말했습니다 - 로이터"
+    },
+    {
+      "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+      "summary": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+      "datetime": 1796425232,
+      "headlineKo": "사우디아라비아가 예멘 후티 반군이 리야드 지역을 향해 발사한 탄도미사일을 파괴했다고 밝혔습니다."
     },
     {
       "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
@@ -255,106 +334,24 @@ const MARKET_DATA = {
       "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
     },
     {
-      "headline": "CFTC finalizes rules for reviewing prediction-market event contracts",
-      "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-      "datetime": 1796416946,
-      "headlineKo": "CFTC, 예측 시장 이벤트 계약 검토 규칙 확정",
-      "summaryKo": "CFTC는 스포츠 계약을 포함한 예측 시장 이벤트 계약이 공익에 반하는지 여부를 결정하기 위한 프레임워크를 확정했습니다."
-    },
-    {
-      "headline": "Oil falls after US employment declines, crude inventories build - Reuters",
-      "summary": "Oil falls after US employment declines, crude inventories build Reuters",
+      "headline": "Trump says he does not think Putin will attend G20 summit - Reuters",
+      "summary": "Trump says he does not think Putin will attend G20 summit Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
-      "datetime": 1796415382,
-      "headlineKo": "미국 고용 감소, 원유 재고 증가로 유가 하락 - Reuters",
-      "summaryKo": "미국 고용 감소, 원유 재고 증가로 유가 하락 Reuters"
-    },
-    {
-      "headline": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-      "summary": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-      "datetime": 1796414017,
-      "headlineKo": "'무설탕' 식품은 실제로 더 건강할까요? 영양 전문가가 말하는 것",
-      "summaryKo": "무설탕 식품과 음료는 실제로 무설탕이고 더 건강합니까? 영양 전문가들이 이러한 제품 중 다수에서 발견되는 감미료에 대해 말하는 내용은 다음과 같습니다."
-    },
-    {
-      "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-      "datetime": 1796413761,
-      "headlineKo": "AI 주식은 OpenAI 성장 불안으로 하락합니다. 또한 Salesforce의 최신 소식",
-      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "Government shutdown threat could derail holiday travel",
-      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-      "datetime": 1796409452,
-      "headlineKo": "정부 폐쇄 위협으로 인해 휴가 여행이 중단될 수 있음",
-      "summaryKo": "Morning Consult의 조사에 따르면 휴가 여행 계획을 갖고 있는 미국인 중 절반 이상이 정부가 폐쇄되면 여행 계획을 변경하거나 취소하겠다고 답했습니다."
-    },
-    {
-      "headline": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah - Reuters",
-      "summary": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5",
-      "datetime": 1796407887,
-      "headlineKo": "헤즈볼라가 요구한 '분노의 날'에 레바논 전역에 반정부 시위대 집결 - 로이터 통신",
-      "summaryKo": "헤즈볼라가 요구한 '분노의 날'에 반정부 시위대가 레바논 전역에 모였습니다."
-    },
-    {
-      "headline": "Where Jim Cramer stands on Nvidia after another brutal week",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
-      "datetime": 1796407792,
-      "headlineKo": "또 다른 잔인한 한 주를 보낸 후 Jim Cramer가 Nvidia에 서있는 곳",
-      "summaryKo": "Investing Club은 매주 평일 오전 10시 20분(ET)에 \"아침 모임\"을 개최합니다."
-    },
-    {
-      "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
-      "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-      "datetime": 1796407358,
-      "headlineKo": "독점: 이란 관련 해커들이 미국 수감자 데이터를 훔치고 감옥에 폭탄 위협을 보냅니다 - 로이터 통신",
-      "summaryKo": "독점: 이란 관련 해커들이 미국 수감자 데이터를 훔치고 감옥에 폭탄 위협을 보냅니다 - 최신"
-    },
-    {
-      "headline": "Madagascar court issues international warrant for ex-president - Reuters",
-      "summary": "Madagascar court issues international warrant for ex-president Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXdsdVV2OUwwZmpwcXdlTTFrSElTZnJJVC1QMHlLcHRvcXl5Tmd6N1FhaDRfcy1JMlpkSWNnc2dHcXVmNFBlNUxkSENEMWNfWUVTcnoxV0pjUW9SZDdxdTdSLW1qd1p6R015b2xHQ05sRW9acFpxc2h4WTQtaW5uQWI2cEhhY2Z5N0xVSkF4N0JacjNrMlAyc3RuX3phbU5KTllIcmYzdkR2S2s?oc=5",
-      "datetime": 1796406343,
-      "headlineKo": "마다가스카르 법원, 전 대통령에 대한 국제영장 발부 - 로이터",
-      "summaryKo": "마다가스카르 법원, 전 대통령에 대한 국제영장 발부 - 로이터"
-    },
-    {
-      "headline": "How cryptography guards what matters most: Visualization",
-      "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/cryptography-explainer/",
-      "datetime": 1796405915,
-      "headlineKo": "암호화가 가장 중요한 것을 보호하는 방법: 시각화",
-      "summaryKo": "인공 지능 모델의 발전으로 인해 보안 문제가 커지는 가운데 암호화 및 양자 보안에 대해 설명합니다."
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmJRcG1NM051UGxJaEhTYnJDYnpFXzctWWdJWlNFa2U3VlAxS0tKV0ljaE9FeFpXTUczNndaVnRYVkFJU1ZhMVVsU3hSNDVPSXRETEJMb3BldXdkNzlucENBS3V6TFVBYkxReWpMcDh2clZSYWwzSTlkNjBfVGl3amhiSWNQNlppaVgxU0JsNjB5THZYZ2lEUlhtVDBCZ3Zl?oc=5",
+      "datetime": 1796421390,
+      "headlineKo": "트럼프 “푸틴이 G20 정상회담에 참석하지 않을 것 같아요” - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796428842.26791,
+  "_news_last_success_at": 1796472735.6565533,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796428833.1730404,
-  "_updated_label": "2026-12-05 09:01",
-  "_last_attempt_at": 1796428833.1730404,
-  "_last_success_at": 1796428833.1730404,
+  "_fetched_at": 1796472713.7910933,
+  "_updated_label": "2026-12-05 21:12",
+  "_last_attempt_at": 1796472713.7910933,
+  "_last_success_at": 1796472713.7910933,
   "_collection_status": "ok",
   "_collection_errors": []
 };
