@@ -237,6 +237,42 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+      "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+      "datetime": 1796480447,
+      "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
+      "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
+    },
+    {
+      "headline": "AI notetakers are spreading at work. The legal risks are growing",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "datetime": 1796479201,
+      "headlineKo": "AI 메모 작성자가 직장에 확산되고 있습니다. 법적 리스크도 커지고 있다",
+      "summaryKo": "Otter, Zoom 및 Granola의 AI를 사용하면 업무 회의를 쉽게 녹음하고 기록할 수 있습니다. 동의, 개인 정보 보호, 생체 인식 및 고용법 위험이 과소평가될 수 있습니다."
+    },
+    {
+      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "datetime": 1796477654,
+      "headlineKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다."
+    },
+    {
+      "headline": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+      "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/i-bought-a-house-for-12000-in-rural-japan/",
+      "datetime": 1796475989,
+      "headlineKo": "일본 시골에서 버려진 집을 12,000달러에 샀습니다: '떠나고 싶지 않은 장소와 느낌을 찾았습니다'",
+      "summaryKo": "대학을 졸업한 후 키라 벨라는 세계 여행을 떠났습니다. 그 후 그녀는 일본에 정착하여 사업을 시작하고 집을 구입했습니다."
+    },
+    {
       "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
       "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
       "source": "CNBC",
@@ -273,15 +309,6 @@ const MARKET_DATA = {
       "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
     },
     {
-      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "datetime": 1796456994,
-      "headlineKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다."
-    },
-    {
       "headline": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
       "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters",
       "source": "Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796437183,
       "headlineKo": "트럼프, 국방 포럼에서 미국 산업 부흥 선전 - 로이터 통신",
       "summaryKo": "트럼프, 국방 포럼에서 미국 산업 부흥 선전 - 로이터"
-    },
-    {
-      "headline": "Iranian president says Iran is ready for dialogue with US - Reuters",
-      "summary": "Iranian president says Iran is ready for dialogue with US Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
-      "datetime": 1796429360,
-      "headlineKo": "이란 대통령, 이란은 미국과 대화할 준비가 돼 있다고 말했습니다 - 로이터",
-      "summaryKo": "이란 대통령, 이란은 미국과 대화할 준비가 돼 있다고 밝혔습니다."
-    },
-    {
-      "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-      "summary": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
-      "datetime": 1796425232,
-      "headlineKo": "사우디아라비아가 예멘 후티 반군이 리야드 지역을 향해 발사한 탄도미사일을 파괴했다고 밝혔습니다.",
-      "summaryKo": "사우디아라비아, 리야드 지역을 향해 예멘 후티 반군이 발사한 탄도미사일을 파괴했다고 밝혔습니다."
-    },
-    {
-      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-      "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
-      "datetime": 1796421605,
-      "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
-      "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796479329.3494692,
+  "_news_last_success_at": 1796482950.0600326,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796479319.1865764,
-  "_updated_label": "2026-12-05 23:02",
-  "_last_attempt_at": 1796479319.1865764,
-  "_last_success_at": 1796479319.1865764,
+  "_fetched_at": 1796482940.6948085,
+  "_updated_label": "2026-12-06 00:02",
+  "_last_attempt_at": 1796482940.6948085,
+  "_last_success_at": 1796482940.6948085,
   "_collection_status": "ok",
   "_collection_errors": []
 };
