@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "datetime": 1796500430,
+      "headlineKo": "전 육군 소령 니달 하산(Nidal Hasan)이 포트 후드(Fort Hood)에서 총살되어 13명을 살해했습니다.",
+      "summaryKo": "미 육군은 이날 오후 2시 니달 하산을 총살해 처형했다. 토요일 텍사스주 포트후드에서 EST. 대법원은 형 집행을 연기해 달라는 그의 요청을 기각했습니다."
+    },
+    {
+      "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "datetime": 1796498189,
+      "headlineKo": "사이버 보안 주식은 급등하고 Nvidia는 하락하며 Salesforce는 깊은 인상을 남기지 못합니다.",
+      "summaryKo": "사이버 보안 주식은 계속해서 상승했고 Nvidia는 또 다른 타격을 입었고 Salesforce는 부족했습니다."
+    },
+    {
+      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
+      "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "datetime": 1796497092,
+      "headlineKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주·남아프리카 국적자 - 로이터 통신",
+      "summaryKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카 국적자 - 최신"
+    },
+    {
       "headline": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters",
       "summary": "What to know about Fort Hood shooter Nidal Hasan's execution in US Reuters",
       "source": "Reuters",
@@ -246,6 +273,15 @@ const MARKET_DATA = {
       "summaryKo": "미국에서 Fort Hood 총격범 Nidal Hasan의 처형에 대해 알아야 할 사항 Reuters"
     },
     {
+      "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
+      "summary": "Hezbollah chief vows more protests against Lebanese government Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
+      "datetime": 1796490739,
+      "headlineKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 시위 약속 - 로이터 통신",
+      "summaryKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 항의 맹세 - 최신"
+    },
+    {
       "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
       "summary": "Saudi-led coalition launches response as Houthis threaten Riyadh sites Reuters",
       "source": "Reuters",
@@ -253,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1796487322,
       "headlineKo": "후티 반군이 리야드 지역을 위협하자 사우디 주도 연합군 대응 개시 - 로이터 통신",
       "summaryKo": "후티 반군이 리야드 지역을 위협함에 따라 사우디 주도 연합군이 대응 개시 - 최신"
-    },
-    {
-      "headline": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
-      "summary": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "datetime": 1796484586,
-      "headlineKo": "무장세력, 군이 경비하는 파키스탄 금광에서 5명 사살, 외국 인질 억류, 950명 구출 - 로이터 통신",
-      "summaryKo": "무장세력이 군이 지키고 있는 배릭의 파키스탄 금광에서 5명을 사살하고 외국 인질을 억류했으며 950명을 구출했습니다."
     },
     {
       "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
@@ -280,24 +307,6 @@ const MARKET_DATA = {
       "datetime": 1796482801,
       "headlineKo": "나는 사촌에게 청구되지 않은 자금이 '250달러 이상' 있다고 말했습니다. 그 금액은 거의 30,000달러였습니다. 이제 내 열정은 잃어버린 돈을 가진 사람들을 다시 만나는 것입니다",
       "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
-    },
-    {
-      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-      "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
-      "datetime": 1796480447,
-      "headlineKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건으로 징역 6개월 선고 - 로이터",
-      "summaryKo": "전 트럼프 고문 존 볼턴, 기밀 문서 사건에서 징역 6개월 선고 - 로이터"
-    },
-    {
-      "headline": "US Supreme Court clears way for Fort Hood shooter's execution - Reuters",
-      "summary": "US Supreme Court clears way for Fort Hood shooter's execution Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
-      "datetime": 1796479470,
-      "headlineKo": "미국 대법원, 포트 후드 총격범 처형에 길 열어 - 로이터 통신",
-      "summaryKo": "미국 대법원, 포트 후드 총격범 처형에 대한 길 열어 - 최신"
     },
     {
       "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796473588,
       "headlineKo": "UKMTO는 UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 맞았다고 밝혔습니다 - 로이터 통신",
       "summaryKo": "UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 피격됐다고 UKMTO가 로이터 통신을 통해 밝혔습니다."
-    },
-    {
-      "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-      "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-      "datetime": 1796472001,
-      "headlineKo": "Jensen Huang의 워싱턴에서의 고발로 인해 오픈 소스 AI 개발자가 위기에 처해 있습니다.",
-      "summaryKo": "Nvidia의 Jensen Huang은 오픈 소스 AI의 챔피언이었습니다. 그의 스캔들로 인해 커뮤니티는 기술의 미래에 대해 우려하게 되었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796497709.914997,
+  "_news_last_success_at": 1796504460.760147,
   "fgi": {
-    "score": 39.8285714285714,
+    "score": 39.8571428571429,
     "rating": "fear"
   },
-  "_fetched_at": 1796497695.6622202,
-  "_updated_label": "2026-12-06 04:08",
-  "_last_attempt_at": 1796497695.6622202,
-  "_last_success_at": 1796497695.6622202,
+  "_fetched_at": 1796504448.0385838,
+  "_updated_label": "2026-12-06 06:01",
+  "_last_attempt_at": 1796504448.0385838,
+  "_last_success_at": 1796504448.0385838,
   "_collection_status": "ok",
   "_collection_errors": []
 };
