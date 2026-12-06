@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "datetime": 1796577696,
+      "headlineKo": "척 슈머 상원 민주당 원내대표는 2028년 재선에 도전하지 않고 자신의 의지로 장기 출마를 마감할 예정이다.",
+      "summaryKo": "Schumer의 은퇴는 뉴욕에서 그를 대체할 보기 드문 공개 예비 선거를 촉발할 것입니다."
+    },
+    {
+      "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+      "summary": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+      "datetime": 1796575903,
+      "headlineKo": "이란, 오랫동안 지연됐던 여성 오토바이 면허 제도 개시 - 로이터 통신",
+      "summaryKo": "이란, 여성을 위한 오랫동안 지연된 오토바이 면허 제도 개시 - 최신"
+    },
+    {
+      "headline": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
+      "summary": "Riyadh's Faisaliah Tower struck by drone in Houthi attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+      "datetime": 1796575836,
+      "headlineKo": "후티 반군의 공격으로 리야드의 파이살리아 타워가 드론에 의해 공격당했습니다 - 로이터 통신",
+      "summaryKo": "후티 반군의 공격으로 리야드의 파이살리아 타워가 드론에 의해 공격당했습니다 - 최신"
+    },
+    {
       "headline": "5 big things we're watching in the stock market in the week ahead",
       "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
       "source": "CNBC",
@@ -246,15 +273,6 @@ const MARKET_DATA = {
       "summaryKo": "Eli Lilly와 J&J가 투자자의 날을 개최합니다. 코스트코는 수익을 보고합니다. 게다가 2026년 연준의 마지막 금리 결정도 있습니다."
     },
     {
-      "headline": "Drone strikes Riyadh’s landmark Faisaliah tower - Reuters",
-      "summary": "Drone strikes Riyadh’s landmark Faisaliah tower Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-      "datetime": 1796571227,
-      "headlineKo": "드론이 리야드의 랜드마크인 파이살리아 타워를 공격했습니다 - 로이터",
-      "summaryKo": "드론이 리야드의 랜드마크인 파이살리아 타워를 공격했습니다."
-    },
-    {
       "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
       "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
       "source": "Reuters",
@@ -262,15 +280,6 @@ const MARKET_DATA = {
       "datetime": 1796569649,
       "headlineKo": "이스라엘군, 가자지구 공습으로 하마스 무장단체 수장 사살 - 로이터 통신",
       "summaryKo": "이스라엘군, 가자지구 공습으로 하마스 무장단체 수장 사살 - 최신"
-    },
-    {
-      "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
-      "summary": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
-      "datetime": 1796565463,
-      "headlineKo": "이란, 오랫동안 지연됐던 여성 오토바이 면허 제도 개시 - 로이터 통신",
-      "summaryKo": "이란, 여성을 위한 오랫동안 지연된 오토바이 면허 제도 개시 - 최신"
     },
     {
       "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796555659,
       "headlineKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 - Reuters",
       "summaryKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 Reuters"
-    },
-    {
-      "headline": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
-      "summary": "Ukrainian drones strike factory in Russia's Tver region Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljd2E1QzB2b3ljSTdfZGlXUkczd3RzTmQ3Qm12ak5zc3RKWUpYQjE1TWl6V2FjVkd3cWdIaVo1M2x1bl9iX3kzd2w4cGplWkpLd3I4alB0QUQxNnh4R2t0RlJnQXNNaGRzcWZ1Q0o1VjZtUk5TNjdCcEdobGRmNzkxTXBPOU1teFVUdVBLRzRmR2Vnd3FlTA?oc=5",
-      "datetime": 1796551530,
-      "headlineKo": "우크라이나 드론, 러시아 트베리 지역 공장 공격 - 로이터 통신",
-      "summaryKo": "우크라이나 드론, 러시아 트베리 지역 공장 공격 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796576429.543978,
+  "_news_last_success_at": 1796580040.1903977,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796576419.4038165,
-  "_updated_label": "2026-12-07 02:00",
-  "_last_attempt_at": 1796576419.4038165,
-  "_last_success_at": 1796576419.4038165,
+  "_fetched_at": 1796580031.2343528,
+  "_updated_label": "2026-12-07 03:01",
+  "_last_attempt_at": 1796580031.2343528,
+  "_last_success_at": 1796580031.2343528,
   "_collection_status": "ok",
   "_collection_errors": []
 };
