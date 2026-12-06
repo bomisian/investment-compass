@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796584087.3391583,
+  "generatedAt": 1796587244.8679407,
   "events": [
     {
       "id": "33441ecb918087c8551d",
@@ -1784,7 +1784,7 @@ const EVENT_DATA = {
       "reportedClaims": [
         "SpaceX와 Tesla가 합병을 마무리하고 있습니다.",
         "SpaceX 주식을 구매하기 전에 구매해야 할까요?",
-        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 7,297.07 -1.5% -108.91 DJI 50,760.79 -0.8% -396.08 NASDAQ 24,186.78 -2.4% -586.24 비트코인 $45,154.00 +4.9% +$2,099.47 개미 $126.00 +4"
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 7,297.07 -1.5% -108.91 DJI 50,760.79 -0.8% -396.08 NASDAQ 24,186.78 -2.4% -586.24 비트코인 $46,309.00 +8.2% +$3,512.53 개미 $126.00 +4"
       ],
       "marketInterpretation": [
         "신주·워런트는 회사 자금을 늘리지만 기존 주주의 지분과 주당 이익을 희석할 수 있습니다.",
