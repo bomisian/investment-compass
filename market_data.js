@@ -237,13 +237,49 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-      "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack Reuters",
+      "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
+      "summary": "Israel's Eisenkot faces deadline in bid to end Netanyahu era Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "datetime": 1796501999,
-      "headlineKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주·남아프리카 국적자 - 로이터 통신",
-      "summaryKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카 국적자 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+      "datetime": 1796556665,
+      "headlineKo": "이스라엘 아이젠코트, 네타냐후 시대 종식 시도 마감 시한 - 로이터 통신",
+      "summaryKo": "이스라엘의 아이젠코트, 네타냐후 시대 종식을 위한 입찰 마감일 임박 - 최신"
+    },
+    {
+      "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
+      "summary": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
+      "datetime": 1796548330,
+      "headlineKo": "레바논 아운, 헤즈볼라 지지자들의 며칠간 시위 후 긴장 완화 촉구 - 로이터 통신",
+      "summaryKo": "레바논의 아운, 헤즈볼라 지지자들의 며칠간의 시위 이후 긴장 완화 촉구 Reuters"
+    },
+    {
+      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+      "datetime": 1796533333,
+      "headlineKo": "니달 하산의 처형: 로이터의 목격담 - Reuters",
+      "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
+    },
+    {
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "datetime": 1796520137,
+      "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
+      "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
+    },
+    {
+      "headline": "US defense chief presses for massive Pentagon spending boost - Reuters",
+      "summary": "US defense chief presses for massive Pentagon spending boost Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
+      "datetime": 1796516718,
+      "headlineKo": "미국 국방장관, 대규모 국방부 지출 증액 압박 - 로이터 통신",
+      "summaryKo": "미국 국방장관, 대규모 국방부 지출 증액 요구 Reuters"
     },
     {
       "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
@@ -273,24 +309,6 @@ const MARKET_DATA = {
       "summaryKo": "사이버 보안 주식은 계속해서 상승했고 Nvidia는 또 다른 타격을 입었고 Salesforce는 부족했습니다."
     },
     {
-      "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
-      "summary": "Saudi-led coalition launches response as Houthis threaten Riyadh sites Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
-      "datetime": 1796487322,
-      "headlineKo": "후티 반군이 리야드 지역을 위협하자 사우디 주도 연합군 대응 개시 - 로이터 통신",
-      "summaryKo": "후티 반군이 리야드 지역을 위협함에 따라 사우디 주도 연합군이 대응 개시 - 최신"
-    },
-    {
-      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "datetime": 1796484222,
-      "headlineKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "이란 근처에서 전투기가 격추된 후 미국 F-16 조종사의 상태가 양호하다고 미군이 밝혔습니다."
-    },
-    {
       "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
       "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
       "source": "CNBC",
@@ -300,13 +318,13 @@ const MARKET_DATA = {
       "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
     },
     {
-      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
+      "summary": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "datetime": 1796479428,
-      "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
-      "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5",
+      "datetime": 1796481637,
+      "headlineKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 - Reuters",
+      "summaryKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 Reuters"
     },
     {
       "headline": "AI notetakers are spreading at work. The legal risks are growing",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796475989,
       "headlineKo": "일본 시골에서 버려진 집을 12,000달러에 샀습니다: '떠나고 싶지 않은 장소와 느낌을 찾았습니다'",
       "summaryKo": "대학을 졸업한 후 키라 벨라는 세계 여행을 떠났습니다. 그 후 그녀는 일본에 정착하여 사업을 시작하고 집을 구입했습니다."
-    },
-    {
-      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
-      "summary": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
-      "datetime": 1796473588,
-      "headlineKo": "UKMTO는 UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 맞았다고 밝혔습니다 - 로이터 통신",
-      "summaryKo": "UAE 푸자이라 앞바다에서 유조선이 미확인 발사체에 피격됐다고 UKMTO가 로이터 통신을 통해 밝혔습니다."
-    },
-    {
-      "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-      "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-      "datetime": 1796472001,
-      "headlineKo": "Jensen Huang의 워싱턴에서의 고발로 인해 오픈 소스 AI 개발자가 위기에 처해 있습니다.",
-      "summaryKo": "Nvidia의 Jensen Huang은 오픈 소스 AI의 챔피언이었습니다. 그의 스캔들로 인해 커뮤니티는 기술의 미래에 대해 우려하게 되었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796515238.565576,
+  "_news_last_success_at": 1796559066.908994,
   "fgi": {
-    "score": 39.8571428571429,
+    "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796515231.4811058,
-  "_updated_label": "2026-12-06 09:01",
-  "_last_attempt_at": 1796515231.4811058,
-  "_last_success_at": 1796515231.4811058,
+  "_fetched_at": 1796559054.7054567,
+  "_updated_label": "2026-12-06 21:11",
+  "_last_attempt_at": 1796559054.7054567,
+  "_last_success_at": 1796559054.7054567,
   "_collection_status": "ok",
   "_collection_errors": []
 };

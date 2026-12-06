@@ -38,7 +38,7 @@ const EPS_DATA = {
         "revenueAvg": 478476487810.0
       }
     ],
-    "updatedAt": "2026-12-05T21:12:47+09:00"
+    "updatedAt": "2026-12-06T21:11:39+09:00"
   },
   "GOOGL": {
     "symbol": "GOOGL",
@@ -78,7 +78,7 @@ const EPS_DATA = {
         "revenueAvg": 636424058670.0
       }
     ],
-    "updatedAt": "2026-12-05T21:13:01+09:00"
+    "updatedAt": "2026-12-06T21:11:52+09:00"
   },
   "AMZN": {
     "symbol": "AMZN",
@@ -118,7 +118,7 @@ const EPS_DATA = {
         "revenueAvg": 960548419250.0
       }
     ],
-    "updatedAt": "2026-12-05T21:13:15+09:00"
+    "updatedAt": "2026-12-06T21:12:06+09:00"
   },
   "META": {
     "symbol": "META",
@@ -158,7 +158,7 @@ const EPS_DATA = {
         "revenueAvg": 313291307170.0
       }
     ],
-    "updatedAt": "2026-12-05T21:13:28+09:00"
+    "updatedAt": "2026-12-06T21:12:19+09:00"
   },
   "AAPL": {
     "symbol": "AAPL",
@@ -198,7 +198,7 @@ const EPS_DATA = {
         "revenueAvg": 571120334580.0
       }
     ],
-    "updatedAt": "2026-12-05T21:13:42+09:00"
+    "updatedAt": "2026-12-06T21:12:33+09:00"
   },
   "TSLA": {
     "symbol": "TSLA",
@@ -238,7 +238,7 @@ const EPS_DATA = {
         "revenueAvg": 122306112640.0
       }
     ],
-    "updatedAt": "2026-12-05T21:13:56+09:00"
+    "updatedAt": "2026-12-06T21:12:47+09:00"
   },
   "ORCL": {
     "symbol": "ORCL",
@@ -278,7 +278,7 @@ const EPS_DATA = {
         "revenueAvg": 131818019210.0
       }
     ],
-    "updatedAt": "2026-12-05T21:14:09+09:00"
+    "updatedAt": "2026-12-06T21:13:00+09:00"
   },
   "CRM": {
     "symbol": "CRM",
@@ -318,7 +318,7 @@ const EPS_DATA = {
         "revenueAvg": 50609044880.0
       }
     ],
-    "updatedAt": "2026-12-05T21:14:23+09:00"
+    "updatedAt": "2026-12-06T21:13:14+09:00"
   },
   "PLTR": {
     "symbol": "PLTR",
@@ -358,7 +358,7 @@ const EPS_DATA = {
         "revenueAvg": 13211108920.0
       }
     ],
-    "updatedAt": "2026-12-05T21:14:36+09:00"
+    "updatedAt": "2026-12-06T21:13:27+09:00"
   },
   "NVDA": {
     "symbol": "NVDA",
@@ -398,7 +398,7 @@ const EPS_DATA = {
         "revenueAvg": 724980056070.0
       }
     ],
-    "updatedAt": "2026-12-05T21:14:50+09:00"
+    "updatedAt": "2026-12-06T21:13:41+09:00"
   },
   "AMD": {
     "symbol": "AMD",
@@ -438,7 +438,7 @@ const EPS_DATA = {
         "revenueAvg": 95767106830.0
       }
     ],
-    "updatedAt": "2026-12-05T21:15:03+09:00"
+    "updatedAt": "2026-12-06T21:13:55+09:00"
   },
   "AVGO": {
     "symbol": "AVGO",
@@ -469,7 +469,7 @@ const EPS_DATA = {
         "revenueAvg": 174358389260.0
       }
     ],
-    "updatedAt": "2026-12-05T21:15:17+09:00"
+    "updatedAt": "2026-12-06T21:14:08+09:00"
   },
   "QCOM": {
     "symbol": "QCOM",
@@ -1552,4 +1552,4 @@ const EPS_DATA = {
     "updatedAt": "2026-10-15T04:29:02"
   }
 };
-const EPS_DATA_GENERATED_AT = "2026-12-05T21:17:05";
+const EPS_DATA_GENERATED_AT = "2026-12-06T21:14:22";
