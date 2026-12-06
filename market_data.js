@@ -249,6 +249,15 @@ const MARKET_DATA = {
       "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
       "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
       "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+      "datetime": 1796586358,
+      "headlineKo": "이스라엘 아이젠코트, 네타냐후를 축출할 새 정부 발표 - 로이터 통신",
+      "summaryKo": "이스라엘 아이젠코트, 네타냐후를 축출할 새 정부 발표 - 로이터"
+    },
+    {
+      "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+      "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
+      "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
       "datetime": 1796584982,
       "headlineKo": "이스라엘 아이젠코트, 네타냐후를 축출할 새 정부 발표 - 로이터 통신",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796563184,
       "headlineKo": "사우디-후티 반군, 걸프만 시장 대부분 압박 - Reuters",
       "summaryKo": "사우디-후티 반군, 대부분의 걸프 시장에 부담을 안겨다 - 로이터"
-    },
-    {
-      "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
-      "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
-      "datetime": 1796562901,
-      "headlineKo": "30세의 그녀는 조경 트레일러에서 제인 오스틴을 주제로 한 서점을 시작했습니다. 이제 그녀의 이벤트는 수천 명의 독자를 끌어 모으고 있습니다.",
-      "summaryKo": "건강이 염려된 후 Charity Herndon은 서점을 열겠다는 평생의 꿈을 쫓기로 결정했고 Jane Austen은 그녀에게 그렇게 할 용기를 주었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796590849.974581,
+  "_news_last_success_at": 1796594428.5456665,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796590840.1012607,
-  "_updated_label": "2026-12-07 06:01",
-  "_last_attempt_at": 1796590840.1012607,
-  "_last_success_at": 1796590840.1012607,
+  "_fetched_at": 1796594421.0161302,
+  "_updated_label": "2026-12-07 07:00",
+  "_last_attempt_at": 1796594421.0161302,
+  "_last_success_at": 1796594421.0161302,
   "_collection_status": "ok",
   "_collection_errors": []
 };
