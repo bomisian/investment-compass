@@ -95,23 +95,23 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 104.9000015258789,
-      "prevClose": 105.04000091552734,
-      "changeAbs": -0.1399993896484375,
-      "changePct": -0.13328197679760526,
-      "pctRank": 76.45186953062849,
+      "current": 104.94499969482422,
+      "prevClose": 104.9000015258789,
+      "changeAbs": 0.0449981689453125,
+      "changePct": 0.04289625194544103,
+      "pctRank": 76.55007949125596,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.04000091552734,
-      "drawdown1y": -0.13328197679760567,
-      "ma20": 103.69900054931641,
-      "ma60": 102.21866696675619,
-      "chg1m": 3.3899993896484375,
-      "chg3m": 5.739997863769531,
-      "chg1mPct": 3.339571784363597,
-      "chg3mPct": 5.788622077232613,
-      "lastDate": "2026-12-04",
-      "bars": 1257,
+      "drawdown1y": -0.09044289782472736,
+      "ma20": 103.83125038146973,
+      "ma60": 102.3157502492269,
+      "chg1m": 3.3949966430664062,
+      "chg3m": 6.105003356933594,
+      "chg1mPct": 3.3431772929992434,
+      "chg3mPct": 6.176652755088399,
+      "lastDate": "2026-12-06",
+      "bars": 1258,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
       "unit": "",
@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters",
+      "summary": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+      "datetime": 1796593204,
+      "headlineKo": "또 다른 미국 항공기가 호르무즈 해협 근처에서 미국 F-16 제트기를 격추했다고 미군이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "또 다른 미국 항공기가 호르무즈 해협 근처에서 미국 F-16 제트기를 격추했다고 미군이 밝혔습니다."
+    },
+    {
       "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
       "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
       "source": "CNBC",
@@ -244,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1796589392,
       "headlineKo": "Jensen Huang의 의회 증언은 Nvidia의 난제를 심화시킵니다. 이것이 나의 주식 계획이다",
       "summaryKo": "Jim Cramer는 일요일 칼럼에서 Jensen Huang의 의회 증언의 결과와 투자자들이 앞으로 나아갈 길에 대해 썼습니다."
+    },
+    {
+      "headline": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
+      "summary": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+      "datetime": 1796589103,
+      "headlineKo": "리야드의 상징인 파이살리아 타워, 후티 반군 공격으로 드론 공격 - 로이터 통신",
+      "summaryKo": "후티 반군 공격으로 리야드의 상징인 파이살리아 타워(Faisaliah Tower)가 드론에 의해 공격당했습니다 - 최신"
     },
     {
       "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
@@ -280,15 +298,6 @@ const MARKET_DATA = {
       "datetime": 1796575903,
       "headlineKo": "이란, 오랫동안 지연됐던 여성 오토바이 면허 제도 개시 - 로이터 통신",
       "summaryKo": "이란, 여성을 위한 오랫동안 지연된 오토바이 면허 제도 개시 - 최신"
-    },
-    {
-      "headline": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
-      "summary": "Riyadh's Faisaliah Tower struck by drone in Houthi attack Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-      "datetime": 1796575836,
-      "headlineKo": "후티 반군의 공격으로 리야드의 파이살리아 타워가 드론에 의해 공격당했습니다 - 로이터 통신",
-      "summaryKo": "후티 반군의 공격으로 리야드의 파이살리아 타워가 드론에 의해 공격당했습니다 - 최신"
     },
     {
       "headline": "5 big things we're watching in the stock market in the week ahead",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796564213,
       "headlineKo": "니달 하산의 처형: 로이터의 목격담 - Reuters",
       "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
-    },
-    {
-      "headline": "Saudi-Houthi hostilities weigh on most Gulf markets - Reuters",
-      "summary": "Saudi-Houthi hostilities weigh on most Gulf markets Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXpEd2hwQ1BXenNYTm54V0VtTGEyRl9tTU5kN1RJdUJIM09vYlYtZlY4Z1pQNHNUZnR5ZlhqcXpVdl9KQW9mVHRVYUdUVUlLWU1jVmtSNmN6dXZsV2ZLOHFjd1dQVE1xVEQ0aDJTZnBPVEw2aEpGU3cwRWNpc1hwdWRiQzFsU3VvOE5yUkh6UWx0NVhQQ1FWSUJBbFk3WXJ1T0tGdw?oc=5",
-      "datetime": 1796563184,
-      "headlineKo": "사우디-후티 반군, 걸프만 시장 대부분 압박 - Reuters",
-      "summaryKo": "사우디-후티 반군, 대부분의 걸프 시장에 부담을 안겨다 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796594428.5456665,
+  "_news_last_success_at": 1796598030.7481067,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796594421.0161302,
-  "_updated_label": "2026-12-07 07:00",
-  "_last_attempt_at": 1796594421.0161302,
-  "_last_success_at": 1796594421.0161302,
+  "_fetched_at": 1796598021.5611844,
+  "_updated_label": "2026-12-07 08:00",
+  "_last_attempt_at": 1796598021.5611844,
+  "_last_success_at": 1796598021.5611844,
   "_collection_status": "ok",
   "_collection_errors": []
 };
