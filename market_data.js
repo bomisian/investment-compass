@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+      "summary": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+      "datetime": 1796565463,
+      "headlineKo": "이란, 오랫동안 지연됐던 여성 오토바이 면허 제도 개시 - 로이터 통신",
+      "summaryKo": "이란, 여성을 위한 오랫동안 지연된 오토바이 면허 제도 개시 - 최신"
+    },
+    {
       "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
       "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
       "source": "CNBC",
@@ -271,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1796562901,
       "headlineKo": "30세의 그녀는 조경 트레일러에서 제인 오스틴을 주제로 한 서점을 시작했습니다. 이제 그녀의 이벤트는 수천 명의 독자를 끌어 모으고 있습니다.",
       "summaryKo": "건강이 염려된 후 Charity Herndon은 서점을 열겠다는 평생의 꿈을 쫓기로 결정했고 Jane Austen은 그녀에게 그렇게 할 용기를 주었습니다."
+    },
+    {
+      "headline": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
+      "summary": "South Africa's Transnet declares force majeure after cybersecurity incident Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
+      "datetime": 1796558943,
+      "headlineKo": "남아프리카 공화국 트랜스넷, 사이버 보안 사고 이후 불가항력 선언 - 로이터 통신",
+      "summaryKo": "남아프리카 공화국 트랜스넷, 사이버 보안 사건 이후 불가항력 선언 - 최신"
     },
     {
       "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
@@ -309,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "레바논의 아운, 헤즈볼라 지지자들의 며칠간의 시위 이후 긴장 완화 촉구 Reuters"
     },
     {
+      "headline": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
+      "summary": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
+      "datetime": 1796548029,
+      "headlineKo": "중국 해안경비대가 분쟁 해역에서 일본 어선을 추방했다고 신화통신이 보도했습니다.",
+      "summaryKo": "중국 해안경비대가 분쟁 해역에서 일본 어선을 추방했다고 신화통신이 보도했습니다."
+    },
+    {
       "headline": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
       "summary": "North Korea says China summit concludes most significant year in bilateral ties Reuters",
       "source": "Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796542648,
       "headlineKo": "북한, 중국 정상회담이 양국 관계에 있어 가장 중요한 해를 마무리했다고 밝혔습니다 - 로이터",
       "summaryKo": "북한, 중국 정상회담이 양국 관계에서 가장 중요한 해를 마무리했다고 밝혔습니다."
-    },
-    {
-      "headline": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
-      "summary": "New Zealand acting Prime Minister Luxon to be acting finance minister Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFGeUludldTSVFyVF9qQ2FMSnpHQmJhZmN2ZnRPaWd6MmZwMWRJUklyR0V0S0tjVXdPdmZYU050b1g2WWhOS2s0TnJPNDFqYm9kTGNvZnBwREhKc21tbzkwczFGb0pDZ2lwSFVpQUR4V294bTB1U0VILXE4TFhNeklBSERnVVotY2hrZGdjQ2J1YUR1MnBFb1Zaamt0S09BdlRuZkJCU3VycXhKSzl4ejVUNDZFaFdPN043MzJR?oc=5",
-      "datetime": 1796528719,
-      "headlineKo": "뉴질랜드 재무장관 대행에 럭슨 총리 대행 - 로이터",
-      "summaryKo": "뉴질랜드 재무장관 대행에 럭슨 총리 대행 로이터"
-    },
-    {
-      "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-      "summary": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-      "datetime": 1796522890,
-      "headlineKo": "러시아는 봄까지 우크라이나 전쟁을 끝내기 위한 협상을 검토할 것 같지 않다고 CIA 국장이 말했다 - 로이터",
-      "summaryKo": "러시아는 봄까지 우크라이나 전쟁을 끝내기 위해 협상을 검토하지 않을 것이라고 CIA 국장이 말했다."
-    },
-    {
-      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "datetime": 1796520137,
-      "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
-      "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796569413.2069135,
+  "_news_last_success_at": 1796572831.2997642,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796569399.9846702,
-  "_updated_label": "2026-12-07 00:04",
-  "_last_attempt_at": 1796569399.9846702,
-  "_last_success_at": 1796569399.9846702,
+  "_fetched_at": 1796572821.3054693,
+  "_updated_label": "2026-12-07 01:00",
+  "_last_attempt_at": 1796572821.3054693,
+  "_last_success_at": 1796572821.3054693,
   "_collection_status": "ok",
   "_collection_errors": []
 };
