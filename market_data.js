@@ -237,13 +237,40 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+      "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
+      "datetime": 1796562901,
+      "headlineKo": "30세의 그녀는 조경 트레일러에서 제인 오스틴을 주제로 한 서점을 시작했습니다. 이제 그녀의 이벤트는 수천 명의 독자를 끌어 모으고 있습니다.",
+      "summaryKo": "건강이 염려된 후 Charity Herndon은 서점을 열겠다는 평생의 꿈을 쫓기로 결정했고 Jane Austen은 그녀에게 그렇게 할 용기를 주었습니다."
+    },
+    {
+      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+      "datetime": 1796557139,
+      "headlineKo": "니달 하산의 처형: 로이터의 목격담 - Reuters",
+      "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
+    },
+    {
       "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
       "summary": "Israel's Eisenkot faces deadline in bid to end Netanyahu era Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-      "datetime": 1796556665,
+      "datetime": 1796557100,
       "headlineKo": "이스라엘 아이젠코트, 네타냐후 시대 종식 시도 마감 시한 - 로이터 통신",
       "summaryKo": "이스라엘의 아이젠코트, 네타냐후 시대 종식을 위한 입찰 마감일 임박 - 최신"
+    },
+    {
+      "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
+      "summary": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5",
+      "datetime": 1796555659,
+      "headlineKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 - Reuters",
+      "summaryKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 Reuters"
     },
     {
       "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
@@ -253,15 +280,6 @@ const MARKET_DATA = {
       "datetime": 1796548330,
       "headlineKo": "레바논 아운, 헤즈볼라 지지자들의 며칠간 시위 후 긴장 완화 촉구 - 로이터 통신",
       "summaryKo": "레바논의 아운, 헤즈볼라 지지자들의 며칠간의 시위 이후 긴장 완화 촉구 Reuters"
-    },
-    {
-      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
-      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
-      "datetime": 1796533333,
-      "headlineKo": "니달 하산의 처형: 로이터의 목격담 - Reuters",
-      "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
     },
     {
       "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
@@ -318,15 +336,6 @@ const MARKET_DATA = {
       "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
     },
     {
-      "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
-      "summary": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5",
-      "datetime": 1796481637,
-      "headlineKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 - Reuters",
-      "summaryKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 Reuters"
-    },
-    {
       "headline": "AI notetakers are spreading at work. The legal risks are growing",
       "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796479201,
       "headlineKo": "AI 메모 작성자가 직장에 확산되고 있습니다. 법적 리스크도 커지고 있다",
       "summaryKo": "Otter, Zoom 및 Granola의 AI를 사용하면 업무 회의를 쉽게 녹음하고 기록할 수 있습니다. 동의, 개인 정보 보호, 생체 인식 및 고용법 위험이 과소평가될 수 있습니다."
-    },
-    {
-      "headline": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-      "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/i-bought-a-house-for-12000-in-rural-japan/",
-      "datetime": 1796475989,
-      "headlineKo": "일본 시골에서 버려진 집을 12,000달러에 샀습니다: '떠나고 싶지 않은 장소와 느낌을 찾았습니다'",
-      "summaryKo": "대학을 졸업한 후 키라 벨라는 세계 여행을 떠났습니다. 그 후 그녀는 일본에 정착하여 사업을 시작하고 집을 구입했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796559066.908994,
+  "_news_last_success_at": 1796565663.2471757,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796559054.7054567,
-  "_updated_label": "2026-12-06 21:11",
-  "_last_attempt_at": 1796559054.7054567,
-  "_last_success_at": 1796559054.7054567,
+  "_fetched_at": 1796565654.8005276,
+  "_updated_label": "2026-12-06 23:01",
+  "_last_attempt_at": 1796565654.8005276,
+  "_last_success_at": 1796565654.8005276,
   "_collection_status": "ok",
   "_collection_errors": []
 };
