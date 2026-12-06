@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "datetime": 1796589392,
+      "headlineKo": "Jensen Huang의 의회 증언은 Nvidia의 난제를 심화시킵니다. 이것이 나의 주식 계획이다",
+      "summaryKo": "Jim Cramer는 일요일 칼럼에서 Jensen Huang의 의회 증언의 결과와 투자자들이 앞으로 나아갈 길에 대해 썼습니다."
+    },
+    {
+      "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+      "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+      "datetime": 1796584982,
+      "headlineKo": "이스라엘 아이젠코트, 네타냐후를 축출할 새 정부 발표 - 로이터 통신",
+      "summaryKo": "이스라엘 아이젠코트, 네타냐후를 축출할 새 정부 발표 - 로이터"
+    },
+    {
       "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
       "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
       "source": "CNBC",
@@ -309,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
     },
     {
+      "headline": "Saudi-Houthi hostilities weigh on most Gulf markets - Reuters",
+      "summary": "Saudi-Houthi hostilities weigh on most Gulf markets Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXpEd2hwQ1BXenNYTm54V0VtTGEyRl9tTU5kN1RJdUJIM09vYlYtZlY4Z1pQNHNUZnR5ZlhqcXpVdl9KQW9mVHRVYUdUVUlLWU1jVmtSNmN6dXZsV2ZLOHFjd1dQVE1xVEQ0aDJTZnBPVEw2aEpGU3cwRWNpc1hwdWRiQzFsU3VvOE5yUkh6UWx0NVhQQ1FWSUJBbFk3WXJ1T0tGdw?oc=5",
+      "datetime": 1796563184,
+      "headlineKo": "사우디-후티 반군, 걸프만 시장 대부분 압박 - Reuters",
+      "summaryKo": "사우디-후티 반군, 대부분의 걸프 시장에 부담을 안겨다 - 로이터"
+    },
+    {
       "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
       "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
       "source": "CNBC",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796562901,
       "headlineKo": "30세의 그녀는 조경 트레일러에서 제인 오스틴을 주제로 한 서점을 시작했습니다. 이제 그녀의 이벤트는 수천 명의 독자를 끌어 모으고 있습니다.",
       "summaryKo": "건강이 염려된 후 Charity Herndon은 서점을 열겠다는 평생의 꿈을 쫓기로 결정했고 Jane Austen은 그녀에게 그렇게 할 용기를 주었습니다."
-    },
-    {
-      "headline": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
-      "summary": "South Africa's Transnet declares force majeure after cybersecurity incident Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
-      "datetime": 1796558943,
-      "headlineKo": "남아프리카 공화국 트랜스넷, 사이버 보안 사고 이후 불가항력 선언 - 로이터 통신",
-      "summaryKo": "남아프리카 공화국 트랜스넷, 사이버 보안 사건 이후 불가항력 선언 - 최신"
-    },
-    {
-      "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
-      "summary": "Israel's Eisenkot faces deadline in bid to end Netanyahu era Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-      "datetime": 1796557100,
-      "headlineKo": "이스라엘 아이젠코트, 네타냐후 시대 종식 시도 마감 시한 - 로이터 통신",
-      "summaryKo": "이스라엘의 아이젠코트, 네타냐후 시대 종식을 위한 입찰 마감일 임박 - 최신"
-    },
-    {
-      "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
-      "summary": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5",
-      "datetime": 1796555659,
-      "headlineKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 - Reuters",
-      "summaryKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796584095.027034,
+  "_news_last_success_at": 1796590849.974581,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796584087.6207254,
-  "_updated_label": "2026-12-07 04:08",
-  "_last_attempt_at": 1796584087.6207254,
-  "_last_success_at": 1796584087.6207254,
+  "_fetched_at": 1796590840.1012607,
+  "_updated_label": "2026-12-07 06:01",
+  "_last_attempt_at": 1796590840.1012607,
+  "_last_success_at": 1796590840.1012607,
   "_collection_status": "ok",
   "_collection_errors": []
 };
