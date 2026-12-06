@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
+      "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "datetime": 1796565181,
+      "headlineKo": "나는 200명이 넘는 아이들을 연구했습니다. 부모가 실수로 학교를 더 스트레스하게 만드는 6가지 방법 - 대신해야 할 일",
+      "summaryKo": "\"자녀는 평가를 받으며 하루 종일 시간을 보냅니다. 집이 아이가 수행해야 하는 또 다른 장소처럼 느껴져서는 안 됩니다.\"라고 육아 코치인 Reem Raouda는 말합니다."
+    },
+    {
+      "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "summary": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "datetime": 1796565035,
+      "headlineKo": "2027년 기회 특구 세금 규정 변경: 부유한 투자자가 알아야 할 사항",
+      "summaryKo": "기회 특구 규칙은 2027년 1월 1일에 변경되어 적격 농촌 자금에 대한 5년 연기, 새로운 지도 및 더 큰 기본 인상이 추가되었습니다."
+    },
+    {
+      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+      "datetime": 1796564213,
+      "headlineKo": "니달 하산의 처형: 로이터의 목격담 - Reuters",
+      "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
+    },
+    {
       "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
       "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
       "source": "CNBC",
@@ -244,15 +271,6 @@ const MARKET_DATA = {
       "datetime": 1796562901,
       "headlineKo": "30세의 그녀는 조경 트레일러에서 제인 오스틴을 주제로 한 서점을 시작했습니다. 이제 그녀의 이벤트는 수천 명의 독자를 끌어 모으고 있습니다.",
       "summaryKo": "건강이 염려된 후 Charity Herndon은 서점을 열겠다는 평생의 꿈을 쫓기로 결정했고 Jane Austen은 그녀에게 그렇게 할 용기를 주었습니다."
-    },
-    {
-      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
-      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
-      "datetime": 1796557139,
-      "headlineKo": "니달 하산의 처형: 로이터의 목격담 - Reuters",
-      "summaryKo": "니달 하산의 처형: 로이터의 목격자 기록 Reuters"
     },
     {
       "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
@@ -273,6 +291,15 @@ const MARKET_DATA = {
       "summaryKo": "팟캐스트: 미국 조종사 구출, 감비아 투표, 폭염으로 인해 엄청난 화재 발생 Reuters"
     },
     {
+      "headline": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
+      "summary": "Ukrainian drones strike factory in Russia's Tver region Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljd2E1QzB2b3ljSTdfZGlXUkczd3RzTmQ3Qm12ak5zc3RKWUpYQjE1TWl6V2FjVkd3cWdIaVo1M2x1bl9iX3kzd2w4cGplWkpLd3I4alB0QUQxNnh4R2t0RlJnQXNNaGRzcWZ1Q0o1VjZtUk5TNjdCcEdobGRmNzkxTXBPOU1teFVUdVBLRzRmR2Vnd3FlTA?oc=5",
+      "datetime": 1796551530,
+      "headlineKo": "우크라이나 드론, 러시아 트베리 지역 공장 공격 - 로이터 통신",
+      "summaryKo": "우크라이나 드론, 러시아 트베리 지역 공장 공격 - 최신"
+    },
+    {
       "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
       "summary": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters Reuters",
       "source": "Reuters",
@@ -282,6 +309,33 @@ const MARKET_DATA = {
       "summaryKo": "레바논의 아운, 헤즈볼라 지지자들의 며칠간의 시위 이후 긴장 완화 촉구 Reuters"
     },
     {
+      "headline": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "summary": "North Korea says China summit concludes most significant year in bilateral ties Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
+      "datetime": 1796542648,
+      "headlineKo": "북한, 중국 정상회담이 양국 관계에 있어 가장 중요한 해를 마무리했다고 밝혔습니다 - 로이터",
+      "summaryKo": "북한, 중국 정상회담이 양국 관계에서 가장 중요한 해를 마무리했다고 밝혔습니다."
+    },
+    {
+      "headline": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
+      "summary": "New Zealand acting Prime Minister Luxon to be acting finance minister Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFGeUludldTSVFyVF9qQ2FMSnpHQmJhZmN2ZnRPaWd6MmZwMWRJUklyR0V0S0tjVXdPdmZYU050b1g2WWhOS2s0TnJPNDFqYm9kTGNvZnBwREhKc21tbzkwczFGb0pDZ2lwSFVpQUR4V294bTB1U0VILXE4TFhNeklBSERnVVotY2hrZGdjQ2J1YUR1MnBFb1Zaamt0S09BdlRuZkJCU3VycXhKSzl4ejVUNDZFaFdPN043MzJR?oc=5",
+      "datetime": 1796528719,
+      "headlineKo": "뉴질랜드 재무장관 대행에 럭슨 총리 대행 - 로이터",
+      "summaryKo": "뉴질랜드 재무장관 대행에 럭슨 총리 대행 로이터"
+    },
+    {
+      "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+      "summary": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+      "datetime": 1796522890,
+      "headlineKo": "러시아는 봄까지 우크라이나 전쟁을 끝내기 위한 협상을 검토할 것 같지 않다고 CIA 국장이 말했다 - 로이터",
+      "summaryKo": "러시아는 봄까지 우크라이나 전쟁을 끝내기 위해 협상을 검토하지 않을 것이라고 CIA 국장이 말했다."
+    },
+    {
       "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
       "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
       "source": "Reuters",
@@ -289,72 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796520137,
       "headlineKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '불가항력'이 아니라고 말했습니다 - 로이터 통신",
       "summaryKo": "영국 MI6 스파이 수장은 AI 위험을 경고하고 러시아와의 갈등은 '거침없는' 것이 아니라고 말했습니다 - 최신"
-    },
-    {
-      "headline": "US defense chief presses for massive Pentagon spending boost - Reuters",
-      "summary": "US defense chief presses for massive Pentagon spending boost Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
-      "datetime": 1796516718,
-      "headlineKo": "미국 국방장관, 대규모 국방부 지출 증액 압박 - 로이터 통신",
-      "summaryKo": "미국 국방장관, 대규모 국방부 지출 증액 요구 Reuters"
-    },
-    {
-      "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-      "datetime": 1796500430,
-      "headlineKo": "전 육군 소령 니달 하산(Nidal Hasan)이 포트 후드(Fort Hood)에서 총살되어 13명을 살해했습니다.",
-      "summaryKo": "미 육군은 이날 오후 2시 니달 하산을 총살해 처형했다. 토요일 텍사스주 포트후드에서 EST. 대법원은 형 집행을 연기해 달라는 그의 요청을 기각했습니다."
-    },
-    {
-      "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
-      "summary": "Hezbollah chief vows more protests against Lebanese government Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
-      "datetime": 1796499414,
-      "headlineKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 시위 약속 - 로이터 통신",
-      "summaryKo": "헤즈볼라 수장, 레바논 정부에 대한 추가 항의 맹세 - 최신"
-    },
-    {
-      "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-      "datetime": 1796498189,
-      "headlineKo": "사이버 보안 주식은 급등하고 Nvidia는 하락하며 Salesforce는 깊은 인상을 남기지 못합니다.",
-      "summaryKo": "사이버 보안 주식은 계속해서 상승했고 Nvidia는 또 다른 타격을 입었고 Salesforce는 부족했습니다."
-    },
-    {
-      "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-      "datetime": 1796482801,
-      "headlineKo": "나는 사촌에게 청구되지 않은 자금이 '250달러 이상' 있다고 말했습니다. 그 금액은 거의 30,000달러였습니다. 이제 내 열정은 잃어버린 돈을 가진 사람들을 다시 만나는 것입니다",
-      "summaryKo": "내 사촌은 청구되지 않은 자금에서 약 30,000달러를 회수했고, 이로 인해 사람들이 잃어버린 돈을 찾을 수 있도록 돕는 새로운 열정이 시작되었습니다."
-    },
-    {
-      "headline": "AI notetakers are spreading at work. The legal risks are growing",
-      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "datetime": 1796479201,
-      "headlineKo": "AI 메모 작성자가 직장에 확산되고 있습니다. 법적 리스크도 커지고 있다",
-      "summaryKo": "Otter, Zoom 및 Granola의 AI를 사용하면 업무 회의를 쉽게 녹음하고 기록할 수 있습니다. 동의, 개인 정보 보호, 생체 인식 및 고용법 위험이 과소평가될 수 있습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796565663.2471757,
+  "_news_last_success_at": 1796569413.2069135,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796565654.8005276,
-  "_updated_label": "2026-12-06 23:01",
-  "_last_attempt_at": 1796565654.8005276,
-  "_last_success_at": 1796565654.8005276,
+  "_fetched_at": 1796569399.9846702,
+  "_updated_label": "2026-12-07 00:04",
+  "_last_attempt_at": 1796569399.9846702,
+  "_last_success_at": 1796569399.9846702,
   "_collection_status": "ok",
   "_collection_errors": []
 };
