@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
+      "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "datetime": 1796501999,
+      "headlineKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주·남아프리카 국적자 - 로이터 통신",
+      "summaryKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카 국적자 - 최신"
+    },
+    {
       "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
       "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
       "source": "CNBC",
@@ -262,15 +271,6 @@ const MARKET_DATA = {
       "datetime": 1796498189,
       "headlineKo": "사이버 보안 주식은 급등하고 Nvidia는 하락하며 Salesforce는 깊은 인상을 남기지 못합니다.",
       "summaryKo": "사이버 보안 주식은 계속해서 상승했고 Nvidia는 또 다른 타격을 입었고 Salesforce는 부족했습니다."
-    },
-    {
-      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-      "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "datetime": 1796497092,
-      "headlineKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주·남아프리카 국적자 - 로이터 통신",
-      "summaryKo": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카 국적자 - 최신"
     },
     {
       "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796511628.7470663,
+  "_news_last_success_at": 1796515238.565576,
   "fgi": {
     "score": 39.8571428571429,
     "rating": "fear"
   },
-  "_fetched_at": 1796511621.4754088,
-  "_updated_label": "2026-12-06 08:00",
-  "_last_attempt_at": 1796511621.4754088,
-  "_last_success_at": 1796511621.4754088,
+  "_fetched_at": 1796515231.4811058,
+  "_updated_label": "2026-12-06 09:01",
+  "_last_attempt_at": 1796515231.4811058,
+  "_last_success_at": 1796515231.4811058,
   "_collection_status": "ok",
   "_collection_errors": []
 };
