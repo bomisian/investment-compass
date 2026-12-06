@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "5 big things we're watching in the stock market in the week ahead",
+      "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "datetime": 1796573354,
+      "headlineKo": "앞으로 일주일 동안 주식 시장에서 주목해야 할 5가지 주요 사항",
+      "summaryKo": "Eli Lilly와 J&J가 투자자의 날을 개최합니다. 코스트코는 수익을 보고합니다. 게다가 2026년 연준의 마지막 금리 결정도 있습니다."
+    },
+    {
+      "headline": "Drone strikes Riyadh’s landmark Faisaliah tower - Reuters",
+      "summary": "Drone strikes Riyadh’s landmark Faisaliah tower Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+      "datetime": 1796571227,
+      "headlineKo": "드론이 리야드의 랜드마크인 파이살리아 타워를 공격했습니다 - 로이터",
+      "summaryKo": "드론이 리야드의 랜드마크인 파이살리아 타워를 공격했습니다."
+    },
+    {
+      "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+      "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+      "datetime": 1796569649,
+      "headlineKo": "이스라엘군, 가자지구 공습으로 하마스 무장단체 수장 사살 - 로이터 통신",
+      "summaryKo": "이스라엘군, 가자지구 공습으로 하마스 무장단체 수장 사살 - 최신"
+    },
+    {
       "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
       "summary": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
       "source": "Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796551530,
       "headlineKo": "우크라이나 드론, 러시아 트베리 지역 공장 공격 - 로이터 통신",
       "summaryKo": "우크라이나 드론, 러시아 트베리 지역 공장 공격 - 최신"
-    },
-    {
-      "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
-      "summary": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
-      "datetime": 1796548330,
-      "headlineKo": "레바논 아운, 헤즈볼라 지지자들의 며칠간 시위 후 긴장 완화 촉구 - 로이터 통신",
-      "summaryKo": "레바논의 아운, 헤즈볼라 지지자들의 며칠간의 시위 이후 긴장 완화 촉구 Reuters"
-    },
-    {
-      "headline": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
-      "summary": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
-      "datetime": 1796548029,
-      "headlineKo": "중국 해안경비대가 분쟁 해역에서 일본 어선을 추방했다고 신화통신이 보도했습니다.",
-      "summaryKo": "중국 해안경비대가 분쟁 해역에서 일본 어선을 추방했다고 신화통신이 보도했습니다."
-    },
-    {
-      "headline": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
-      "summary": "North Korea says China summit concludes most significant year in bilateral ties Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
-      "datetime": 1796542648,
-      "headlineKo": "북한, 중국 정상회담이 양국 관계에 있어 가장 중요한 해를 마무리했다고 밝혔습니다 - 로이터",
-      "summaryKo": "북한, 중국 정상회담이 양국 관계에서 가장 중요한 해를 마무리했다고 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796572831.2997642,
+  "_news_last_success_at": 1796576429.543978,
   "fgi": {
     "score": 39.8285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796572821.3054693,
-  "_updated_label": "2026-12-07 01:00",
-  "_last_attempt_at": 1796572821.3054693,
-  "_last_success_at": 1796572821.3054693,
+  "_fetched_at": 1796576419.4038165,
+  "_updated_label": "2026-12-07 02:00",
+  "_last_attempt_at": 1796576419.4038165,
+  "_last_success_at": 1796576419.4038165,
   "_collection_status": "ok",
   "_collection_errors": []
 };
