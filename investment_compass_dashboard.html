@@ -18837,6 +18837,7 @@ function tabFinancials(r){
       <td>${a.fcf!=null?(FS+fmtUsd(a.fcf)+(a._fcfIsProxy?' <span title="회사가 공시한 FCF가 없어 OCF-|CAPEX|로 추정한 값입니다">*</span>':'')):'-'}</td>
     </tr>`).join('');
   return `
+    ${splitNoteHtml(r.ticker)}
     <div class="chart-label">연도별 손익</div>
     ${chartLegend([{color:'rgba(216,69,62,0.5)', label:'매출(막대)'}, {color:'#ea5414', line:true, label:'영업이익(선)'}, {color:'#3b6fd8', line:true, label:'순이익(선)'}])}
     <canvas id="finIncomeCanvas"></canvas>
@@ -19035,6 +19036,17 @@ function insiderAnalysisHtml(ticker){
     <div class="sub" style="margin-bottom:6px;">${esc(rec.interpretation)}</div>
     ${(rec.limitations && rec.limitations.length) ? `<details style="margin-bottom:8px;"><summary style="cursor:pointer;" class="sub">분석의 한계 보기</summary><ul style="margin:4px 0 0;padding-left:18px;font-size:12px;color:var(--sub);">${rec.limitations.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></details>` : ''}`;
 }
+// [2026-12-08 SNDK 8:1 분할 표시 - 봄이 승인] 분할 전후 수치가 같은 화면에 섞이는 곳에 기준 안내만 붙인다(계산 무관).
+// 근거: SEC 8-K 0001628280-26-075127(2026-11-19, Item 5.03), 11/20 장부터 분할 가격 거래.
+const SPLIT_NOTES = {SNDK: {date: '2026-11-20', ratio: 8, label: '11/20 8:1 분할 — 이전 수치는 분할 전 기준'}};
+function splitNoteHtml(ticker){
+  const s = SPLIT_NOTES[ticker];
+  return s ? `<div class="sub" style="margin:4px 0 6px;padding:4px 8px;border-radius:6px;background:var(--warn-bg);color:#876000;font-size:11.5px;">✂️ ${esc(s.label)}</div>` : '';
+}
+function splitPreTag(ticker, dateStr){
+  const s = SPLIT_NOTES[ticker];
+  return (s && dateStr && String(dateStr) < s.date) ? ' <span style="font-size:10px;color:#876000;">(분할 전)</span>' : '';
+}
 function insiderTradingHtml(ticker){
   const e = insiderEntry(ticker);
   const txs = e && e.transactions;
@@ -19048,13 +19060,14 @@ function insiderTradingHtml(ticker){
     const amt = t.transactionPrice!=null ? '$'+fmtUsd(t.share*t.transactionPrice) : '-';
     return `<div class="fund-row">
       <span>${esc(t.name)} <span class="badge" style="padding:2px 7px;font-size:10.5px;background:${isBuy?'var(--up-bg)':'var(--warn-bg)'};color:${isBuy?'var(--up)':'#876000'};border-color:transparent;">${isBuy?'매수':'매도'}</span></span>
-      <span class="v" style="font-weight:400;font-size:11.5px;">${t.share.toLocaleString()}주 · ${amt} · ${esc(t.transactionDate||'')}</span>
+      <span class="v" style="font-weight:400;font-size:11.5px;">${t.share.toLocaleString()}주 · ${amt} · ${esc(t.transactionDate||'')}${splitPreTag(ticker, t.transactionDate)}</span>
     </div>`;
   }).join('');
   return `
     <hr style="margin:16px 0;border:none;border-top:1px solid var(--line);">
     <div class="chart-label">내부자 거래(경영진 매수/매도) ${hintIcon('insiderTrading')}</div>
     <div class="sub" style="margin-bottom:4px;">최근 90일 <b style="color:${netColor};">${netLabel}</b> (매수 ${buyShares.toLocaleString()}주 · 매도 ${sellShares.toLocaleString()}주) · SEC 공시(Form 4) 공개시장 거래만 - 스톡옵션 행사 등은 제외</div>
+    ${splitNoteHtml(ticker)}
     ${insiderAnalysisHtml(ticker)}
     ${rows}
     <div class="sub" style="margin-top:6px;">경영진 매수는 자기 돈을 회사에 거는 것이라 신호 가치가 있다고 보는 시각이 많지만, 매도는 세금·개인 자금 필요 등 회사 전망과 무관한 이유가 흔해 매수만큼 의미 있게 보지는 않아요 - 그 자체로 매매 신호는 아니에요.</div>`;
