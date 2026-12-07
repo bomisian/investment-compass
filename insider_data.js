@@ -4,13 +4,13 @@
 const INSIDER_DATA = {
   "QQQ": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "SPY": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "MSFT": {
     "transactions": [
@@ -111,8 +111,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "GOOGL": {
     "transactions": [
@@ -149,8 +149,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "AMZN": {
     "transactions": [
@@ -313,10 +313,290 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
         "code": "S"
+      },
+      {
+        "name": "Olsavsky Brian T",
+        "share": 6172,
+        "transactionPrice": 260,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 147,
+        "transactionPrice": 260.2563,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 69,
+        "transactionPrice": 258.9664,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 2701,
+        "transactionPrice": 257.4372,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 1075,
+        "transactionPrice": 256.6645,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 1148,
+        "transactionPrice": 255.5106,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 586,
+        "transactionPrice": 254.3681,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 370,
+        "transactionPrice": 253.3538,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Zapolsky David",
+        "share": 76,
+        "transactionPrice": 252.3256,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 196,
+        "transactionPrice": 260.0294,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 216,
+        "transactionPrice": 258.9595,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 2062,
+        "transactionPrice": 257.7995,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 9074,
+        "transactionPrice": 257.1777,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 3197,
+        "transactionPrice": 255.9831,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 2705,
+        "transactionPrice": 255.1212,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 1324,
+        "transactionPrice": 253.9919,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 1006,
+        "transactionPrice": 253.0925,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Jassy Andrew R",
+        "share": 220,
+        "transactionPrice": 251.5436,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 40,
+        "transactionPrice": 261.52,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 40,
+        "transactionPrice": 260.2,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 280,
+        "transactionPrice": 259.77,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 160,
+        "transactionPrice": 258.14,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 80,
+        "transactionPrice": 256.87,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 80,
+        "transactionPrice": 256.16,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 343,
+        "transactionPrice": 254.819,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 720,
+        "transactionPrice": 253.9933,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 440,
+        "transactionPrice": 253.0627,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Reynolds Shelley",
+        "share": 160,
+        "transactionPrice": 251.8025,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Huttenlocher Daniel P",
+        "share": 783,
+        "transactionPrice": 259.63,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "Herrington Douglas J",
+        "share": 360,
+        "transactionPrice": 262.5144,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Herrington Douglas J",
+        "share": 1720,
+        "transactionPrice": 261.7333,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Herrington Douglas J",
+        "share": 680,
+        "transactionPrice": 260.7859,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Herrington Douglas J",
+        "share": 981,
+        "transactionPrice": 259.6232,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Herrington Douglas J",
+        "share": 1000,
+        "transactionPrice": 243.47,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Herrington Douglas J",
+        "share": 1000,
+        "transactionPrice": 251.5,
+        "transactionDate": "2026-10-01",
+        "filingDate": "2026-10-05",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "META": {
     "transactions": [
@@ -479,10 +759,562 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
         "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 640.39,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 640.39,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 640.39,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 939,
+        "transactionPrice": 640.39,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "LI SUSAN J",
+        "share": 2127,
+        "transactionPrice": 641.69,
+        "transactionDate": "2026-11-15",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 631.03,
+        "transactionDate": "2026-11-09",
+        "filingDate": "2026-11-12",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 631.03,
+        "transactionDate": "2026-11-09",
+        "filingDate": "2026-11-12",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 631.03,
+        "transactionDate": "2026-11-09",
+        "filingDate": "2026-11-12",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 631.03,
+        "transactionDate": "2026-11-09",
+        "filingDate": "2026-11-12",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 631.03,
+        "transactionDate": "2026-11-09",
+        "filingDate": "2026-11-12",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 614.15,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 614.15,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 614.15,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 614.15,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 614.15,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 64,
+        "transactionPrice": 613.88,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 1292,
+        "transactionPrice": 613.1,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 1986,
+        "transactionPrice": 612.12,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 4571,
+        "transactionPrice": 611.14,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 4629,
+        "transactionPrice": 610.27,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 1964,
+        "transactionPrice": 609.33,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 872,
+        "transactionPrice": 608.26,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Andreessen Marc L",
+        "share": 5573,
+        "transactionPrice": 606.85,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-04",
+        "code": "S"
+      },
+      {
+        "name": "Alford Peggy",
+        "share": 390,
+        "transactionPrice": 640,
+        "transactionDate": "2026-10-26",
+        "filingDate": "2026-10-28",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 640,
+        "transactionDate": "2026-10-26",
+        "filingDate": "2026-10-28",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 640,
+        "transactionDate": "2026-10-26",
+        "filingDate": "2026-10-28",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 640,
+        "transactionDate": "2026-10-26",
+        "filingDate": "2026-10-28",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 640,
+        "transactionDate": "2026-10-26",
+        "filingDate": "2026-10-28",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 640,
+        "transactionDate": "2026-10-26",
+        "filingDate": "2026-10-28",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 707.2,
+        "transactionDate": "2026-10-19",
+        "filingDate": "2026-10-21",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 707.2,
+        "transactionDate": "2026-10-19",
+        "filingDate": "2026-10-21",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 707.2,
+        "transactionDate": "2026-10-19",
+        "filingDate": "2026-10-21",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 707.2,
+        "transactionDate": "2026-10-19",
+        "filingDate": "2026-10-21",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 707.2,
+        "transactionDate": "2026-10-19",
+        "filingDate": "2026-10-21",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 728.1,
+        "transactionDate": "2026-10-12",
+        "filingDate": "2026-10-14",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 728.1,
+        "transactionDate": "2026-10-12",
+        "filingDate": "2026-10-14",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 728.1,
+        "transactionDate": "2026-10-12",
+        "filingDate": "2026-10-14",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 728.1,
+        "transactionDate": "2026-10-12",
+        "filingDate": "2026-10-14",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 728.1,
+        "transactionDate": "2026-10-12",
+        "filingDate": "2026-10-14",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 728.08,
+        "transactionDate": "2026-10-05",
+        "filingDate": "2026-10-07",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 728.08,
+        "transactionDate": "2026-10-05",
+        "filingDate": "2026-10-07",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 728.08,
+        "transactionDate": "2026-10-05",
+        "filingDate": "2026-10-07",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 728.08,
+        "transactionDate": "2026-10-05",
+        "filingDate": "2026-10-07",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 728.08,
+        "transactionDate": "2026-10-05",
+        "filingDate": "2026-10-07",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 476,
+        "transactionPrice": 779.2765,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 2146,
+        "transactionPrice": 778.3993,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 4810,
+        "transactionPrice": 777.6616,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 1769,
+        "transactionPrice": 776.5624,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 1133,
+        "transactionPrice": 775.3185,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 600,
+        "transactionPrice": 779.3263,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 4324,
+        "transactionPrice": 778.3554,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 7607,
+        "transactionPrice": 777.6303,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 2516,
+        "transactionPrice": 776.5564,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Zuckerberg Mark",
+        "share": 2093,
+        "transactionPrice": 775.3906,
+        "transactionDate": "2026-09-24",
+        "filingDate": "2026-09-28",
+        "code": "S"
+      },
+      {
+        "name": "Cox Christopher K",
+        "share": 20000,
+        "transactionPrice": 725.0164,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Cox Christopher K",
+        "share": 20000,
+        "transactionPrice": 700.4966,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 680.27,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 680.27,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 680.27,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 680.27,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 680.27,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Cox Christopher K",
+        "share": 20000,
+        "transactionPrice": 675.2278,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 657.73,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 657.73,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 657.73,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 657.73,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 946,
+        "transactionPrice": 657.73,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Cox Christopher K",
+        "share": 1422,
+        "transactionPrice": 651.1496,
+        "transactionDate": "2026-09-09",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Cox Christopher K",
+        "share": 18578,
+        "transactionPrice": 650.2121,
+        "transactionDate": "2026-09-09",
+        "filingDate": "2026-09-11",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "AAPL": {
     "transactions": [
@@ -645,24 +1477,143 @@ const INSIDER_DATA = {
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
         "code": "S"
-      }
-    ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
-  },
-  "TSLA": {
-    "transactions": [
+      },
       {
-        "name": "Taneja Vaibhav",
-        "share": 2606,
-        "transactionPrice": 360.134,
-        "transactionDate": "2026-09-08",
-        "filingDate": "2026-09-09",
+        "name": "Parekh Kevan",
+        "share": 200,
+        "transactionPrice": 342.66,
+        "transactionDate": "2026-10-16",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Newstead Jennifer",
+        "share": 2399,
+        "transactionPrice": 345,
+        "transactionDate": "2026-10-13",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "Newstead Jennifer",
+        "share": 2399,
+        "transactionPrice": 332.01,
+        "transactionDate": "2026-10-06",
+        "filingDate": "2026-10-08",
+        "code": "S"
+      },
+      {
+        "name": "Ternus John",
+        "share": 3754,
+        "transactionPrice": 334.05,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "Ternus John",
+        "share": 12746,
+        "transactionPrice": 333.34,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "Ternus John",
+        "share": 5348,
+        "transactionPrice": 332.26,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "Ternus John",
+        "share": 3564,
+        "transactionPrice": 331.38,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "O'BRIEN DEIRDRE",
+        "share": 5625,
+        "transactionPrice": 333.91,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "O'BRIEN DEIRDRE",
+        "share": 40764,
+        "transactionPrice": 333.35,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "COOK TIMOTHY D",
+        "share": 40879,
+        "transactionPrice": 333.94,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "COOK TIMOTHY D",
+        "share": 88239,
+        "transactionPrice": 333.26,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "COOK TIMOTHY D",
+        "share": 39492,
+        "transactionPrice": 332.16,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "COOK TIMOTHY D",
+        "share": 23143,
+        "transactionPrice": 331.44,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-05",
+        "code": "S"
+      },
+      {
+        "name": "Newstead Jennifer",
+        "share": 2399,
+        "transactionPrice": 336.18,
+        "transactionDate": "2026-09-29",
+        "filingDate": "2026-10-01",
+        "code": "S"
+      },
+      {
+        "name": "Newstead Jennifer",
+        "share": 2399,
+        "transactionPrice": 340.06,
+        "transactionDate": "2026-09-22",
+        "filingDate": "2026-09-24",
+        "code": "S"
+      },
+      {
+        "name": "Newstead Jennifer",
+        "share": 1438,
+        "transactionPrice": 330.19,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
+  },
+  "TSLA": {
+    "transactions": [],
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "ORCL": {
     "transactions": [
@@ -699,8 +1650,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "CRM": {
     "transactions": [
@@ -713,8 +1664,8 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "PLTR": {
     "transactions": [
@@ -877,10 +1828,652 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
         "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 10150,
+        "transactionPrice": 158.1873,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 7088,
+        "transactionPrice": 157.387,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 1054,
+        "transactionPrice": 156.3241,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 484,
+        "transactionPrice": 155.2619,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 313,
+        "transactionPrice": 160.8975,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 1310,
+        "transactionPrice": 160.1522,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 4696,
+        "transactionPrice": 159.2017,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 11804,
+        "transactionPrice": 158.1873,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 8243,
+        "transactionPrice": 157.387,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 1226,
+        "transactionPrice": 156.3241,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 563,
+        "transactionPrice": 155.2619,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 15,
+        "transactionPrice": 160.8975,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 62,
+        "transactionPrice": 160.1522,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 221,
+        "transactionPrice": 159.2017,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 556,
+        "transactionPrice": 158.1873,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 388,
+        "transactionPrice": 157.387,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 58,
+        "transactionPrice": 156.3241,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 26,
+        "transactionPrice": 155.2619,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 871,
+        "transactionPrice": 151.8751,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 1174,
+        "transactionPrice": 150.7922,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 3537,
+        "transactionPrice": 149.9579,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 2605,
+        "transactionPrice": 149.0913,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 1771,
+        "transactionPrice": 147.8727,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 3179,
+        "transactionPrice": 146.9122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 3880,
+        "transactionPrice": 145.9835,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 2147,
+        "transactionPrice": 144.8487,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 4354,
+        "transactionPrice": 143.7137,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Sankar Shyam",
+        "share": 1735,
+        "transactionPrice": 142.9207,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 4400,
+        "transactionPrice": 151.8445,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 5200,
+        "transactionPrice": 150.7059,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 5500,
+        "transactionPrice": 149.7805,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 5520,
+        "transactionPrice": 148.742,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 8980,
+        "transactionPrice": 147.8251,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 16328,
+        "transactionPrice": 146.808,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 15272,
+        "transactionPrice": 145.9616,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 13300,
+        "transactionPrice": 144.7802,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 9200,
+        "transactionPrice": 143.7458,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 6300,
+        "transactionPrice": 142.8957,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 5635,
+        "transactionPrice": 151.8751,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 7594,
+        "transactionPrice": 150.7922,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 22876,
+        "transactionPrice": 149.9579,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 16849,
+        "transactionPrice": 149.0913,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 11453,
+        "transactionPrice": 147.8727,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 20557,
+        "transactionPrice": 146.9122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 25096,
+        "transactionPrice": 145.9835,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 13882,
+        "transactionPrice": 144.8487,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 28159,
+        "transactionPrice": 143.7137,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Karp Alexander C.",
+        "share": 11218,
+        "transactionPrice": 142.9207,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 568,
+        "transactionPrice": 151.8751,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 766,
+        "transactionPrice": 150.7922,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 2308,
+        "transactionPrice": 149.9579,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 1700,
+        "transactionPrice": 149.0913,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 1156,
+        "transactionPrice": 147.8727,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 2074,
+        "transactionPrice": 146.9122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 2532,
+        "transactionPrice": 145.9835,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 1401,
+        "transactionPrice": 144.8487,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 2841,
+        "transactionPrice": 143.7137,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Glazer David A.",
+        "share": 1132,
+        "transactionPrice": 142.9207,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 661,
+        "transactionPrice": 151.8751,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 891,
+        "transactionPrice": 150.7922,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 2684,
+        "transactionPrice": 149.9579,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 1977,
+        "transactionPrice": 149.0913,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 1344,
+        "transactionPrice": 147.8727,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 2412,
+        "transactionPrice": 146.9122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 2945,
+        "transactionPrice": 145.9835,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 1629,
+        "transactionPrice": 144.8487,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 3304,
+        "transactionPrice": 143.7137,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Taylor Ryan D.",
+        "share": 1317,
+        "transactionPrice": 142.9207,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 31,
+        "transactionPrice": 151.8751,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 42,
+        "transactionPrice": 150.7922,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 126,
+        "transactionPrice": 149.9579,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 93,
+        "transactionPrice": 149.0913,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 63,
+        "transactionPrice": 147.8727,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 114,
+        "transactionPrice": 146.9122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 139,
+        "transactionPrice": 145.9835,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 77,
+        "transactionPrice": 144.8487,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 155,
+        "transactionPrice": 143.7137,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Buckley Jeffrey",
+        "share": 62,
+        "transactionPrice": 142.9207,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "THIEL PETER",
+        "share": 295240,
+        "transactionPrice": 144.6068,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "THIEL PETER",
+        "share": 341423,
+        "transactionPrice": 143.6841,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08",
+    "_truncated": true,
+    "_rows_total": 149
   },
   "NVDA": {
     "transactions": [
@@ -1045,8 +2638,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "AMD": {
     "transactions": [
@@ -1209,10 +2802,418 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
         "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 3749,
+        "transactionPrice": 505.21,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-18",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 3201,
+        "transactionPrice": 504.28,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-18",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 31761,
+        "transactionPrice": 503.41,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-18",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 880,
+        "transactionPrice": 502.06,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-18",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 80,
+        "transactionPrice": 508.2,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 842,
+        "transactionPrice": 507.5,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 5974,
+        "transactionPrice": 507,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 465,
+        "transactionPrice": 505.7,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 239,
+        "transactionPrice": 504.41,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 2400,
+        "transactionPrice": 503.4,
+        "transactionDate": "2026-11-16",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "Denzel Nora",
+        "share": 9000,
+        "transactionPrice": 564.88,
+        "transactionDate": "2026-11-11",
+        "filingDate": "2026-11-13",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 4136,
+        "transactionPrice": 543.03,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 2218,
+        "transactionPrice": 542.09,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 4699,
+        "transactionPrice": 541.16,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 1969,
+        "transactionPrice": 540.31,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 917,
+        "transactionPrice": 539.35,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 1208,
+        "transactionPrice": 538.24,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 476,
+        "transactionPrice": 537.39,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 823,
+        "transactionPrice": 536.11,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 816,
+        "transactionPrice": 535.15,
+        "transactionDate": "2026-10-15",
+        "filingDate": "2026-10-19",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 299,
+        "transactionPrice": 506.88,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 726,
+        "transactionPrice": 505.9,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 2225,
+        "transactionPrice": 505.12,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 4604,
+        "transactionPrice": 504,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 5878,
+        "transactionPrice": 502.45,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 1655,
+        "transactionPrice": 501.7,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 1017,
+        "transactionPrice": 500.67,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 100,
+        "transactionPrice": 498.98,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Norrod Forrest Eugene",
+        "share": 757,
+        "transactionPrice": 498.3,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-17",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 200,
+        "transactionPrice": 513.72,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 100,
+        "transactionPrice": 512.59,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 500,
+        "transactionPrice": 510.94,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 3500,
+        "transactionPrice": 509.74,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 2106,
+        "transactionPrice": 508.9,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 3288,
+        "transactionPrice": 507.75,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 4200,
+        "transactionPrice": 506.6,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 4400,
+        "transactionPrice": 505.57,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 4600,
+        "transactionPrice": 504.76,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 2106,
+        "transactionPrice": 503.72,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 100,
+        "transactionPrice": 515.55,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 400,
+        "transactionPrice": 514.05,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 200,
+        "transactionPrice": 512.47,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 300,
+        "transactionPrice": 511.39,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 2100,
+        "transactionPrice": 510.74,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 8343,
+        "transactionPrice": 509.71,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 7962,
+        "transactionPrice": 508.78,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 8070,
+        "transactionPrice": 507.71,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 10524,
+        "transactionPrice": 506.62,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 12982,
+        "transactionPrice": 505.63,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 13123,
+        "transactionPrice": 504.75,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
+      },
+      {
+        "name": "Su Lisa T",
+        "share": 5896,
+        "transactionPrice": 503.74,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-14",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "AVGO": {
     "transactions": [
@@ -1345,8 +3346,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "QCOM": {
     "transactions": [
@@ -1509,10 +3510,114 @@ const INSIDER_DATA = {
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
         "code": "S"
+      },
+      {
+        "name": "CHAPLIN ANN C",
+        "share": 1827,
+        "transactionPrice": 174.75,
+        "transactionDate": "2026-10-16",
+        "filingDate": "2026-10-16",
+        "code": "S"
+      },
+      {
+        "name": "Grech Patricia Y",
+        "share": 98,
+        "transactionPrice": 186.55,
+        "transactionDate": "2026-10-02",
+        "filingDate": "2026-10-02",
+        "code": "S"
+      },
+      {
+        "name": "AMON CRISTIANO R",
+        "share": 10000,
+        "transactionPrice": 200,
+        "transactionDate": "2026-09-25",
+        "filingDate": "2026-09-25",
+        "code": "S"
+      },
+      {
+        "name": "AMON CRISTIANO R",
+        "share": 10000,
+        "transactionPrice": 195,
+        "transactionDate": "2026-09-21",
+        "filingDate": "2026-09-23",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 12,
+        "transactionPrice": 185.315,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 347,
+        "transactionPrice": 184.6275,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 739,
+        "transactionPrice": 183.8443,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 508,
+        "transactionPrice": 182.6937,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 696,
+        "transactionPrice": 181.8905,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 82,
+        "transactionPrice": 180.8706,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 48,
+        "transactionPrice": 179.7613,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 36,
+        "transactionPrice": 178.6308,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
+      },
+      {
+        "name": "Palkhiwala Akash J.",
+        "share": 32,
+        "transactionPrice": 177.6169,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-11",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "ARM": {
     "transactions": [
@@ -1541,8 +3646,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "MRVL": {
     "transactions": [
@@ -1611,8 +3716,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "INTC": {
     "transactions": [
@@ -1625,8 +3730,8 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "TSM": {
     "transactions": [
@@ -1789,15 +3894,391 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
         "code": "P"
+      },
+      {
+        "name": "Lee Chun-Hsien",
+        "share": 54,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Mii Yuh-Jier",
+        "share": 73,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Huang Jen-Chau",
+        "share": 30,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Chuang Tzu-Sou",
+        "share": 48,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Hsu Kuo-Chin",
+        "share": 56,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Fang Shu-Hua",
+        "share": 58,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Hou Yung-Chin",
+        "share": 64,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "He Jun",
+        "share": 47,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Chuang Juiping",
+        "share": 50,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Chen Pei-Hung",
+        "share": 48,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Chen Chih-Ho",
+        "share": 33,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Chang Tzonz-Sheng",
+        "share": 55,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Chin Yung-Pei",
+        "share": 73,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "Cao Min",
+        "share": 57,
+        "transactionPrice": 70.5,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "P"
+      },
+      {
+        "name": "SPLINTER MICHAEL R",
+        "share": 840,
+        "transactionPrice": 357,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "P"
+      },
+      {
+        "name": "Yuan Lipen",
+        "share": 1000,
+        "transactionPrice": 71.49,
+        "transactionDate": "2026-11-01",
+        "filingDate": "2026-11-03",
+        "code": "P"
+      },
+      {
+        "name": "Yuan Lipen",
+        "share": 40,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Yeap Choh Fei",
+        "share": 52,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Zhang Kevin Xiaoqiang",
+        "share": 59,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Yoo Chue-San",
+        "share": 50,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Wu Shien-Yang",
+        "share": 53,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Wei Che-Chia",
+        "share": 144,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Wu Yi-Huang",
+        "share": 39,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Wang Ying-Lang",
+        "share": 52,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Mii Yuh-Jier",
+        "share": 68,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Tien Bor-Zen",
+        "share": 7,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Tien Bor-Zen",
+        "share": 40,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Lu Chin-Sheng",
+        "share": 36,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Lu Lee-Chung",
+        "share": 49,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Lin Shyue-Shyh",
+        "share": 44,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Lin Chris Horng-Dar",
+        "share": 44,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Lee Chun-Hsien",
+        "share": 51,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Ku Yao-Ching",
+        "share": 46,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Hwang Yuan-Ko",
+        "share": 39,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Huang Jen-Chau",
+        "share": 28,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Jang Syun-Ming",
+        "share": 46,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Hou Yung-Chin",
+        "share": 60,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Hsu Kuo-Chin",
+        "share": 52,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "He Jun",
+        "share": 43,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Chuang Tzu-Sou",
+        "share": 46,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Cao Min",
+        "share": 51,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Chin Yung-Pei",
+        "share": 67,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Chang Tzonz-Sheng",
+        "share": 51,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Fang Shu-Hua",
+        "share": 53,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Chuang Juiping",
+        "share": 46,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Chen Pei-Hung",
+        "share": 43,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
+      },
+      {
+        "name": "Chen Chih-Ho",
+        "share": 31,
+        "transactionPrice": 79.39,
+        "transactionDate": "2026-10-07",
+        "filingDate": "2026-10-08",
+        "code": "P"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "ASML": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "AMAT": {
     "transactions": [
@@ -1808,18 +4289,10 @@ const INSIDER_DATA = {
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
         "code": "S"
-      },
-      {
-        "name": "BRUNER JUDY",
-        "share": 1000,
-        "transactionPrice": 465,
-        "transactionDate": "2026-09-08",
-        "filingDate": "2026-09-10",
-        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "LRCX": {
     "transactions": [
@@ -1864,8 +4337,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "KLAC": {
     "transactions": [
@@ -1886,8 +4359,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "MU": {
     "transactions": [
@@ -2050,10 +4523,98 @@ const INSIDER_DATA = {
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
         "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 200,
+        "transactionPrice": 926.15,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 160,
+        "transactionPrice": 924.53,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 320,
+        "transactionPrice": 923.69,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 400,
+        "transactionPrice": 922.63,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 480,
+        "transactionPrice": 921.65,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 200,
+        "transactionPrice": 920.62,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 200,
+        "transactionPrice": 919.36,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 200,
+        "transactionPrice": 917.92,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 80,
+        "transactionPrice": 916.38,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 120,
+        "transactionPrice": 915.5,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
+      },
+      {
+        "name": "RAY MICHAEL CHARLES",
+        "share": 488,
+        "transactionPrice": 914.13,
+        "transactionDate": "2026-10-14",
+        "filingDate": "2026-10-15",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "SNDK": {
     "transactions": [
@@ -2216,10 +4777,178 @@ const INSIDER_DATA = {
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
         "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 2588,
+        "transactionPrice": 1574.5674,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 306,
+        "transactionPrice": 1573.154,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 1157,
+        "transactionPrice": 1572.6025,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 4558,
+        "transactionPrice": 1571.2108,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 910,
+        "transactionPrice": 1570.0406,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 9604,
+        "transactionPrice": 1568.9988,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 40,
+        "transactionPrice": 1567.2555,
+        "transactionDate": "2026-09-17",
+        "filingDate": "2026-09-21",
+        "code": "S"
+      },
+      {
+        "name": "Visoso Luis Felipe",
+        "share": 1000,
+        "transactionPrice": 1568.83,
+        "transactionDate": "2026-09-15",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 360,
+        "transactionPrice": 1541.8811,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 864,
+        "transactionPrice": 1540.7795,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 1480,
+        "transactionPrice": 1539.19,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 3200,
+        "transactionPrice": 1537.6776,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 1695,
+        "transactionPrice": 1535.9626,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 700,
+        "transactionPrice": 1535.1168,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 1200,
+        "transactionPrice": 1532.17,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 359,
+        "transactionPrice": 1529.36,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 4080,
+        "transactionPrice": 1528.4464,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 2280,
+        "transactionPrice": 1526.4463,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 3075,
+        "transactionPrice": 1524.2678,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 181,
+        "transactionPrice": 1522.87,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
+      },
+      {
+        "name": "Goeckeler David",
+        "share": 14364,
+        "transactionPrice": 1522.5874,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-16",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "WDC": {
     "transactions": [
@@ -2382,10 +5111,26 @@ const INSIDER_DATA = {
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
         "code": "S"
+      },
+      {
+        "name": "Cole Martin I",
+        "share": 204,
+        "transactionPrice": 390.0406,
+        "transactionDate": "2026-10-29",
+        "filingDate": "2026-10-30",
+        "code": "S"
+      },
+      {
+        "name": "Tregillis Cynthia L",
+        "share": 807,
+        "transactionPrice": 380,
+        "transactionDate": "2026-10-21",
+        "filingDate": "2026-10-22",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "ANET": {
     "transactions": [
@@ -2548,10 +5293,652 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-27",
         "code": "S"
+      },
+      {
+        "name": "Giancarlo Charles H",
+        "share": 1800,
+        "transactionPrice": 185.9465,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "S"
+      },
+      {
+        "name": "Giancarlo Charles H",
+        "share": 3200,
+        "transactionPrice": 184.8983,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 115,
+        "transactionPrice": 182.0164,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 46,
+        "transactionPrice": 180.56,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 231,
+        "transactionPrice": 178.5987,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 415,
+        "transactionPrice": 177.7689,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 646,
+        "transactionPrice": 176.7064,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 397,
+        "transactionPrice": 175.1122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 203,
+        "transactionPrice": 174.2682,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 190,
+        "transactionPrice": 173.1601,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 508,
+        "transactionPrice": 172.1493,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 456,
+        "transactionPrice": 171.0208,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 715,
+        "transactionPrice": 170.2004,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 865,
+        "transactionPrice": 169.0564,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1999,
+        "transactionPrice": 168.154,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 2267,
+        "transactionPrice": 167.0816,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 947,
+        "transactionPrice": 166.2241,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 185,
+        "transactionPrice": 182.0164,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 74,
+        "transactionPrice": 180.56,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 369,
+        "transactionPrice": 178.5987,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 665,
+        "transactionPrice": 177.7689,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1034,
+        "transactionPrice": 176.7064,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 635,
+        "transactionPrice": 175.1122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 325,
+        "transactionPrice": 174.2682,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 305,
+        "transactionPrice": 173.1601,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 813,
+        "transactionPrice": 172.1493,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 728,
+        "transactionPrice": 171.0208,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1144,
+        "transactionPrice": 170.2004,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1385,
+        "transactionPrice": 169.0564,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 3198,
+        "transactionPrice": 168.154,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 3626,
+        "transactionPrice": 167.0816,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1514,
+        "transactionPrice": 166.2241,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 200,
+        "transactionPrice": 182.0164,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 80,
+        "transactionPrice": 180.56,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 400,
+        "transactionPrice": 178.5987,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 720,
+        "transactionPrice": 177.7689,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1120,
+        "transactionPrice": 176.7064,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 688,
+        "transactionPrice": 175.1122,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 352,
+        "transactionPrice": 174.2682,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 330,
+        "transactionPrice": 173.1601,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 881,
+        "transactionPrice": 172.1493,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 789,
+        "transactionPrice": 171.0208,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1239,
+        "transactionPrice": 170.2004,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1500,
+        "transactionPrice": 169.0564,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 3465,
+        "transactionPrice": 168.154,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 3929,
+        "transactionPrice": 167.0816,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Duda Kenneth",
+        "share": 1640,
+        "transactionPrice": 166.2241,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 16,
+        "transactionPrice": 195.17,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 5637,
+        "transactionPrice": 194.5768,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 14130,
+        "transactionPrice": 193.5719,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 6865,
+        "transactionPrice": 192.7068,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 14073,
+        "transactionPrice": 191.6774,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 8192,
+        "transactionPrice": 190.7393,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 3825,
+        "transactionPrice": 189.3492,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 26823,
+        "transactionPrice": 188.453,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 40226,
+        "transactionPrice": 187.6257,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 52682,
+        "transactionPrice": 186.626,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 37402,
+        "transactionPrice": 185.5069,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 51536,
+        "transactionPrice": 184.5352,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 38593,
+        "transactionPrice": 183.5958,
+        "transactionDate": "2026-11-18",
+        "filingDate": "2026-11-20",
+        "code": "S"
+      },
+      {
+        "name": "CHEW LEWIS",
+        "share": 2500,
+        "transactionPrice": 196.8851,
+        "transactionDate": "2026-11-13",
+        "filingDate": "2026-11-17",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 1651,
+        "transactionPrice": 172.4382,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 4962,
+        "transactionPrice": 171.5874,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 55452,
+        "transactionPrice": 170.4868,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 39733,
+        "transactionPrice": 169.7598,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 69244,
+        "transactionPrice": 168.5572,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 88958,
+        "transactionPrice": 167.7389,
+        "transactionDate": "2026-11-06",
+        "filingDate": "2026-11-10",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 699,
+        "transactionPrice": 171.4519,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 7664,
+        "transactionPrice": 170.8644,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 10528,
+        "transactionPrice": 169.9048,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 10473,
+        "transactionPrice": 168.8863,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 33469,
+        "transactionPrice": 167.8798,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 77657,
+        "transactionPrice": 166.8955,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 32951,
+        "transactionPrice": 166.0009,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 9029,
+        "transactionPrice": 164.8862,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 9522,
+        "transactionPrice": 163.924,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 8079,
+        "transactionPrice": 162.823,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 10649,
+        "transactionPrice": 161.7975,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 21923,
+        "transactionPrice": 160.773,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
+      },
+      {
+        "name": "BECHTOLSHEIM ANDREAS",
+        "share": 18582,
+        "transactionPrice": 159.9196,
+        "transactionDate": "2026-11-05",
+        "filingDate": "2026-11-09",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08",
+    "_truncated": true,
+    "_rows_total": 186
   },
   "COHR": {
     "transactions": [
@@ -2714,10 +6101,170 @@ const INSIDER_DATA = {
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
         "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 2962,
+        "transactionPrice": 220.2396,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 5324,
+        "transactionPrice": 219.349,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 11956,
+        "transactionPrice": 218.401,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 6648,
+        "transactionPrice": 217.5614,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 13597,
+        "transactionPrice": 216.5009,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 13647,
+        "transactionPrice": 215.5179,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 8460,
+        "transactionPrice": 214.4491,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 3908,
+        "transactionPrice": 213.5499,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-25",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 1150,
+        "transactionPrice": 190.05,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 320,
+        "transactionPrice": 189.65,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 2114,
+        "transactionPrice": 188.5922,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 12387,
+        "transactionPrice": 187.2186,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 10403,
+        "transactionPrice": 186.4701,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 28783,
+        "transactionPrice": 185.5055,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 14705,
+        "transactionPrice": 184.4751,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "PAGLIUCA STEPHEN G",
+        "share": 12138,
+        "transactionPrice": 183.6973,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "P"
+      },
+      {
+        "name": "Digirolomo Enrico",
+        "share": 1000,
+        "transactionPrice": 222.885,
+        "transactionDate": "2026-11-10",
+        "filingDate": "2026-11-12",
+        "code": "P"
+      },
+      {
+        "name": "ANDERSON JAMES ROBERT",
+        "share": 5000,
+        "transactionPrice": 199.48,
+        "transactionDate": "2026-11-09",
+        "filingDate": "2026-11-12",
+        "code": "P"
+      },
+      {
+        "name": "Digirolomo Enrico",
+        "share": 5315,
+        "transactionPrice": 305.985,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-15",
+        "code": "S"
+      },
+      {
+        "name": "Beard Robert P",
+        "share": 500,
+        "transactionPrice": 309.3206,
+        "transactionDate": "2026-09-09",
+        "filingDate": "2026-09-11",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "LITE": {
     "transactions": [
@@ -2880,20 +6427,52 @@ const INSIDER_DATA = {
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-15",
         "code": "S"
+      },
+      {
+        "name": "Wupen Yuen",
+        "share": 500,
+        "transactionPrice": 862.14,
+        "transactionDate": "2026-09-14",
+        "filingDate": "2026-09-15",
+        "code": "S"
+      },
+      {
+        "name": "Wupen Yuen",
+        "share": 500,
+        "transactionPrice": 944.41,
+        "transactionDate": "2026-09-11",
+        "filingDate": "2026-09-15",
+        "code": "S"
+      },
+      {
+        "name": "Wupen Yuen",
+        "share": 500,
+        "transactionPrice": 961.44,
+        "transactionDate": "2026-09-10",
+        "filingDate": "2026-09-10",
+        "code": "S"
+      },
+      {
+        "name": "Wupen Yuen",
+        "share": 500,
+        "transactionPrice": 978.54,
+        "transactionDate": "2026-09-09",
+        "filingDate": "2026-09-10",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "GEV": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "CEG": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "VST": {
     "transactions": [
@@ -2912,42 +6491,10 @@ const INSIDER_DATA = {
         "transactionDate": "2026-10-06",
         "filingDate": "2026-10-07",
         "code": "S"
-      },
-      {
-        "name": "Moldovan Kristopher E.",
-        "share": 20000,
-        "transactionPrice": 151.03,
-        "transactionDate": "2026-09-08",
-        "filingDate": "2026-09-10",
-        "code": "S"
-      },
-      {
-        "name": "HUDSON SCOTT A",
-        "share": 7841,
-        "transactionPrice": 152.56,
-        "transactionDate": "2026-09-08",
-        "filingDate": "2026-09-10",
-        "code": "S"
-      },
-      {
-        "name": "HUDSON SCOTT A",
-        "share": 28826,
-        "transactionPrice": 151.85,
-        "transactionDate": "2026-09-08",
-        "filingDate": "2026-09-10",
-        "code": "S"
-      },
-      {
-        "name": "HUDSON SCOTT A",
-        "share": 7777,
-        "transactionPrice": 150.97,
-        "transactionDate": "2026-09-08",
-        "filingDate": "2026-09-10",
-        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "ETN": {
     "transactions": [
@@ -2992,18 +6539,18 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "PWR": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "HUBB": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "VRT": {
     "transactions": [
@@ -3016,8 +6563,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "MOD": {
     "transactions": [
@@ -3030,8 +6577,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "STX": {
     "transactions": [
@@ -3194,15 +6741,657 @@ const INSIDER_DATA = {
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
         "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1520,
+        "transactionPrice": 572.8529,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1202,
+        "transactionPrice": 571.6795,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1358,
+        "transactionPrice": 570.6774,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 640,
+        "transactionPrice": 569.4406,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 840,
+        "transactionPrice": 568.4057,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 847,
+        "transactionPrice": 566.9121,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 953,
+        "transactionPrice": 565.6347,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1128,
+        "transactionPrice": 564.73,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 912,
+        "transactionPrice": 563.6499,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 600,
+        "transactionPrice": 562.563,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1400,
+        "transactionPrice": 561.4564,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1240,
+        "transactionPrice": 560.6758,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 600,
+        "transactionPrice": 559.2933,
+        "transactionDate": "2026-12-01",
+        "filingDate": "2026-12-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 853,
+        "transactionPrice": 551.01,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Lee James CI",
+        "share": 166,
+        "transactionPrice": 550.9928,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 218,
+        "transactionPrice": 551.0108,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Romano Gianluca",
+        "share": 671,
+        "transactionPrice": 551.01,
+        "transactionDate": "2026-11-23",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 2820,
+        "transactionPrice": 506.09,
+        "transactionDate": "2026-11-20",
+        "filingDate": "2026-11-24",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 80,
+        "transactionPrice": 644.43,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 160,
+        "transactionPrice": 642.78,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 120,
+        "transactionPrice": 640.46,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 160,
+        "transactionPrice": 636.08,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 240,
+        "transactionPrice": 633.6367,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 80,
+        "transactionPrice": 632.55,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 320,
+        "transactionPrice": 625.6788,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 640,
+        "transactionPrice": 623.9094,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 240,
+        "transactionPrice": 623.0083,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1080,
+        "transactionPrice": 621.8948,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 720,
+        "transactionPrice": 620.8028,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1160,
+        "transactionPrice": 619.5962,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 760,
+        "transactionPrice": 618.7973,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 960,
+        "transactionPrice": 617.6681,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 760,
+        "transactionPrice": 616.6621,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 800,
+        "transactionPrice": 615.309,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 280,
+        "transactionPrice": 614.5364,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 920,
+        "transactionPrice": 613.4389,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 520,
+        "transactionPrice": 612.3492,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 560,
+        "transactionPrice": 611.3,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 680,
+        "transactionPrice": 610.1741,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1177,
+        "transactionPrice": 609.409,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 891,
+        "transactionPrice": 608.3983,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 2372,
+        "transactionPrice": 607.2785,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1082,
+        "transactionPrice": 606.246,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1600,
+        "transactionPrice": 605.2982,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 600,
+        "transactionPrice": 603.665,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 560,
+        "transactionPrice": 602.4804,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 400,
+        "transactionPrice": 601.256,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1200,
+        "transactionPrice": 600.0727,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 560,
+        "transactionPrice": 599.0143,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 481,
+        "transactionPrice": 597.9054,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 240,
+        "transactionPrice": 596.7348,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 678,
+        "transactionPrice": 595.678,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1480,
+        "transactionPrice": 594.5465,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1639,
+        "transactionPrice": 593.4666,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 1400,
+        "transactionPrice": 592.7103,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 280,
+        "transactionPrice": 591.2314,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 800,
+        "transactionPrice": 590.3971,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 600,
+        "transactionPrice": 589.268,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "MOSLEY WILLIAM D",
+        "share": 720,
+        "transactionPrice": 587.9911,
+        "transactionDate": "2026-11-02",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 6,
+        "transactionPrice": 678.44,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 34,
+        "transactionPrice": 677.05,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 120,
+        "transactionPrice": 670.1833,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 80,
+        "transactionPrice": 665.055,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 663.14,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 132,
+        "transactionPrice": 660.6391,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 68,
+        "transactionPrice": 659.56,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 80,
+        "transactionPrice": 658.56,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 160,
+        "transactionPrice": 656.99,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 655.51,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 995,
+        "transactionPrice": 653.7794,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 648.57,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 80,
+        "transactionPrice": 646.955,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 645.45,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 80,
+        "transactionPrice": 643.35,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 641.84,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 639.76,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 40,
+        "transactionPrice": 636.3,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 80,
+        "transactionPrice": 635.535,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 160,
+        "transactionPrice": 633.22,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
+      },
+      {
+        "name": "Morris John Christopher",
+        "share": 118,
+        "transactionPrice": 631.6914,
+        "transactionDate": "2026-10-30",
+        "filingDate": "2026-11-03",
+        "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08",
+    "_truncated": true,
+    "_rows_total": 250
   },
   "EME": {
     "transactions": [],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "FIX": {
     "transactions": [
@@ -3215,8 +7404,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   },
   "BE": {
     "transactions": [
@@ -3301,7 +7490,7 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796645460.2881446,
-    "_updated_label": "2026-12-07"
+    "_fetched_at": 1796659671.8881943,
+    "_updated_label": "2026-12-08"
   }
 };

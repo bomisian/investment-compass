@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-07T22:55:43+09:00",
+  "generatedAt": "2026-12-08T00:15:44+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "red",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-01 08:32 (158.4시간 전, 기준 3시간)",
+      "detail": "2026-12-01 08:32 (159.7시간 전, 기준 3시간)",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "red",
       "label": "루프 진행",
-      "detail": "'generate_dashboard_connection' 단계에서 9473분째 멈춤(기준 45분)",
+      "detail": "'generate_dashboard_connection' 단계에서 9553분째 멈춤(기준 45분)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-07 22:00 생성 → 거래일 2026-12-04 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-08 00:03 생성 → 거래일 2026-12-04 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -104,7 +104,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "32종목: FIX(46일), BE(46일), WDC(45일), HUBB(41일·2건), STX(41일·2건), GEV(40일), VRT(40일·2건), MSFT(40일), GOOGL(40일·2건), KLAC(40일·2건), PWR(39일), EME(39일·2건), AMZN(39일·2건), INTC(39일·2건), SNDK(39일·2건), MRVL(35일·2건), LITE(35일·2건), AAPL(35일·2건), PLTR(35일·2건), ETN(34일), AMD(34일·2건), ANET(34일·2건), MOD(34일·2건), QCOM(33일), ARM(33일·2건), COHR(33일), VST(31일·2건), CEG(28일·2건), TSM(27일·3건), AMAT(25일), NVDA(20일), CRM(4일) — approve_evidence.py 실행 필요",
+      "detail": "32종목: FIX(47일), BE(47일), WDC(46일), HUBB(42일·2건), STX(42일·2건), GEV(41일), VRT(41일·2건), MSFT(41일), GOOGL(41일·2건), KLAC(41일·2건), PWR(40일), EME(40일·2건), AMZN(40일·2건), INTC(40일·2건), SNDK(40일·2건), MRVL(36일·2건), LITE(36일·2건), AAPL(36일·2건), PLTR(36일·2건), ETN(35일), AMD(35일·2건), ANET(35일·2건), MOD(35일·2건), QCOM(34일), ARM(34일·2건), COHR(34일), VST(32일·2건), CEG(29일·2건), TSM(28일·3건), AMAT(26일), NVDA(21일), CRM(5일) — approve_evidence.py 실행 필요",
       "kind": "data"
     },
     {
@@ -146,7 +146,7 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/07 22:55)",
+      "detail": "정상(마지막 성공 12/08 00:15)",
       "kind": "system"
     },
     {
@@ -181,7 +181,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-07 22:00 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-08 00:00 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
