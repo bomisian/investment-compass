@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-08T00:15:44+09:00",
+  "generatedAt": "2026-12-08T01:35:43+09:00",
   "items": [
     {
       "key": "last_success",
-      "status": "red",
+      "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-01 08:32 (159.7시간 전, 기준 3시간)",
+      "detail": "2026-12-08 01:11",
       "kind": "system"
     },
     {
@@ -18,16 +18,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "loop_progress",
-      "status": "red",
+      "status": "green",
       "label": "루프 진행",
-      "detail": "'generate_dashboard_connection' 단계에서 9553분째 멈춤(기준 45분)",
+      "detail": "대기 중(다음 주기, 24분 전부터)",
       "kind": "system"
     },
     {
       "key": "loop_count",
-      "status": "red",
+      "status": "green",
       "label": "루프 개수",
-      "detail": "꺼져 있음 - watchdog 루프가 돌고 있지 않음",
+      "detail": "실행 중(정상) - watchdog_loop.bat 자신의 잠금으로 중복 실행은 별도 방지됨",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-08 00:03 생성 → 거래일 2026-12-04 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-08 01:09 생성 → 거래일 2026-12-04 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -146,7 +146,7 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/08 00:15)",
+      "detail": "정상(마지막 성공 12/08 01:35)",
       "kind": "system"
     },
     {
@@ -181,7 +181,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-08 00:00 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-08 01:06 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
