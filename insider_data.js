@@ -4,13 +4,13 @@
 const INSIDER_DATA = {
   "QQQ": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "SPY": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "MSFT": {
     "transactions": [
@@ -111,8 +111,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "GOOGL": {
     "transactions": [
@@ -149,8 +149,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "AMZN": {
     "transactions": [
@@ -315,8 +315,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "META": {
     "transactions": [
@@ -481,8 +481,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "AAPL": {
     "transactions": [
@@ -647,8 +647,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "TSLA": {
     "transactions": [
@@ -661,8 +661,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "ORCL": {
     "transactions": [
@@ -699,8 +699,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "CRM": {
     "transactions": [
@@ -713,8 +713,8 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "PLTR": {
     "transactions": [
@@ -879,8 +879,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "NVDA": {
     "transactions": [
@@ -1045,8 +1045,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "AMD": {
     "transactions": [
@@ -1211,8 +1211,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "AVGO": {
     "transactions": [
@@ -1345,8 +1345,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "QCOM": {
     "transactions": [
@@ -1511,8 +1511,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "ARM": {
     "transactions": [
@@ -1541,8 +1541,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "MRVL": {
     "transactions": [
@@ -1611,8 +1611,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "INTC": {
     "transactions": [
@@ -1625,8 +1625,8 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "TSM": {
     "transactions": [
@@ -1791,13 +1791,13 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "ASML": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "AMAT": {
     "transactions": [
@@ -1818,8 +1818,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "LRCX": {
     "transactions": [
@@ -1864,8 +1864,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "KLAC": {
     "transactions": [
@@ -1886,8 +1886,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "MU": {
     "transactions": [
@@ -2052,8 +2052,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "SNDK": {
     "transactions": [
@@ -2218,8 +2218,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "WDC": {
     "transactions": [
@@ -2384,8 +2384,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "ANET": {
     "transactions": [
@@ -2550,8 +2550,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "COHR": {
     "transactions": [
@@ -2716,8 +2716,8 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "LITE": {
     "transactions": [
@@ -2882,18 +2882,18 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "GEV": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "CEG": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "VST": {
     "transactions": [
@@ -2946,8 +2946,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "ETN": {
     "transactions": [
@@ -2992,18 +2992,18 @@ const INSIDER_DATA = {
         "code": "P"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "PWR": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "HUBB": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "VRT": {
     "transactions": [
@@ -3016,8 +3016,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "MOD": {
     "transactions": [
@@ -3030,8 +3030,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "STX": {
     "transactions": [
@@ -3196,13 +3196,13 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "EME": {
     "transactions": [],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "FIX": {
     "transactions": [
@@ -3215,8 +3215,8 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   },
   "BE": {
     "transactions": [
@@ -3301,7 +3301,7 @@ const INSIDER_DATA = {
         "code": "S"
       }
     ],
-    "_fetched_at": 1796559002.054398,
-    "_updated_label": "2026-12-06"
+    "_fetched_at": 1796645460.2881446,
+    "_updated_label": "2026-12-07"
   }
 };

@@ -43,8 +43,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 97.2,
     "name": "NVIDIA Corporation",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "AAPL": {
     "forwardPE": 35.75579,
@@ -89,8 +89,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 70.12,
     "name": "Apple Inc.",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "GOOGL": {
     "forwardPE": 17.65699,
@@ -133,8 +133,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 36.65,
     "name": "Alphabet Inc.",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "MSFT": {
     "forwardPE": 24.5902,
@@ -179,8 +179,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 26.72,
     "name": "Microsoft Corporation",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "AMZN": {
     "forwardPE": 21.6795,
@@ -221,8 +221,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 20.9,
     "name": "Amazon.com Inc",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "TSM": {
     "forwardPE": 18.88111,
@@ -265,8 +265,8 @@ const FUNDAMENTALS_DATA = {
     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
     "theme": "반도체 설계·파운드리",
     "marketCapCurrencyNote": "TWD",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "AVGO": {
     "forwardPE": 16.99006,
@@ -311,8 +311,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 25.34,
     "name": "Broadcom Inc",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "META": {
     "forwardPE": 18.7048,
@@ -355,8 +355,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 23.56,
     "name": "Meta Platforms, Inc.",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "TSLA": {
     "forwardPE": 196.3398,
@@ -398,8 +398,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 3.4000000000000004,
     "name": "Tesla Inc",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "MU": {
     "forwardPE": 4.94962,
@@ -443,8 +443,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 84.3,
     "name": "Micron Technology, Inc.",
     "theme": "메모리·스토리지",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "AMD": {
     "forwardPE": 39.75855,
@@ -485,8 +485,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 10.89,
     "name": "Advanced Micro Devices, Inc.",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "INTC": {
     "forwardPE": 36.93003,
@@ -525,8 +525,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": -7.76,
     "name": "Intel Corp",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "AMAT": {
     "forwardPE": 20.81932,
@@ -571,8 +571,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 32.690000000000005,
     "name": "Applied Materials Inc",
     "theme": "반도체 장비",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "QQQ": {
     "52WeekHigh": 762.86,
@@ -584,8 +584,8 @@ const FUNDAMENTALS_DATA = {
     "perBand5YSource": "universal",
     "name": null,
     "theme": "지수ETF",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "SPY": {
     "52WeekHigh": 781.62,
@@ -597,8 +597,8 @@ const FUNDAMENTALS_DATA = {
     "perBand5YSource": "universal",
     "name": null,
     "theme": "지수ETF",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "ORCL": {
     "forwardPE": 14.00723,
@@ -643,38 +643,38 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 10.76,
     "name": "Oracle Corporation",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "CRM": {
     "forwardPE": 14.14829,
-    "peTTM": 15.3518,
-    "psTTM": 3.3759,
-    "pb": 3.865,
-    "evEbitdaTTM": 19.0956,
-    "pfcfShareTTM": 9.7881,
+    "peTTM": 15.4349,
+    "psTTM": 3.2737,
+    "pb": 3.6211,
+    "evEbitdaTTM": 18.6214,
+    "pfcfShareTTM": 10.27,
     "forwardPEG": 0.94301,
     "operatingMarginTTM": 18.78,
-    "revenueGrowthTTMYoy": 11.23,
-    "epsGrowthTTMYoy": 59.27,
+    "revenueGrowthTTMYoy": 12.38,
+    "epsGrowthTTMYoy": 50.08,
     "epsGrowth3Y": 234.4,
     "epsGrowth5Y": 12.24,
-    "roaTTM": 9.120000000000001,
-    "roeTTM": 20.150000000000002,
-    "roiTTM": 13.18,
-    "grossMarginTTM": 77.28,
-    "netProfitMarginTTM": 21.99,
-    "currentRatioQuarterly": 0.8385,
-    "quickRatioQuarterly": 0.7517,
-    "longTermDebt/equityQuarterly": 1.0237,
-    "totalDebt/totalEquityQuarterly": 1.0237,
+    "roaTTM": 8.75,
+    "roeTTM": 22.259999999999998,
+    "roiTTM": 12.6,
+    "grossMarginTTM": 77.25,
+    "netProfitMarginTTM": 21.21,
+    "currentRatioQuarterly": 0.7301,
+    "quickRatioQuarterly": 0.6362,
+    "longTermDebt/equityQuarterly": 0.9593,
+    "totalDebt/totalEquityQuarterly": 0.9593,
     "marketCapitalization": 148329.3,
     "52WeekHigh": 269.11,
     "52WeekLow": 146.32,
     "beta": 1.3278581,
-    "dividendPerShareTTM": 1.708,
+    "dividendPerShareTTM": 1.71,
     "avgPe3Y": 48.34823333333333,
-    "peDeviation3Y": -68.24744371907417,
+    "peDeviation3Y": -68.07556567044504,
     "perBandYears": 5,
     "perBandLow": 0.7222201954793499,
     "perBandHigh": 4.384719473452203,
@@ -684,11 +684,11 @@ const FUNDAMENTALS_DATA = {
     "perBand5YHigh": 2.41210117500418,
     "perBand5YYears": 5,
     "perBand5YSource": "ticker",
-    "roicTTM": 13.18,
+    "roicTTM": 12.6,
     "name": "Salesforce, Inc.",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "PLTR": {
     "forwardPE": 83.73329,
@@ -728,8 +728,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 39.839999999999996,
     "name": "Palantir Technologies Inc.",
     "theme": "빅테크·AI SW",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "QCOM": {
     "forwardPE": 16.38041,
@@ -774,8 +774,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 32.28,
     "name": "QUALCOMM Incorporated",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "ARM": {
     "forwardPE": 75.93895,
@@ -801,7 +801,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 192204.11,
     "52WeekHigh": 452.7,
     "52WeekLow": 100.02,
-    "beta": 3.9546711,
+    "beta": 4.001473,
     "avgPe3Y": 248.85296666666667,
     "peDeviation3Y": -17.48288045323684,
     "perBandYears": 3,
@@ -816,16 +816,16 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 11.05,
     "name": "ARM Holdings PLC",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "MRVL": {
     "forwardPE": 30.06626,
     "peTTM": 93.1811,
     "psTTM": 12.6681,
     "pb": 6.9974,
-    "evEbitdaTTM": 45.2845,
-    "pfcfShareTTM": 73.5351,
+    "evEbitdaTTM": 59.7875,
+    "pfcfShareTTM": 74.0329,
     "forwardPEG": 0.55689,
     "operatingMarginTTM": 17.54,
     "revenueGrowthTTMYoy": 35.13,
@@ -836,7 +836,7 @@ const FUNDAMENTALS_DATA = {
     "grossMarginTTM": 52.53,
     "netProfitMarginTTM": 13.6,
     "currentRatioQuarterly": 3.0202,
-    "quickRatioQuarterly": 2.4315,
+    "quickRatioQuarterly": 2.2374,
     "longTermDebt/equityQuarterly": 0.2604,
     "totalDebt/totalEquityQuarterly": 0.2604,
     "marketCapitalization": 133407.36,
@@ -844,7 +844,7 @@ const FUNDAMENTALS_DATA = {
     "52WeekLow": 70.685,
     "beta": 2.31311,
     "dividendYieldIndicatedAnnual": 0.42834,
-    "dividendPerShareTTM": 0.2409,
+    "dividendPerShareTTM": 0.246,
     "dividendGrowthRate5Y": -0.04,
     "avgPe3Y": 18.762133333333335,
     "peDeviation3Y": 396.6444825037664,
@@ -860,8 +860,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 6.4,
     "name": "Marvell Technology, Inc.",
     "theme": "반도체 설계·파운드리",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "ASML": {
     "forwardPE": 30.59394,
@@ -904,8 +904,8 @@ const FUNDAMENTALS_DATA = {
     "name": "ASML Holding NV",
     "theme": "반도체 장비",
     "marketCapCurrencyNote": "EUR",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:00"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:00"
   },
   "LRCX": {
     "forwardPE": 22.60512,
@@ -950,8 +950,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 53.82,
     "name": "Lam Research Corporation",
     "theme": "반도체 장비",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "KLAC": {
     "forwardPE": 25.59516,
@@ -996,8 +996,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 44.230000000000004,
     "name": "KLA Corporation",
     "theme": "반도체 장비",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "SNDK": {
     "forwardPE": 4.86532,
@@ -1029,8 +1029,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 132.88,
     "name": "SanDisk Corporation",
     "theme": "메모리·스토리지",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "WDC": {
     "forwardPE": 12.21712,
@@ -1073,8 +1073,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 92.55,
     "name": "Western Digital Corp",
     "theme": "메모리·스토리지",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "ANET": {
     "forwardPE": 44.83084673247041,
@@ -1100,7 +1100,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 247690.02,
     "52WeekHigh": 217.4099,
     "52WeekLow": 115.42,
-    "beta": 1.531482,
+    "beta": 1.5353639,
     "avgPe3Y": 43.63783333333333,
     "peDeviation3Y": 19.445206185763883,
     "perBandYears": 5,
@@ -1115,8 +1115,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 33.29,
     "name": "Arista Networks, Inc.",
     "theme": "AI 네트워킹·광통신",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "COHR": {
     "forwardPE": 23.47707491983391,
@@ -1140,8 +1140,8 @@ const FUNDAMENTALS_DATA = {
     "totalDebt/totalEquityQuarterly": 0.3531,
     "marketCapitalization": 48117.008,
     "52WeekHigh": 440,
-    "52WeekLow": 158.21,
-    "beta": 2.1551657,
+    "52WeekLow": 160.231,
+    "beta": 2.169872,
     "dividendPerShareTTM": 0,
     "dividendGrowthRate5Y": -20.51,
     "avgPe3Y": 133.293,
@@ -1158,8 +1158,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 6.98,
     "name": "Coherent Corp.",
     "theme": "AI 네트워킹·광통신",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "LITE": {
     "forwardPE": 32.50994,
@@ -1196,8 +1196,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": -116.21999999999998,
     "name": "Lumentum Holdings Inc.",
     "theme": "AI 네트워킹·광통신",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "GEV": {
     "forwardPE": 33.01361,
@@ -1220,8 +1220,8 @@ const FUNDAMENTALS_DATA = {
     "totalDebt/totalEquityQuarterly": 0.2456,
     "marketCapitalization": 207816.5,
     "52WeekHigh": 1195.94,
-    "52WeekLow": 575.38,
-    "beta": 1.1688735,
+    "52WeekLow": 602.9,
+    "beta": 1.2020236,
     "dividendPerShareTTM": 1.7687,
     "avgPe3Y": 47.368449999999996,
     "peDeviation3Y": -57.68069252846567,
@@ -1234,8 +1234,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 72.96000000000001,
     "name": "GE Vernova Inc.",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "CEG": {
     "forwardPE": 19.95291,
@@ -1278,8 +1278,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 9.09,
     "name": "Constellation Energy Corp",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "VST": {
     "forwardPE": 13.65204,
@@ -1305,7 +1305,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 41659.082,
     "52WeekHigh": 182.56,
     "52WeekLow": 110.89,
-    "beta": 1.388261,
+    "beta": 1.3933638,
     "dividendYieldIndicatedAnnual": 2.44406,
     "dividendPerShareTTM": 1.4849,
     "dividendGrowthRate5Y": 21.96,
@@ -1323,8 +1323,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 10.190000000000001,
     "name": "Vistra Corp.",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "ETN": {
     "forwardPE": 23.57188,
@@ -1351,7 +1351,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 133170.03,
     "52WeekHigh": 478,
     "52WeekLow": 301.4271,
-    "beta": 1.1410025,
+    "beta": 1.1465527,
     "dividendYieldIndicatedAnnual": 1.50402,
     "dividendPerShareTTM": 4.348,
     "dividendGrowthRate5Y": 7.54,
@@ -1369,8 +1369,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 10.25,
     "name": "Eaton Corporation PLC",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "PWR": {
     "forwardPE": 30.49887,
@@ -1397,7 +1397,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 98670.93,
     "52WeekHigh": 788.75,
     "52WeekLow": 408.36,
-    "beta": 1.2770566,
+    "beta": 1.2752001,
     "dividendYieldIndicatedAnnual": 0.17527,
     "dividendPerShareTTM": 0.4399,
     "dividendGrowthRate5Y": 17.7,
@@ -1415,8 +1415,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 10.66,
     "name": "Quanta Services Inc",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "HUBB": {
     "forwardPE": 18.66361,
@@ -1461,8 +1461,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 11.72,
     "name": "Hubbell Inc",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "VRT": {
     "forwardPE": 26.89923,
@@ -1505,8 +1505,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 27.83,
     "name": "Vertiv Holdings Co",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "MOD": {
     "forwardPE": 28.597512523821234,
@@ -1531,7 +1531,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 7585.348,
     "52WeekHigh": 323.25,
     "52WeekLow": 87.84,
-    "beta": 1.8736163,
+    "beta": 1.8788649,
     "avgPe3Y": 48.7559,
     "peDeviation3Y": 19.859750307142317,
     "perBandYears": 5,
@@ -1546,8 +1546,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 7.359999999999999,
     "name": "Modine Manufacturing Company",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "STX": {
     "forwardPE": 13.41285,
@@ -1591,8 +1591,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 81.97,
     "name": "Seagate Technology Holdings PLC",
     "theme": "메모리·스토리지",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "EME": {
     "forwardPE": 17.70811,
@@ -1618,7 +1618,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 29326.064,
     "52WeekHigh": 951.96,
     "52WeekLow": 579.475,
-    "beta": 1.1618274,
+    "beta": 1.1665027,
     "dividendYieldIndicatedAnnual": 0.33256,
     "dividendPerShareTTM": 1.4521,
     "dividendGrowthRate5Y": 25.6,
@@ -1636,8 +1636,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 38.79,
     "name": "EMCOR Group, Inc.",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "FIX": {
     "forwardPE": 19.40473,
@@ -1663,7 +1663,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 41394.27,
     "52WeekHigh": 2073.99,
     "52WeekLow": 878.59,
-    "beta": 1.6646756,
+    "beta": 1.6727914,
     "dividendYieldIndicatedAnnual": 0.50297,
     "dividendPerShareTTM": 3.0041,
     "dividendGrowthRate5Y": 35.55,
@@ -1681,8 +1681,8 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 53.93,
     "name": "Comfort Systems USA, Inc.",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:01"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:01"
   },
   "BE": {
     "forwardPE": 67.72790797728597,
@@ -1706,7 +1706,7 @@ const FUNDAMENTALS_DATA = {
     "marketCapitalization": 63716.97,
     "52WeekHigh": 351.28,
     "52WeekLow": 75.7,
-    "beta": 3.6985505,
+    "beta": 3.7069583,
     "dividendPerShareTTM": 0.0035,
     "perBandYears": 0,
     "perBandSource": "universal",
@@ -1715,7 +1715,7 @@ const FUNDAMENTALS_DATA = {
     "roicTTM": 12.740000000000002,
     "name": "Bloom Energy Corporation",
     "theme": "AI 전력·인프라",
-    "_fetched_at": 1796558401.535669,
-    "_updated_label": "2026-12-06 21:02"
+    "_fetched_at": 1796644801.568058,
+    "_updated_label": "2026-12-07 21:02"
   }
 };

@@ -6161,9 +6161,9 @@ function renderSmartMoneyPage(){
   if(SS.ok !== false && !smartFresh()){ SS.ok = false; SS.reason = (SS.reason ? SS.reason + ' · ' : '') + '13F 수집 시각이 36시간을 넘었거나 이상함'; }
   body.innerHTML = `
     ${SS.ok === false ? `<div class="comment-box" style="background:#fdecea;color:#b3261e;"><b>⚠️ 13F 수집 지연</b> — ${esc(SS.reason || '')}. 이 상태에서는 NEW 표시를 하지 않아요(새 공시가 없는 것과 구분).</div>` : ''}
-    <div class="comment-box" style="background:var(--warn-bg);color:#876000;">
-      <b>판단은 직접 — 매수 권유가 아니에요.</b> 여러 유명 투자자가 겹치는 종목을 모아 보여주고, 그중 <b>내 단기 매수 신호</b>(RSI·200일선 규칙) 상태를 붙였어요. ${esc(S.backtest_note || '')}
-    </div>
+    <details class="rl-info" style="margin:6px 0;"><summary>ⓘ 판단은 직접 — 매수 권유가 아니에요 (이 화면 읽는 법·검증 메모)</summary><div class="comment-box" style="background:var(--warn-bg);color:#876000;margin-top:6px;">
+      여러 유명 투자자가 겹치는 종목을 모아 보여주고, 그중 <b>내 단기 매수 신호</b>(RSI·200일선 규칙) 상태를 붙였어요. ${esc(S.backtest_note || '')}
+    </div></details>
     <div class="row" style="flex-wrap:wrap;gap:8px 14px;margin-top:10px;align-items:center;font-size:13px;">
       <span title="대표 15명 중에서 고르거나, 오른쪽 검색창에 아무 투자자 이름을 치면 그 사람이 보유한 종목만 보여줘요(보유 비중 큰 순). 13F 분기말 공개 기준이라 지금 들고 있는지는 알 수 없어요.">투자자 <select onchange="setSmPref('mgr', this.value)"><option value="">전체(겹침 보기)</option>${SM_TOP15.map(([g, ks]) => `<optgroup label="${esc(g)}">${ks.filter(k => (S.managers || []).some(m => m.key === k)).map(k => `<option value="${k}" ${mgrKey === k ? 'selected' : ''}>${esc(smMgrName(k))}</option>`).join('')}</optgroup>`).join('')}</select></span>
       <span>🔍 <input list="smMgrList" placeholder="투자자 이름 검색 (예: Buffett)" style="width:170px;" onchange="smMgrPick(this.value)"><datalist id="smMgrList">${(S.managers || []).map(m => `<option value="${esc(m.manager + ' — ' + m.firm)}"></option>`).join('')}</datalist></span>
@@ -10357,6 +10357,29 @@ if(typeof window !== 'undefined'){
   };
 }
 
+// [2026-12-07 가독성 개편] "해결 전 핵심 제약"을 종목별 반복 대신 사유별 묶음 + 종목 칩으로 표시(표시만).
+// 같은 사유 문장에서 숫자만 다른 경우(예: EPS 추정치 기준일 53/54일 경과)는 한 묶음으로 합치고 최대값만 보여준다.
+function pvConstraintGroupsHtml(items){
+  const groups = new Map();
+  for(const it of items){
+    for(const rr of (it.reasons||[])){
+      if(rr.type && rr.type !== 'open_constraint') continue;
+      const label = String(rr.label||'');
+      const key = label.replace(/[-+]?\d+(?:\.\d+)?/g, '#');
+      const nums = (label.match(/\d+(?:\.\d+)?/g) || []).map(Number);
+      if(!groups.has(key)) groups.set(key, {label, max: nums.length ? Math.max(...nums) : null, tickers: new Set()});
+      const g = groups.get(key);
+      if(nums.length && (g.max === null || Math.max(...nums) > g.max)){ g.max = Math.max(...nums); g.label = label; }
+      g.tickers.add(it.ticker);
+    }
+  }
+  const arr = Array.from(groups.values()).sort((a,b) => b.tickers.size - a.tickers.size);
+  if(!arr.length) return items.map(it => `<div class="sub"><b>${esc(it.ticker)}</b></div>`).join('');
+  return arr.map(g => `<div class="fund-row" style="flex-direction:column;align-items:flex-start;">
+      <div style="font-size:12px;font-weight:700;">${esc(g.label)} <span class="sub" style="font-weight:400;">(${g.tickers.size}종목)</span></div>
+      <div>${Array.from(g.tickers).map(t => `<span onclick="openDetail('${esc(t)}')" style="display:inline-block;padding:1px 7px;margin:3px 3px 0 0;border-radius:10px;background:var(--panel-2);font-size:11.5px;font-weight:600;cursor:pointer;">${esc(t)}</span>`).join(' ')}</div>
+    </div>`).join('');
+}
 function renderPriceValidityExceptionQueue(){
   const card = document.getElementById('pvExceptionCard');
   const box = document.getElementById('pvExceptionBox');
@@ -10393,7 +10416,7 @@ function renderPriceValidityExceptionQueue(){
   const constraintsHtml = `<div style="margin-top:14px;padding-top:10px;border-top:1px solid var(--line);">
       <div style="font-size:12.5px;font-weight:600;">해결 전 핵심 제약 ${constraints.length ? `(${constraints.length})` : ''}</div>
       ${constraints.length
-        ? `<div class="sub" style="margin-bottom:4px;">현금흐름 거부권·기준일 초과·모델 불일치처럼 아직 해소되지 않은 문제입니다 — 저장해도 사라지지 않고, 원인이 실제로 해소돼야 빠집니다.</div>${constraints.map(rowHtml).join('')}`
+        ? `<details class="rl-info"><summary>ⓘ 해결 전 핵심 제약이란</summary><div class="sub">현금흐름 거부권·기준일 초과·모델 불일치처럼 아직 해소되지 않은 문제입니다 — 저장해도 사라지지 않고, 원인이 실제로 해소돼야 빠집니다.</div></details>${pvConstraintGroupsHtml(constraints)}`
         : `<div class="sub">현재 열려 있는 핵심 제약이 없습니다.</div>`}
     </div>`;
 
@@ -10413,7 +10436,7 @@ function renderPriceValidityExceptionQueue(){
       <div class="sub" style="margin-top:4px;">"오늘 바뀐 것"은 저장하면 값이 바뀌지 않는 한 다시 뜨지 않습니다. "해결 전 핵심 제약"은 저장해도 사라지지 않으며, 원인이 실제로 해소돼야 빠집니다(브라우저 저장이 아니라 파일 저장 — 다른 기기에서도 이 파일을 쓰면 동일하게 적용됩니다). review_baseline_data.js는 매번 받고, 1·3·6개월 결과 추적용 스냅샷(valuation_snapshot_log_2026.js)은 오늘 판단이 바뀌었을 때만 새로 받습니다. 두 파일을 데이터 폴더에 덮어써 주세요.</div>
     </div>`;
 
-  box.innerHTML = `<div class="sub">이 목록에 없는 종목은 기존 최신 판단을 그대로 유지합니다 — 매번 39종목을 다시 열어보는 대신, 아래 오늘 바뀐 것과 해결 전 핵심 제약만 확인하세요.</div>`
+  box.innerHTML = `<details class="rl-info"><summary>ⓘ 이 카드 보는 법</summary><div class="sub">이 목록에 없는 종목은 기존 최신 판단을 그대로 유지합니다 — 매번 39종목을 다시 열어보는 대신, 아래 오늘 바뀐 것과 해결 전 핵심 제약만 확인하세요.</div></details>`
     + changesHtml + constraintsHtml + basisHtml + exportHtml;
 }
 if(typeof HINTS !== 'undefined'){
@@ -14985,10 +15008,23 @@ function renderOpsStatusLine(){
     el.innerHTML = `<span style="color:var(--up);">✅</span> 운영 상태: 정상${genTimeLabel}`;
     return;
   }
-  const worst = bad.some(it => it.status === 'red') ? 'red' : 'yellow';
+  // [2026-12-07] 시스템 고장(kind=system 빨강)은 빨간 경고 띠로 따로 크게 - 데이터 확인 항목에 묻혀 3주 못 본 사고 재발 방지
+  const sysRed = bad.filter(it => it.status === 'red' && it.kind === 'system');
+  let ageH = null;
+  try{ if(OPS_STATUS_DATA.generatedAt) ageH = (Date.now() - new Date(OPS_STATUS_DATA.generatedAt).getTime()) / 3600000; }catch(e){}
+  const staleOps = (ageH != null && ageH > 26);
+  const banner = (sysRed.length || staleOps)
+    ? `<div style="background:#fde2e1;color:#8a1c14;border:2px solid #d93025;border-radius:8px;padding:8px 12px;margin-bottom:6px;font-weight:800;font-size:14px;line-height:1.5;">🚨 시스템 장애 ${sysRed.length + (staleOps ? 1 : 0)}건 — 자동 갱신·알림이 멈췄을 수 있어요<br><span style="font-weight:600;font-size:12.5px;">${staleOps ? `운영 상태 점검이 ${Math.round(ageH)}시간째 갱신 안 됨` + (sysRed.length ? ' · ' : '') : ''}${sysRed.map(it => `${esc(it.label||it.key)}: ${esc(it.detail||'')}`).join(' · ')}</span></div>`
+    : '';
+  const rest = bad.filter(it => !(it.status === 'red' && it.kind === 'system'));
+  if(!rest.length){
+    el.innerHTML = banner + `<span style="color:var(--up);">✅</span> 데이터 확인 항목 없음${genTimeLabel}`;
+    return;
+  }
+  const worst = rest.some(it => it.status === 'red') ? 'red' : 'yellow';
   const emoji = worst === 'red' ? '🔴' : '🟡';
-  const texts = bad.map(it => `${esc(it.label||it.key)}(${esc(it.detail||'')})`).join(', ');
-  el.innerHTML = `<span>${emoji}</span> 운영 상태: ${texts}${genTimeLabel}`;
+  const texts = rest.map(it => `${esc(it.label||it.key)}(${esc(it.detail||'')})`).join(', ');
+  el.innerHTML = banner + `<span>${emoji}</span> ${banner ? '데이터 확인' : '운영 상태'}: ${texts}${genTimeLabel}`;
 }
 
 // [2026-10-15 WO6-04 추가] 실적 발표 D-day. 새 수집 없음 - 이미 있는 NEWS_DATA[ticker].
@@ -15039,7 +15075,14 @@ function renderVerdictChangeLine(){
   }
   const shown = data.changed.slice(0, 5);
   const restCount = data.changed.length - shown.length;
-  const parts = shown.map(c => `${esc(c.ticker)}(${esc(c.oldTier||'-')}→${esc(c.newTier||'-')})`);
+  // [2026-12-07 A4] 판정(final_tier)은 같고 가격 라벨만 바뀐 경우 "추세 반전 대기→추세 반전 대기"처럼
+  // 보이던 표시 버그 - 실제로 바뀐 항목만 보여준다(비교 로직·데이터는 그대로, 표시만).
+  const parts = shown.map(c => {
+    const seg = [];
+    if((c.oldTier||'') !== (c.newTier||'')) seg.push(`${esc(c.oldTier||'-')}→${esc(c.newTier||'-')}`);
+    if((c.oldLabel||'') !== (c.newLabel||'')) seg.push(`가격 ${esc(c.oldLabel||'-')}→${esc(c.newLabel||'-')}`);
+    return `${esc(c.ticker)}(${seg.join(', ') || '변경 내용 확인 필요'})`;
+  });
   const moreTxt = restCount > 0 ? ` 외 +${restCount}` : '';
   el.innerHTML = `<span style="color:var(--accent);">●</span> 오늘 판정이 바뀐 종목: ${parts.join(' · ')}${moreTxt}`;
 }
@@ -19292,5 +19335,247 @@ const _scanCacheIsFresh = !!(_scanCache && (Date.now() - _scanCache.ts) < SCAN_C
 if(_scanCache) restoreFromScanCache(_scanCache, !_scanCacheIsFresh);
 if(!_scanCacheIsFresh) scanAll();
 </script>
+<!-- [2026-12-07 가독성 개편 v1 - 봄이 위임 승인] 표시·배치만 바꾼다. 판정·가격 계산 함수는 호출만 하고 바꾸지 않음.
+     ① 탭 위 상태 4줄 → 신호등 1줄(누르면 펼침, 시스템/데이터 분리, 사유별 종목 칩)
+     ② 대시보드 첫 화면: 39종목 한눈표 → 오늘 바뀐 것 → 실적 일정, 시장환경·성적표는 접힌 카드
+     ③ 긴 안내문은 ⓘ 한 줄로 접기. 원래 render 함수들은 그대로 돌고(숨긴 칸에 그림), 이 블록이 요약만 다시 그린다. -->
+<style>
+  #dataStatusLine, #glanceSummary { display:none !important; }
+  .rl-light{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;font-size:13.5px;font-weight:700;margin:-6px 0 12px;user-select:none;}
+  .rl-light .rl-caret{margin-left:auto;color:var(--sub);font-weight:400;font-size:12px;}
+  .rl-panel{display:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px 10px;margin:-6px 0 12px;font-size:12.5px;background:var(--panel);}
+  .rl-panel.open{display:block;}
+  .rl-sec{margin:8px 0 2px;font-weight:700;font-size:12px;}
+  .rl-row{padding:5px 0;border-top:1px solid var(--panel-2);line-height:1.45;}
+  .rl-chip{display:inline-block;padding:1px 7px;margin:4px 4px 0 0;border-radius:10px;background:var(--panel-2);font-size:11.5px;font-weight:600;white-space:nowrap;cursor:pointer;}
+  .rl-tbl{width:100%;border-collapse:collapse;font-size:12.5px;}
+  .rl-tbl td{padding:5px 4px;border-top:1px solid var(--panel-2);white-space:nowrap;}
+  .rl-tbl tr.rl-r{cursor:pointer;}
+  .rl-tbl td.n{text-align:right;font-family:var(--mono);}
+  .rl-grp td{background:var(--panel-2);font-weight:700;font-size:11.5px;cursor:pointer;white-space:normal;line-height:1.5;}
+  .rl-act{display:inline-block;padding:1px 7px;border-radius:6px;color:#fff;font-size:11px;font-weight:700;}
+  details.rl-fold{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:var(--panel);}
+  details.rl-fold>summary{cursor:pointer;padding:11px 12px;font-weight:700;font-size:13.5px;list-style:none;}
+  details.rl-fold>summary::-webkit-details-marker{display:none;}
+  details.rl-fold>summary::after{content:' ▸';color:var(--sub);font-weight:400;}
+  details.rl-fold[open]>summary::after{content:' ▾';}
+  details.rl-fold>.card{margin:0;border:0;box-shadow:none;}
+  details.rl-info{margin-top:6px;font-size:12px;}
+  details.rl-info>summary{cursor:pointer;color:var(--sub);}
+</style>
+<script>
+(function(){
+  const E = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const H = 3600000;
+  function ops(){ try{ return (typeof OPS_STATUS_DATA!=='undefined' && OPS_STATUS_DATA) || null; }catch(e){ return null; } }
+  function nearEarnings(){
+    try{ return allTickers().map(t=>({t, info: earningsDdayInfo(t)})).filter(x=>x.info && x.info.phase==='upcoming').sort((a,b)=>a.info.daysUntil-b.info.daysUntil); }catch(e){ return []; }
+  }
+  function groupBacklog(detail){
+    const m = {}; const re = /([A-Z]{1,5})\((\d+)일/g; let x;
+    while((x = re.exec(String(detail||'')))){ const t=x[1], d=+x[2]; m[t]=Math.max(m[t]||0,d); }
+    return Object.entries(m).sort((a,b)=>b[1]-a[1]);
+  }
+  function epsStale(){
+    try{
+      const D = (typeof EPS_DATA!=='undefined') ? EPS_DATA : null; if(!D) return [];
+      const lim = (typeof PV_CONSENSUS_STALE_DAYS!=='undefined') ? PV_CONSENSUS_STALE_DAYS : 14;
+      const out=[]; for(const t in D){ const u=D[t]&&D[t].updatedAt; if(!u) continue; const age=(Date.now()-new Date(u).getTime())/86400000; if(age>lim) out.push([t,Math.round(age)]); }
+      return out.sort((a,b)=>b[1]-a[1]);
+    }catch(e){ return []; }
+  }
+  function sourceWarn(){
+    try{
+      const S = DATA_STATUS.sources, out=[];
+      for(const k in S){ const v=S[k]; const crit=(v.criticalAfterHours||24)*H;
+        const old = v.lastSuccessAt ? (Date.now()-v.lastSuccessAt*1000) > crit : true;
+        if((v.status && v.status!=='ok') || old) out.push({label:v.label, err:v.lastError, old, hrs: v.lastSuccessAt?Math.round((Date.now()-v.lastSuccessAt*1000)/H):null}); }
+      return out;
+    }catch(e){ return []; }
+  }
+  function dataAgeHrs(){ try{ return Math.round((Date.now()-DATA_STATUS.generatedAt*1000)/H); }catch(e){ return null; } }
+  const chip = (t, txt) => `<span class="rl-chip" onclick="event.stopPropagation();openDetail('${E(t)}')">${E(txt||t)}</span>`;
+
+  function renderLight(){
+    const tabs = document.getElementById('pageTabs'); if(!tabs) return;
+    let light = document.getElementById('rlLight'), panel = document.getElementById('rlPanel');
+    if(!light){ light=document.createElement('div'); light.id='rlLight'; light.className='rl-light'; tabs.parentNode.insertBefore(light, tabs);
+      panel=document.createElement('div'); panel.id='rlPanel'; panel.className='rl-panel'; tabs.parentNode.insertBefore(panel, tabs);
+      light.onclick=()=>{ panel.classList.toggle('open'); const c=light.querySelector('.rl-caret'); if(c) c.textContent = panel.classList.contains('open')?'접기 ▴':'자세히 ▾'; }; }
+    const O = ops(); const items = (O && O.items) || [];
+    const cut = (s,n) => { s=String(s||''); return s.length>n ? s.slice(0,n)+'…' : s; };
+    const sys = items.filter(i=>i.kind==='system' && i.status==='red');
+    const genMs = O ? Date.parse(O.generatedAt||'') : NaN;
+    const opsStale = !O || !isFinite(genMs) || (Date.now()-genMs) > 26*H;
+    // [다듬기 2] 같은 원인(자동 실행 멈춤)인 '마지막 정상 완료'·'루프 진행'·'루프 개수'는 한 줄로 합친다.
+    const RUN_KEYS = ['last_success','loop_progress','loop_count'];
+    const runItems = sys.filter(i=>RUN_KEYS.includes(i.key));
+    const sysGroups = [];
+    if(opsStale) sysGroups.push({short:'운영 점검 멈춤', label:'운영 점검 멈춤', detail: O ? `마지막 점검 ${String(O.generatedAt||'?').slice(0,16).replace('T',' ')} (26시간 초과)` : '운영 상태 파일 없음', sub:[]});
+    if(runItems.length){
+      const ls = items.find(i=>i.key==='last_success');
+      const m = ls && String(ls.detail||'').match(/(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})/);
+      const since = m ? `${+m[2]}/${+m[3]} ${m[4]}` : '';
+      const noLoop = runItems.some(i=>i.key==='loop_count');
+      sysGroups.push({short:`자동 실행 멈춤${since?`(${since.split(' ')[0]}~)`:''}`,
+        label:`자동 실행 멈춤${since?`(${since} 마지막 정상 완료~`:'('}${noLoop?', watchdog 루프 없음':''})`,
+        detail:'', sub: runItems});
+    }
+    for(const i of sys){
+      if(RUN_KEYS.includes(i.key)) continue;
+      let short = i.label;
+      if(i.key==='price_map_daily_run'){ const mm=String(i.detail||'').match(/(\d+)거래일 뒤처짐/); short = mm ? `가격지도 ${mm[1]}거래일 정지` : '가격지도 정지'; }
+      else if(i.key==='telegram_send') short='알림 전송 불가';
+      else if(i.key==='zero_byte_files') short='핵심 파일 손상';
+      else if(i.key==='disk_space') short='디스크 부족';
+      sysGroups.push({short, label:i.label, detail:i.detail, sub:[]});
+    }
+    const PRI = s => /운영 점검/.test(s)?0:/자동 실행/.test(s)?1:/가격지도/.test(s)?2:/알림/.test(s)?3:9;
+    sysGroups.sort((a,b)=>PRI(a.short)-PRI(b.short));
+    // [다듬기 3] 노란색 = 사람이 할 일이 있는 것만. 상태 설명성 항목은 ℹ️ 자료 상태로.
+    const ACTION_KEYS = ['evidence_review_backlog','eps','quarterly_cashflow_gap'];
+    const dataItems = items.filter(i=>i.kind!=='system' && (i.status==='red'||i.status==='yellow'));
+    const actionItems = dataItems.filter(i=>ACTION_KEYS.includes(i.key));
+    const infoItems = dataItems.filter(i=>!ACTION_KEYS.includes(i.key));
+    const eps = epsStale(); const src = sourceWarn(); const er = nearEarnings();
+    const nWarn = actionItems.filter(i=>!(i.key==='eps' && eps.length)).length + (eps.length?1:0);
+    const caretTxt = panel.classList.contains('open') ? '접기 ▴' : '자세히 ▾';
+    // [다듬기 1] 탭 위는 한 줄 요약만(기본 접힘). 상세는 '자세히'를 눌러야 보인다.
+    const sysShort = sysGroups.map(g=>g.short);
+    const sysTxt = sysGroups.length
+      ? `🔴 시스템 장애 ${sysGroups.length} — ${E(sysShort.slice(0,2).join(' · '))}${sysShort.length>2?` 외 ${sysShort.length-2}`:''}`
+      : '🟢 시스템 정상';
+    light.innerHTML = `<span style="color:${sysGroups.length?'#b3261e':'#2f5b3c'}">${sysTxt}</span>`
+      + `<span style="color:${nWarn?'#876000':'var(--sub)'}">${nWarn?'🟡':'⚪'} 확인 필요 ${nWarn}</span>`
+      + (er.length?`<span>📅 실적 ${E(er[0].t)} D-${er[0].info.daysUntil}${er.length>1?` 외 ${er.length-1}`:''}</span>`:'')
+      + `<span class="rl-caret">${caretTxt}</span>`;
+    let h='';
+    if(sysGroups.length){
+      h += `<div class="rl-sec" style="color:#b3261e">🔴 시스템 장애 — 자동 갱신·알림이 멈췄을 수 있어요</div>`;
+      h += sysGroups.map(g=> g.sub.length
+        ? `<div class="rl-row"><b>${E(g.label)}</b><details class="rl-info" style="margin-top:2px;"><summary>상세 ${g.sub.length}줄</summary>${g.sub.map(i=>`<div class="sub">· ${E(i.label)}: ${E(cut(i.detail,110))}</div>`).join('')}</details></div>`
+        : `<div class="rl-row"><b>${E(g.label)}</b> · <span class="sub">${E(cut(g.detail,110))}</span></div>`).join('');
+    }
+    if(nWarn){
+      h += `<div class="rl-sec" style="color:#876000">🟡 확인 필요 — 사람이 처리할 일</div>`;
+      if(eps.length) h += `<div class="rl-row"><b>EPS 전망 갱신 멈춤</b> ${eps.length}종목 · 최장 ${eps[0][1]}일<br>${eps.map(([t])=>chip(t)).join(' ')}</div>`;
+      for(const i of actionItems){
+        if(i.key==='eps' && eps.length) continue;
+        if(i.key==='evidence_review_backlog'){
+          const g = groupBacklog(i.detail);
+          h += `<div class="rl-row"><b>근거 승인 대기</b> ${g.length}종목 · 최장 ${g.length?g[0][1]:0}일<br>${g.map(([t,d])=>chip(t, `${t} ${d}일`)).join(' ')}</div>`;
+        } else {
+          h += `<div class="rl-row"><b>${E(i.label)}</b> · <span class="sub">${E(cut(i.detail,90))}</span></div>`;
+        }
+      }
+    }
+    const age = dataAgeHrs();
+    h += `<div class="rl-sec">ℹ️ 자료 상태</div><div class="rl-row sub">데이터 생성 ${age!=null?age+'시간 전':'확인불가'}${O?` · 운영 점검 ${E(String(O.generatedAt||'').slice(5,16).replace('T',' '))}`:''}</div>`;
+    if(src.length) h += `<div class="rl-row sub">수집 지연·부분 실패: ${src.map(s=>E(s.label)+(s.hrs!=null?` ${s.hrs}시간`:'')).join(' · ')}</div>`;
+    h += infoItems.map(i=>`<div class="rl-row sub">${E(i.label)}: ${E(cut(i.detail,90))}</div>`).join('');
+    if(er.length) h += `<div class="rl-sec">📅 7일 안 실적 발표</div><div class="rl-row">${er.map(x=>chip(x.t, `${x.t} D-${x.info.daysUntil} ${x.info.date.slice(5).replace('-','/')}${x.info.hourLabel?' '+x.info.hourLabel:''}`)).join(' ')}</div>`;
+    panel.innerHTML = h;
+  }
+
+  const ACT_ORDER = ['적극 모아가기','분할매수','관망(적정가 근처)','신규 추격 금지'];
+  const ACT_COL = {'적극 모아가기':'#1e6b3a','분할매수':'#2f7d4f','관망(적정가 근처)':'#5b6472','신규 추격 금지':'#a3402a'};
+  const ACT_OPEN_DEFAULT = {'적극 모아가기':true,'분할매수':true};
+  const grpOpen = {};
+  function lastClose(t){ try{ const p=PRICES_DATA[t]; const c=p.closes; if(Array.isArray(c)&&c.length) return {price:c[c.length-1], date:(p.dates||[]).slice(-1)[0]}; }catch(e){} return null; }
+  function renderGlance(){
+    const P = (typeof PRICE_MAP_DATA!=='undefined') ? PRICE_MAP_DATA : null;
+    const pageD = document.getElementById('pageDashboard'); if(!P || !P.tickers || !pageD) return;
+    let card = document.getElementById('rlGlance');
+    if(!card){ card=document.createElement('div'); card.className='card'; card.id='rlGlance'; pageD.insertBefore(card, pageD.firstElementChild); }
+    const R = (typeof results!=='undefined' && results) ? results : {};
+    const rows=[]; let live=0, closeDate=null;
+    for(const t in P.tickers){
+      const pm=P.tickers[t]; const r=R[t];
+      let liveR=null;
+      if(r && typeof r.price==='number' && isFinite(r.price)){ liveR=r; live++; }
+      else { const lc=lastClose(t); if(lc){ liveR={price:lc.price, ticker:t}; closeDate=lc.date; } }
+      let pd=null; try{ pd=resolvePmDisplay(pm, liveR); }catch(e){}
+      pd = pd || {displayPrice:pm.currentPrice, ratio:pm.ratio, action:pm.action, modelCheckNeeded:pm.modelCheckNeeded};
+      const act = String(pd.action||pm.action||'-').split(' · ')[0];
+      rows.push({t, price:pd.displayPrice, fair:pm.fairPrice, ratio:pd.ratio, act, check: !!pd.modelCheckNeeded || /모델 점검/.test(String(pd.action||'')), risk: !!pm.bizRiskBadge});
+    }
+    const eps = new Set(epsStale().map(x=>x[0]));
+    const M = P._meta || {}; const sd = M.session_date || M.as_of || '?';
+    const lastPx = closeDate || (Object.values(PRICES_DATA||{})[0]||{}).lastBarSessionDate;
+    const lagDays = (sd!=='?' && lastPx) ? Math.round((Date.parse(lastPx)-Date.parse(sd))/86400000) : 0;
+    const pxTxt = live ? `현재가 실시간·최근 종가(${live}종목 조회됨)` : `현재가 ${E(String(closeDate||'').slice(5).replace('-','/'))} 종가`;
+    let body='';
+    for(const a of ACT_ORDER.concat(['기타'])){
+      const g = rows.filter(r => a==='기타' ? !ACT_ORDER.includes(r.act) : r.act===a).sort((x,y)=>(x.ratio??9)-(y.ratio??9));
+      if(!g.length) continue;
+      const open = (a in grpOpen) ? grpOpen[a] : !!ACT_OPEN_DEFAULT[a];
+      body += `<tr class="rl-grp" data-g="${E(a)}"><td colspan="4"><span class="rl-act" style="background:${ACT_COL[a]||'#5b6472'}">${E(a)}</span> ${g.length}종목 <span class="sub" style="font-weight:400;">${open?'▾':'▸ '+g.map(r=>r.t).join(' ')}</span></td></tr>`;
+      if(open) body += g.map(r=>`<tr class="rl-r" onclick="openDetail('${E(r.t)}')"><td><b>${E(r.t)}</b>${r.check?' <span title="적정가/현재가 비율이 정상 범위 밖 - 모델 점검 필요" style="color:#b3261e">⚠</span>':''}${r.risk?' <span title="사업 경고(현금흐름 등)" style="color:#b3261e">●</span>':''}${eps.has(r.t)?' <span title="EPS 전망 자료 갱신 멈춤" style="color:#876000">⏳</span>':''}</td>
+        <td class="n">${r.price!=null?'$'+r.price.toFixed(2):'-'}</td><td class="n">${r.fair!=null?'$'+Math.round(r.fair).toLocaleString():'-'}</td>
+        <td class="n" style="color:${r.ratio!=null&&r.ratio<1?'#2f7d4f':'#a3402a'}">${r.ratio!=null?((r.ratio-1)*100>=0?'+':'')+((r.ratio-1)*100).toFixed(0)+'%':'-'}</td></tr>`).join('');
+    }
+    const lagWarn = lagDays > 5 ? `<div style="margin:4px 0 2px;padding:5px 8px;border-radius:6px;background:#fdecea;color:#b3261e;font-size:11.5px;font-weight:700;">⚠ 적정가가 ${E(sd)} 기준이라 오래됐어요(가격지도 갱신 멈춤) — 행동은 현재가로만 다시 고른 값</div>` : '';
+    card.innerHTML = `<h2 style="margin-bottom:2px;">39종목 한눈표 <span style="font-weight:400;font-size:11.5px;color:var(--sub);">${pxTxt} · 적정가 ${E(sd)}</span></h2>${lagWarn}
+      <table class="rl-tbl"><thead><tr><td class="sub">종목</td><td class="sub n">현재가</td><td class="sub n">적정가</td><td class="sub n">괴리</td></tr></thead><tbody>${body}</tbody></table>
+      <div class="sub" style="margin-top:6px;font-size:11px;">종목을 누르면 상세 · 묶음 제목을 누르면 펼치기/접기 · ⚠ 모델 점검 필요 · ● 사업 경고 · ⏳ EPS 전망 갱신 멈춤</div>`;
+    card.querySelectorAll('tr.rl-grp').forEach(tr=>tr.onclick=()=>{ const a=tr.getAttribute('data-g'); const cur=(a in grpOpen)?grpOpen[a]:!!ACT_OPEN_DEFAULT[a]; grpOpen[a]=!cur; renderGlance(); });
+  }
+  function renderChanges(){
+    const pageD = document.getElementById('pageDashboard'); const g=document.getElementById('rlGlance'); if(!pageD) return;
+    let card = document.getElementById('rlChanges');
+    if(!card){ card=document.createElement('div'); card.className='card'; card.id='rlChanges'; pageD.insertBefore(card, g ? g.nextSibling : pageD.firstElementChild); }
+    let h = `<h2 style="margin-bottom:2px;">오늘 바뀐 판정</h2>`;
+    try{
+      const D = VERDICT_CHANGE_TODAY_DATA; const ch=(D&&D.changed)||[];
+      if(!ch.length) h += `<div class="sub">바뀐 종목 없음</div>`;
+      h += ch.map(c=>{ const p=[];
+        if((c.oldTier||'')!==(c.newTier||'')) p.push(`${E(c.oldTier||'-')} → <b>${E(c.newTier||'-')}</b>`);
+        if((c.oldLabel||'')!==(c.newLabel||'')) p.push(`가격 ${E(c.oldLabel||'-')} → <b>${E(c.newLabel||'-')}</b>`);
+        return `<div class="rl-row" style="cursor:pointer" onclick="openDetail('${E(c.ticker)}')"><b>${E(c.ticker)}</b> · ${p.join(' · ')}</div>`; }).join('');
+      if(D && D.curDate) h += `<div class="sub" style="font-size:11px;margin-top:4px;">${E(D.prevDate)} → ${E(D.curDate)} 장 마감 기준 비교</div>`;
+    }catch(e){ h += `<div class="sub">자료 없음</div>`; }
+    card.innerHTML = h;
+  }
+  function fold(el, title){
+    if(!el || el.closest('details.rl-fold')) return;
+    const d=document.createElement('details'); d.className='rl-fold';
+    const s=document.createElement('summary'); s.innerHTML=title; d.appendChild(s);
+    el.parentNode.insertBefore(d, el); d.appendChild(el);
+    const sync=()=>{ d.style.display = (el.style.display==='none') ? 'none' : ''; }; sync();
+    try{ new MutationObserver(sync).observe(el,{attributes:true,attributeFilter:['style']}); }catch(e){}
+  }
+  function infoFold(el, title){
+    if(!el || el.closest('details.rl-info')) return;
+    const d=document.createElement('details'); d.className='rl-info'; d.innerHTML=`<summary>ⓘ ${title}</summary>`;
+    el.parentNode.insertBefore(d, el); d.appendChild(el);
+  }
+  function layout(){
+    try{ renderLight(); }catch(e){ console.warn('rl light', e); }
+    try{ renderGlance(); renderChanges(); }catch(e){ console.warn('rl glance', e); }
+    try{
+      const pageD=document.getElementById('pageDashboard'); const ch=document.getElementById('rlChanges');
+      const ec=document.getElementById('earningsCalCard');
+      if(ec && ch && ch.nextSibling!==ec){ pageD.insertBefore(ec, ch.nextSibling); const h2=ec.querySelector('h2'); if(h2) h2.innerHTML='실적 발표 일정 <span style="font-weight:400;font-size:11.5px;color:var(--sub);">(향후 5주)</span>'; }
+      fold(document.getElementById('marketCard'), '🌐 시장 환경 · 트라이팟');
+      fold(document.getElementById('verdictScorecardCard'), '📊 판정 성적표');
+      document.querySelectorAll('#compareTableCard .glossary > div').forEach(el=>{
+        const t=el.innerText||'';
+        if(/2026-09-29 재검증/.test(t)) infoFold(el, '2026-09-29 재검증 결과 (S&P500 확대 검증)');
+        else if(/왜 이렇게 바꿨나/.test(t)) infoFold(el, '왜 이렇게 바꿨나 · 생존편향 등 꼭 기억할 것');
+      });
+    }catch(e){ console.warn('rl fold', e); }
+  }
+  // 스캔이 끝나 재검토 카드가 다시 그려질 때 한눈표도 실시간 가격으로 다시 그린다(표시만).
+  try{
+    if(typeof renderPriceValidityExceptionQueue==='function'){
+      const _orig = renderPriceValidityExceptionQueue;
+      renderPriceValidityExceptionQueue = function(){ const r=_orig.apply(this, arguments); try{ renderGlance(); }catch(e){} return r; };
+    }
+  }catch(e){}
+  layout();
+  setInterval(()=>{ try{ renderLight(); }catch(e){} }, 5*60*1000);
+})();
+</script>
+
 </body>
 </html>
