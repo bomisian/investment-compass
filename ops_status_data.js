@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-07T20:15:44+09:00",
+  "generatedAt": "2026-12-07T21:35:44+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "red",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-01 08:32 (155.7시간 전, 기준 3시간)",
+      "detail": "2026-12-01 08:32 (157.1시간 전, 기준 3시간)",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "red",
       "label": "루프 진행",
-      "detail": "'generate_dashboard_connection' 단계에서 9313분째 멈춤(기준 45분)",
+      "detail": "'generate_dashboard_connection' 단계에서 9393분째 멈춤(기준 45분)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-07 09:01 생성 → 거래일 2026-12-04 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-07 21:13 생성 → 거래일 2026-12-04 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -125,28 +125,28 @@ const OPS_STATUS_DATA = {
       "key": "ttm_eps_rule",
       "status": "yellow",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 10종목 / 자동 복귀(검증 미완): ASML",
+      "detail": "분기 합 25종목 · 기존 값·없음 14종목 · 적정가 변화 6종목 / 자동 복귀(검증 미완): ANET",
       "kind": "data"
     },
     {
       "key": "earnings_reflection",
       "status": "yellow",
       "label": "실적 반영 상태(가격지도)",
-      "detail": "가격지도 반영 대기 3종목: AMAT(11/12 발표, 최신 2026-12-31 / 반영 2026-10-31), NVDA(11/17 발표, 최신 2026-12-31 / 반영 2026-07-26), MRVL(11/02 발표, 최신 2026-09-30 / 반영 2026-08-01) / EPS 컨센서스가 발표 전 추정치 1종목: NVDA",
+      "detail": "가격지도 반영 대기 4종목: AMAT(11/12 발표, 최신 2026-12-31 / 반영 2026-10-31), NVDA(11/17 발표, 최신 2026-12-31 / 반영 2026-10-31), MRVL(12/01 발표, 최신 2026-12-31 / 반영 2026-10-31), CRM(12/02 발표, 최신 2026-12-31 / 반영 2026-10-31)",
       "kind": "data"
     },
     {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
-      "detail": "계산 33/39종목 · 계산 불가 0종목 · 10년물 5.1%(2026-11-17, fresh) · 생성 2026-11-19T06:22",
+      "detail": "계산 33/39종목 · 계산 불가 0종목 · 10년물 5.08%(2026-12-03, fresh) · 생성 2026-12-07T21:13",
       "kind": "data"
     },
     {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/07 20:15)",
+      "detail": "정상(마지막 성공 12/07 21:35)",
       "kind": "system"
     },
     {
@@ -158,9 +158,9 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "zero_byte_files",
-      "status": "red",
+      "status": "green",
       "label": "핵심 파일 손상(0바이트)",
-      "detail": "eps_input_history.json(0바이트) - 읽는 작업이 실패함, 확인 필요",
+      "detail": "16개 핵심 파일 정상",
       "kind": "system"
     },
     {
@@ -172,16 +172,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "price_map_daily_run",
-      "status": "red",
+      "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-11-18(기대 2026-12-04, 11거래일 뒤처짐) / 39종목 확정 봉 준비됨(엔진 실행 실패 가능 - buy_signal.log 확인) / 최근 실패 242회+, 마지막 2026-12-07 09:01: 이력 쓰기 전 정합성 검증: 통과 / ne 352, in loads",
+      "detail": "마지막 성공 세션 2026-12-04(기대 2026-12-04, 실행 2026-12-07 21:13:52)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-07 09:00 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-07 21:02 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
