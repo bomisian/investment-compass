@@ -4,12 +4,12 @@
 const INSIDER_DATA = {
   "QQQ": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "SPY": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "MSFT": {
@@ -20,7 +20,8 @@ const INSIDER_DATA = {
         "transactionPrice": 531,
         "transactionDate": "2026-11-10",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000234"
       },
       {
         "name": "Hood Amy",
@@ -28,7 +29,8 @@ const INSIDER_DATA = {
         "transactionPrice": 544.9467,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000232"
       },
       {
         "name": "Hood Amy",
@@ -36,7 +38,8 @@ const INSIDER_DATA = {
         "transactionPrice": 544.2359,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000232"
       },
       {
         "name": "Hood Amy",
@@ -44,7 +47,8 @@ const INSIDER_DATA = {
         "transactionPrice": 546.5084,
         "transactionDate": "2026-10-13",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000226"
       },
       {
         "name": "Hood Amy",
@@ -52,7 +56,8 @@ const INSIDER_DATA = {
         "transactionPrice": 545.7722,
         "transactionDate": "2026-10-13",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000226"
       },
       {
         "name": "Hood Amy",
@@ -60,7 +65,8 @@ const INSIDER_DATA = {
         "transactionPrice": 544.8001,
         "transactionDate": "2026-10-13",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000226"
       },
       {
         "name": "Hood Amy",
@@ -68,7 +74,8 @@ const INSIDER_DATA = {
         "transactionPrice": 500.783,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000212"
       },
       {
         "name": "Hood Amy",
@@ -76,7 +83,8 @@ const INSIDER_DATA = {
         "transactionPrice": 500.1135,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000212"
       },
       {
         "name": "Hood Amy",
@@ -84,7 +92,8 @@ const INSIDER_DATA = {
         "transactionPrice": 498.8845,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000212"
       },
       {
         "name": "Hood Amy",
@@ -92,7 +101,8 @@ const INSIDER_DATA = {
         "transactionPrice": 497.7849,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000212"
       },
       {
         "name": "Hood Amy",
@@ -100,7 +110,8 @@ const INSIDER_DATA = {
         "transactionPrice": 496.9118,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000212"
       },
       {
         "name": "Hood Amy",
@@ -108,10 +119,11 @@ const INSIDER_DATA = {
         "transactionPrice": 495.974,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000789019-26-000212"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "GOOGL": {
@@ -122,7 +134,8 @@ const INSIDER_DATA = {
         "transactionPrice": 291.67,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-485640"
       },
       {
         "name": "Hennessy John L.",
@@ -130,7 +143,8 @@ const INSIDER_DATA = {
         "transactionPrice": 300,
         "transactionDate": "2026-11-12",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-463983"
       },
       {
         "name": "ARNOLD FRANCES",
@@ -138,7 +152,8 @@ const INSIDER_DATA = {
         "transactionPrice": 284,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-442116"
       },
       {
         "name": "ARNOLD FRANCES",
@@ -146,10 +161,11 @@ const INSIDER_DATA = {
         "transactionPrice": 340.45,
         "transactionDate": "2026-09-30",
         "filingDate": "2026-10-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-412669"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "AMZN": {
@@ -160,7 +176,8 @@ const INSIDER_DATA = {
         "transactionPrice": 254.52,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000060"
       },
       {
         "name": "Zapolsky David",
@@ -168,7 +185,8 @@ const INSIDER_DATA = {
         "transactionPrice": 252.23,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Garman Matthew S",
@@ -176,7 +194,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.68,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -184,7 +203,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.1289,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -192,7 +212,8 @@ const INSIDER_DATA = {
         "transactionPrice": 258.7133,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -200,7 +221,8 @@ const INSIDER_DATA = {
         "transactionPrice": 257.4869,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -208,7 +230,8 @@ const INSIDER_DATA = {
         "transactionPrice": 256.7651,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -216,7 +239,8 @@ const INSIDER_DATA = {
         "transactionPrice": 255.6311,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -224,7 +248,8 @@ const INSIDER_DATA = {
         "transactionPrice": 254.5492,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -232,7 +257,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.5526,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Garman Matthew S",
@@ -240,7 +266,8 @@ const INSIDER_DATA = {
         "transactionPrice": 252.7204,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002024813-26-000012"
       },
       {
         "name": "Herrington Douglas J",
@@ -248,7 +275,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.47,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -256,7 +284,8 @@ const INSIDER_DATA = {
         "transactionPrice": 259.992,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -264,7 +293,8 @@ const INSIDER_DATA = {
         "transactionPrice": 258.6,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -272,7 +302,8 @@ const INSIDER_DATA = {
         "transactionPrice": 257.7433,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -280,7 +311,8 @@ const INSIDER_DATA = {
         "transactionPrice": 256.4267,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -288,7 +320,8 @@ const INSIDER_DATA = {
         "transactionPrice": 255.1142,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -296,7 +329,8 @@ const INSIDER_DATA = {
         "transactionPrice": 254.2526,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -304,7 +338,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.2782,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Herrington Douglas J",
@@ -312,7 +347,8 @@ const INSIDER_DATA = {
         "transactionPrice": 252.0418,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000032"
       },
       {
         "name": "Olsavsky Brian T",
@@ -320,7 +356,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001639902-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -328,7 +365,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.2563,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -336,7 +374,8 @@ const INSIDER_DATA = {
         "transactionPrice": 258.9664,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -344,7 +383,8 @@ const INSIDER_DATA = {
         "transactionPrice": 257.4372,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -352,7 +392,8 @@ const INSIDER_DATA = {
         "transactionPrice": 256.6645,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -360,7 +401,8 @@ const INSIDER_DATA = {
         "transactionPrice": 255.5106,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -368,7 +410,8 @@ const INSIDER_DATA = {
         "transactionPrice": 254.3681,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -376,7 +419,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.3538,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Zapolsky David",
@@ -384,7 +428,8 @@ const INSIDER_DATA = {
         "transactionPrice": 252.3256,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001557979-26-000010"
       },
       {
         "name": "Jassy Andrew R",
@@ -392,7 +437,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.0294,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -400,7 +446,8 @@ const INSIDER_DATA = {
         "transactionPrice": 258.9595,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -408,7 +455,8 @@ const INSIDER_DATA = {
         "transactionPrice": 257.7995,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -416,7 +464,8 @@ const INSIDER_DATA = {
         "transactionPrice": 257.1777,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -424,7 +473,8 @@ const INSIDER_DATA = {
         "transactionPrice": 255.9831,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -432,7 +482,8 @@ const INSIDER_DATA = {
         "transactionPrice": 255.1212,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -440,7 +491,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.9919,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -448,7 +500,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.0925,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Jassy Andrew R",
@@ -456,7 +509,8 @@ const INSIDER_DATA = {
         "transactionPrice": 251.5436,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001374545-26-000012"
       },
       {
         "name": "Reynolds Shelley",
@@ -464,7 +518,8 @@ const INSIDER_DATA = {
         "transactionPrice": 261.52,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -472,7 +527,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.2,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -480,7 +536,8 @@ const INSIDER_DATA = {
         "transactionPrice": 259.77,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -488,7 +545,8 @@ const INSIDER_DATA = {
         "transactionPrice": 258.14,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -496,7 +554,8 @@ const INSIDER_DATA = {
         "transactionPrice": 256.87,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -504,7 +563,8 @@ const INSIDER_DATA = {
         "transactionPrice": 256.16,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -512,7 +572,8 @@ const INSIDER_DATA = {
         "transactionPrice": 254.819,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -520,7 +581,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.9933,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -528,7 +590,8 @@ const INSIDER_DATA = {
         "transactionPrice": 253.0627,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Reynolds Shelley",
@@ -536,7 +599,8 @@ const INSIDER_DATA = {
         "transactionPrice": 251.8025,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000058"
       },
       {
         "name": "Huttenlocher Daniel P",
@@ -544,7 +608,8 @@ const INSIDER_DATA = {
         "transactionPrice": 259.63,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001018724-26-000056"
       },
       {
         "name": "Herrington Douglas J",
@@ -552,7 +617,8 @@ const INSIDER_DATA = {
         "transactionPrice": 262.5144,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000030"
       },
       {
         "name": "Herrington Douglas J",
@@ -560,7 +626,8 @@ const INSIDER_DATA = {
         "transactionPrice": 261.7333,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000030"
       },
       {
         "name": "Herrington Douglas J",
@@ -568,7 +635,8 @@ const INSIDER_DATA = {
         "transactionPrice": 260.7859,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000030"
       },
       {
         "name": "Herrington Douglas J",
@@ -576,7 +644,8 @@ const INSIDER_DATA = {
         "transactionPrice": 259.6232,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000030"
       },
       {
         "name": "Herrington Douglas J",
@@ -584,7 +653,8 @@ const INSIDER_DATA = {
         "transactionPrice": 243.47,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000028"
       },
       {
         "name": "Herrington Douglas J",
@@ -592,10 +662,11 @@ const INSIDER_DATA = {
         "transactionPrice": 251.5,
         "transactionDate": "2026-10-01",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001936006-26-000026"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "META": {
@@ -606,7 +677,8 @@ const INSIDER_DATA = {
         "transactionPrice": 630.99,
         "transactionDate": "2026-11-30",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018755"
       },
       {
         "name": "Olivan Javier",
@@ -614,7 +686,8 @@ const INSIDER_DATA = {
         "transactionPrice": 630.99,
         "transactionDate": "2026-11-30",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018755"
       },
       {
         "name": "Olivan Javier",
@@ -622,7 +695,8 @@ const INSIDER_DATA = {
         "transactionPrice": 630.99,
         "transactionDate": "2026-11-30",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018755"
       },
       {
         "name": "Olivan Javier",
@@ -630,7 +704,8 @@ const INSIDER_DATA = {
         "transactionPrice": 630.99,
         "transactionDate": "2026-11-30",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018755"
       },
       {
         "name": "Olivan Javier",
@@ -638,7 +713,8 @@ const INSIDER_DATA = {
         "transactionPrice": 630.99,
         "transactionDate": "2026-11-30",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018755"
       },
       {
         "name": "Olivan Javier",
@@ -646,7 +722,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018246"
       },
       {
         "name": "Olivan Javier",
@@ -654,7 +731,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018246"
       },
       {
         "name": "Olivan Javier",
@@ -662,7 +740,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018246"
       },
       {
         "name": "Olivan Javier",
@@ -670,7 +749,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018246"
       },
       {
         "name": "Olivan Javier",
@@ -678,7 +758,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-018246"
       },
       {
         "name": "LI SUSAN J",
@@ -686,7 +767,8 @@ const INSIDER_DATA = {
         "transactionPrice": 625.96,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "LI SUSAN J",
@@ -694,7 +776,8 @@ const INSIDER_DATA = {
         "transactionPrice": 625.2964,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "LI SUSAN J",
@@ -702,7 +785,8 @@ const INSIDER_DATA = {
         "transactionPrice": 624.1334,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "LI SUSAN J",
@@ -710,7 +794,8 @@ const INSIDER_DATA = {
         "transactionPrice": 623.1286,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "LI SUSAN J",
@@ -718,7 +803,8 @@ const INSIDER_DATA = {
         "transactionPrice": 622.1192,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "LI SUSAN J",
@@ -726,7 +812,8 @@ const INSIDER_DATA = {
         "transactionPrice": 621.1674,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "LI SUSAN J",
@@ -734,7 +821,8 @@ const INSIDER_DATA = {
         "transactionPrice": 620.2521,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017904"
       },
       {
         "name": "Mahoney Curtis J.",
@@ -742,7 +830,8 @@ const INSIDER_DATA = {
         "transactionPrice": 625,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017902"
       },
       {
         "name": "Bosworth Andrew",
@@ -750,7 +839,8 @@ const INSIDER_DATA = {
         "transactionPrice": 625,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017900"
       },
       {
         "name": "Olivan Javier",
@@ -758,7 +848,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640.39,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017696"
       },
       {
         "name": "Olivan Javier",
@@ -766,7 +857,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640.39,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017696"
       },
       {
         "name": "Olivan Javier",
@@ -774,7 +866,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640.39,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017696"
       },
       {
         "name": "Olivan Javier",
@@ -782,7 +875,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640.39,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017696"
       },
       {
         "name": "Olivan Javier",
@@ -790,7 +884,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640.39,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017696"
       },
       {
         "name": "LI SUSAN J",
@@ -798,7 +893,8 @@ const INSIDER_DATA = {
         "transactionPrice": 641.69,
         "transactionDate": "2026-11-15",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017701"
       },
       {
         "name": "Olivan Javier",
@@ -806,7 +902,8 @@ const INSIDER_DATA = {
         "transactionPrice": 631.03,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017398"
       },
       {
         "name": "Olivan Javier",
@@ -814,7 +911,8 @@ const INSIDER_DATA = {
         "transactionPrice": 631.03,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017398"
       },
       {
         "name": "Olivan Javier",
@@ -822,7 +920,8 @@ const INSIDER_DATA = {
         "transactionPrice": 631.03,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017398"
       },
       {
         "name": "Olivan Javier",
@@ -830,7 +929,8 @@ const INSIDER_DATA = {
         "transactionPrice": 631.03,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017398"
       },
       {
         "name": "Olivan Javier",
@@ -838,7 +938,8 @@ const INSIDER_DATA = {
         "transactionPrice": 631.03,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-017398"
       },
       {
         "name": "Olivan Javier",
@@ -846,7 +947,8 @@ const INSIDER_DATA = {
         "transactionPrice": 614.15,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016962"
       },
       {
         "name": "Olivan Javier",
@@ -854,7 +956,8 @@ const INSIDER_DATA = {
         "transactionPrice": 614.15,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016962"
       },
       {
         "name": "Olivan Javier",
@@ -862,7 +965,8 @@ const INSIDER_DATA = {
         "transactionPrice": 614.15,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016962"
       },
       {
         "name": "Olivan Javier",
@@ -870,7 +974,8 @@ const INSIDER_DATA = {
         "transactionPrice": 614.15,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016962"
       },
       {
         "name": "Olivan Javier",
@@ -878,7 +983,8 @@ const INSIDER_DATA = {
         "transactionPrice": 614.15,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016962"
       },
       {
         "name": "Andreessen Marc L",
@@ -886,7 +992,8 @@ const INSIDER_DATA = {
         "transactionPrice": 613.88,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -894,7 +1001,8 @@ const INSIDER_DATA = {
         "transactionPrice": 613.1,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -902,7 +1010,8 @@ const INSIDER_DATA = {
         "transactionPrice": 612.12,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -910,7 +1019,8 @@ const INSIDER_DATA = {
         "transactionPrice": 611.14,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -918,7 +1028,8 @@ const INSIDER_DATA = {
         "transactionPrice": 610.27,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -926,7 +1037,8 @@ const INSIDER_DATA = {
         "transactionPrice": 609.33,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -934,7 +1046,8 @@ const INSIDER_DATA = {
         "transactionPrice": 608.26,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Andreessen Marc L",
@@ -942,7 +1055,8 @@ const INSIDER_DATA = {
         "transactionPrice": 606.85,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001160077-26-000013"
       },
       {
         "name": "Alford Peggy",
@@ -950,7 +1064,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640,
         "transactionDate": "2026-10-26",
         "filingDate": "2026-10-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016314"
       },
       {
         "name": "Olivan Javier",
@@ -958,7 +1073,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640,
         "transactionDate": "2026-10-26",
         "filingDate": "2026-10-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016313"
       },
       {
         "name": "Olivan Javier",
@@ -966,7 +1082,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640,
         "transactionDate": "2026-10-26",
         "filingDate": "2026-10-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016313"
       },
       {
         "name": "Olivan Javier",
@@ -974,7 +1091,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640,
         "transactionDate": "2026-10-26",
         "filingDate": "2026-10-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016313"
       },
       {
         "name": "Olivan Javier",
@@ -982,7 +1100,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640,
         "transactionDate": "2026-10-26",
         "filingDate": "2026-10-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016313"
       },
       {
         "name": "Olivan Javier",
@@ -990,7 +1109,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640,
         "transactionDate": "2026-10-26",
         "filingDate": "2026-10-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-016313"
       },
       {
         "name": "Olivan Javier",
@@ -998,7 +1118,8 @@ const INSIDER_DATA = {
         "transactionPrice": 707.2,
         "transactionDate": "2026-10-19",
         "filingDate": "2026-10-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015980"
       },
       {
         "name": "Olivan Javier",
@@ -1006,7 +1127,8 @@ const INSIDER_DATA = {
         "transactionPrice": 707.2,
         "transactionDate": "2026-10-19",
         "filingDate": "2026-10-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015980"
       },
       {
         "name": "Olivan Javier",
@@ -1014,7 +1136,8 @@ const INSIDER_DATA = {
         "transactionPrice": 707.2,
         "transactionDate": "2026-10-19",
         "filingDate": "2026-10-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015980"
       },
       {
         "name": "Olivan Javier",
@@ -1022,7 +1145,8 @@ const INSIDER_DATA = {
         "transactionPrice": 707.2,
         "transactionDate": "2026-10-19",
         "filingDate": "2026-10-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015980"
       },
       {
         "name": "Olivan Javier",
@@ -1030,7 +1154,8 @@ const INSIDER_DATA = {
         "transactionPrice": 707.2,
         "transactionDate": "2026-10-19",
         "filingDate": "2026-10-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015980"
       },
       {
         "name": "Olivan Javier",
@@ -1038,7 +1163,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.1,
         "transactionDate": "2026-10-12",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015598"
       },
       {
         "name": "Olivan Javier",
@@ -1046,7 +1172,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.1,
         "transactionDate": "2026-10-12",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015598"
       },
       {
         "name": "Olivan Javier",
@@ -1054,7 +1181,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.1,
         "transactionDate": "2026-10-12",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015598"
       },
       {
         "name": "Olivan Javier",
@@ -1062,7 +1190,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.1,
         "transactionDate": "2026-10-12",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015598"
       },
       {
         "name": "Olivan Javier",
@@ -1070,7 +1199,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.1,
         "transactionDate": "2026-10-12",
         "filingDate": "2026-10-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015598"
       },
       {
         "name": "Olivan Javier",
@@ -1078,7 +1208,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.08,
         "transactionDate": "2026-10-05",
         "filingDate": "2026-10-07",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015324"
       },
       {
         "name": "Olivan Javier",
@@ -1086,7 +1217,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.08,
         "transactionDate": "2026-10-05",
         "filingDate": "2026-10-07",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015324"
       },
       {
         "name": "Olivan Javier",
@@ -1094,7 +1226,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.08,
         "transactionDate": "2026-10-05",
         "filingDate": "2026-10-07",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015324"
       },
       {
         "name": "Olivan Javier",
@@ -1102,7 +1235,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.08,
         "transactionDate": "2026-10-05",
         "filingDate": "2026-10-07",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015324"
       },
       {
         "name": "Olivan Javier",
@@ -1110,7 +1244,8 @@ const INSIDER_DATA = {
         "transactionPrice": 728.08,
         "transactionDate": "2026-10-05",
         "filingDate": "2026-10-07",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-015324"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1118,7 +1253,8 @@ const INSIDER_DATA = {
         "transactionPrice": 779.2765,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1126,7 +1262,8 @@ const INSIDER_DATA = {
         "transactionPrice": 778.3993,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1134,7 +1271,8 @@ const INSIDER_DATA = {
         "transactionPrice": 777.6616,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1142,7 +1280,8 @@ const INSIDER_DATA = {
         "transactionPrice": 776.5624,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1150,7 +1289,8 @@ const INSIDER_DATA = {
         "transactionPrice": 775.3185,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1158,7 +1298,8 @@ const INSIDER_DATA = {
         "transactionPrice": 779.3263,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1166,7 +1307,8 @@ const INSIDER_DATA = {
         "transactionPrice": 778.3554,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1174,7 +1316,8 @@ const INSIDER_DATA = {
         "transactionPrice": 777.6303,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1182,7 +1325,8 @@ const INSIDER_DATA = {
         "transactionPrice": 776.5564,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Zuckerberg Mark",
@@ -1190,7 +1334,8 @@ const INSIDER_DATA = {
         "transactionPrice": 775.3906,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-28",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014647"
       },
       {
         "name": "Cox Christopher K",
@@ -1198,7 +1343,8 @@ const INSIDER_DATA = {
         "transactionPrice": 725.0164,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014403"
       },
       {
         "name": "Cox Christopher K",
@@ -1206,7 +1352,8 @@ const INSIDER_DATA = {
         "transactionPrice": 700.4966,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014403"
       },
       {
         "name": "Olivan Javier",
@@ -1214,7 +1361,8 @@ const INSIDER_DATA = {
         "transactionPrice": 680.27,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014402"
       },
       {
         "name": "Olivan Javier",
@@ -1222,7 +1370,8 @@ const INSIDER_DATA = {
         "transactionPrice": 680.27,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014402"
       },
       {
         "name": "Olivan Javier",
@@ -1230,7 +1379,8 @@ const INSIDER_DATA = {
         "transactionPrice": 680.27,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014402"
       },
       {
         "name": "Olivan Javier",
@@ -1238,7 +1388,8 @@ const INSIDER_DATA = {
         "transactionPrice": 680.27,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014402"
       },
       {
         "name": "Olivan Javier",
@@ -1246,7 +1397,8 @@ const INSIDER_DATA = {
         "transactionPrice": 680.27,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014402"
       },
       {
         "name": "Cox Christopher K",
@@ -1254,7 +1406,8 @@ const INSIDER_DATA = {
         "transactionPrice": 675.2278,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014140"
       },
       {
         "name": "Olivan Javier",
@@ -1262,7 +1415,8 @@ const INSIDER_DATA = {
         "transactionPrice": 657.73,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014061"
       },
       {
         "name": "Olivan Javier",
@@ -1270,7 +1424,8 @@ const INSIDER_DATA = {
         "transactionPrice": 657.73,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014061"
       },
       {
         "name": "Olivan Javier",
@@ -1278,7 +1433,8 @@ const INSIDER_DATA = {
         "transactionPrice": 657.73,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014061"
       },
       {
         "name": "Olivan Javier",
@@ -1286,7 +1442,8 @@ const INSIDER_DATA = {
         "transactionPrice": 657.73,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014061"
       },
       {
         "name": "Olivan Javier",
@@ -1294,7 +1451,8 @@ const INSIDER_DATA = {
         "transactionPrice": 657.73,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-014061"
       },
       {
         "name": "Cox Christopher K",
@@ -1302,7 +1460,8 @@ const INSIDER_DATA = {
         "transactionPrice": 651.1496,
         "transactionDate": "2026-09-09",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-013860"
       },
       {
         "name": "Cox Christopher K",
@@ -1310,10 +1469,11 @@ const INSIDER_DATA = {
         "transactionPrice": 650.2121,
         "transactionDate": "2026-09-09",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000950103-26-013860"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "AAPL": {
@@ -1324,7 +1484,8 @@ const INSIDER_DATA = {
         "transactionPrice": 350.93,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-046868"
       },
       {
         "name": "Khan Sabih",
@@ -1332,7 +1493,8 @@ const INSIDER_DATA = {
         "transactionPrice": 356.26,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-046128"
       },
       {
         "name": "Khan Sabih",
@@ -1340,7 +1502,8 @@ const INSIDER_DATA = {
         "transactionPrice": 349.38,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-046128"
       },
       {
         "name": "Newstead Jennifer",
@@ -1348,7 +1511,8 @@ const INSIDER_DATA = {
         "transactionPrice": 347.56,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-045775"
       },
       {
         "name": "Newstead Jennifer",
@@ -1356,7 +1520,8 @@ const INSIDER_DATA = {
         "transactionPrice": 352.77,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-044952"
       },
       {
         "name": "LEVINSON ARTHUR D",
@@ -1364,7 +1529,8 @@ const INSIDER_DATA = {
         "transactionPrice": 353.43,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-044773"
       },
       {
         "name": "LEVINSON ARTHUR D",
@@ -1372,7 +1538,8 @@ const INSIDER_DATA = {
         "transactionPrice": 352.26,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-044773"
       },
       {
         "name": "Newstead Jennifer",
@@ -1380,7 +1547,8 @@ const INSIDER_DATA = {
         "transactionPrice": 351.36,
         "transactionDate": "2026-11-10",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-043484"
       },
       {
         "name": "Newstead Jennifer",
@@ -1388,7 +1556,8 @@ const INSIDER_DATA = {
         "transactionPrice": 325.75,
         "transactionDate": "2026-11-03",
         "filingDate": "2026-11-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-042149"
       },
       {
         "name": "Newstead Jennifer",
@@ -1396,7 +1565,8 @@ const INSIDER_DATA = {
         "transactionPrice": 343.36,
         "transactionDate": "2026-10-27",
         "filingDate": "2026-10-29",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-041201"
       },
       {
         "name": "Newstead Jennifer",
@@ -1404,7 +1574,8 @@ const INSIDER_DATA = {
         "transactionPrice": 339.62,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-22",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040540"
       },
       {
         "name": "Borders Ben",
@@ -1412,7 +1583,8 @@ const INSIDER_DATA = {
         "transactionPrice": 347.43,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040127"
       },
       {
         "name": "Borders Ben",
@@ -1420,7 +1592,8 @@ const INSIDER_DATA = {
         "transactionPrice": 346.22,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040127"
       },
       {
         "name": "Borders Ben",
@@ -1428,7 +1601,8 @@ const INSIDER_DATA = {
         "transactionPrice": 345.74,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040127"
       },
       {
         "name": "Borders Ben",
@@ -1436,7 +1610,8 @@ const INSIDER_DATA = {
         "transactionPrice": 344.18,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040127"
       },
       {
         "name": "Borders Ben",
@@ -1444,7 +1619,8 @@ const INSIDER_DATA = {
         "transactionPrice": 343.08,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040127"
       },
       {
         "name": "Parekh Kevan",
@@ -1452,7 +1628,8 @@ const INSIDER_DATA = {
         "transactionPrice": 347.46,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040126"
       },
       {
         "name": "Parekh Kevan",
@@ -1460,7 +1637,8 @@ const INSIDER_DATA = {
         "transactionPrice": 346.47,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040126"
       },
       {
         "name": "Parekh Kevan",
@@ -1468,7 +1646,8 @@ const INSIDER_DATA = {
         "transactionPrice": 345.66,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040126"
       },
       {
         "name": "Parekh Kevan",
@@ -1476,7 +1655,8 @@ const INSIDER_DATA = {
         "transactionPrice": 343.68,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040126"
       },
       {
         "name": "Parekh Kevan",
@@ -1484,7 +1664,8 @@ const INSIDER_DATA = {
         "transactionPrice": 342.66,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-040126"
       },
       {
         "name": "Newstead Jennifer",
@@ -1492,7 +1673,8 @@ const INSIDER_DATA = {
         "transactionPrice": 345,
         "transactionDate": "2026-10-13",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-039785"
       },
       {
         "name": "Newstead Jennifer",
@@ -1500,7 +1682,8 @@ const INSIDER_DATA = {
         "transactionPrice": 332.01,
         "transactionDate": "2026-10-06",
         "filingDate": "2026-10-08",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-039158"
       },
       {
         "name": "Ternus John",
@@ -1508,7 +1691,8 @@ const INSIDER_DATA = {
         "transactionPrice": 334.05,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038669"
       },
       {
         "name": "Ternus John",
@@ -1516,7 +1700,8 @@ const INSIDER_DATA = {
         "transactionPrice": 333.34,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038669"
       },
       {
         "name": "Ternus John",
@@ -1524,7 +1709,8 @@ const INSIDER_DATA = {
         "transactionPrice": 332.26,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038669"
       },
       {
         "name": "Ternus John",
@@ -1532,7 +1718,8 @@ const INSIDER_DATA = {
         "transactionPrice": 331.38,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038669"
       },
       {
         "name": "O'BRIEN DEIRDRE",
@@ -1540,7 +1727,8 @@ const INSIDER_DATA = {
         "transactionPrice": 333.91,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038672"
       },
       {
         "name": "O'BRIEN DEIRDRE",
@@ -1548,7 +1736,8 @@ const INSIDER_DATA = {
         "transactionPrice": 333.35,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038672"
       },
       {
         "name": "COOK TIMOTHY D",
@@ -1556,7 +1745,8 @@ const INSIDER_DATA = {
         "transactionPrice": 333.94,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038674"
       },
       {
         "name": "COOK TIMOTHY D",
@@ -1564,7 +1754,8 @@ const INSIDER_DATA = {
         "transactionPrice": 333.26,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038674"
       },
       {
         "name": "COOK TIMOTHY D",
@@ -1572,7 +1763,8 @@ const INSIDER_DATA = {
         "transactionPrice": 332.16,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038674"
       },
       {
         "name": "COOK TIMOTHY D",
@@ -1580,7 +1772,8 @@ const INSIDER_DATA = {
         "transactionPrice": 331.44,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038674"
       },
       {
         "name": "Newstead Jennifer",
@@ -1588,7 +1781,8 @@ const INSIDER_DATA = {
         "transactionPrice": 336.18,
         "transactionDate": "2026-09-29",
         "filingDate": "2026-10-01",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-038307"
       },
       {
         "name": "Newstead Jennifer",
@@ -1596,7 +1790,8 @@ const INSIDER_DATA = {
         "transactionPrice": 340.06,
         "transactionDate": "2026-09-22",
         "filingDate": "2026-09-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-037584"
       },
       {
         "name": "Newstead Jennifer",
@@ -1604,15 +1799,16 @@ const INSIDER_DATA = {
         "transactionPrice": 330.19,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001140361-26-037020"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "TSLA": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "ORCL": {
@@ -1623,7 +1819,8 @@ const INSIDER_DATA = {
         "transactionPrice": 139.352,
         "transactionDate": "2026-09-29",
         "filingDate": "2026-10-01",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001341439-26-000099"
       },
       {
         "name": "Smith Maria",
@@ -1631,7 +1828,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.7,
         "transactionDate": "2026-09-22",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001341439-26-000096"
       },
       {
         "name": "Sicilia Michael D.",
@@ -1639,7 +1837,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.59,
         "transactionDate": "2026-09-22",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001341439-26-000094"
       },
       {
         "name": "Sicilia Michael D.",
@@ -1647,10 +1846,11 @@ const INSIDER_DATA = {
         "transactionPrice": 139.94,
         "transactionDate": "2026-09-16",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001341439-26-000083"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "CRM": {
@@ -1661,10 +1861,11 @@ const INSIDER_DATA = {
         "transactionPrice": 239.3321,
         "transactionDate": "2026-09-18",
         "filingDate": "2026-09-21",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001108524-26-000212"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "PLTR": {
@@ -1675,7 +1876,8 @@ const INSIDER_DATA = {
         "transactionPrice": 180,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001840244-26-000025"
       },
       {
         "name": "Sankar Shyam",
@@ -1683,7 +1885,8 @@ const INSIDER_DATA = {
         "transactionPrice": 175.0168,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000023"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1691,7 +1894,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.1,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Sankar Shyam",
@@ -1699,7 +1903,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.8975,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1707,7 +1912,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.1522,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1715,7 +1921,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.2017,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1723,7 +1930,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.1873,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1731,7 +1939,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.387,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1739,7 +1948,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.3241,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1747,7 +1957,8 @@ const INSIDER_DATA = {
         "transactionPrice": 155.2619,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Karp Alexander C.",
@@ -1755,7 +1966,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.8975,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Karp Alexander C.",
@@ -1763,7 +1975,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.1522,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Karp Alexander C.",
@@ -1771,7 +1984,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.2017,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Karp Alexander C.",
@@ -1779,7 +1993,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.1873,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Karp Alexander C.",
@@ -1787,7 +2002,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.387,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Karp Alexander C.",
@@ -1795,7 +2011,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.3241,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Karp Alexander C.",
@@ -1803,7 +2020,8 @@ const INSIDER_DATA = {
         "transactionPrice": 155.2619,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000013"
       },
       {
         "name": "Glazer David A.",
@@ -1811,7 +2029,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.8975,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -1819,7 +2038,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.1522,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -1827,7 +2047,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.2017,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -1835,7 +2056,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.1873,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -1843,7 +2065,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.387,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -1851,7 +2074,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.3241,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -1859,7 +2083,8 @@ const INSIDER_DATA = {
         "transactionPrice": 155.2619,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1867,7 +2092,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.8975,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1875,7 +2101,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.1522,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1883,7 +2110,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.2017,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1891,7 +2119,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.1873,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1899,7 +2128,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.387,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1907,7 +2137,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.3241,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -1915,7 +2146,8 @@ const INSIDER_DATA = {
         "transactionPrice": 155.2619,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1923,7 +2155,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.8975,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1931,7 +2164,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.1522,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1939,7 +2173,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.2017,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1947,7 +2182,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.1873,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1955,7 +2191,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.387,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1963,7 +2200,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.3241,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -1971,7 +2209,8 @@ const INSIDER_DATA = {
         "transactionPrice": 155.2619,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Sankar Shyam",
@@ -1979,7 +2218,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.8751,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1987,7 +2227,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.7922,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -1995,7 +2236,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.9579,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2003,7 +2245,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.0913,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2011,7 +2254,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.8727,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2019,7 +2263,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.9122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2027,7 +2272,8 @@ const INSIDER_DATA = {
         "transactionPrice": 145.9835,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2035,7 +2281,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.8487,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2043,7 +2290,8 @@ const INSIDER_DATA = {
         "transactionPrice": 143.7137,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Sankar Shyam",
@@ -2051,7 +2299,8 @@ const INSIDER_DATA = {
         "transactionPrice": 142.9207,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001824159-26-000021"
       },
       {
         "name": "Karp Alexander C.",
@@ -2059,7 +2308,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.8445,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2067,7 +2317,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.7059,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2075,7 +2326,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.7805,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2083,7 +2335,8 @@ const INSIDER_DATA = {
         "transactionPrice": 148.742,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2091,7 +2344,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.8251,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2099,7 +2353,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.808,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2107,7 +2362,8 @@ const INSIDER_DATA = {
         "transactionPrice": 145.9616,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2115,7 +2371,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.7802,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2123,7 +2380,8 @@ const INSIDER_DATA = {
         "transactionPrice": 143.7458,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2131,7 +2389,8 @@ const INSIDER_DATA = {
         "transactionPrice": 142.8957,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2139,7 +2398,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.8751,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2147,7 +2407,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.7922,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2155,7 +2416,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.9579,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2163,7 +2425,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.0913,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2171,7 +2434,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.8727,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2179,7 +2443,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.9122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2187,7 +2452,8 @@ const INSIDER_DATA = {
         "transactionPrice": 145.9835,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2195,7 +2461,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.8487,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2203,7 +2470,8 @@ const INSIDER_DATA = {
         "transactionPrice": 143.7137,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Karp Alexander C.",
@@ -2211,7 +2479,8 @@ const INSIDER_DATA = {
         "transactionPrice": 142.9207,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823951-26-000011"
       },
       {
         "name": "Glazer David A.",
@@ -2219,7 +2488,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.8751,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2227,7 +2497,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.7922,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2235,7 +2506,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.9579,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2243,7 +2515,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.0913,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2251,7 +2524,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.8727,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2259,7 +2533,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.9122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2267,7 +2542,8 @@ const INSIDER_DATA = {
         "transactionPrice": 145.9835,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2275,7 +2551,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.8487,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2283,7 +2560,8 @@ const INSIDER_DATA = {
         "transactionPrice": 143.7137,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Glazer David A.",
@@ -2291,7 +2569,8 @@ const INSIDER_DATA = {
         "transactionPrice": 142.9207,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823940-26-000014"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2299,7 +2578,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.8751,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2307,7 +2587,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.7922,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2315,7 +2596,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.9579,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2323,7 +2605,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.0913,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2331,7 +2614,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.8727,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2339,7 +2623,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.9122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2347,7 +2632,8 @@ const INSIDER_DATA = {
         "transactionPrice": 145.9835,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2355,7 +2641,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.8487,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2363,7 +2650,8 @@ const INSIDER_DATA = {
         "transactionPrice": 143.7137,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Taylor Ryan D.",
@@ -2371,7 +2659,8 @@ const INSIDER_DATA = {
         "transactionPrice": 142.9207,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001823923-26-000017"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2379,7 +2668,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.8751,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2387,7 +2677,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.7922,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2395,7 +2686,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.9579,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2403,7 +2695,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.0913,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2411,7 +2704,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.8727,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2419,7 +2713,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.9122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2427,7 +2722,8 @@ const INSIDER_DATA = {
         "transactionPrice": 145.9835,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2435,7 +2731,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.8487,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2443,7 +2740,8 @@ const INSIDER_DATA = {
         "transactionPrice": 143.7137,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "Buckley Jeffrey",
@@ -2451,7 +2749,8 @@ const INSIDER_DATA = {
         "transactionPrice": 142.9207,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001705189-26-000019"
       },
       {
         "name": "THIEL PETER",
@@ -2459,7 +2758,8 @@ const INSIDER_DATA = {
         "transactionPrice": 144.6068,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001211060-26-000012"
       },
       {
         "name": "THIEL PETER",
@@ -2467,10 +2767,11 @@ const INSIDER_DATA = {
         "transactionPrice": 143.6841,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001211060-26-000012"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08",
     "_truncated": true,
     "_rows_total": 149
@@ -2483,7 +2784,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.4947,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2491,7 +2793,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.7099,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2499,7 +2802,8 @@ const INSIDER_DATA = {
         "transactionPrice": 155.5607,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2507,7 +2811,8 @@ const INSIDER_DATA = {
         "transactionPrice": 154.5982,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2515,7 +2820,8 @@ const INSIDER_DATA = {
         "transactionPrice": 153.3654,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2523,7 +2829,8 @@ const INSIDER_DATA = {
         "transactionPrice": 152.6977,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2531,7 +2838,8 @@ const INSIDER_DATA = {
         "transactionPrice": 151.7508,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2539,7 +2847,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.4106,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2547,7 +2856,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.3466,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2555,7 +2865,8 @@ const INSIDER_DATA = {
         "transactionPrice": 148.4804,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2563,7 +2874,8 @@ const INSIDER_DATA = {
         "transactionPrice": 147.2413,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2571,7 +2883,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.0298,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000016"
       },
       {
         "name": "Teter Timothy S.",
@@ -2579,7 +2892,8 @@ const INSIDER_DATA = {
         "transactionPrice": 223.7479,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000014"
       },
       {
         "name": "Teter Timothy S.",
@@ -2587,7 +2901,8 @@ const INSIDER_DATA = {
         "transactionPrice": 223.0489,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000014"
       },
       {
         "name": "Teter Timothy S.",
@@ -2595,7 +2910,8 @@ const INSIDER_DATA = {
         "transactionPrice": 222.1932,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001696841-26-000014"
       },
       {
         "name": "STEVENS MARK A",
@@ -2603,7 +2919,8 @@ const INSIDER_DATA = {
         "transactionPrice": 220.4199,
         "transactionDate": "2026-09-18",
         "filingDate": "2026-09-22",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001199039-26-000016"
       },
       {
         "name": "STEVENS MARK A",
@@ -2611,7 +2928,8 @@ const INSIDER_DATA = {
         "transactionPrice": 219.7219,
         "transactionDate": "2026-09-18",
         "filingDate": "2026-09-22",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001199039-26-000016"
       },
       {
         "name": "Kress Colette",
@@ -2619,7 +2937,8 @@ const INSIDER_DATA = {
         "transactionPrice": 219.5932,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001588670-26-000014"
       },
       {
         "name": "Kress Colette",
@@ -2627,7 +2946,8 @@ const INSIDER_DATA = {
         "transactionPrice": 219.0172,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001588670-26-000014"
       },
       {
         "name": "Kress Colette",
@@ -2635,10 +2955,11 @@ const INSIDER_DATA = {
         "transactionPrice": 218.0144,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001588670-26-000014"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "AMD": {
@@ -2649,7 +2970,8 @@ const INSIDER_DATA = {
         "transactionPrice": 511,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000215"
       },
       {
         "name": "Su Lisa T",
@@ -2657,7 +2979,8 @@ const INSIDER_DATA = {
         "transactionPrice": 525.94,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2665,7 +2988,8 @@ const INSIDER_DATA = {
         "transactionPrice": 524.82,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2673,7 +2997,8 @@ const INSIDER_DATA = {
         "transactionPrice": 523.74,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2681,7 +3006,8 @@ const INSIDER_DATA = {
         "transactionPrice": 522.91,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2689,7 +3015,8 @@ const INSIDER_DATA = {
         "transactionPrice": 521.62,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2697,7 +3024,8 @@ const INSIDER_DATA = {
         "transactionPrice": 520.71,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2705,7 +3033,8 @@ const INSIDER_DATA = {
         "transactionPrice": 519.54,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2713,7 +3042,8 @@ const INSIDER_DATA = {
         "transactionPrice": 518.53,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2721,7 +3051,8 @@ const INSIDER_DATA = {
         "transactionPrice": 517.02,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2729,7 +3060,8 @@ const INSIDER_DATA = {
         "transactionPrice": 516.14,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2737,7 +3069,8 @@ const INSIDER_DATA = {
         "transactionPrice": 514.2,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2745,7 +3078,8 @@ const INSIDER_DATA = {
         "transactionPrice": 513.49,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2753,7 +3087,8 @@ const INSIDER_DATA = {
         "transactionPrice": 512.3,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2761,7 +3096,8 @@ const INSIDER_DATA = {
         "transactionPrice": 511.16,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2769,7 +3105,8 @@ const INSIDER_DATA = {
         "transactionPrice": 510.32,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2777,7 +3114,8 @@ const INSIDER_DATA = {
         "transactionPrice": 509.28,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2785,7 +3123,8 @@ const INSIDER_DATA = {
         "transactionPrice": 508.29,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2793,7 +3132,8 @@ const INSIDER_DATA = {
         "transactionPrice": 507.28,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2801,7 +3141,8 @@ const INSIDER_DATA = {
         "transactionPrice": 506.31,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2809,7 +3150,8 @@ const INSIDER_DATA = {
         "transactionPrice": 505.21,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2817,7 +3159,8 @@ const INSIDER_DATA = {
         "transactionPrice": 504.28,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2825,7 +3168,8 @@ const INSIDER_DATA = {
         "transactionPrice": 503.41,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Su Lisa T",
@@ -2833,7 +3177,8 @@ const INSIDER_DATA = {
         "transactionPrice": 502.06,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000213"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2841,7 +3186,8 @@ const INSIDER_DATA = {
         "transactionPrice": 508.2,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000211"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2849,7 +3195,8 @@ const INSIDER_DATA = {
         "transactionPrice": 507.5,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000211"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2857,7 +3204,8 @@ const INSIDER_DATA = {
         "transactionPrice": 507,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000211"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2865,7 +3213,8 @@ const INSIDER_DATA = {
         "transactionPrice": 505.7,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000211"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2873,7 +3222,8 @@ const INSIDER_DATA = {
         "transactionPrice": 504.41,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000211"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2881,7 +3231,8 @@ const INSIDER_DATA = {
         "transactionPrice": 503.4,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000211"
       },
       {
         "name": "Denzel Nora",
@@ -2889,7 +3240,8 @@ const INSIDER_DATA = {
         "transactionPrice": 564.88,
         "transactionDate": "2026-11-11",
         "filingDate": "2026-11-13",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000193"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2897,7 +3249,8 @@ const INSIDER_DATA = {
         "transactionPrice": 543.03,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2905,7 +3258,8 @@ const INSIDER_DATA = {
         "transactionPrice": 542.09,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2913,7 +3267,8 @@ const INSIDER_DATA = {
         "transactionPrice": 541.16,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2921,7 +3276,8 @@ const INSIDER_DATA = {
         "transactionPrice": 540.31,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2929,7 +3285,8 @@ const INSIDER_DATA = {
         "transactionPrice": 539.35,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2937,7 +3294,8 @@ const INSIDER_DATA = {
         "transactionPrice": 538.24,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2945,7 +3303,8 @@ const INSIDER_DATA = {
         "transactionPrice": 537.39,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2953,7 +3312,8 @@ const INSIDER_DATA = {
         "transactionPrice": 536.11,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2961,7 +3321,8 @@ const INSIDER_DATA = {
         "transactionPrice": 535.15,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000184"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2969,7 +3330,8 @@ const INSIDER_DATA = {
         "transactionPrice": 506.88,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2977,7 +3339,8 @@ const INSIDER_DATA = {
         "transactionPrice": 505.9,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2985,7 +3348,8 @@ const INSIDER_DATA = {
         "transactionPrice": 505.12,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -2993,7 +3357,8 @@ const INSIDER_DATA = {
         "transactionPrice": 504,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -3001,7 +3366,8 @@ const INSIDER_DATA = {
         "transactionPrice": 502.45,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -3009,7 +3375,8 @@ const INSIDER_DATA = {
         "transactionPrice": 501.7,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -3017,7 +3384,8 @@ const INSIDER_DATA = {
         "transactionPrice": 500.67,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -3025,7 +3393,8 @@ const INSIDER_DATA = {
         "transactionPrice": 498.98,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Norrod Forrest Eugene",
@@ -3033,7 +3402,8 @@ const INSIDER_DATA = {
         "transactionPrice": 498.3,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000180"
       },
       {
         "name": "Su Lisa T",
@@ -3041,7 +3411,8 @@ const INSIDER_DATA = {
         "transactionPrice": 513.72,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3049,7 +3420,8 @@ const INSIDER_DATA = {
         "transactionPrice": 512.59,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3057,7 +3429,8 @@ const INSIDER_DATA = {
         "transactionPrice": 510.94,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3065,7 +3438,8 @@ const INSIDER_DATA = {
         "transactionPrice": 509.74,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3073,7 +3447,8 @@ const INSIDER_DATA = {
         "transactionPrice": 508.9,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3081,7 +3456,8 @@ const INSIDER_DATA = {
         "transactionPrice": 507.75,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3089,7 +3465,8 @@ const INSIDER_DATA = {
         "transactionPrice": 506.6,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3097,7 +3474,8 @@ const INSIDER_DATA = {
         "transactionPrice": 505.57,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3105,7 +3483,8 @@ const INSIDER_DATA = {
         "transactionPrice": 504.76,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3113,7 +3492,8 @@ const INSIDER_DATA = {
         "transactionPrice": 503.72,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3121,7 +3501,8 @@ const INSIDER_DATA = {
         "transactionPrice": 515.55,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3129,7 +3510,8 @@ const INSIDER_DATA = {
         "transactionPrice": 514.05,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3137,7 +3519,8 @@ const INSIDER_DATA = {
         "transactionPrice": 512.47,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3145,7 +3528,8 @@ const INSIDER_DATA = {
         "transactionPrice": 511.39,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3153,7 +3537,8 @@ const INSIDER_DATA = {
         "transactionPrice": 510.74,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3161,7 +3546,8 @@ const INSIDER_DATA = {
         "transactionPrice": 509.71,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3169,7 +3555,8 @@ const INSIDER_DATA = {
         "transactionPrice": 508.78,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3177,7 +3564,8 @@ const INSIDER_DATA = {
         "transactionPrice": 507.71,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3185,7 +3573,8 @@ const INSIDER_DATA = {
         "transactionPrice": 506.62,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3193,7 +3582,8 @@ const INSIDER_DATA = {
         "transactionPrice": 505.63,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3201,7 +3591,8 @@ const INSIDER_DATA = {
         "transactionPrice": 504.75,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       },
       {
         "name": "Su Lisa T",
@@ -3209,10 +3600,11 @@ const INSIDER_DATA = {
         "transactionPrice": 503.74,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000002488-26-000178"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "AVGO": {
@@ -3223,7 +3615,8 @@ const INSIDER_DATA = {
         "transactionPrice": 361.79,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3231,7 +3624,8 @@ const INSIDER_DATA = {
         "transactionPrice": 361.18,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3239,7 +3633,8 @@ const INSIDER_DATA = {
         "transactionPrice": 359.44,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3247,7 +3642,8 @@ const INSIDER_DATA = {
         "transactionPrice": 358.42,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3255,7 +3651,8 @@ const INSIDER_DATA = {
         "transactionPrice": 357.52,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3263,7 +3660,8 @@ const INSIDER_DATA = {
         "transactionPrice": 356.58,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3271,7 +3669,8 @@ const INSIDER_DATA = {
         "transactionPrice": 355.5,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3279,7 +3678,8 @@ const INSIDER_DATA = {
         "transactionPrice": 354.71,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3287,7 +3687,8 @@ const INSIDER_DATA = {
         "transactionPrice": 361.48,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3295,7 +3696,8 @@ const INSIDER_DATA = {
         "transactionPrice": 360.76,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3303,7 +3705,8 @@ const INSIDER_DATA = {
         "transactionPrice": 359.48,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3311,7 +3714,8 @@ const INSIDER_DATA = {
         "transactionPrice": 358.47,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3319,7 +3723,8 @@ const INSIDER_DATA = {
         "transactionPrice": 357.66,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3327,7 +3732,8 @@ const INSIDER_DATA = {
         "transactionPrice": 356.59,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3335,7 +3741,8 @@ const INSIDER_DATA = {
         "transactionPrice": 355.55,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       },
       {
         "name": "SAMUELI HENRY",
@@ -3343,10 +3750,11 @@ const INSIDER_DATA = {
         "transactionPrice": 354.75,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001104659-26-110983"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "QCOM": {
@@ -3357,7 +3765,8 @@ const INSIDER_DATA = {
         "transactionPrice": 173.5,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000141"
       },
       {
         "name": "Grech Patricia Y",
@@ -3365,7 +3774,8 @@ const INSIDER_DATA = {
         "transactionPrice": 163.19,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000135"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3373,7 +3783,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.61,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3381,7 +3792,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.182,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3389,7 +3801,8 @@ const INSIDER_DATA = {
         "transactionPrice": 165.2029,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3397,7 +3810,8 @@ const INSIDER_DATA = {
         "transactionPrice": 164.0268,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3405,7 +3819,8 @@ const INSIDER_DATA = {
         "transactionPrice": 163.114,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3413,7 +3828,8 @@ const INSIDER_DATA = {
         "transactionPrice": 162.1868,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3421,7 +3837,8 @@ const INSIDER_DATA = {
         "transactionPrice": 161.3073,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3429,7 +3846,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.8093,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3437,7 +3855,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.2013,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-19",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000133"
       },
       {
         "name": "ACE HEATHER S",
@@ -3445,7 +3864,8 @@ const INSIDER_DATA = {
         "transactionPrice": 165.42,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000132"
       },
       {
         "name": "CHAPLIN ANN C",
@@ -3453,7 +3873,8 @@ const INSIDER_DATA = {
         "transactionPrice": 161.54,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-06",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000130"
       },
       {
         "name": "ACEVEDO SYLVIA",
@@ -3461,7 +3882,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.05,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-06",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000131"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3469,7 +3891,8 @@ const INSIDER_DATA = {
         "transactionPrice": 176.5777,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000106"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3477,7 +3900,8 @@ const INSIDER_DATA = {
         "transactionPrice": 175.8889,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000106"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3485,7 +3909,8 @@ const INSIDER_DATA = {
         "transactionPrice": 174.8976,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000106"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3493,7 +3918,8 @@ const INSIDER_DATA = {
         "transactionPrice": 174.1337,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000106"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3501,7 +3927,8 @@ const INSIDER_DATA = {
         "transactionPrice": 172.8412,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000106"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3509,7 +3936,8 @@ const INSIDER_DATA = {
         "transactionPrice": 171.8844,
         "transactionDate": "2026-10-20",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000106"
       },
       {
         "name": "CHAPLIN ANN C",
@@ -3517,7 +3945,8 @@ const INSIDER_DATA = {
         "transactionPrice": 174.75,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000103"
       },
       {
         "name": "Grech Patricia Y",
@@ -3525,7 +3954,8 @@ const INSIDER_DATA = {
         "transactionPrice": 186.55,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000099"
       },
       {
         "name": "AMON CRISTIANO R",
@@ -3533,7 +3963,8 @@ const INSIDER_DATA = {
         "transactionPrice": 200,
         "transactionDate": "2026-09-25",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000096"
       },
       {
         "name": "AMON CRISTIANO R",
@@ -3541,7 +3972,8 @@ const INSIDER_DATA = {
         "transactionPrice": 195,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000095"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3549,7 +3981,8 @@ const INSIDER_DATA = {
         "transactionPrice": 185.315,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3557,7 +3990,8 @@ const INSIDER_DATA = {
         "transactionPrice": 184.6275,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3565,7 +3999,8 @@ const INSIDER_DATA = {
         "transactionPrice": 183.8443,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3573,7 +4008,8 @@ const INSIDER_DATA = {
         "transactionPrice": 182.6937,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3581,7 +4017,8 @@ const INSIDER_DATA = {
         "transactionPrice": 181.8905,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3589,7 +4026,8 @@ const INSIDER_DATA = {
         "transactionPrice": 180.8706,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3597,7 +4035,8 @@ const INSIDER_DATA = {
         "transactionPrice": 179.7613,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3605,7 +4044,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.6308,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       },
       {
         "name": "Palkhiwala Akash J.",
@@ -3613,10 +4053,11 @@ const INSIDER_DATA = {
         "transactionPrice": 177.6169,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000804328-26-000094"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "ARM": {
@@ -3627,7 +4068,8 @@ const INSIDER_DATA = {
         "transactionPrice": 189.73,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001973239-26-000157"
       },
       {
         "name": "Grisenthwaite Richard Roy",
@@ -3635,7 +4077,8 @@ const INSIDER_DATA = {
         "transactionPrice": 180.4,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001973239-26-000144"
       },
       {
         "name": "Child Jason",
@@ -3643,10 +4086,11 @@ const INSIDER_DATA = {
         "transactionPrice": 300,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001973239-26-000136"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "MRVL": {
@@ -3657,7 +4101,8 @@ const INSIDER_DATA = {
         "transactionPrice": 150.44,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-076881"
       },
       {
         "name": "MURPHY MATTHEW J",
@@ -3665,7 +4110,8 @@ const INSIDER_DATA = {
         "transactionPrice": 146.54,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-074618"
       },
       {
         "name": "Koopmans Chris",
@@ -3673,7 +4119,8 @@ const INSIDER_DATA = {
         "transactionPrice": 186.97,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-069600"
       },
       {
         "name": "Bharathi Sandeep",
@@ -3681,7 +4128,8 @@ const INSIDER_DATA = {
         "transactionPrice": 234.97,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-066137"
       },
       {
         "name": "MURPHY MATTHEW J",
@@ -3689,7 +4137,8 @@ const INSIDER_DATA = {
         "transactionPrice": 235.47,
         "transactionDate": "2026-10-15",
         "filingDate": "2026-10-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-066130"
       },
       {
         "name": "Scarpulla Justin",
@@ -3697,7 +4146,8 @@ const INSIDER_DATA = {
         "transactionPrice": 273.59,
         "transactionDate": "2026-10-08",
         "filingDate": "2026-10-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-065570"
       },
       {
         "name": "Koopmans Chris",
@@ -3705,7 +4155,8 @@ const INSIDER_DATA = {
         "transactionPrice": 262.05,
         "transactionDate": "2026-10-01",
         "filingDate": "2026-10-01",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-064351"
       },
       {
         "name": "MURPHY MATTHEW J",
@@ -3713,10 +4164,11 @@ const INSIDER_DATA = {
         "transactionPrice": 223.39,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-062124"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "INTC": {
@@ -3727,10 +4179,11 @@ const INSIDER_DATA = {
         "transactionPrice": 64.7312,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-04",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000050863-26-000195"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "TSM": {
@@ -3741,7 +4194,8 @@ const INSIDER_DATA = {
         "transactionPrice": 60.57,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-20",
-        "code": "P"
+        "code": "P",
+        "filingId": "0002114032-26-000002"
       },
       {
         "name": "Lu Lee-Chung",
@@ -3749,7 +4203,8 @@ const INSIDER_DATA = {
         "transactionPrice": 60.57,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-20",
-        "code": "P"
+        "code": "P",
+        "filingId": "0002114032-26-000002"
       },
       {
         "name": "BURNS URSULA M",
@@ -3757,7 +4212,8 @@ const INSIDER_DATA = {
         "transactionPrice": 363.665,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-18",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000803"
       },
       {
         "name": "Wu Shien-Yang",
@@ -3765,7 +4221,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000794"
       },
       {
         "name": "Yoo Chue-San",
@@ -3773,7 +4230,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000793"
       },
       {
         "name": "Yeap Choh Fei",
@@ -3781,7 +4239,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000792"
       },
       {
         "name": "Zhang Kevin Xiaoqiang",
@@ -3789,7 +4248,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000791"
       },
       {
         "name": "Wu Yi-Huang",
@@ -3797,7 +4257,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000790"
       },
       {
         "name": "Yuan Lipen",
@@ -3805,7 +4266,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000789"
       },
       {
         "name": "Tien Bor-Zen",
@@ -3813,7 +4275,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000782"
       },
       {
         "name": "Tien Bor-Zen",
@@ -3821,7 +4284,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000782"
       },
       {
         "name": "Lin Chris Horng-Dar",
@@ -3829,7 +4293,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000781"
       },
       {
         "name": "Hwang Yuan-Ko",
@@ -3837,7 +4302,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000780"
       },
       {
         "name": "Wei Che-Chia",
@@ -3845,7 +4311,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000779"
       },
       {
         "name": "Jang Syun-Ming",
@@ -3853,7 +4320,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000778"
       },
       {
         "name": "Ku Yao-Ching",
@@ -3861,7 +4329,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000777"
       },
       {
         "name": "Lu Chin-Sheng",
@@ -3869,7 +4338,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000776"
       },
       {
         "name": "Wang Ying-Lang",
@@ -3877,7 +4347,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000775"
       },
       {
         "name": "Lin Shyue-Shyh",
@@ -3885,7 +4356,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000774"
       },
       {
         "name": "Lu Lee-Chung",
@@ -3893,7 +4365,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000773"
       },
       {
         "name": "Lee Chun-Hsien",
@@ -3901,7 +4374,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000772"
       },
       {
         "name": "Mii Yuh-Jier",
@@ -3909,7 +4383,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000771"
       },
       {
         "name": "Huang Jen-Chau",
@@ -3917,7 +4392,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000758"
       },
       {
         "name": "Chuang Tzu-Sou",
@@ -3925,7 +4401,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000757"
       },
       {
         "name": "Hsu Kuo-Chin",
@@ -3933,7 +4410,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000756"
       },
       {
         "name": "Fang Shu-Hua",
@@ -3941,7 +4419,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000755"
       },
       {
         "name": "Hou Yung-Chin",
@@ -3949,7 +4428,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000754"
       },
       {
         "name": "He Jun",
@@ -3957,7 +4437,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000753"
       },
       {
         "name": "Chuang Juiping",
@@ -3965,7 +4446,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000746"
       },
       {
         "name": "Chen Pei-Hung",
@@ -3973,7 +4455,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000745"
       },
       {
         "name": "Chen Chih-Ho",
@@ -3981,7 +4464,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000744"
       },
       {
         "name": "Chang Tzonz-Sheng",
@@ -3989,7 +4473,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000743"
       },
       {
         "name": "Chin Yung-Pei",
@@ -3997,7 +4482,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000742"
       },
       {
         "name": "Cao Min",
@@ -4005,7 +4491,8 @@ const INSIDER_DATA = {
         "transactionPrice": 70.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000741"
       },
       {
         "name": "SPLINTER MICHAEL R",
@@ -4013,7 +4500,8 @@ const INSIDER_DATA = {
         "transactionPrice": 357,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000734"
       },
       {
         "name": "Yuan Lipen",
@@ -4021,7 +4509,8 @@ const INSIDER_DATA = {
         "transactionPrice": 71.49,
         "transactionDate": "2026-11-01",
         "filingDate": "2026-11-03",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000732"
       },
       {
         "name": "Yuan Lipen",
@@ -4029,7 +4518,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000724"
       },
       {
         "name": "Yeap Choh Fei",
@@ -4037,7 +4527,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000723"
       },
       {
         "name": "Zhang Kevin Xiaoqiang",
@@ -4045,7 +4536,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000722"
       },
       {
         "name": "Yoo Chue-San",
@@ -4053,7 +4545,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000721"
       },
       {
         "name": "Wu Shien-Yang",
@@ -4061,7 +4554,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000716"
       },
       {
         "name": "Wei Che-Chia",
@@ -4069,7 +4563,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000715"
       },
       {
         "name": "Wu Yi-Huang",
@@ -4077,7 +4572,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000714"
       },
       {
         "name": "Wang Ying-Lang",
@@ -4085,7 +4581,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000710"
       },
       {
         "name": "Mii Yuh-Jier",
@@ -4093,7 +4590,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000709"
       },
       {
         "name": "Tien Bor-Zen",
@@ -4101,7 +4599,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000708"
       },
       {
         "name": "Tien Bor-Zen",
@@ -4109,7 +4608,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000708"
       },
       {
         "name": "Lu Chin-Sheng",
@@ -4117,7 +4617,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000704"
       },
       {
         "name": "Lu Lee-Chung",
@@ -4125,7 +4626,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000703"
       },
       {
         "name": "Lin Shyue-Shyh",
@@ -4133,7 +4635,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000702"
       },
       {
         "name": "Lin Chris Horng-Dar",
@@ -4141,7 +4644,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000698"
       },
       {
         "name": "Lee Chun-Hsien",
@@ -4149,7 +4653,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000697"
       },
       {
         "name": "Ku Yao-Ching",
@@ -4157,7 +4662,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000696"
       },
       {
         "name": "Hwang Yuan-Ko",
@@ -4165,7 +4671,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000692"
       },
       {
         "name": "Huang Jen-Chau",
@@ -4173,7 +4680,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000691"
       },
       {
         "name": "Jang Syun-Ming",
@@ -4181,7 +4689,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000690"
       },
       {
         "name": "Hou Yung-Chin",
@@ -4189,7 +4698,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000686"
       },
       {
         "name": "Hsu Kuo-Chin",
@@ -4197,7 +4707,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000685"
       },
       {
         "name": "He Jun",
@@ -4205,7 +4716,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000684"
       },
       {
         "name": "Chuang Tzu-Sou",
@@ -4213,7 +4725,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000679"
       },
       {
         "name": "Cao Min",
@@ -4221,7 +4734,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000678"
       },
       {
         "name": "Chin Yung-Pei",
@@ -4229,7 +4743,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000677"
       },
       {
         "name": "Chang Tzonz-Sheng",
@@ -4237,7 +4752,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000676"
       },
       {
         "name": "Fang Shu-Hua",
@@ -4245,7 +4761,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000675"
       },
       {
         "name": "Chuang Juiping",
@@ -4253,7 +4770,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000674"
       },
       {
         "name": "Chen Pei-Hung",
@@ -4261,7 +4779,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000673"
       },
       {
         "name": "Chen Chih-Ho",
@@ -4269,15 +4788,16 @@ const INSIDER_DATA = {
         "transactionPrice": 79.39,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001046179-26-000672"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "ASML": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "AMAT": {
@@ -4288,10 +4808,11 @@ const INSIDER_DATA = {
         "transactionPrice": 544.562,
         "transactionDate": "2026-10-02",
         "filingDate": "2026-10-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-065097"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "LRCX": {
@@ -4302,7 +4823,8 @@ const INSIDER_DATA = {
         "transactionPrice": 208.5,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000707549-26-000059"
       },
       {
         "name": "Mayer Bethany",
@@ -4310,7 +4832,8 @@ const INSIDER_DATA = {
         "transactionPrice": 242.59,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001405693-26-000013"
       },
       {
         "name": "ARCHER TIMOTHY",
@@ -4318,7 +4841,8 @@ const INSIDER_DATA = {
         "transactionPrice": 227.02,
         "transactionDate": "2026-10-23",
         "filingDate": "2026-10-26",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001343600-26-000015"
       },
       {
         "name": "Mayer Bethany",
@@ -4326,7 +4850,8 @@ const INSIDER_DATA = {
         "transactionPrice": 314.74,
         "transactionDate": "2026-09-09",
         "filingDate": "2026-09-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001405693-26-000011"
       },
       {
         "name": "ARCHER TIMOTHY",
@@ -4334,10 +4859,11 @@ const INSIDER_DATA = {
         "transactionPrice": 319.26,
         "transactionDate": "2026-09-09",
         "filingDate": "2026-09-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001343600-26-000013"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "KLAC": {
@@ -4348,7 +4874,8 @@ const INSIDER_DATA = {
         "transactionPrice": 149.02,
         "transactionDate": "2026-11-10",
         "filingDate": "2026-11-12",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-458307"
       },
       {
         "name": "WALLACE RICHARD P",
@@ -4356,10 +4883,11 @@ const INSIDER_DATA = {
         "transactionPrice": 171.88,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-393053"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "MU": {
@@ -4370,7 +4898,8 @@ const INSIDER_DATA = {
         "transactionPrice": 902.01,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001568238-26-000003"
       },
       {
         "name": "Deboer Scott J",
@@ -4378,7 +4907,8 @@ const INSIDER_DATA = {
         "transactionPrice": 901,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001568238-26-000003"
       },
       {
         "name": "Deboer Scott J",
@@ -4386,7 +4916,8 @@ const INSIDER_DATA = {
         "transactionPrice": 900,
         "transactionDate": "2026-10-16",
         "filingDate": "2026-10-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001568238-26-000003"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4394,7 +4925,8 @@ const INSIDER_DATA = {
         "transactionPrice": 947.29,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000005"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4402,7 +4934,8 @@ const INSIDER_DATA = {
         "transactionPrice": 945.91,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4410,7 +4943,8 @@ const INSIDER_DATA = {
         "transactionPrice": 944.98,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4418,7 +4952,8 @@ const INSIDER_DATA = {
         "transactionPrice": 943.81,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4426,7 +4961,8 @@ const INSIDER_DATA = {
         "transactionPrice": 942.58,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4434,7 +4970,8 @@ const INSIDER_DATA = {
         "transactionPrice": 941,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4442,7 +4979,8 @@ const INSIDER_DATA = {
         "transactionPrice": 939.78,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4450,7 +4988,8 @@ const INSIDER_DATA = {
         "transactionPrice": 938.73,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4458,7 +4997,8 @@ const INSIDER_DATA = {
         "transactionPrice": 937.64,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4466,7 +5006,8 @@ const INSIDER_DATA = {
         "transactionPrice": 936.14,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4474,7 +5015,8 @@ const INSIDER_DATA = {
         "transactionPrice": 934.95,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4482,7 +5024,8 @@ const INSIDER_DATA = {
         "transactionPrice": 934.05,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4490,7 +5033,8 @@ const INSIDER_DATA = {
         "transactionPrice": 932.04,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4498,7 +5042,8 @@ const INSIDER_DATA = {
         "transactionPrice": 930.97,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4506,7 +5051,8 @@ const INSIDER_DATA = {
         "transactionPrice": 929.96,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4514,7 +5060,8 @@ const INSIDER_DATA = {
         "transactionPrice": 928.31,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4522,7 +5069,8 @@ const INSIDER_DATA = {
         "transactionPrice": 927.17,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4530,7 +5078,8 @@ const INSIDER_DATA = {
         "transactionPrice": 926.15,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4538,7 +5087,8 @@ const INSIDER_DATA = {
         "transactionPrice": 924.53,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4546,7 +5096,8 @@ const INSIDER_DATA = {
         "transactionPrice": 923.69,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4554,7 +5105,8 @@ const INSIDER_DATA = {
         "transactionPrice": 922.63,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4562,7 +5114,8 @@ const INSIDER_DATA = {
         "transactionPrice": 921.65,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4570,7 +5123,8 @@ const INSIDER_DATA = {
         "transactionPrice": 920.62,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4578,7 +5132,8 @@ const INSIDER_DATA = {
         "transactionPrice": 919.36,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4586,7 +5141,8 @@ const INSIDER_DATA = {
         "transactionPrice": 917.92,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4594,7 +5150,8 @@ const INSIDER_DATA = {
         "transactionPrice": 916.38,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4602,7 +5159,8 @@ const INSIDER_DATA = {
         "transactionPrice": 915.5,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       },
       {
         "name": "RAY MICHAEL CHARLES",
@@ -4610,10 +5168,11 @@ const INSIDER_DATA = {
         "transactionPrice": 914.13,
         "transactionDate": "2026-10-14",
         "filingDate": "2026-10-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001593199-26-000004"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "SNDK": {
@@ -4624,7 +5183,8 @@ const INSIDER_DATA = {
         "transactionPrice": 85.1842,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4632,7 +5192,8 @@ const INSIDER_DATA = {
         "transactionPrice": 84.007,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4640,7 +5201,8 @@ const INSIDER_DATA = {
         "transactionPrice": 83.2147,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4648,7 +5210,8 @@ const INSIDER_DATA = {
         "transactionPrice": 82.2033,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4656,7 +5219,8 @@ const INSIDER_DATA = {
         "transactionPrice": 80.9775,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4664,7 +5228,8 @@ const INSIDER_DATA = {
         "transactionPrice": 80.0997,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4672,7 +5237,8 @@ const INSIDER_DATA = {
         "transactionPrice": 79.02,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4680,7 +5246,8 @@ const INSIDER_DATA = {
         "transactionPrice": 78.0113,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000063"
       },
       {
         "name": "Pokorny Michael",
@@ -4688,7 +5255,8 @@ const INSIDER_DATA = {
         "transactionPrice": 90.9904,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000059"
       },
       {
         "name": "Ilkbahar Alper",
@@ -4696,7 +5264,8 @@ const INSIDER_DATA = {
         "transactionPrice": 98.01,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000055"
       },
       {
         "name": "Shek Bernard",
@@ -4704,7 +5273,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1158.26,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000049"
       },
       {
         "name": "Shek Bernard",
@@ -4712,7 +5282,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1734.94,
         "transactionDate": "2026-10-01",
         "filingDate": "2026-10-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000045"
       },
       {
         "name": "Goeckeler David",
@@ -4720,7 +5291,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1587,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4728,7 +5300,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1585.8488,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4736,7 +5309,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1583.799,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4744,7 +5318,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1580.2465,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4752,7 +5327,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1579.405,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4760,7 +5336,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1578.3401,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4768,7 +5345,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1576.8204,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4776,7 +5354,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1575.5829,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4784,7 +5363,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1574.5674,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4792,7 +5372,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1573.154,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4800,7 +5381,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1572.6025,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4808,7 +5390,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1571.2108,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4816,7 +5399,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1570.0406,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4824,7 +5408,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1568.9988,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Goeckeler David",
@@ -4832,7 +5417,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1567.2555,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-21",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000041"
       },
       {
         "name": "Visoso Luis Felipe",
@@ -4840,7 +5426,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1568.83,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000033"
       },
       {
         "name": "Goeckeler David",
@@ -4848,7 +5435,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1541.8811,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4856,7 +5444,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1540.7795,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4864,7 +5453,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1539.19,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4872,7 +5462,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1537.6776,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4880,7 +5471,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1535.9626,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4888,7 +5480,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1535.1168,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4896,7 +5489,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1532.17,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4904,7 +5498,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1529.36,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4912,7 +5507,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1528.4464,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4920,7 +5516,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1526.4463,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4928,7 +5525,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1524.2678,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4936,7 +5534,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1522.87,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       },
       {
         "name": "Goeckeler David",
@@ -4944,10 +5543,11 @@ const INSIDER_DATA = {
         "transactionPrice": 1522.5874,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001242648-26-000032"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "WDC": {
@@ -4958,7 +5558,8 @@ const INSIDER_DATA = {
         "transactionPrice": 286.38,
         "transactionDate": "2026-11-27",
         "filingDate": "2026-11-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000260"
       },
       {
         "name": "Tregillis Cynthia L",
@@ -4966,7 +5567,8 @@ const INSIDER_DATA = {
         "transactionPrice": 302.47,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000248"
       },
       {
         "name": "Tan Irving",
@@ -4974,7 +5576,8 @@ const INSIDER_DATA = {
         "transactionPrice": 311.535,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Tan Irving",
@@ -4982,7 +5585,8 @@ const INSIDER_DATA = {
         "transactionPrice": 310.6073,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Tan Irving",
@@ -4990,7 +5594,8 @@ const INSIDER_DATA = {
         "transactionPrice": 310.0861,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Tan Irving",
@@ -4998,7 +5603,8 @@ const INSIDER_DATA = {
         "transactionPrice": 308.5533,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Tan Irving",
@@ -5006,7 +5612,8 @@ const INSIDER_DATA = {
         "transactionPrice": 307.8692,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Tan Irving",
@@ -5014,7 +5621,8 @@ const INSIDER_DATA = {
         "transactionPrice": 306.5797,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Tan Irving",
@@ -5022,7 +5630,8 @@ const INSIDER_DATA = {
         "transactionPrice": 305.1417,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-16",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000221"
       },
       {
         "name": "Cole Martin I",
@@ -5030,7 +5639,8 @@ const INSIDER_DATA = {
         "transactionPrice": 401.4675,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5038,7 +5648,8 @@ const INSIDER_DATA = {
         "transactionPrice": 400.3294,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5046,7 +5657,8 @@ const INSIDER_DATA = {
         "transactionPrice": 399.3569,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5054,7 +5666,8 @@ const INSIDER_DATA = {
         "transactionPrice": 398.4499,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5062,7 +5675,8 @@ const INSIDER_DATA = {
         "transactionPrice": 397.4792,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5070,7 +5684,8 @@ const INSIDER_DATA = {
         "transactionPrice": 396.3138,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5078,7 +5693,8 @@ const INSIDER_DATA = {
         "transactionPrice": 395.3043,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5086,7 +5702,8 @@ const INSIDER_DATA = {
         "transactionPrice": 394.4098,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5094,7 +5711,8 @@ const INSIDER_DATA = {
         "transactionPrice": 393.2193,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5102,7 +5720,8 @@ const INSIDER_DATA = {
         "transactionPrice": 392.4181,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5110,7 +5729,8 @@ const INSIDER_DATA = {
         "transactionPrice": 391.0458,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Cole Martin I",
@@ -5118,7 +5738,8 @@ const INSIDER_DATA = {
         "transactionPrice": 390.0406,
         "transactionDate": "2026-10-29",
         "filingDate": "2026-10-30",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000219"
       },
       {
         "name": "Tregillis Cynthia L",
@@ -5126,10 +5747,11 @@ const INSIDER_DATA = {
         "transactionPrice": 380,
         "transactionDate": "2026-10-21",
         "filingDate": "2026-10-22",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001266824-26-000217"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "ANET": {
@@ -5140,7 +5762,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.2351,
         "transactionDate": "2026-12-02",
         "filingDate": "2026-12-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000316"
       },
       {
         "name": "Ullal Jayshree",
@@ -5148,7 +5771,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.2351,
         "transactionDate": "2026-12-02",
         "filingDate": "2026-12-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000316"
       },
       {
         "name": "Ullal Jayshree",
@@ -5156,7 +5780,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.2351,
         "transactionDate": "2026-12-02",
         "filingDate": "2026-12-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000316"
       },
       {
         "name": "Ullal Jayshree",
@@ -5164,7 +5789,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.2351,
         "transactionDate": "2026-12-02",
         "filingDate": "2026-12-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000316"
       },
       {
         "name": "Ullal Jayshree",
@@ -5172,7 +5798,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.2351,
         "transactionDate": "2026-12-02",
         "filingDate": "2026-12-04",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000316"
       },
       {
         "name": "Breithaupt Chantelle Yvette",
@@ -5180,7 +5807,8 @@ const INSIDER_DATA = {
         "transactionPrice": 187.5,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000313"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5188,7 +5816,8 @@ const INSIDER_DATA = {
         "transactionPrice": 196.4902,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5196,7 +5825,8 @@ const INSIDER_DATA = {
         "transactionPrice": 195.464,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5204,7 +5834,8 @@ const INSIDER_DATA = {
         "transactionPrice": 193.1108,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5212,7 +5843,8 @@ const INSIDER_DATA = {
         "transactionPrice": 191.96,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5220,7 +5852,8 @@ const INSIDER_DATA = {
         "transactionPrice": 190.9731,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5228,7 +5861,8 @@ const INSIDER_DATA = {
         "transactionPrice": 189.56,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5236,7 +5870,8 @@ const INSIDER_DATA = {
         "transactionPrice": 188.0726,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5244,7 +5879,8 @@ const INSIDER_DATA = {
         "transactionPrice": 187.2066,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "TEMPLETON MARK B",
@@ -5252,7 +5888,8 @@ const INSIDER_DATA = {
         "transactionPrice": 186.0784,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000314"
       },
       {
         "name": "Ullal Jayshree",
@@ -5260,7 +5897,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.4606,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-27",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000299"
       },
       {
         "name": "Ullal Jayshree",
@@ -5268,7 +5906,8 @@ const INSIDER_DATA = {
         "transactionPrice": 159.7418,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-27",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000299"
       },
       {
         "name": "Ullal Jayshree",
@@ -5276,7 +5915,8 @@ const INSIDER_DATA = {
         "transactionPrice": 158.6183,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-27",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000299"
       },
       {
         "name": "Ullal Jayshree",
@@ -5284,7 +5924,8 @@ const INSIDER_DATA = {
         "transactionPrice": 157.6951,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-27",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000299"
       },
       {
         "name": "Ullal Jayshree",
@@ -5292,7 +5933,8 @@ const INSIDER_DATA = {
         "transactionPrice": 156.7725,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-27",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000299"
       },
       {
         "name": "Giancarlo Charles H",
@@ -5300,7 +5942,8 @@ const INSIDER_DATA = {
         "transactionPrice": 185.9465,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000295"
       },
       {
         "name": "Giancarlo Charles H",
@@ -5308,7 +5951,8 @@ const INSIDER_DATA = {
         "transactionPrice": 184.8983,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000295"
       },
       {
         "name": "Duda Kenneth",
@@ -5316,7 +5960,8 @@ const INSIDER_DATA = {
         "transactionPrice": 182.0164,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5324,7 +5969,8 @@ const INSIDER_DATA = {
         "transactionPrice": 180.56,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5332,7 +5978,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.5987,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5340,7 +5987,8 @@ const INSIDER_DATA = {
         "transactionPrice": 177.7689,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5348,7 +5996,8 @@ const INSIDER_DATA = {
         "transactionPrice": 176.7064,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5356,7 +6005,8 @@ const INSIDER_DATA = {
         "transactionPrice": 175.1122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5364,7 +6014,8 @@ const INSIDER_DATA = {
         "transactionPrice": 174.2682,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5372,7 +6023,8 @@ const INSIDER_DATA = {
         "transactionPrice": 173.1601,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5380,7 +6032,8 @@ const INSIDER_DATA = {
         "transactionPrice": 172.1493,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5388,7 +6041,8 @@ const INSIDER_DATA = {
         "transactionPrice": 171.0208,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5396,7 +6050,8 @@ const INSIDER_DATA = {
         "transactionPrice": 170.2004,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5404,7 +6059,8 @@ const INSIDER_DATA = {
         "transactionPrice": 169.0564,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5412,7 +6068,8 @@ const INSIDER_DATA = {
         "transactionPrice": 168.154,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5420,7 +6077,8 @@ const INSIDER_DATA = {
         "transactionPrice": 167.0816,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5428,7 +6086,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.2241,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5436,7 +6095,8 @@ const INSIDER_DATA = {
         "transactionPrice": 182.0164,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000291"
       },
       {
         "name": "Duda Kenneth",
@@ -5444,7 +6104,8 @@ const INSIDER_DATA = {
         "transactionPrice": 180.56,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5452,7 +6113,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.5987,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5460,7 +6122,8 @@ const INSIDER_DATA = {
         "transactionPrice": 177.7689,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5468,7 +6131,8 @@ const INSIDER_DATA = {
         "transactionPrice": 176.7064,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5476,7 +6140,8 @@ const INSIDER_DATA = {
         "transactionPrice": 175.1122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5484,7 +6149,8 @@ const INSIDER_DATA = {
         "transactionPrice": 174.2682,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5492,7 +6158,8 @@ const INSIDER_DATA = {
         "transactionPrice": 173.1601,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5500,7 +6167,8 @@ const INSIDER_DATA = {
         "transactionPrice": 172.1493,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5508,7 +6176,8 @@ const INSIDER_DATA = {
         "transactionPrice": 171.0208,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5516,7 +6185,8 @@ const INSIDER_DATA = {
         "transactionPrice": 170.2004,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5524,7 +6194,8 @@ const INSIDER_DATA = {
         "transactionPrice": 169.0564,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5532,7 +6203,8 @@ const INSIDER_DATA = {
         "transactionPrice": 168.154,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5540,7 +6212,8 @@ const INSIDER_DATA = {
         "transactionPrice": 167.0816,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5548,7 +6221,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.2241,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5556,7 +6230,8 @@ const INSIDER_DATA = {
         "transactionPrice": 182.0164,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5564,7 +6239,8 @@ const INSIDER_DATA = {
         "transactionPrice": 180.56,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5572,7 +6248,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.5987,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5580,7 +6257,8 @@ const INSIDER_DATA = {
         "transactionPrice": 177.7689,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5588,7 +6266,8 @@ const INSIDER_DATA = {
         "transactionPrice": 176.7064,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5596,7 +6275,8 @@ const INSIDER_DATA = {
         "transactionPrice": 175.1122,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5604,7 +6284,8 @@ const INSIDER_DATA = {
         "transactionPrice": 174.2682,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5612,7 +6293,8 @@ const INSIDER_DATA = {
         "transactionPrice": 173.1601,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5620,7 +6302,8 @@ const INSIDER_DATA = {
         "transactionPrice": 172.1493,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5628,7 +6311,8 @@ const INSIDER_DATA = {
         "transactionPrice": 171.0208,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5636,7 +6320,8 @@ const INSIDER_DATA = {
         "transactionPrice": 170.2004,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5644,7 +6329,8 @@ const INSIDER_DATA = {
         "transactionPrice": 169.0564,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5652,7 +6338,8 @@ const INSIDER_DATA = {
         "transactionPrice": 168.154,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5660,7 +6347,8 @@ const INSIDER_DATA = {
         "transactionPrice": 167.0816,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "Duda Kenneth",
@@ -5668,7 +6356,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.2241,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000290"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5676,7 +6365,8 @@ const INSIDER_DATA = {
         "transactionPrice": 195.17,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5684,7 +6374,8 @@ const INSIDER_DATA = {
         "transactionPrice": 194.5768,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5692,7 +6383,8 @@ const INSIDER_DATA = {
         "transactionPrice": 193.5719,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5700,7 +6392,8 @@ const INSIDER_DATA = {
         "transactionPrice": 192.7068,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5708,7 +6401,8 @@ const INSIDER_DATA = {
         "transactionPrice": 191.6774,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5716,7 +6410,8 @@ const INSIDER_DATA = {
         "transactionPrice": 190.7393,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5724,7 +6419,8 @@ const INSIDER_DATA = {
         "transactionPrice": 189.3492,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5732,7 +6428,8 @@ const INSIDER_DATA = {
         "transactionPrice": 188.453,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5740,7 +6437,8 @@ const INSIDER_DATA = {
         "transactionPrice": 187.6257,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5748,7 +6446,8 @@ const INSIDER_DATA = {
         "transactionPrice": 186.626,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5756,7 +6455,8 @@ const INSIDER_DATA = {
         "transactionPrice": 185.5069,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5764,7 +6464,8 @@ const INSIDER_DATA = {
         "transactionPrice": 184.5352,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5772,7 +6473,8 @@ const INSIDER_DATA = {
         "transactionPrice": 183.5958,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000269"
       },
       {
         "name": "CHEW LEWIS",
@@ -5780,7 +6482,8 @@ const INSIDER_DATA = {
         "transactionPrice": 196.8851,
         "transactionDate": "2026-11-13",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000265"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5788,7 +6491,8 @@ const INSIDER_DATA = {
         "transactionPrice": 172.4382,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000262"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5796,7 +6500,8 @@ const INSIDER_DATA = {
         "transactionPrice": 171.5874,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000262"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5804,7 +6509,8 @@ const INSIDER_DATA = {
         "transactionPrice": 170.4868,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000262"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5812,7 +6518,8 @@ const INSIDER_DATA = {
         "transactionPrice": 169.7598,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000262"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5820,7 +6527,8 @@ const INSIDER_DATA = {
         "transactionPrice": 168.5572,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000262"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5828,7 +6536,8 @@ const INSIDER_DATA = {
         "transactionPrice": 167.7389,
         "transactionDate": "2026-11-06",
         "filingDate": "2026-11-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000262"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5836,7 +6545,8 @@ const INSIDER_DATA = {
         "transactionPrice": 171.4519,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5844,7 +6554,8 @@ const INSIDER_DATA = {
         "transactionPrice": 170.8644,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5852,7 +6563,8 @@ const INSIDER_DATA = {
         "transactionPrice": 169.9048,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5860,7 +6572,8 @@ const INSIDER_DATA = {
         "transactionPrice": 168.8863,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5868,7 +6581,8 @@ const INSIDER_DATA = {
         "transactionPrice": 167.8798,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5876,7 +6590,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.8955,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5884,7 +6599,8 @@ const INSIDER_DATA = {
         "transactionPrice": 166.0009,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5892,7 +6608,8 @@ const INSIDER_DATA = {
         "transactionPrice": 164.8862,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5900,7 +6617,8 @@ const INSIDER_DATA = {
         "transactionPrice": 163.924,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5908,7 +6626,8 @@ const INSIDER_DATA = {
         "transactionPrice": 162.823,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5916,7 +6635,8 @@ const INSIDER_DATA = {
         "transactionPrice": 161.7975,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5924,7 +6644,8 @@ const INSIDER_DATA = {
         "transactionPrice": 160.773,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       },
       {
         "name": "BECHTOLSHEIM ANDREAS",
@@ -5932,10 +6653,11 @@ const INSIDER_DATA = {
         "transactionPrice": 159.9196,
         "transactionDate": "2026-11-05",
         "filingDate": "2026-11-09",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001596532-26-000260"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08",
     "_truncated": true,
     "_rows_total": 186
@@ -5948,7 +6670,8 @@ const INSIDER_DATA = {
         "transactionPrice": 250,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000899140-26-001431"
       },
       {
         "name": "Beard Robert P",
@@ -5956,7 +6679,8 @@ const INSIDER_DATA = {
         "transactionPrice": 242.995,
         "transactionDate": "2026-11-30",
         "filingDate": "2026-12-01",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000899140-26-001425"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -5964,7 +6688,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.4067,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -5972,7 +6697,8 @@ const INSIDER_DATA = {
         "transactionPrice": 198.4091,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -5980,7 +6706,8 @@ const INSIDER_DATA = {
         "transactionPrice": 197.355,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -5988,7 +6715,8 @@ const INSIDER_DATA = {
         "transactionPrice": 196.418,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -5996,7 +6724,8 @@ const INSIDER_DATA = {
         "transactionPrice": 195.6062,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6004,7 +6733,8 @@ const INSIDER_DATA = {
         "transactionPrice": 194.3099,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6012,7 +6742,8 @@ const INSIDER_DATA = {
         "transactionPrice": 193.6799,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6020,7 +6751,8 @@ const INSIDER_DATA = {
         "transactionPrice": 192.4183,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6028,7 +6760,8 @@ const INSIDER_DATA = {
         "transactionPrice": 191.5017,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001416"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6036,7 +6769,8 @@ const INSIDER_DATA = {
         "transactionPrice": 198.2467,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6044,7 +6778,8 @@ const INSIDER_DATA = {
         "transactionPrice": 197.4077,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6052,7 +6787,8 @@ const INSIDER_DATA = {
         "transactionPrice": 196.456,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6060,7 +6796,8 @@ const INSIDER_DATA = {
         "transactionPrice": 195.5027,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6068,7 +6805,8 @@ const INSIDER_DATA = {
         "transactionPrice": 194.5536,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6076,7 +6814,8 @@ const INSIDER_DATA = {
         "transactionPrice": 193.5215,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6084,7 +6823,8 @@ const INSIDER_DATA = {
         "transactionPrice": 192.3538,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6092,7 +6832,8 @@ const INSIDER_DATA = {
         "transactionPrice": 191.3524,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6100,7 +6841,8 @@ const INSIDER_DATA = {
         "transactionPrice": 221.5153,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6108,7 +6850,8 @@ const INSIDER_DATA = {
         "transactionPrice": 220.2396,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6116,7 +6859,8 @@ const INSIDER_DATA = {
         "transactionPrice": 219.349,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6124,7 +6868,8 @@ const INSIDER_DATA = {
         "transactionPrice": 218.401,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6132,7 +6877,8 @@ const INSIDER_DATA = {
         "transactionPrice": 217.5614,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6140,7 +6886,8 @@ const INSIDER_DATA = {
         "transactionPrice": 216.5009,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6148,7 +6895,8 @@ const INSIDER_DATA = {
         "transactionPrice": 215.5179,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6156,7 +6904,8 @@ const INSIDER_DATA = {
         "transactionPrice": 214.4491,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6164,7 +6913,8 @@ const INSIDER_DATA = {
         "transactionPrice": 213.5499,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001413"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6172,7 +6922,8 @@ const INSIDER_DATA = {
         "transactionPrice": 190.05,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6180,7 +6931,8 @@ const INSIDER_DATA = {
         "transactionPrice": 189.65,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6188,7 +6940,8 @@ const INSIDER_DATA = {
         "transactionPrice": 188.5922,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6196,7 +6949,8 @@ const INSIDER_DATA = {
         "transactionPrice": 187.2186,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6204,7 +6958,8 @@ const INSIDER_DATA = {
         "transactionPrice": 186.4701,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6212,7 +6967,8 @@ const INSIDER_DATA = {
         "transactionPrice": 185.5055,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6220,7 +6976,8 @@ const INSIDER_DATA = {
         "transactionPrice": 184.4751,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "PAGLIUCA STEPHEN G",
@@ -6228,7 +6985,8 @@ const INSIDER_DATA = {
         "transactionPrice": 183.6973,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001411"
       },
       {
         "name": "Digirolomo Enrico",
@@ -6236,7 +6994,8 @@ const INSIDER_DATA = {
         "transactionPrice": 222.885,
         "transactionDate": "2026-11-10",
         "filingDate": "2026-11-12",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001275"
       },
       {
         "name": "ANDERSON JAMES ROBERT",
@@ -6244,7 +7003,8 @@ const INSIDER_DATA = {
         "transactionPrice": 199.48,
         "transactionDate": "2026-11-09",
         "filingDate": "2026-11-12",
-        "code": "P"
+        "code": "P",
+        "filingId": "0000899140-26-001276"
       },
       {
         "name": "Digirolomo Enrico",
@@ -6252,7 +7012,8 @@ const INSIDER_DATA = {
         "transactionPrice": 305.985,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000899140-26-001064"
       },
       {
         "name": "Beard Robert P",
@@ -6260,10 +7021,11 @@ const INSIDER_DATA = {
         "transactionPrice": 309.3206,
         "transactionDate": "2026-09-09",
         "filingDate": "2026-09-11",
-        "code": "S"
+        "code": "S",
+        "filingId": "0000899140-26-001056"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "LITE": {
@@ -6274,7 +7036,8 @@ const INSIDER_DATA = {
         "transactionPrice": 447.65,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000018"
       },
       {
         "name": "Wupen Yuen",
@@ -6282,7 +7045,8 @@ const INSIDER_DATA = {
         "transactionPrice": 527.49,
         "transactionDate": "2026-11-24",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000018"
       },
       {
         "name": "Wupen Yuen",
@@ -6290,7 +7054,8 @@ const INSIDER_DATA = {
         "transactionPrice": 563.07,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000018"
       },
       {
         "name": "Wupen Yuen",
@@ -6298,7 +7063,8 @@ const INSIDER_DATA = {
         "transactionPrice": 513.62,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000017"
       },
       {
         "name": "Wupen Yuen",
@@ -6306,7 +7072,8 @@ const INSIDER_DATA = {
         "transactionPrice": 573.86,
         "transactionDate": "2026-11-19",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000017"
       },
       {
         "name": "Lundstrom Paul",
@@ -6314,7 +7081,8 @@ const INSIDER_DATA = {
         "transactionPrice": 578.92,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001688179-26-000001"
       },
       {
         "name": "Wupen Yuen",
@@ -6322,7 +7090,8 @@ const INSIDER_DATA = {
         "transactionPrice": 578.92,
         "transactionDate": "2026-11-18",
         "filingDate": "2026-11-20",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000017"
       },
       {
         "name": "HURLSTON MICHAEL E.",
@@ -6330,7 +7099,8 @@ const INSIDER_DATA = {
         "transactionPrice": 566.38,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001573338-26-000022"
       },
       {
         "name": "Wupen Yuen",
@@ -6338,7 +7108,8 @@ const INSIDER_DATA = {
         "transactionPrice": 566.38,
         "transactionDate": "2026-11-17",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000016"
       },
       {
         "name": "Wupen Yuen",
@@ -6346,7 +7117,8 @@ const INSIDER_DATA = {
         "transactionPrice": 553.93,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000016"
       },
       {
         "name": "Ali Wajid",
@@ -6354,7 +7126,8 @@ const INSIDER_DATA = {
         "transactionPrice": 1048.5,
         "transactionDate": "2026-10-01",
         "filingDate": "2026-10-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001561100-26-000008"
       },
       {
         "name": "Wupen Yuen",
@@ -6362,7 +7135,8 @@ const INSIDER_DATA = {
         "transactionPrice": 935.75,
         "transactionDate": "2026-09-25",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000014"
       },
       {
         "name": "Wupen Yuen",
@@ -6370,7 +7144,8 @@ const INSIDER_DATA = {
         "transactionPrice": 921.07,
         "transactionDate": "2026-09-24",
         "filingDate": "2026-09-25",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000014"
       },
       {
         "name": "Wupen Yuen",
@@ -6378,7 +7153,8 @@ const INSIDER_DATA = {
         "transactionPrice": 946.56,
         "transactionDate": "2026-09-23",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000013"
       },
       {
         "name": "Wupen Yuen",
@@ -6386,7 +7162,8 @@ const INSIDER_DATA = {
         "transactionPrice": 935.55,
         "transactionDate": "2026-09-22",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000013"
       },
       {
         "name": "Wupen Yuen",
@@ -6394,7 +7171,8 @@ const INSIDER_DATA = {
         "transactionPrice": 959.27,
         "transactionDate": "2026-09-21",
         "filingDate": "2026-09-23",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000013"
       },
       {
         "name": "Wupen Yuen",
@@ -6402,7 +7180,8 @@ const INSIDER_DATA = {
         "transactionPrice": 920,
         "transactionDate": "2026-09-18",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000012"
       },
       {
         "name": "Wupen Yuen",
@@ -6410,7 +7189,8 @@ const INSIDER_DATA = {
         "transactionPrice": 933.45,
         "transactionDate": "2026-09-17",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000012"
       },
       {
         "name": "Wupen Yuen",
@@ -6418,7 +7198,8 @@ const INSIDER_DATA = {
         "transactionPrice": 856.83,
         "transactionDate": "2026-09-16",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000012"
       },
       {
         "name": "Wupen Yuen",
@@ -6426,7 +7207,8 @@ const INSIDER_DATA = {
         "transactionPrice": 841.51,
         "transactionDate": "2026-09-15",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000011"
       },
       {
         "name": "Wupen Yuen",
@@ -6434,7 +7216,8 @@ const INSIDER_DATA = {
         "transactionPrice": 862.14,
         "transactionDate": "2026-09-14",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000011"
       },
       {
         "name": "Wupen Yuen",
@@ -6442,7 +7225,8 @@ const INSIDER_DATA = {
         "transactionPrice": 944.41,
         "transactionDate": "2026-09-11",
         "filingDate": "2026-09-15",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000011"
       },
       {
         "name": "Wupen Yuen",
@@ -6450,7 +7234,8 @@ const INSIDER_DATA = {
         "transactionPrice": 961.44,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000010"
       },
       {
         "name": "Wupen Yuen",
@@ -6458,20 +7243,21 @@ const INSIDER_DATA = {
         "transactionPrice": 978.54,
         "transactionDate": "2026-09-09",
         "filingDate": "2026-09-10",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001489550-26-000010"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "GEV": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "CEG": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "VST": {
@@ -6482,7 +7268,8 @@ const INSIDER_DATA = {
         "transactionPrice": 165,
         "transactionDate": "2026-10-07",
         "filingDate": "2026-10-08",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001940494-26-000008"
       },
       {
         "name": "HUDSON SCOTT A",
@@ -6490,10 +7277,11 @@ const INSIDER_DATA = {
         "transactionPrice": 160.14,
         "transactionDate": "2026-10-06",
         "filingDate": "2026-10-07",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001728553-26-000008"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "ETN": {
@@ -6504,7 +7292,8 @@ const INSIDER_DATA = {
         "transactionPrice": 305.61,
         "transactionDate": "2026-11-25",
         "filingDate": "2026-11-30",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001104659-26-132815"
       },
       {
         "name": "RUIZ STERNADT PAULO",
@@ -6512,7 +7301,8 @@ const INSIDER_DATA = {
         "transactionPrice": 322.63,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-23",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001104659-26-131076"
       },
       {
         "name": "Foster David B",
@@ -6520,7 +7310,8 @@ const INSIDER_DATA = {
         "transactionPrice": 323.6,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-23",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001104659-26-131074"
       },
       {
         "name": "Johnson Gerald",
@@ -6528,7 +7319,8 @@ const INSIDER_DATA = {
         "transactionPrice": 338.819,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001104659-26-129068"
       },
       {
         "name": "Foster David B",
@@ -6536,20 +7328,21 @@ const INSIDER_DATA = {
         "transactionPrice": 346.24,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "P"
+        "code": "P",
+        "filingId": "0001104659-26-129065"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "PWR": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "HUBB": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "VRT": {
@@ -6560,10 +7353,11 @@ const INSIDER_DATA = {
         "transactionPrice": 200,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001628280-26-077115"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "MOD": {
@@ -6574,10 +7368,11 @@ const INSIDER_DATA = {
         "transactionPrice": 180.3,
         "transactionDate": "2026-09-10",
         "filingDate": "2026-09-14",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001729366-26-000012"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "STX": {
@@ -6588,7 +7383,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600,
         "transactionDate": "2026-12-02",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000336"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6596,7 +7392,8 @@ const INSIDER_DATA = {
         "transactionPrice": 593.4809,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000335"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6604,7 +7401,8 @@ const INSIDER_DATA = {
         "transactionPrice": 592.616,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000335"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6612,7 +7410,8 @@ const INSIDER_DATA = {
         "transactionPrice": 591.6096,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000335"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6620,7 +7419,8 @@ const INSIDER_DATA = {
         "transactionPrice": 590.5063,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000335"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6628,7 +7428,8 @@ const INSIDER_DATA = {
         "transactionPrice": 589.7265,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000335"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6636,7 +7437,8 @@ const INSIDER_DATA = {
         "transactionPrice": 588.7749,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6644,7 +7446,8 @@ const INSIDER_DATA = {
         "transactionPrice": 587.4996,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6652,7 +7455,8 @@ const INSIDER_DATA = {
         "transactionPrice": 586.6566,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6660,7 +7464,8 @@ const INSIDER_DATA = {
         "transactionPrice": 585.5201,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6668,7 +7473,8 @@ const INSIDER_DATA = {
         "transactionPrice": 584.4223,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6676,7 +7482,8 @@ const INSIDER_DATA = {
         "transactionPrice": 583.266,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6684,7 +7491,8 @@ const INSIDER_DATA = {
         "transactionPrice": 582.0151,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6692,7 +7500,8 @@ const INSIDER_DATA = {
         "transactionPrice": 580.2875,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6700,7 +7509,8 @@ const INSIDER_DATA = {
         "transactionPrice": 578.732,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6708,7 +7518,8 @@ const INSIDER_DATA = {
         "transactionPrice": 578.0418,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6716,7 +7527,8 @@ const INSIDER_DATA = {
         "transactionPrice": 577.1163,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6724,7 +7536,8 @@ const INSIDER_DATA = {
         "transactionPrice": 576.1086,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6732,7 +7545,8 @@ const INSIDER_DATA = {
         "transactionPrice": 575.21,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6740,7 +7554,8 @@ const INSIDER_DATA = {
         "transactionPrice": 573.7739,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6748,7 +7563,8 @@ const INSIDER_DATA = {
         "transactionPrice": 572.8529,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6756,7 +7572,8 @@ const INSIDER_DATA = {
         "transactionPrice": 571.6795,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6764,7 +7581,8 @@ const INSIDER_DATA = {
         "transactionPrice": 570.6774,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6772,7 +7590,8 @@ const INSIDER_DATA = {
         "transactionPrice": 569.4406,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6780,7 +7599,8 @@ const INSIDER_DATA = {
         "transactionPrice": 568.4057,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6788,7 +7608,8 @@ const INSIDER_DATA = {
         "transactionPrice": 566.9121,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6796,7 +7617,8 @@ const INSIDER_DATA = {
         "transactionPrice": 565.6347,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6804,7 +7626,8 @@ const INSIDER_DATA = {
         "transactionPrice": 564.73,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6812,7 +7635,8 @@ const INSIDER_DATA = {
         "transactionPrice": 563.6499,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6820,7 +7644,8 @@ const INSIDER_DATA = {
         "transactionPrice": 562.563,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6828,7 +7653,8 @@ const INSIDER_DATA = {
         "transactionPrice": 561.4564,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6836,7 +7662,8 @@ const INSIDER_DATA = {
         "transactionPrice": 560.6758,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6844,7 +7671,8 @@ const INSIDER_DATA = {
         "transactionPrice": 559.2933,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000334"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6852,7 +7680,8 @@ const INSIDER_DATA = {
         "transactionPrice": 551.01,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000330"
       },
       {
         "name": "Lee James CI",
@@ -6860,7 +7689,8 @@ const INSIDER_DATA = {
         "transactionPrice": 550.9928,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000328"
       },
       {
         "name": "Morris John Christopher",
@@ -6868,7 +7698,8 @@ const INSIDER_DATA = {
         "transactionPrice": 551.0108,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000326"
       },
       {
         "name": "Romano Gianluca",
@@ -6876,7 +7707,8 @@ const INSIDER_DATA = {
         "transactionPrice": 551.01,
         "transactionDate": "2026-11-23",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000325"
       },
       {
         "name": "Morris John Christopher",
@@ -6884,7 +7716,8 @@ const INSIDER_DATA = {
         "transactionPrice": 506.09,
         "transactionDate": "2026-11-20",
         "filingDate": "2026-11-24",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000326"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6892,7 +7725,8 @@ const INSIDER_DATA = {
         "transactionPrice": 644.43,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6900,7 +7734,8 @@ const INSIDER_DATA = {
         "transactionPrice": 642.78,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6908,7 +7743,8 @@ const INSIDER_DATA = {
         "transactionPrice": 640.46,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6916,7 +7752,8 @@ const INSIDER_DATA = {
         "transactionPrice": 636.08,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6924,7 +7761,8 @@ const INSIDER_DATA = {
         "transactionPrice": 633.6367,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6932,7 +7770,8 @@ const INSIDER_DATA = {
         "transactionPrice": 632.55,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6940,7 +7779,8 @@ const INSIDER_DATA = {
         "transactionPrice": 625.6788,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6948,7 +7788,8 @@ const INSIDER_DATA = {
         "transactionPrice": 623.9094,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6956,7 +7797,8 @@ const INSIDER_DATA = {
         "transactionPrice": 623.0083,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6964,7 +7806,8 @@ const INSIDER_DATA = {
         "transactionPrice": 621.8948,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6972,7 +7815,8 @@ const INSIDER_DATA = {
         "transactionPrice": 620.8028,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6980,7 +7824,8 @@ const INSIDER_DATA = {
         "transactionPrice": 619.5962,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6988,7 +7833,8 @@ const INSIDER_DATA = {
         "transactionPrice": 618.7973,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -6996,7 +7842,8 @@ const INSIDER_DATA = {
         "transactionPrice": 617.6681,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000318"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7004,7 +7851,8 @@ const INSIDER_DATA = {
         "transactionPrice": 616.6621,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7012,7 +7860,8 @@ const INSIDER_DATA = {
         "transactionPrice": 615.309,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7020,7 +7869,8 @@ const INSIDER_DATA = {
         "transactionPrice": 614.5364,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7028,7 +7878,8 @@ const INSIDER_DATA = {
         "transactionPrice": 613.4389,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7036,7 +7887,8 @@ const INSIDER_DATA = {
         "transactionPrice": 612.3492,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7044,7 +7896,8 @@ const INSIDER_DATA = {
         "transactionPrice": 611.3,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7052,7 +7905,8 @@ const INSIDER_DATA = {
         "transactionPrice": 610.1741,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7060,7 +7914,8 @@ const INSIDER_DATA = {
         "transactionPrice": 609.409,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7068,7 +7923,8 @@ const INSIDER_DATA = {
         "transactionPrice": 608.3983,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7076,7 +7932,8 @@ const INSIDER_DATA = {
         "transactionPrice": 607.2785,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7084,7 +7941,8 @@ const INSIDER_DATA = {
         "transactionPrice": 606.246,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7092,7 +7950,8 @@ const INSIDER_DATA = {
         "transactionPrice": 605.2982,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7100,7 +7959,8 @@ const INSIDER_DATA = {
         "transactionPrice": 603.665,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7108,7 +7968,8 @@ const INSIDER_DATA = {
         "transactionPrice": 602.4804,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7116,7 +7977,8 @@ const INSIDER_DATA = {
         "transactionPrice": 601.256,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7124,7 +7986,8 @@ const INSIDER_DATA = {
         "transactionPrice": 600.0727,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7132,7 +7995,8 @@ const INSIDER_DATA = {
         "transactionPrice": 599.0143,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7140,7 +8004,8 @@ const INSIDER_DATA = {
         "transactionPrice": 597.9054,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7148,7 +8013,8 @@ const INSIDER_DATA = {
         "transactionPrice": 596.7348,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7156,7 +8022,8 @@ const INSIDER_DATA = {
         "transactionPrice": 595.678,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7164,7 +8031,8 @@ const INSIDER_DATA = {
         "transactionPrice": 594.5465,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7172,7 +8040,8 @@ const INSIDER_DATA = {
         "transactionPrice": 593.4666,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7180,7 +8049,8 @@ const INSIDER_DATA = {
         "transactionPrice": 592.7103,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7188,7 +8058,8 @@ const INSIDER_DATA = {
         "transactionPrice": 591.2314,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7196,7 +8067,8 @@ const INSIDER_DATA = {
         "transactionPrice": 590.3971,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7204,7 +8076,8 @@ const INSIDER_DATA = {
         "transactionPrice": 589.268,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "MOSLEY WILLIAM D",
@@ -7212,7 +8085,8 @@ const INSIDER_DATA = {
         "transactionPrice": 587.9911,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000317"
       },
       {
         "name": "Morris John Christopher",
@@ -7220,7 +8094,8 @@ const INSIDER_DATA = {
         "transactionPrice": 678.44,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7228,7 +8103,8 @@ const INSIDER_DATA = {
         "transactionPrice": 677.05,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7236,7 +8112,8 @@ const INSIDER_DATA = {
         "transactionPrice": 670.1833,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7244,7 +8121,8 @@ const INSIDER_DATA = {
         "transactionPrice": 665.055,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7252,7 +8130,8 @@ const INSIDER_DATA = {
         "transactionPrice": 663.14,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7260,7 +8139,8 @@ const INSIDER_DATA = {
         "transactionPrice": 660.6391,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7268,7 +8148,8 @@ const INSIDER_DATA = {
         "transactionPrice": 659.56,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7276,7 +8157,8 @@ const INSIDER_DATA = {
         "transactionPrice": 658.56,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7284,7 +8166,8 @@ const INSIDER_DATA = {
         "transactionPrice": 656.99,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7292,7 +8175,8 @@ const INSIDER_DATA = {
         "transactionPrice": 655.51,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7300,7 +8184,8 @@ const INSIDER_DATA = {
         "transactionPrice": 653.7794,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7308,7 +8193,8 @@ const INSIDER_DATA = {
         "transactionPrice": 648.57,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7316,7 +8202,8 @@ const INSIDER_DATA = {
         "transactionPrice": 646.955,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7324,7 +8211,8 @@ const INSIDER_DATA = {
         "transactionPrice": 645.45,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7332,7 +8220,8 @@ const INSIDER_DATA = {
         "transactionPrice": 643.35,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7340,7 +8229,8 @@ const INSIDER_DATA = {
         "transactionPrice": 641.84,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7348,7 +8238,8 @@ const INSIDER_DATA = {
         "transactionPrice": 639.76,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7356,7 +8247,8 @@ const INSIDER_DATA = {
         "transactionPrice": 636.3,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7364,7 +8256,8 @@ const INSIDER_DATA = {
         "transactionPrice": 635.535,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7372,7 +8265,8 @@ const INSIDER_DATA = {
         "transactionPrice": 633.22,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       },
       {
         "name": "Morris John Christopher",
@@ -7380,17 +8274,18 @@ const INSIDER_DATA = {
         "transactionPrice": 631.6914,
         "transactionDate": "2026-10-30",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001137789-26-000316"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08",
     "_truncated": true,
     "_rows_total": 250
   },
   "EME": {
     "transactions": [],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "FIX": {
@@ -7401,10 +8296,11 @@ const INSIDER_DATA = {
         "transactionPrice": 1166.2771,
         "transactionDate": "2026-12-01",
         "filingDate": "2026-12-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0002141345-26-000006"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   },
   "BE": {
@@ -7415,7 +8311,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.53,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-465823"
       },
       {
         "name": "Chitoori Satish",
@@ -7423,7 +8320,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.38,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-465814"
       },
       {
         "name": "SODERBERG SHAWN MARIE",
@@ -7431,7 +8329,8 @@ const INSIDER_DATA = {
         "transactionPrice": 178.39,
         "transactionDate": "2026-11-16",
         "filingDate": "2026-11-17",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-465821"
       },
       {
         "name": "Burger Barbara J",
@@ -7439,7 +8338,8 @@ const INSIDER_DATA = {
         "transactionPrice": 215.05,
         "transactionDate": "2026-11-03",
         "filingDate": "2026-11-05",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-450213"
       },
       {
         "name": "CHAMBERS JOHN T",
@@ -7447,7 +8347,8 @@ const INSIDER_DATA = {
         "transactionPrice": 203.43,
         "transactionDate": "2026-11-02",
         "filingDate": "2026-11-03",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-445581"
       },
       {
         "name": "Joshi Aman",
@@ -7455,7 +8356,8 @@ const INSIDER_DATA = {
         "transactionPrice": 277.17,
         "transactionDate": "2026-10-01",
         "filingDate": "2026-10-02",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-412560"
       },
       {
         "name": "Joshi Aman",
@@ -7463,7 +8365,8 @@ const INSIDER_DATA = {
         "transactionPrice": 269.94,
         "transactionDate": "2026-09-16",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-395806"
       },
       {
         "name": "Kurzymski Maciej",
@@ -7471,7 +8374,8 @@ const INSIDER_DATA = {
         "transactionPrice": 268.42,
         "transactionDate": "2026-09-16",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-395797"
       },
       {
         "name": "Chitoori Satish",
@@ -7479,7 +8383,8 @@ const INSIDER_DATA = {
         "transactionPrice": 270.06,
         "transactionDate": "2026-09-16",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-395779"
       },
       {
         "name": "SODERBERG SHAWN MARIE",
@@ -7487,10 +8392,11 @@ const INSIDER_DATA = {
         "transactionPrice": 270.07,
         "transactionDate": "2026-09-16",
         "filingDate": "2026-09-18",
-        "code": "S"
+        "code": "S",
+        "filingId": "0001193125-26-395790"
       }
     ],
-    "_fetched_at": 1796659671.8881943,
+    "_fetched_at": 1796731768.6074,
     "_updated_label": "2026-12-08"
   }
 };
