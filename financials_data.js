@@ -139,6 +139,18 @@ const FINANCIALS_DATA = {
     ],
     "quarterly": [
       {
+        "period": "Q4'23",
+        "revenue": 18120000000.0,
+        "netIncome": 9243000000.0,
+        "opIncome": 10417000000.0,
+        "endDate": "2023-10-29",
+        "eps": 0.37,
+        "ocf": 7332000000,
+        "capex": -278000000,
+        "fcf": 7054000000,
+        "_fcfIsProxy": true
+      },
+      {
         "period": "Q1'24",
         "revenue": 22103000000.0,
         "netIncome": 12285000000.0,
@@ -256,7 +268,6 @@ const FINANCIALS_DATA = {
         "capex": -1284000000,
         "fcf": 34904000000,
         "_fcfIsProxy": true,
-        "eps": 1.76,
         "pretaxIncome": 50398000000.0,
         "taxProvision": 7438000000.0,
         "normalizedIncome": 42960000000.0,
@@ -301,28 +312,6 @@ const FINANCIALS_DATA = {
         "unusualTaxEffect": 1282215000.0,
         "otherNonOperating": -267000000.0,
         "stockComp": 2026000000.0
-      },
-      {
-        "period": "Q4'26",
-        "endDate": "2026-10-31",
-        "revenue": null,
-        "netIncome": null,
-        "opIncome": null,
-        "eps": 2.7,
-        "ocf": null,
-        "capex": null,
-        "fcf": null,
-        "pretaxIncome": null,
-        "taxProvision": null,
-        "normalizedIncome": null,
-        "unusualItems": null,
-        "unusualItemsExGoodwill": null,
-        "unusualTaxEffect": null,
-        "specialIncomeCharges": null,
-        "otherNonOperating": null,
-        "impairment": null,
-        "restructuring": null,
-        "stockComp": null
       }
     ],
     "_currency": "USD",
@@ -428,39 +417,13 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-10-31",
-        "eps": 1.3
-      },
-      {
-        "endDate": "2026-01-31",
-        "eps": 1.76
-      },
-      {
-        "endDate": "2026-04-30",
-        "eps": 2.39
-      },
-      {
-        "endDate": "2026-07-31",
-        "eps": 2.46
-      },
-      {
-        "endDate": "2026-10-31",
-        "eps": 2.7
-      }
-    ],
-    "_latest_quarter_incomplete": {
-      "period": "Q4'26",
-      "endDate": "2026-10-31"
-    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AAPL": {
@@ -891,7 +854,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796598016.7861545,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "GOOGL": {
@@ -1707,7 +1670,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796652017.3317914,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AMZN": {
@@ -2164,10 +2127,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2022",
         "endDate": "2022-12-31",
-        "revenue": 2263891300000.0,
+        "revenue": null,
         "netIncome": 992923400000.0,
         "opIncome": 1121226500000.0,
-        "eps": 196.0,
+        "eps": null,
         "ocf": 1610599200000.0,
         "capex": -1089626400000.0,
         "fcf": 520972800000.0,
@@ -2187,10 +2150,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2023",
         "endDate": "2023-12-31",
-        "revenue": 2161735800000.0,
+        "revenue": null,
         "netIncome": 851740000000.0,
         "opIncome": 921429900000.0,
-        "eps": 161.7,
+        "eps": null,
         "ocf": 1241967300000.0,
         "capex": -955398400000.0,
         "fcf": 286568900000.0,
@@ -2210,10 +2173,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2024",
         "endDate": "2024-12-31",
-        "revenue": 2894307700000.0,
+        "revenue": null,
         "netIncome": 1158380200000.0,
         "opIncome": 1322003100000.0,
-        "eps": 226.25,
+        "eps": null,
         "ocf": 1826177100000.0,
         "capex": -964981600000.0,
         "fcf": 861195500000.0,
@@ -2233,10 +2196,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2025",
         "endDate": "2025-12-31",
-        "revenue": 3809054300000.0,
+        "revenue": null,
         "netIncome": 1697604000000.0,
         "opIncome": 1936095600000.0,
-        "eps": 327.35,
+        "eps": null,
         "ocf": 2274975600000.0,
         "capex": -1282597200000.0,
         "fcf": 992378400000.0,
@@ -2258,10 +2221,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'25",
         "endDate": "2025-09-30",
-        "revenue": 989918318000.0,
+        "revenue": null,
         "netIncome": 452301407000.0,
         "opIncome": 500685080000.0,
-        "eps": 87.2,
+        "eps": null,
         "ocf": 426829081000.0,
         "capex": -288443339000.0,
         "fcf": 138385742000.0,
@@ -2280,10 +2243,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q4'25",
         "endDate": "2025-12-31",
-        "revenue": 1046090449000.0,
+        "revenue": null,
         "netIncome": 485465363000.0,
         "opIncome": 564880854000.0,
-        "eps": 97.5,
+        "eps": null,
         "ocf": 725508762000.0,
         "capex": -361467698000.0,
         "fcf": 364041064000.0,
@@ -2302,10 +2265,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q1'26",
         "endDate": "2026-03-31",
-        "revenue": 1134103440000.0,
+        "revenue": null,
         "netIncome": 572479752000.0,
         "opIncome": 658948859000.0,
-        "eps": 110.4,
+        "eps": null,
         "ocf": 698976265000.0,
         "capex": -351706028000.0,
         "fcf": 347270237000.0,
@@ -2324,10 +2287,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q2'26",
         "endDate": "2026-06-30",
-        "revenue": 1270380250000.0,
+        "revenue": null,
         "netIncome": 706561938000.0,
         "opIncome": 766568191000.0,
-        "eps": 136.25,
+        "eps": null,
         "ocf": 783364977000.0,
         "capex": -508395083000.0,
         "fcf": 274969894000.0,
@@ -2346,10 +2309,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'26",
         "endDate": "2026-09-30",
-        "revenue": 1494243284000.0,
+        "revenue": null,
         "netIncome": 763064422000.0,
         "opIncome": 876431811000.0,
-        "eps": 147.15,
+        "eps": null,
         "ocf": 919775483000.0,
         "capex": -448472395000.0,
         "fcf": 471303088000.0,
@@ -2368,35 +2331,13 @@ const FINANCIALS_DATA = {
     ],
     "_currency": "TWD",
     "_source": "Yahoo Finance fundamentals-timeseries",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-09-30",
-        "eps": 87.2
-      },
-      {
-        "endDate": "2025-12-31",
-        "eps": 97.5
-      },
-      {
-        "endDate": "2026-03-31",
-        "eps": 110.4
-      },
-      {
-        "endDate": "2026-06-30",
-        "eps": 136.25
-      },
-      {
-        "endDate": "2026-09-30",
-        "eps": 147.15
-      }
-    ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406
+    "_yahoo_verified_at": 1796739869.8099442
   },
   "AVGO": {
     "annual": [
@@ -2652,7 +2593,6 @@ const FINANCIALS_DATA = {
         "capex": -237000000,
         "fcf": 7466000000,
         "_fcfIsProxy": true,
-        "eps": 1.74,
         "pretaxIncome": 6869000000.0,
         "taxProvision": -1649000000.0,
         "normalizedIncome": 8639320900.0,
@@ -2834,35 +2774,13 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-07-31",
-        "eps": 0.85
-      },
-      {
-        "endDate": "2025-10-31",
-        "eps": 1.74
-      },
-      {
-        "endDate": "2026-01-31",
-        "eps": 1.5
-      },
-      {
-        "endDate": "2026-04-30",
-        "eps": 1.91
-      },
-      {
-        "endDate": "2026-07-31",
-        "eps": 2.68
-      }
-    ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "META": {
@@ -5042,6 +4960,18 @@ const FINANCIALS_DATA = {
   "AMAT": {
     "annual": [
       {
+        "period": "2018",
+        "revenue": 16705000000,
+        "netIncome": 3038000000,
+        "opIncome": 4491000000,
+        "eps": 2.96,
+        "ocf": 3787000000,
+        "capex": -622000000,
+        "fcf": 3165000000,
+        "endDate": "2018-10-28",
+        "_fcfIsProxy": true
+      },
+      {
         "period": "2019",
         "revenue": 14608000000.0,
         "netIncome": 2706000000.0,
@@ -5160,32 +5090,20 @@ const FINANCIALS_DATA = {
         "specialIncomeCharges": -181000000.0,
         "restructuring": 181000000.0,
         "stockComp": 668000000.0
-      },
-      {
-        "period": "2026",
-        "endDate": "2026-10-31",
-        "revenue": null,
-        "netIncome": null,
-        "opIncome": null,
-        "eps": 12.62,
-        "ocf": null,
-        "capex": null,
-        "fcf": null,
-        "_fcfIsProxy": false,
-        "pretaxIncome": null,
-        "taxProvision": null,
-        "normalizedIncome": null,
-        "unusualItems": null,
-        "unusualItemsExGoodwill": null,
-        "unusualTaxEffect": null,
-        "specialIncomeCharges": null,
-        "otherNonOperating": null,
-        "impairment": null,
-        "restructuring": null,
-        "stockComp": null
       }
     ],
     "quarterly": [
+      {
+        "period": "Q4'23",
+        "revenue": 6723000000.0,
+        "netIncome": 2004000000.0,
+        "opIncome": 1971000000.0,
+        "endDate": "2023-10-29",
+        "ocf": 1555000000,
+        "capex": -309000000,
+        "fcf": 1246000000,
+        "_fcfIsProxy": true
+      },
       {
         "period": "Q1'24",
         "revenue": 6707000000.0,
@@ -5292,7 +5210,6 @@ const FINANCIALS_DATA = {
         "capex": -785000000,
         "fcf": 2043000000,
         "_fcfIsProxy": true,
-        "eps": 2.38,
         "pretaxIncome": 2267000000.0,
         "taxProvision": 370000000.0,
         "normalizedIncome": 1897000000.0,
@@ -5361,28 +5278,6 @@ const FINANCIALS_DATA = {
         "specialIncomeCharges": 0.0,
         "restructuring": 0.0,
         "stockComp": 169000000.0
-      },
-      {
-        "period": "Q4'26",
-        "endDate": "2026-10-31",
-        "revenue": null,
-        "netIncome": null,
-        "opIncome": null,
-        "eps": 3.4,
-        "ocf": null,
-        "capex": null,
-        "fcf": null,
-        "pretaxIncome": null,
-        "taxProvision": null,
-        "normalizedIncome": null,
-        "unusualItems": null,
-        "unusualItemsExGoodwill": null,
-        "unusualTaxEffect": null,
-        "specialIncomeCharges": null,
-        "otherNonOperating": null,
-        "impairment": null,
-        "restructuring": null,
-        "stockComp": null
       }
     ],
     "_currency": "USD",
@@ -5488,39 +5383,13 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-10-31",
-        "eps": 2.38
-      },
-      {
-        "endDate": "2026-01-31",
-        "eps": 2.54
-      },
-      {
-        "endDate": "2026-04-30",
-        "eps": 3.51
-      },
-      {
-        "endDate": "2026-07-31",
-        "eps": 3.17
-      },
-      {
-        "endDate": "2026-10-31",
-        "eps": 3.4
-      }
-    ],
-    "_latest_quarter_incomplete": {
-      "period": "Q4'26",
-      "endDate": "2026-10-31"
-    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "QQQ": {
@@ -5528,16 +5397,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796737890.9743583,
-    "_updated_label": "2026-12-08 22:51"
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:23"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796737890.9743583,
-    "_updated_label": "2026-12-08 22:51"
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:23"
   },
   "ORCL": {
     "annual": [
@@ -5837,7 +5706,6 @@ const FINANCIALS_DATA = {
         "capex": -16493000000,
         "fcf": -1873000000,
         "_fcfIsProxy": true,
-        "eps": 1.45,
         "pretaxIncome": 5369000000.0,
         "taxProvision": 1065000000.0,
         "normalizedIncome": 4677563792.140063,
@@ -5975,35 +5843,13 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-08-31",
-        "eps": 1.01
-      },
-      {
-        "endDate": "2025-11-30",
-        "eps": 2.1
-      },
-      {
-        "endDate": "2026-02-28",
-        "eps": 1.27
-      },
-      {
-        "endDate": "2026-05-31",
-        "eps": 1.45
-      },
-      {
-        "endDate": "2026-08-31",
-        "eps": 1.56
-      }
-    ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CRM": {
@@ -6707,7 +6553,6 @@ const FINANCIALS_DATA = {
         "capex": -13272000,
         "fcf": 764023000,
         "_fcfIsProxy": true,
-        "eps": 0.24,
         "pretaxIncome": 621383000.0,
         "taxProvision": 9776000.0,
         "normalizedIncome": 608676000.0,
@@ -6774,35 +6619,13 @@ const FINANCIALS_DATA = {
     "_source": "Finnhub SEC financials-reported",
     "_annual_verified_source": "SEC Company Facts",
     "_quarterly_verified_source": "SEC Company Facts",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-09-30",
-        "eps": 0.18
-      },
-      {
-        "endDate": "2025-12-31",
-        "eps": 0.24
-      },
-      {
-        "endDate": "2026-03-31",
-        "eps": 0.34
-      },
-      {
-        "endDate": "2026-06-30",
-        "eps": 0.41
-      },
-      {
-        "endDate": "2026-09-30",
-        "eps": 0.44
-      }
-    ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "QCOM": {
@@ -7262,7 +7085,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796652017.3317914,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ARM": {
@@ -7293,10 +7116,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2023",
         "endDate": "2023-03-31",
-        "revenue": 2679000000.0,
+        "revenue": null,
         "netIncome": 524000000.0,
         "opIncome": 678000000.0,
-        "eps": 0.510694,
+        "eps": null,
         "ocf": 739000000.0,
         "capex": -93000000.0,
         "fcf": 646000000.0,
@@ -7316,10 +7139,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2024",
         "endDate": "2024-03-31",
-        "revenue": 3233000000.0,
+        "revenue": null,
         "netIncome": 306000000.0,
         "opIncome": 117000000.0,
-        "eps": 0.29,
+        "eps": null,
         "ocf": 1090000000.0,
         "capex": -143000000.0,
         "fcf": 947000000.0,
@@ -7339,10 +7162,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2025",
         "endDate": "2025-03-31",
-        "revenue": 4007000000.0,
+        "revenue": null,
         "netIncome": 792000000.0,
         "opIncome": 831000000.0,
-        "eps": 0.75,
+        "eps": null,
         "ocf": 397000000.0,
         "capex": -239000000.0,
         "fcf": 158000000.0,
@@ -7362,10 +7185,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2026",
         "endDate": "2026-03-31",
-        "revenue": 4920000000.0,
+        "revenue": null,
         "netIncome": 904000000.0,
         "opIncome": 908000000.0,
-        "eps": 0.85,
+        "eps": null,
         "ocf": 1524000000.0,
         "capex": -575000000.0,
         "fcf": 949000000.0,
@@ -7387,10 +7210,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'25",
         "endDate": "2025-09-30",
-        "revenue": 1135000000.0,
+        "revenue": null,
         "netIncome": 238000000.0,
         "opIncome": 163000000.0,
-        "eps": 0.22,
+        "eps": null,
         "ocf": 567000000.0,
         "capex": -140000000.0,
         "fcf": 427000000.0,
@@ -7409,10 +7232,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q4'25",
         "endDate": "2025-12-31",
-        "revenue": 1242000000.0,
+        "revenue": null,
         "netIncome": 223000000.0,
         "opIncome": 191000000.0,
-        "eps": 0.21,
+        "eps": null,
         "ocf": 365000000.0,
         "capex": -184000000.0,
         "fcf": 181000000.0,
@@ -7431,10 +7254,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q1'26",
         "endDate": "2026-03-31",
-        "revenue": 1490000000.0,
+        "revenue": null,
         "netIncome": 313000000.0,
         "opIncome": 440000000.0,
-        "eps": 0.29,
+        "eps": null,
         "ocf": 260000000.0,
         "capex": -90000000.0,
         "fcf": 170000000.0,
@@ -7453,10 +7276,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q2'26",
         "endDate": "2026-06-30",
-        "revenue": 1289000000.0,
+        "revenue": null,
         "netIncome": 270000000.0,
         "opIncome": 98000000.0,
-        "eps": 0.25,
+        "eps": null,
         "ocf": 902000000.0,
         "capex": -208000000.0,
         "fcf": 694000000.0,
@@ -7475,10 +7298,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'26",
         "endDate": "2026-09-30",
-        "revenue": 1443000000.0,
+        "revenue": null,
         "netIncome": 130000000.0,
         "opIncome": 201000000.0,
-        "eps": 0.12,
+        "eps": null,
         "ocf": 207000000.0,
         "capex": -77000000.0,
         "fcf": 130000000.0,
@@ -7497,35 +7320,13 @@ const FINANCIALS_DATA = {
     ],
     "_currency": "USD",
     "_source": "Yahoo Finance fundamentals-timeseries",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-09-30",
-        "eps": 0.22
-      },
-      {
-        "endDate": "2025-12-31",
-        "eps": 0.21
-      },
-      {
-        "endDate": "2026-03-31",
-        "eps": 0.29
-      },
-      {
-        "endDate": "2026-06-30",
-        "eps": 0.25
-      },
-      {
-        "endDate": "2026-09-30",
-        "eps": 0.12
-      }
-    ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406
+    "_yahoo_verified_at": 1796739869.8099442
   },
   "MRVL": {
     "annual": [
@@ -8011,10 +7812,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2022",
         "endDate": "2022-12-31",
-        "revenue": 21173400000.0,
+        "revenue": null,
         "netIncome": 5624200000.0,
         "opIncome": 6500700000.0,
-        "eps": 16.07,
+        "eps": null,
         "ocf": 8486800000.0,
         "capex": -1319300000.0,
         "fcf": 7167500000.0,
@@ -8034,10 +7835,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2023",
         "endDate": "2023-12-31",
-        "revenue": 27558500000.0,
+        "revenue": null,
         "netIncome": 7839000000.0,
         "opIncome": 9042300000.0,
-        "eps": 20.59,
+        "eps": null,
         "ocf": 5443400000.0,
         "capex": -2196200000.0,
         "fcf": 3247200000.0,
@@ -8057,10 +7858,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2024",
         "endDate": "2024-12-31",
-        "revenue": 28262900000.0,
+        "revenue": null,
         "netIncome": 7571600000.0,
         "opIncome": 9022600000.0,
-        "eps": 19.24,
+        "eps": null,
         "ocf": 11166200000.0,
         "capex": -2083100000.0,
         "fcf": 9083100000.0,
@@ -8080,10 +7881,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2025",
         "endDate": "2025-12-31",
-        "revenue": 32667300000.0,
+        "revenue": null,
         "netIncome": 9609400000.0,
         "opIncome": 11301400000.0,
-        "eps": 24.71,
+        "eps": null,
         "ocf": 12658500000.0,
         "capex": -1631200000.0,
         "fcf": 11027300000.0,
@@ -8105,10 +7906,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'25",
         "endDate": "2025-09-30",
-        "revenue": 7516000000.0,
+        "revenue": null,
         "netIncome": 2124500000.0,
         "opIncome": 2468400000.0,
-        "eps": 5.48,
+        "eps": null,
         "ocf": 559100000.0,
         "capex": -315400000.0,
         "fcf": 243700000.0,
@@ -8127,10 +7928,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q4'25",
         "endDate": "2025-12-31",
-        "revenue": 9718100000.0,
+        "revenue": null,
         "netIncome": 2839600000.0,
         "opIncome": 3431100000.0,
-        "eps": 7.34,
+        "eps": null,
         "ocf": 11410300000.0,
         "capex": -470400000.0,
         "fcf": 10939900000.0,
@@ -8149,10 +7950,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q1'26",
         "endDate": "2026-03-31",
-        "revenue": 8766900000.0,
+        "revenue": null,
         "netIncome": 2756700000.0,
         "opIncome": 3157800000.0,
-        "eps": 7.15,
+        "eps": null,
         "ocf": -2185600000.0,
         "capex": -422300000.0,
         "fcf": -2607900000.0,
@@ -8171,10 +7972,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q2'26",
         "endDate": "2026-06-30",
-        "revenue": 9326500000.0,
+        "revenue": null,
         "netIncome": 2917600000.0,
         "opIncome": 3456100000.0,
-        "eps": 7.58,
+        "eps": null,
         "ocf": 1703100000.0,
         "capex": -386100000.0,
         "fcf": 1317000000.0,
@@ -8193,10 +7994,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'26",
         "endDate": "2026-09-30",
-        "revenue": 11662000000.0,
+        "revenue": null,
         "netIncome": 4960400000.0,
         "opIncome": 5172800000.0,
-        "eps": 12.93,
+        "eps": null,
         "ocf": 11797600000.0,
         "capex": -447200000.0,
         "fcf": 11350400000.0,
@@ -8215,35 +8016,13 @@ const FINANCIALS_DATA = {
     ],
     "_currency": "EUR",
     "_source": "Yahoo Finance fundamentals-timeseries",
-    "_fetched_at": 1796133617.656629,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796739826.0535626,
+    "_updated_label": "2026-12-08 23:24",
     "_data_quality_version": 16,
     "_collection_status": "ok",
-    "_quarterly_eps_history": [
-      {
-        "endDate": "2025-09-30",
-        "eps": 5.48
-      },
-      {
-        "endDate": "2025-12-31",
-        "eps": 7.34
-      },
-      {
-        "endDate": "2026-03-31",
-        "eps": 7.15
-      },
-      {
-        "endDate": "2026-06-30",
-        "eps": 7.58
-      },
-      {
-        "endDate": "2026-09-30",
-        "eps": 12.93
-      }
-    ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796667550.8271406
+    "_yahoo_verified_at": 1796739869.8099442
   },
   "LRCX": {
     "annual": [
@@ -8703,7 +8482,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796644937.6190307,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "KLAC": {
@@ -9536,7 +9315,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796644937.6190307,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "WDC": {
@@ -10003,7 +9782,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796652017.3317914,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ANET": {
@@ -10905,7 +10684,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796598016.7861545,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "LITE": {
@@ -11372,7 +11151,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796652017.3317914,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "GEV": {
@@ -12145,7 +11924,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796652017.3317914,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VST": {
@@ -12611,7 +12390,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796648421.880253,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ETN": {
@@ -13045,7 +12824,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796594416.8134685,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "PWR": {
@@ -14438,7 +14217,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796652017.3317914,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "STX": {
@@ -14905,7 +14684,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796598016.7861545,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "EME": {
@@ -15828,7 +15607,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796644937.6190307,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MOD": {
@@ -16301,7 +16080,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796594416.8134685,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "BE": {
@@ -16693,7 +16472,7 @@ const FINANCIALS_DATA = {
     "_collection_status": "ok",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796644937.6190307,
+    "_yahoo_verified_at": 1796739869.8099442,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   }
 };
