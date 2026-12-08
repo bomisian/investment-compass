@@ -139,18 +139,6 @@ const FINANCIALS_DATA = {
     ],
     "quarterly": [
       {
-        "period": "Q4'23",
-        "revenue": 18120000000.0,
-        "netIncome": 9243000000.0,
-        "opIncome": 10417000000.0,
-        "endDate": "2023-10-29",
-        "eps": 0.37,
-        "ocf": 7332000000,
-        "capex": -278000000,
-        "fcf": 7054000000,
-        "_fcfIsProxy": true
-      },
-      {
         "period": "Q1'24",
         "revenue": 22103000000.0,
         "netIncome": 12285000000.0,
@@ -273,7 +261,8 @@ const FINANCIALS_DATA = {
         "normalizedIncome": 42960000000.0,
         "unusualTaxEffect": 0.0,
         "otherNonOperating": 5604000000.0,
-        "stockComp": 1633000000.0
+        "stockComp": 1633000000.0,
+        "eps": 1.76
       },
       {
         "period": "Q2'26",
@@ -312,6 +301,28 @@ const FINANCIALS_DATA = {
         "unusualTaxEffect": 1282215000.0,
         "otherNonOperating": -267000000.0,
         "stockComp": 2026000000.0
+      },
+      {
+        "period": "Q4'26",
+        "endDate": "2026-10-31",
+        "revenue": null,
+        "netIncome": null,
+        "opIncome": null,
+        "eps": 2.7,
+        "ocf": null,
+        "capex": null,
+        "fcf": null,
+        "pretaxIncome": null,
+        "taxProvision": null,
+        "normalizedIncome": null,
+        "unusualItems": null,
+        "unusualItemsExGoodwill": null,
+        "unusualTaxEffect": null,
+        "specialIncomeCharges": null,
+        "otherNonOperating": null,
+        "impairment": null,
+        "restructuring": null,
+        "stockComp": null
       }
     ],
     "_currency": "USD",
@@ -424,7 +435,34 @@ const FINANCIALS_DATA = {
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
     "_yahoo_verified_at": 1796739869.8099442,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-10-31",
+        "eps": 1.3
+      },
+      {
+        "endDate": "2026-01-31",
+        "eps": 1.76
+      },
+      {
+        "endDate": "2026-04-30",
+        "eps": 2.39
+      },
+      {
+        "endDate": "2026-07-31",
+        "eps": 2.46
+      },
+      {
+        "endDate": "2026-10-31",
+        "eps": 2.7
+      }
+    ],
+    "_latest_quarter_incomplete": {
+      "period": "Q4'26",
+      "endDate": "2026-10-31"
+    },
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "AAPL": {
     "annual": [
@@ -648,7 +686,8 @@ const FINANCIALS_DATA = {
         "normalizedIncome": 27466000000.0,
         "unusualTaxEffect": 0.0,
         "otherNonOperating": 377000000.0,
-        "stockComp": 3183000000.0
+        "stockComp": 3183000000.0,
+        "eps": 1.85
       },
       {
         "period": "Q4'25",
@@ -832,7 +871,30 @@ const FINANCIALS_DATA = {
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
     "_yahoo_verified_at": 1796764372.0731456,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-06-30",
+        "eps": 1.57
+      },
+      {
+        "endDate": "2025-09-30",
+        "eps": 1.85
+      },
+      {
+        "endDate": "2025-12-31",
+        "eps": 2.84
+      },
+      {
+        "endDate": "2026-03-31",
+        "eps": 2.01
+      },
+      {
+        "endDate": "2026-06-30",
+        "eps": 2.02
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "GOOGL": {
     "annual": [
@@ -2104,10 +2166,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2022",
         "endDate": "2022-12-31",
-        "revenue": null,
+        "revenue": 2263891300000.0,
         "netIncome": 992923400000.0,
         "opIncome": 1121226500000.0,
-        "eps": null,
+        "eps": 196.0,
         "ocf": 1610599200000.0,
         "capex": -1089626400000.0,
         "fcf": 520972800000.0,
@@ -2127,10 +2189,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2023",
         "endDate": "2023-12-31",
-        "revenue": null,
+        "revenue": 2161735800000.0,
         "netIncome": 851740000000.0,
         "opIncome": 921429900000.0,
-        "eps": null,
+        "eps": 161.7,
         "ocf": 1241967300000.0,
         "capex": -955398400000.0,
         "fcf": 286568900000.0,
@@ -2150,10 +2212,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2024",
         "endDate": "2024-12-31",
-        "revenue": null,
+        "revenue": 2894307700000.0,
         "netIncome": 1158380200000.0,
         "opIncome": 1322003100000.0,
-        "eps": null,
+        "eps": 226.25,
         "ocf": 1826177100000.0,
         "capex": -964981600000.0,
         "fcf": 861195500000.0,
@@ -2173,10 +2235,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2025",
         "endDate": "2025-12-31",
-        "revenue": null,
+        "revenue": 3809054300000.0,
         "netIncome": 1697604000000.0,
         "opIncome": 1936095600000.0,
-        "eps": null,
+        "eps": 327.35,
         "ocf": 2274975600000.0,
         "capex": -1282597200000.0,
         "fcf": 992378400000.0,
@@ -2198,10 +2260,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'25",
         "endDate": "2025-09-30",
-        "revenue": null,
+        "revenue": 989918318000.0,
         "netIncome": 452301407000.0,
         "opIncome": 500685080000.0,
-        "eps": null,
+        "eps": 87.2,
         "ocf": 426829081000.0,
         "capex": -288443339000.0,
         "fcf": 138385742000.0,
@@ -2220,10 +2282,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q4'25",
         "endDate": "2025-12-31",
-        "revenue": null,
+        "revenue": 1046090449000.0,
         "netIncome": 485465363000.0,
         "opIncome": 564880854000.0,
-        "eps": null,
+        "eps": 97.5,
         "ocf": 725508762000.0,
         "capex": -361467698000.0,
         "fcf": 364041064000.0,
@@ -2242,10 +2304,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q1'26",
         "endDate": "2026-03-31",
-        "revenue": null,
+        "revenue": 1134103440000.0,
         "netIncome": 572479752000.0,
         "opIncome": 658948859000.0,
-        "eps": null,
+        "eps": 110.4,
         "ocf": 698976265000.0,
         "capex": -351706028000.0,
         "fcf": 347270237000.0,
@@ -2264,10 +2326,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q2'26",
         "endDate": "2026-06-30",
-        "revenue": null,
+        "revenue": 1270380250000.0,
         "netIncome": 706561938000.0,
         "opIncome": 766568191000.0,
-        "eps": null,
+        "eps": 136.25,
         "ocf": 783364977000.0,
         "capex": -508395083000.0,
         "fcf": 274969894000.0,
@@ -2286,10 +2348,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'26",
         "endDate": "2026-09-30",
-        "revenue": null,
+        "revenue": 1494243284000.0,
         "netIncome": 763064422000.0,
         "opIncome": 876431811000.0,
-        "eps": null,
+        "eps": 147.15,
         "ocf": 919775483000.0,
         "capex": -448472395000.0,
         "fcf": 471303088000.0,
@@ -2314,7 +2376,30 @@ const FINANCIALS_DATA = {
     "_collection_status": "ok",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796739869.8099442
+    "_yahoo_verified_at": 1796739869.8099442,
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-09-30",
+        "eps": 87.2
+      },
+      {
+        "endDate": "2025-12-31",
+        "eps": 97.5
+      },
+      {
+        "endDate": "2026-03-31",
+        "eps": 110.4
+      },
+      {
+        "endDate": "2026-06-30",
+        "eps": 136.25
+      },
+      {
+        "endDate": "2026-09-30",
+        "eps": 147.15
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "AVGO": {
     "annual": [
@@ -2579,7 +2664,8 @@ const FINANCIALS_DATA = {
         "specialIncomeCharges": -146000000.0,
         "otherNonOperating": -208000000.0,
         "restructuring": 146000000.0,
-        "stockComp": 2195000000.0
+        "stockComp": 2195000000.0,
+        "eps": 1.74
       },
       {
         "period": "Q1'26",
@@ -2758,7 +2844,30 @@ const FINANCIALS_DATA = {
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
     "_yahoo_verified_at": 1796739869.8099442,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-07-31",
+        "eps": 0.85
+      },
+      {
+        "endDate": "2025-10-31",
+        "eps": 1.74
+      },
+      {
+        "endDate": "2026-01-31",
+        "eps": 1.5
+      },
+      {
+        "endDate": "2026-04-30",
+        "eps": 1.91
+      },
+      {
+        "endDate": "2026-07-31",
+        "eps": 2.68
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "META": {
     "annual": [
@@ -5071,17 +5180,6 @@ const FINANCIALS_DATA = {
     ],
     "quarterly": [
       {
-        "period": "Q4'23",
-        "revenue": 6723000000.0,
-        "netIncome": 2004000000.0,
-        "opIncome": 1971000000.0,
-        "endDate": "2023-10-29",
-        "ocf": 1555000000,
-        "capex": -309000000,
-        "fcf": 1246000000,
-        "_fcfIsProxy": true
-      },
-      {
         "period": "Q1'24",
         "revenue": 6707000000.0,
         "netIncome": 2019000000.0,
@@ -5191,7 +5289,8 @@ const FINANCIALS_DATA = {
         "taxProvision": 370000000.0,
         "normalizedIncome": 1897000000.0,
         "unusualTaxEffect": 0.0,
-        "stockComp": 156000000.0
+        "stockComp": 156000000.0,
+        "eps": 2.38
       },
       {
         "period": "Q1'26",
@@ -5255,6 +5354,28 @@ const FINANCIALS_DATA = {
         "specialIncomeCharges": 0.0,
         "restructuring": 0.0,
         "stockComp": 169000000.0
+      },
+      {
+        "period": "Q4'26",
+        "endDate": "2026-10-31",
+        "revenue": null,
+        "netIncome": null,
+        "opIncome": null,
+        "eps": 3.4,
+        "ocf": null,
+        "capex": null,
+        "fcf": null,
+        "pretaxIncome": null,
+        "taxProvision": null,
+        "normalizedIncome": null,
+        "unusualItems": null,
+        "unusualItemsExGoodwill": null,
+        "unusualTaxEffect": null,
+        "specialIncomeCharges": null,
+        "otherNonOperating": null,
+        "impairment": null,
+        "restructuring": null,
+        "stockComp": null
       }
     ],
     "_currency": "USD",
@@ -5367,23 +5488,50 @@ const FINANCIALS_DATA = {
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
     "_yahoo_verified_at": 1796739869.8099442,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-10-31",
+        "eps": 2.38
+      },
+      {
+        "endDate": "2026-01-31",
+        "eps": 2.54
+      },
+      {
+        "endDate": "2026-04-30",
+        "eps": 3.51
+      },
+      {
+        "endDate": "2026-07-31",
+        "eps": 3.17
+      },
+      {
+        "endDate": "2026-10-31",
+        "eps": 3.4
+      }
+    ],
+    "_latest_quarter_incomplete": {
+      "period": "Q4'26",
+      "endDate": "2026-10-31"
+    },
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "QQQ": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796770065.9508228,
-    "_updated_label": "2026-12-09 07:47"
+    "_fetched_at": 1796771953.1583562,
+    "_updated_label": "2026-12-09 08:19"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796770065.9508228,
-    "_updated_label": "2026-12-09 07:47"
+    "_fetched_at": 1796771953.1583562,
+    "_updated_label": "2026-12-09 08:19"
   },
   "ORCL": {
     "annual": [
@@ -5692,7 +5840,8 @@ const FINANCIALS_DATA = {
         "specialIncomeCharges": -822000000.0,
         "otherNonOperating": 106000000.0,
         "restructuring": 822000000.0,
-        "stockComp": 1203000000.0
+        "stockComp": 1203000000.0,
+        "eps": 1.45
       },
       {
         "period": "Q3'26",
@@ -5827,7 +5976,30 @@ const FINANCIALS_DATA = {
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
     "_yahoo_verified_at": 1796739869.8099442,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-08-31",
+        "eps": 1.01
+      },
+      {
+        "endDate": "2025-11-30",
+        "eps": 2.1
+      },
+      {
+        "endDate": "2026-02-28",
+        "eps": 1.27
+      },
+      {
+        "endDate": "2026-05-31",
+        "eps": 1.45
+      },
+      {
+        "endDate": "2026-08-31",
+        "eps": 1.56
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "CRM": {
     "annual": [
@@ -6535,7 +6707,8 @@ const FINANCIALS_DATA = {
         "normalizedIncome": 608676000.0,
         "unusualTaxEffect": 0.0,
         "otherNonOperating": -16734000.0,
-        "stockComp": 196405000.0
+        "stockComp": 196405000.0,
+        "eps": 0.24
       },
       {
         "period": "Q1'26",
@@ -6603,7 +6776,30 @@ const FINANCIALS_DATA = {
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
     "_yahoo_verified_at": 1796739869.8099442,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-09-30",
+        "eps": 0.18
+      },
+      {
+        "endDate": "2025-12-31",
+        "eps": 0.24
+      },
+      {
+        "endDate": "2026-03-31",
+        "eps": 0.34
+      },
+      {
+        "endDate": "2026-06-30",
+        "eps": 0.41
+      },
+      {
+        "endDate": "2026-09-30",
+        "eps": 0.44
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "QCOM": {
     "annual": [
@@ -7093,10 +7289,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2023",
         "endDate": "2023-03-31",
-        "revenue": null,
+        "revenue": 2679000000.0,
         "netIncome": 524000000.0,
         "opIncome": 678000000.0,
-        "eps": null,
+        "eps": 0.510694,
         "ocf": 739000000.0,
         "capex": -93000000.0,
         "fcf": 646000000.0,
@@ -7116,10 +7312,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2024",
         "endDate": "2024-03-31",
-        "revenue": null,
+        "revenue": 3233000000.0,
         "netIncome": 306000000.0,
         "opIncome": 117000000.0,
-        "eps": null,
+        "eps": 0.29,
         "ocf": 1090000000.0,
         "capex": -143000000.0,
         "fcf": 947000000.0,
@@ -7139,10 +7335,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2025",
         "endDate": "2025-03-31",
-        "revenue": null,
+        "revenue": 4007000000.0,
         "netIncome": 792000000.0,
         "opIncome": 831000000.0,
-        "eps": null,
+        "eps": 0.75,
         "ocf": 397000000.0,
         "capex": -239000000.0,
         "fcf": 158000000.0,
@@ -7162,10 +7358,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2026",
         "endDate": "2026-03-31",
-        "revenue": null,
+        "revenue": 4920000000.0,
         "netIncome": 904000000.0,
         "opIncome": 908000000.0,
-        "eps": null,
+        "eps": 0.85,
         "ocf": 1524000000.0,
         "capex": -575000000.0,
         "fcf": 949000000.0,
@@ -7187,10 +7383,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'25",
         "endDate": "2025-09-30",
-        "revenue": null,
+        "revenue": 1135000000.0,
         "netIncome": 238000000.0,
         "opIncome": 163000000.0,
-        "eps": null,
+        "eps": 0.22,
         "ocf": 567000000.0,
         "capex": -140000000.0,
         "fcf": 427000000.0,
@@ -7209,10 +7405,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q4'25",
         "endDate": "2025-12-31",
-        "revenue": null,
+        "revenue": 1242000000.0,
         "netIncome": 223000000.0,
         "opIncome": 191000000.0,
-        "eps": null,
+        "eps": 0.21,
         "ocf": 365000000.0,
         "capex": -184000000.0,
         "fcf": 181000000.0,
@@ -7231,10 +7427,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q1'26",
         "endDate": "2026-03-31",
-        "revenue": null,
+        "revenue": 1490000000.0,
         "netIncome": 313000000.0,
         "opIncome": 440000000.0,
-        "eps": null,
+        "eps": 0.29,
         "ocf": 260000000.0,
         "capex": -90000000.0,
         "fcf": 170000000.0,
@@ -7253,10 +7449,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q2'26",
         "endDate": "2026-06-30",
-        "revenue": null,
+        "revenue": 1289000000.0,
         "netIncome": 270000000.0,
         "opIncome": 98000000.0,
-        "eps": null,
+        "eps": 0.25,
         "ocf": 902000000.0,
         "capex": -208000000.0,
         "fcf": 694000000.0,
@@ -7275,10 +7471,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'26",
         "endDate": "2026-09-30",
-        "revenue": null,
+        "revenue": 1443000000.0,
         "netIncome": 130000000.0,
         "opIncome": 201000000.0,
-        "eps": null,
+        "eps": 0.12,
         "ocf": 207000000.0,
         "capex": -77000000.0,
         "fcf": 130000000.0,
@@ -7303,7 +7499,30 @@ const FINANCIALS_DATA = {
     "_collection_status": "ok",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796739869.8099442
+    "_yahoo_verified_at": 1796739869.8099442,
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-09-30",
+        "eps": 0.22
+      },
+      {
+        "endDate": "2025-12-31",
+        "eps": 0.21
+      },
+      {
+        "endDate": "2026-03-31",
+        "eps": 0.29
+      },
+      {
+        "endDate": "2026-06-30",
+        "eps": 0.25
+      },
+      {
+        "endDate": "2026-09-30",
+        "eps": 0.12
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "MRVL": {
     "annual": [
@@ -7789,10 +8008,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2022",
         "endDate": "2022-12-31",
-        "revenue": null,
+        "revenue": 21173400000.0,
         "netIncome": 5624200000.0,
         "opIncome": 6500700000.0,
-        "eps": null,
+        "eps": 16.07,
         "ocf": 8486800000.0,
         "capex": -1319300000.0,
         "fcf": 7167500000.0,
@@ -7812,10 +8031,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2023",
         "endDate": "2023-12-31",
-        "revenue": null,
+        "revenue": 27558500000.0,
         "netIncome": 7839000000.0,
         "opIncome": 9042300000.0,
-        "eps": null,
+        "eps": 20.59,
         "ocf": 5443400000.0,
         "capex": -2196200000.0,
         "fcf": 3247200000.0,
@@ -7835,10 +8054,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2024",
         "endDate": "2024-12-31",
-        "revenue": null,
+        "revenue": 28262900000.0,
         "netIncome": 7571600000.0,
         "opIncome": 9022600000.0,
-        "eps": null,
+        "eps": 19.24,
         "ocf": 11166200000.0,
         "capex": -2083100000.0,
         "fcf": 9083100000.0,
@@ -7858,10 +8077,10 @@ const FINANCIALS_DATA = {
       {
         "period": "2025",
         "endDate": "2025-12-31",
-        "revenue": null,
+        "revenue": 32667300000.0,
         "netIncome": 9609400000.0,
         "opIncome": 11301400000.0,
-        "eps": null,
+        "eps": 24.71,
         "ocf": 12658500000.0,
         "capex": -1631200000.0,
         "fcf": 11027300000.0,
@@ -7883,10 +8102,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'25",
         "endDate": "2025-09-30",
-        "revenue": null,
+        "revenue": 7516000000.0,
         "netIncome": 2124500000.0,
         "opIncome": 2468400000.0,
-        "eps": null,
+        "eps": 5.48,
         "ocf": 559100000.0,
         "capex": -315400000.0,
         "fcf": 243700000.0,
@@ -7905,10 +8124,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q4'25",
         "endDate": "2025-12-31",
-        "revenue": null,
+        "revenue": 9718100000.0,
         "netIncome": 2839600000.0,
         "opIncome": 3431100000.0,
-        "eps": null,
+        "eps": 7.34,
         "ocf": 11410300000.0,
         "capex": -470400000.0,
         "fcf": 10939900000.0,
@@ -7927,10 +8146,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q1'26",
         "endDate": "2026-03-31",
-        "revenue": null,
+        "revenue": 8766900000.0,
         "netIncome": 2756700000.0,
         "opIncome": 3157800000.0,
-        "eps": null,
+        "eps": 7.15,
         "ocf": -2185600000.0,
         "capex": -422300000.0,
         "fcf": -2607900000.0,
@@ -7949,10 +8168,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q2'26",
         "endDate": "2026-06-30",
-        "revenue": null,
+        "revenue": 9326500000.0,
         "netIncome": 2917600000.0,
         "opIncome": 3456100000.0,
-        "eps": null,
+        "eps": 7.58,
         "ocf": 1703100000.0,
         "capex": -386100000.0,
         "fcf": 1317000000.0,
@@ -7971,10 +8190,10 @@ const FINANCIALS_DATA = {
       {
         "period": "Q3'26",
         "endDate": "2026-09-30",
-        "revenue": null,
+        "revenue": 11662000000.0,
         "netIncome": 4960400000.0,
         "opIncome": 5172800000.0,
-        "eps": null,
+        "eps": 12.93,
         "ocf": 11797600000.0,
         "capex": -447200000.0,
         "fcf": 11350400000.0,
@@ -7999,7 +8218,30 @@ const FINANCIALS_DATA = {
     "_collection_status": "ok",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796739869.8099442
+    "_yahoo_verified_at": 1796739869.8099442,
+    "_quarterly_eps_history": [
+      {
+        "endDate": "2025-09-30",
+        "eps": 5.48
+      },
+      {
+        "endDate": "2025-12-31",
+        "eps": 7.34
+      },
+      {
+        "endDate": "2026-03-31",
+        "eps": 7.15
+      },
+      {
+        "endDate": "2026-06-30",
+        "eps": 7.58
+      },
+      {
+        "endDate": "2026-09-30",
+        "eps": 12.93
+      }
+    ],
+    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
   },
   "LRCX": {
     "annual": [

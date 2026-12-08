@@ -232,11 +232,11 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.1452,
+      "composite_internal_ref": 0.227,
       "support_summary": [
         "AGI CPU(신규 실리콘 제품) 수요 FYE27~FYE28 누적 $2B 초과, Neoverse 누적 출하 15억 코어 돌파(최근 9개월간 5억 코어); NVIDIA/Google/AWS·Meta/Microsoft/Qualcomm 등 신규 채택 공식 발표",
-        "[자동] Q3'26 영업이익 $0.20B, 전년 동기 대비 +23.3%",
-        "총매출 $1,289M, +22.4% YoY (로열티 $715M +22.2%, 라이선스 $574M +22.6%)"
+        "[자동] Q3'26 매출 $1.44B, 전년 동기 대비 +27.1%",
+        "[자동] Q3'26 영업이익 $0.20B, 전년 동기 대비 +23.3%"
       ],
       "caution_summary": [
         "[자동] Q3'26 잉여현금흐름 $0.13B, 전년 동기 대비 -69.6%",
@@ -249,11 +249,10 @@ const MARKET_EXPECTATION_41 = {
         "GAAP 영업이익률이 다음 분기에 회복/추가 악화되는지 확인",
         "AGI CPU 등 신규 실리콘 매출이 실제로 인식되기 시작하는 시점"
       ],
-      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 3건(2026-09-30 분기)",
-      "evidence_auto_count": 3,
+      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 4건(2026-09-30 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-07",
       "stale_financial_axes": [
-        "매출",
         "부채"
       ],
       "primary_etf": "SMH",
@@ -380,11 +379,11 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.9553,
+      "composite_internal_ref": 1.0,
       "support_summary": [
         "CFO: \"첨단공정 수요가 강하다\", 3Q26 2nm \"steep ramp-up\" 예상; CEO: 첨단패키징 용량이 \"고객 성장을 제약할 정도로 타이트\", \"수요-공급 격차가 매우 크다\"",
-        "[자동] Q3'26 영업이익 $876.43B, 전년 동기 대비 +75.0%",
-        "[자동] Q3'26 잉여현금흐름 $471.30B, 전년 동기 대비 +240.6%"
+        "[자동] Q3'26 매출 $1494.24B, 전년 동기 대비 +50.9%",
+        "[자동] Q3'26 영업이익 $876.43B, 전년 동기 대비 +75.0%"
       ],
       "caution_summary": [
         "반대방향 A/B급 증거 없음(해외 파운드리 확장이 매출총이익률을 초기 2~3%p, 양산확대 시 3~4%p까지 희석할 수 있다는 회사 자체 언급만 counter_evidence로 기록 — 참고용)"
@@ -396,12 +395,10 @@ const MARKET_EXPECTATION_41 = {
         "영업현금흐름·CAPEX 분기 YoY·부채총액을 20-F/데이터북에서 확보해 관측축 확대 시",
         "해외(애리조나 등) 파운드리 확장에 따른 매출총이익률 희석이 실제로 가시화되는지 확인"
       ],
-      "source_file": "수동 근거 2026-10-18 기준 + 자동 재무 근거 3건(2026-09-30 분기)",
-      "evidence_auto_count": 3,
+      "source_file": "수동 근거 2026-10-18 기준 + 자동 재무 근거 4건(2026-09-30 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-18",
-      "stale_financial_axes": [
-        "매출"
-      ],
+      "stale_financial_axes": [],
       "primary_etf": "SMH",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -7.88,
