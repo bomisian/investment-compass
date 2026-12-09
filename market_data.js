@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 82.0,
+      "current": 82.51000213623047,
       "prevClose": 82.29000091552734,
-      "changeAbs": -0.29000091552734375,
-      "changePct": -0.352413309394706,
-      "pctRank": 63.64359586316627,
+      "changeAbs": 0.220001220703125,
+      "changePct": 0.2673486672201663,
+      "pctRank": 65.07557677008751,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -27.401503129233905,
-      "ma20": 84.20900039672851,
-      "ma60": 91.64000027974447,
-      "chg1m": -4.849998474121094,
-      "chg3m": -20.480003356933594,
-      "chg1mPct": -5.584339158700457,
-      "chg3mPct": -19.984389818570353,
+      "drawdown1y": -26.949974001292297,
+      "ma20": 84.23450050354003,
+      "ma60": 91.6485003153483,
+      "chg1m": -4.339996337890625,
+      "chg3m": -19.970001220703125,
+      "chg1mPct": -4.9971173450093085,
+      "chg3mPct": -19.486729670712872,
       "lastDate": "2026-12-09",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 104.76000213623047,
+      "current": 104.82599639892578,
       "prevClose": 104.73999786376953,
-      "changeAbs": 0.0200042724609375,
-      "changePct": 0.019098981161863426,
-      "pctRank": 75.49721559268099,
+      "changeAbs": 0.08599853515625,
+      "changePct": 0.08210668026564628,
+      "pctRank": 75.89498806682577,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.04000091552734,
-      "drawdown1y": -0.26656395359521134,
-      "ma20": 104.09700012207031,
-      "ma60": 102.48383356730143,
-      "chg1m": 3.1100006103515625,
-      "chg3m": 5.670005798339844,
-      "chg1mPct": 3.0595185082803886,
-      "chg3mPct": 5.722076907749075,
+      "drawdown1y": -0.2037362097641826,
+      "ma20": 104.10029983520508,
+      "ma60": 102.48493347167968,
+      "chg1m": 3.175994873046875,
+      "chg3m": 5.736000061035156,
+      "chg1mPct": 3.1244415399623024,
+      "chg3mPct": 5.788677235869258,
       "lastDate": "2026-12-09",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3779.60009765625,
+      "current": 3782.0,
       "prevClose": 3797.10009765625,
-      "changeAbs": -17.5,
-      "changePct": -0.46087802664991184,
+      "changeAbs": -15.10009765625,
+      "changePct": -0.39767446914476906,
       "pctRank": 76.70906200317965,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -28.933510697632403,
-      "ma20": 3735.475,
-      "ma60": 4018.9299926757812,
-      "chg1m": -334.89990234375,
-      "chg3m": -627.69970703125,
-      "chg1mPct": -8.139504249453154,
-      "chg3mPct": -14.242273837682735,
+      "drawdown1y": -28.888386179209245,
+      "ma20": 3735.5949951171874,
+      "ma60": 4018.9699910481772,
+      "chg1m": -332.5,
+      "chg3m": -625.2998046875,
+      "chg1mPct": -8.081176327621826,
+      "chg3mPct": -14.187820942483784,
       "lastDate": "2026-12-09",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,6 +237,51 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+      "summary": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+      "datetime": 1796800371,
+      "headlineKo": "최근 리야드 랜드마크에 대한 후티 공격으로 사우디 킹덤 타워 손상, 13명 부상 - 로이터 통신",
+      "summaryKo": "사우디 킹덤 타워가 손상되고 리야드 랜드마크에 대한 최근 후티 공격으로 13명이 부상당했습니다."
+    },
+    {
+      "headline": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
+      "summary": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+      "datetime": 1796797066,
+      "headlineKo": "독점: 이라크 지도자 자이디는 이란이 지원하는 민병대가 당분간은 자리를 지킬 수 있도록 동의했습니다. - 로이터",
+      "summaryKo": "독점: 이라크 지도자 자이디는 이란이 지원하는 민병대가 당분간은 자리를 지킬 수 있도록 동의했습니다."
+    },
+    {
+      "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
+      "summary": "Syrians brave winter cold to celebrate two years since Assad's fall Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
+      "datetime": 1796796161,
+      "headlineKo": "시리아, 아사드 몰락 2주년 기념 위해 겨울 추위에 용감히 맞서다 - 로이터",
+      "summaryKo": "시리아인들은 아사드의 몰락 이후 2주년을 기념하기 위해 겨울 추위를 용감하게 보냈습니다 - 최신"
+    },
+    {
+      "headline": "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+      "summary": "Rupee drifts higher on flow support heading into Fed outcome Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5",
+      "datetime": 1796795952,
+      "headlineKo": "루피는 연준 결과로 향하는 흐름 지원으로 더 높이 표류합니다 - Reuters",
+      "summaryKo": "루피는 연준 결과로 향하는 흐름 지원으로 인해 상승했습니다. Reuters"
+    },
+    {
+      "headline": "Australia's social media ban turns one, but most teens are still online - Reuters",
+      "summary": "Australia's social media ban turns one, but most teens are still online Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaTY0WWMtYm5MNlYxUDhjSEdsRmNtVlkxS2ZmMmhLRFk1WFA3aklwUWxnVC14TzRLZjZEdGtGZUJBdHBmekdjMmZLVjhROXRVOTluM3lxcjhQbWVidlVvZmtSVFNQSGp2VEdvcVFLbXNJbXpFcXBEdXNWOWZoczBJcnRTeEF0M24yZm1MZlpXbVV2TDRXNVlmYzNLYjI2ZlJDUEJYZm5haWdzbVV5OFZUSjRPei1TYUxoZEV3WA?oc=5",
+      "datetime": 1796795876,
+      "headlineKo": "호주의 소셜 미디어 금지령이 1주년이 되었지만 대부분의 십대는 여전히 온라인 상태입니다 - Reuters",
+      "summaryKo": "호주의 소셜 미디어 금지령이 1주년이 되었지만 대부분의 십대는 여전히 온라인 상태입니다 - 최신"
+    },
+    {
       "headline": "US government plane returns to London after second Russia trip in three days - Reuters",
       "summary": "US government plane returns to London after second Russia trip in three days Reuters",
       "source": "Reuters",
@@ -246,13 +291,13 @@ const MARKET_DATA = {
       "summaryKo": "미국 정부 비행기가 3일 만에 두 번째 러시아 여행을 마치고 런던으로 돌아왔습니다."
     },
     {
-      "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-      "summary": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters",
+      "headline": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+      "summary": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-      "datetime": 1796793008,
-      "headlineKo": "최근 리야드 랜드마크에 대한 후티 공격으로 사우디 킹덤 타워 손상, 13명 부상 - 로이터 통신",
-      "summaryKo": "사우디 킹덤 타워가 손상되고 리야드 랜드마크에 대한 최근 후티 공격으로 13명이 부상당했습니다."
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5",
+      "datetime": 1796791668,
+      "headlineKo": "이란 전쟁 영공 억제로 인해 항공사들은 7,330만km를 추가로 비행해야 했다고 IATA가 밝혔습니다.",
+      "summaryKo": "이란 전쟁 영공 억제로 인해 항공사들은 7,330만 킬로미터를 추가로 비행해야 했다고 IATA가 밝혔습니다."
     },
     {
       "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
@@ -273,6 +318,15 @@ const MARKET_DATA = {
       "summaryKo": "중국의 생산자 물가 인플레이션은 유가 하락과 수요 둔화로 인해 11월 완화되었습니다 - 최신"
     },
     {
+      "headline": "Gold ticks up with Fed rate decision on tap - Reuters",
+      "summary": "Gold ticks up with Fed rate decision on tap Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+      "datetime": 1796790104,
+      "headlineKo": "연준의 금리 결정에 금값 상승 - Reuters",
+      "summaryKo": "연준의 금리 결정으로 금값 상승 Reuters"
+    },
+    {
       "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
       "summary": "India allows refiners to use Chinese ships for Gulf oil, gas imports Reuters",
       "source": "Reuters",
@@ -282,79 +336,25 @@ const MARKET_DATA = {
       "summaryKo": "인도, 정유사가 걸프만 석유 및 가스 수입에 중국 선박 사용 허용 - 최신"
     },
     {
-      "headline": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-      "summary": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal Reuters",
+      "headline": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say - Reuters",
+      "summary": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
-      "datetime": 1796776553,
-      "headlineKo": "미 상원, 트럼프의 사우디 핵협정 중단 제안을 간신히 거부 - 로이터",
-      "summaryKo": "미국 상원, 트럼프의 사우디 핵 협상 중단 제안을 간신히 거부 - 최신"
-    },
-    {
-      "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-      "summary": "US House tees up Wednesday vote to extend government funding and avert shutdown Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
-      "datetime": 1796774184,
-      "headlineKo": "미국 하원, 정부 자금 지원 확대 및 폐쇄 방지를 위한 수요일 투표 실시 - Reuters",
-      "summaryKo": "미국 하원, 정부 자금 지원 확대 및 폐쇄 방지를 위한 수요일 투표 실시 - 최신"
-    },
-    {
-      "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
-      "summary": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-      "datetime": 1796773060,
-      "headlineKo": "아프가니스탄, 파키스탄 정보기관에 대한 보복 공격으로 24명 사망 또는 부상 - 로이터 통신",
-      "summaryKo": "아프가니스탄은 파키스탄 정보기관에 대한 보복 공격으로 24명이 사망하거나 부상했다고 밝혔습니다."
-    },
-    {
-      "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-      "datetime": 1796772362,
-      "headlineKo": "GM CEO 메리 바라(Mary Barra)는 은퇴를 무시하고 당장 떠날 계획은 없다고 말했다.",
-      "summaryKo": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다."
-    },
-    {
-      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
-      "summary": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-      "datetime": 1796768409,
-      "headlineKo": "중국 전문가들이 미국의 제재 대상인 항공우주회사가 운영하는 이란 공장에 기계를 설치했다고 소식통이 전했습니다.",
-      "summaryKo": "중국 전문가들이 미국의 제재 대상인 항공우주회사가 운영하는 이란 공장에 기계를 설치했다고 소식통이 전했습니다."
-    },
-    {
-      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-      "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-      "datetime": 1796763269,
-      "headlineKo": "베센트 \"석유 수송을 겨냥한 새로운 제재로 이란 경제가 붕괴되고 있다\" - 로이터 통신",
-      "summaryKo": "베센트 \"석유 운송을 겨냥한 새로운 제재로 이란 경제가 붕괴되고 있다\" - 로이터"
-    },
-    {
-      "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
-      "summary": "Syrians brave winter cold to celebrate two years since Assad's fall Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
-      "datetime": 1796762894,
-      "headlineKo": "시리아, 아사드 몰락 2주년 기념 위해 겨울 추위에 용감히 맞서다 - 로이터",
-      "summaryKo": "시리아인들은 아사드의 몰락 이후 2주년을 기념하기 위해 겨울 추위를 용감하게 보냈습니다 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkVaTkRhWXJweE9pRVpyVi14M1hqYWRCT2x4R2V0b2RrQ1J3ZTdYT2tQRXpWR3VidFNfbndmclNsWm93VjlaOFJOZDEtUHpRSFdIUjQwUVlKWGlWWW9DSWZfY1FfYzk3T1FQcXBqWnhtenBzOGNtcnhLNzg5WmVxRlpOZUtYNEpORDRnNGpRZk03Q0MzeER3RnJ1YjhTM3hnZi1pNl9IWUt2c0FKVGd3MFcyX3FLbWZuUmxvY2hDSQ?oc=5",
+      "datetime": 1796788729,
+      "headlineKo": "독점: 중국이 트럼프-시 회담을 앞두고 비밀리에 미국 지진학자를 시험한다고 미국 관리들과 아내가 말했습니다 - 로이터 통신",
+      "summaryKo": "독점: 중국이 트럼프-시 회담을 앞두고 비밀리에 미국 지진학자를 시험한다고 미국 관리들과 아내가 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796797419.2900252,
+  "_news_last_success_at": 1796801604.6304169,
   "fgi": {
     "score": 30.6285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1796797408.1777525,
-  "_updated_label": "2026-12-09 15:24",
-  "_last_attempt_at": 1796797408.1777525,
-  "_last_success_at": 1796797408.1777525,
+  "_fetched_at": 1796801590.147162,
+  "_updated_label": "2026-12-09 16:33",
+  "_last_attempt_at": 1796801590.147162,
+  "_last_success_at": 1796801590.147162,
   "_collection_status": "ok",
   "_collection_errors": []
 };
