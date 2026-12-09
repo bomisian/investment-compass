@@ -4554,10 +4554,10 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796223616.6272862,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796828652.8942018,
+    "_updated_label": "2026-12-10 00:04",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-09-30",
@@ -4580,9 +4580,44 @@ const FINANCIALS_DATA = {
         "eps": 1.46
       }
     ],
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 1칸(Q 2025-12-27 eps)"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-26",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-26",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-26",
+        "currency": "USD"
+      }
+    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796764372.0731456,
+    "_yahoo_verified_at": 1796828657.6881413,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "INTC": {
@@ -5522,16 +5557,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796826686.8372061,
-    "_updated_label": "2026-12-09 23:31"
+    "_fetched_at": 1796828652.8942018,
+    "_updated_label": "2026-12-10 00:04"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796826686.8372061,
-    "_updated_label": "2026-12-09 23:31"
+    "_fetched_at": 1796828652.8942018,
+    "_updated_label": "2026-12-10 00:04"
   },
   "ORCL": {
     "annual": [
