@@ -3702,6 +3702,19 @@ function pmApplyCashflowCap(pm, pd){
     out.action = dca + a2.slice(aggr.length);
     out.actionCapReason = 'low_confidence_cap';
   }
+  // [2026-12-09 R15, 봄이 승인 지시] 데이터 결측 상향 보류: 엔진이 직전 세션보다 입력이 줄었다고 판단한 종목
+  // (dataDeficitPrevAction 있음)은 실시간 재판정에서도 행동을 직전 행동보다 올리지 않는다. 가격 판정은 그대로.
+  if(pm.dataDeficitPrevAction){
+    const rk = x => { const b = String(x || '').split(' · ')[0];
+      return b.indexOf('적극 모아가기') === 0 ? 3 : b.indexOf('분할매수') === 0 ? 2 : b.indexOf('관망') === 0 ? 1 : b.indexOf('신규 추격 금지') === 0 ? 0 : null; };
+    const cur = String(out.action || ''), prevBase = String(pm.dataDeficitPrevAction).split(' · ')[0];
+    const rc = rk(cur), rp = rk(prevBase);
+    if(rc != null && rp != null && rc > rp){
+      const tail = cur.indexOf(' · ') >= 0 ? cur.slice(cur.indexOf(' · ')) : '';
+      out.action = prevBase + tail;
+      out.actionCapReason = 'data_deficit_cap';
+    }
+  }
   // [WO32-2] model_split(엔진 wo32_research.model_split=on일 때만): 후보 정확히 2개 & min<현재가<max & max/min≥1.5
   if(pm.wo32 && pm.wo32.modelSplitMode === 'on' && typeof pd.displayPrice === 'number'){
     const cs = pmFairCandidates(pm).map(c => c.fairPrice).sort((x, y) => x - y);
@@ -3760,13 +3773,15 @@ function pmEarningsBadgeHtml(pm){
   return (e.pending ? ` <span style="${PM_EB_STYLE}" title="${esc(e.detail || '')}">${esc(e.pending)}</span>` : '') + (e.cons ? ` <span style="${PM_EB_STYLE}">${esc(e.cons)}</span>` : '');
 }
 const PM_MS_BADGE = ' <span style="font-size:10px;font-weight:700;color:#5b6472;background:#eef0f2;border:1px solid #c9ced6;border-radius:5px;padding:0 4px;white-space:nowrap;" title="적정가 후보가 2개뿐이고 현재가가 두 후보 사이, 두 후보 차이 1.5배 이상 - 모델 민감도가 높아 매수 행동 보류">⚠ 모델 민감도 높음</span>';
+const PM_DD_BADGE = ' <span style="font-size:10px;font-weight:700;color:#7a5c00;background:#fff8ea;border:1px solid #e6d3a3;border-radius:5px;padding:0 4px;white-space:nowrap;" title="입력 데이터가 직전 세션보다 줄어(후보 감소·TTM 검증 해제) 행동을 직전 세션보다 올리지 않음">⚠ 데이터 결측으로 행동 상향 보류</span>';
 function pmBadges(pm, pd){
-  return (pd && pd.cashflowVeto ? PM_CF_BADGE : '') + (pd && pd.actionCapReason === 'low_confidence_cap' ? PM_LC_BADGE : '') + (pd && pd.actionCapReason === 'model_split' ? PM_MS_BADGE : '') + pmCandBadge(pm);
+  return (pd && pd.cashflowVeto ? PM_CF_BADGE : '') + (pd && pd.actionCapReason === 'data_deficit_cap' ? PM_DD_BADGE : '') + (pd && pd.actionCapReason === 'low_confidence_cap' ? PM_LC_BADGE : '') + (pd && pd.actionCapReason === 'model_split' ? PM_MS_BADGE : '') + pmCandBadge(pm);
 }
 function pmCapExplain(pd){
   if(!pd || !pd.actionCapReason) return null;
   if(pd.actionCapReason === 'low_confidence_cap') return `신뢰도 낮음(적정가 후보 괴리 ±40% 밖): 가격은 ${pd.actionRaw} 구간이지만 행동은 최대 ${pd.action}까지`;
   if(pd.actionCapReason === 'model_split') return `모델 민감도 높음(후보 2개 사이에 현재가, 차이 1.5배 이상): 가격은 ${pd.actionRaw} 구간이지만 행동은 관망`;
+  if(pd.actionCapReason === 'data_deficit_cap') return `데이터 결측으로 행동 상향 보류: 가격은 ${pd.actionRaw} 구간이지만 행동은 직전 세션 ${pd.action}까지`;
   return `현금흐름 거부권: 가격은 ${pd.actionRaw} 구간이지만 행동은 최대 ${pd.action}까지`;
 }
 const PM_CF_BADGE = ' <span style="font-size:10px;font-weight:700;color:#b3261e;background:#fdecea;border:1px solid #e9b3a8;border-radius:5px;padding:0 4px;white-space:nowrap;" title="현금흐름 거부권 발동 - 가격이 싸도 행동은 최대 분할매수까지">⚠ 현금흐름 경고</span>';
@@ -16057,7 +16072,7 @@ function tabPriceMap(r){
     <div class="sub">가격 지도(price_map) — 142 판단 엔진(01 판단 탭)과 <b>완전히 독립적으로</b> 산출된 참고 가격표예요. 서로 다른 판정이면 그대로 둘 다 보여드려요.</div>
     ${PRICE_MAP_DRAFT_REVIEW_NOTICE ? '<div class="sub" style="margin-top:4px;color:#876000;font-weight:700;">⏳ 초안 · 검토 중(10/23 확정 예정) — 지금 보이는 숫자·판정은 확정본이 아니라 검토용 초안입니다.</div>' : ''}
     <div style="font-size:22px;font-weight:800;margin:6px 0 2px;color:${PM_VERDICT_COLOR[pd.verdict]||'#3c4552'};">${esc(pd.verdict)} · ${esc(pd.action)}${pmBadges(pm, pd)}</div>
-    ${pd.actionCapReason ? `<div class="sub" style="color:#b3261e;">${pd.actionCapReason === 'low_confidence_cap' ? '신뢰도 낮음(적정가 후보 괴리 ±40% 밖)이라' : pd.actionCapReason === 'model_split' ? '두 적정가 후보 사이에 현재가가 있고 차이가 1.5배 이상이라(모델 민감도 높음)' : pd.actionCapReason === 'cashflow_veto_cap' ? '현금흐름 거부권이 발동해' : '행동 제한 규칙(' + esc(pd.actionCapReason) + ') 때문에'} 가격은 "${esc(pd.actionRaw)}" 구간이지만 행동은 "${esc(pd.action)}"까지로 제한했어요(가격 판정은 그대로).</div>` : ''}
+    ${pd.actionCapReason ? `<div class="sub" style="color:#b3261e;">${pd.actionCapReason === 'low_confidence_cap' ? '신뢰도 낮음(적정가 후보 괴리 ±40% 밖)이라' : pd.actionCapReason === 'model_split' ? '두 적정가 후보 사이에 현재가가 있고 차이가 1.5배 이상이라(모델 민감도 높음)' : pd.actionCapReason === 'cashflow_veto_cap' ? '현금흐름 거부권이 발동해' : pd.actionCapReason === 'data_deficit_cap' ? '데이터 결측으로 행동 상향 보류 중이라(입력이 직전 세션보다 줄어듦)' : '행동 제한 규칙(' + esc(pd.actionCapReason) + ') 때문에'} 가격은 "${esc(pd.actionRaw)}" 구간이지만 행동은 "${esc(pd.action)}"까지로 제한했어요(가격 판정은 그대로).</div>` : ''}
     <div>현재가 <b>${usd(pd.displayPrice)}</b>${pd.priceIsLive?'':` <span class="sub">(${esc(pmFallbackPriceTxt(pm))})</span>`} · 중심 적정가 <b>${usd(pm.fairPrice)}</b>(현재가/적정가 ${(pd.ratio*100).toFixed(0)}%) · 신뢰도 <b>${esc(pm.confidence)}</b></div>
     <div class="sub">가격: ${esc(pd.priceIsLive ? priceTimingLabel(r) : pmFallbackPriceTxt(pm))} / 적정가: ${esc(pmCalcBasisTxt(pm))}</div>
     ${buildPriceMapBarHtml(pm, pd)}
