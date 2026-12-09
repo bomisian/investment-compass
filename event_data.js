@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796801589.8475947,
+  "generatedAt": 1796803509.3426478,
   "events": [
     {
       "id": "aeeccc44f05a96341444",
@@ -13546,7 +13546,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
         "publishedAt": 1796655600.0,
-        "collectedAt": 1796780290.3978531
+        "collectedAt": 1796803491.6755316
       },
       "confirmedFacts": [
         "META가 2026-12-08에 SEC Form 8-K을 제출했습니다.",
@@ -13610,7 +13610,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
         "publishedAt": 1796655600.0,
-        "collectedAt": 1796780290.3978531
+        "collectedAt": 1796803491.6755316
       },
       "confirmedFacts": [
         "AMD가 2026-12-08에 SEC Form 8-K을 제출했습니다.",
@@ -17877,7 +17877,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
         "publishedAt": 1796569200.0,
-        "collectedAt": 1796780290.3978531
+        "collectedAt": 1796803491.6755316
       },
       "confirmedFacts": [
         "TSLA가 2026-12-07에 SEC Form 8-K을 제출했습니다.",
@@ -17941,7 +17941,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
         "publishedAt": 1796569200.0,
-        "collectedAt": 1796780290.3978531
+        "collectedAt": 1796803491.6755316
       },
       "confirmedFacts": [
         "COHR가 2026-12-07에 SEC Form 8-K을 제출했습니다.",
