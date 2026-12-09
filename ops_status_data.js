@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-09T10:15:44+09:00",
+  "generatedAt": "2026-12-09T11:35:44+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-09 09:54",
+      "detail": "2026-12-09 11:11",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 21분 전부터)",
+      "detail": "대기 중(다음 주기, 24분 전부터)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-09 09:53 생성 → 거래일 2026-12-08 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-09 11:11 생성 → 거래일 2026-12-08 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -125,14 +125,14 @@ const OPS_STATUS_DATA = {
       "key": "ttm_eps_rule",
       "status": "green",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 25종목 · 기존 값·없음 14종목 · 적정가 변화 8종목",
+      "detail": "분기 합 31종목 · 기존 값·없음 8종목 · 적정가 변화 11종목",
       "kind": "data"
     },
     {
       "key": "earnings_reflection",
-      "status": "yellow",
+      "status": "green",
       "label": "실적 반영 상태(가격지도)",
-      "detail": "가격지도 반영 대기 2종목: AMAT(11/12 발표, 최신 2026-12-31 / 반영 2026-07-26), NVDA(11/17 발표, 최신 2026-12-31 / 반영 2026-07-26)",
+      "detail": "반영 대기 없음",
       "kind": "data"
     },
     {
@@ -164,6 +164,13 @@ const OPS_STATUS_DATA = {
       "kind": "data"
     },
     {
+      "key": "price_map_data_deficit",
+      "status": "green",
+      "label": "가격지도 결측 상향 보류",
+      "detail": "결측 상향 보류 없음 · 세션 2026-12-08",
+      "kind": "data"
+    },
+    {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
@@ -174,7 +181,7 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/09 10:15)",
+      "detail": "정상(마지막 성공 12/09 11:35)",
       "kind": "system"
     },
     {
@@ -202,14 +209,14 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-08(기대 2026-12-08, 실행 2026-12-09 06:45:54)",
+      "detail": "마지막 성공 세션 2026-12-08(기대 2026-12-08, 실행 2026-12-09 11:11:25)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-09 09:52 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-09 11:09 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
