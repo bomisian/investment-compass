@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796824769.9988632,
+  "generatedAt": 1796826724.3426387,
   "events": [
     {
       "id": "27aa7689cc432c80fd45",
@@ -6958,6 +6958,135 @@ const EVENT_DATA = {
         "회사 공식 가이던스",
         "주가 반응이 하루 이상 지속되는지"
       ]
+    },
+    {
+      "id": "329d8ce8a4ed986b66b1",
+      "schemaVersion": 1,
+      "eventType": "official_filing",
+      "eventLabel": "중요사항 공시",
+      "primaryTicker": "CEG",
+      "relatedTickers": [
+        "CEG"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "CEG SEC Form 8-K filed",
+      "headlineKo": "CEG SEC Form 8-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+        "publishedAt": 1796742000.0,
+        "collectedAt": 1796826705.476766
+      },
+      "confirmedFacts": [
+        "CEG가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
+        "SEC 원문에서 확인된 항목: 임원·이사 변경 또는 보상 · 재무제표·첨부자료"
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 금액·조건·사업 영향은 원문 항목과 첨부자료를 추가 검증해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 중요한 내용을 SEC에 공식 제출했다는 뜻입니다. 아직 양식의 세부 항목을 읽기 전이므로 호재·악재로 단정하지 않습니다."
+      ],
+      "whyItMatters": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "CEG",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "공시 Item 번호와 첨부자료",
+        "계약·재무·임원 변화의 실제 내용",
+        "다음 실적과 현금흐름 영향"
+      ],
+      "earningsEvidence": null
+    },
+    {
+      "id": "7e5f12649f67de902a7c",
+      "schemaVersion": 1,
+      "eventType": "official_filing",
+      "eventLabel": "중요사항 공시",
+      "primaryTicker": "MOD",
+      "relatedTickers": [
+        "MOD"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "MOD SEC Form 8-K filed",
+      "headlineKo": "MOD SEC Form 8-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+        "publishedAt": 1796742000.0,
+        "collectedAt": 1796826705.476766
+      },
+      "confirmedFacts": [
+        "MOD가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
+        "SEC 원문에서 확인된 항목: 중요 계약 체결·변경 · 임원·이사 변경 또는 보상 · 기타 중요 사건 · 재무제표·첨부자료",
+        "원문에서 관련 표현이 확인된 주제: 가이던스·전망 · 계약·수주 · 자금조달·증권발행 · 인수·매각"
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 금액·조건·사업 영향은 원문 항목과 첨부자료를 추가 검증해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 중요한 내용을 SEC에 공식 제출했다는 뜻입니다. 아직 양식의 세부 항목을 읽기 전이므로 호재·악재로 단정하지 않습니다."
+      ],
+      "whyItMatters": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MOD",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "공시 Item 번호와 첨부자료",
+        "계약·재무·임원 변화의 실제 내용",
+        "다음 실적과 현금흐름 영향"
+      ],
+      "earningsEvidence": null
     },
     {
       "id": "c3a3d860509fa0b42d86",
@@ -15525,7 +15654,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
         "publishedAt": 1796655600.0,
-        "collectedAt": 1796803491.6755316
+        "collectedAt": 1796826705.476766
       },
       "confirmedFacts": [
         "META가 2026-12-08에 SEC Form 8-K을 제출했습니다.",
@@ -15589,7 +15718,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
         "publishedAt": 1796655600.0,
-        "collectedAt": 1796803491.6755316
+        "collectedAt": 1796826705.476766
       },
       "confirmedFacts": [
         "AMD가 2026-12-08에 SEC Form 8-K을 제출했습니다.",
@@ -17989,144 +18118,6 @@ const EVENT_DATA = {
         "회사의 매출 영향 추정",
         "대체 제품·지역 판매"
       ]
-    },
-    {
-      "id": "78548fb75a8ded080cc8",
-      "schemaVersion": 1,
-      "eventType": "earnings_result",
-      "eventLabel": "실적 발표",
-      "primaryTicker": "AVGO",
-      "relatedTickers": [
-        "AVGO"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Broadcom",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "mixed",
-      "expectedHorizon": "단기·중기",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Investors hope Broadcom earnings can right markets",
-      "headlineKo": "투자자들은 Broadcom의 수익이 시장을 바로잡을 수 있기를 바랍니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=dfd447f358031dd53cebe159f04ace5ef8b66784a9701b87b20eddf4cdaf8148",
-        "publishedAt": 1796616420,
-        "collectedAt": 1796824301.0974138
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "투자자들은 Broadcom의 수익이 시장을 바로잡을 수 있기를 바랍니다."
-      ],
-      "marketInterpretation": [],
-      "aiInference": [
-        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
-      ],
-      "whyItMatters": [
-        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "AVGO",
-          "direction": "mixed",
-          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
-          "basis": "rule"
-        }
-      ],
-      "watch": []
-    },
-    {
-      "id": "780bb582d173c5e9fe05",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "INTC",
-      "relatedTickers": [
-        "INTC",
-        "QQQ"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Intel",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Intel: Inventory Doesn't Lie And Points To Persisting PC Headwinds",
-      "headlineKo": "인텔: 재고는 거짓말을 하지 않으며 지속적인 PC 역풍을 가리킨다",
-      "source": {
-        "name": "SeekingAlpha",
-        "url": "https://finnhub.io/api/news?id=addffcb519875976629b1560e4f95442703505d923ea3a0c3de12e27acca36e5",
-        "publishedAt": 1796613855,
-        "collectedAt": 1796824301.0974138
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "Intel: 재고는 거짓말을 하지 않으며 지속적인 PC 역풍을 지적합니다(NASDAQ:INTC) | Alpha Envision Research 투자 그룹 리더 추적 요약 Intel Corporation은 여전히 ​​보류 상태: 에이전트 AI 및 파운드리의 순풍은 PC Wea로 상쇄됩니다.",
-        "데이터센터 및 AI 매출은 전년 동기 대비 78% 급증했고, 파운드리 매출은 58% 성장한 반면, CCG 매출은 5.1% 감소했다.",
-        "INTC의 136억 달러 규모 재고와 124.8일 DIO는 지속적인 PC 역풍을 예고합니다. 업계에서는 2027년에도 출하량이 추가로 감소할 것으로 예상하고 있다."
-      ],
-      "marketInterpretation": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 78%, 58%, 5.1% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "INTC의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "INTC에 대한 회사 전망 변경 · 추정치 재평가 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "회사가 앞으로 벌 돈의 예상치를 바꾼 뉴스입니다. 실제 실적이 새 전망을 달성하는지 확인해야 합니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 78%, 58%, 5.1% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "INTC의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "INTC",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "공식 매출·EPS 가이던스",
-        "컨센서스 추정치 변경",
-        "마진·FCF 전망"
-      ]
     }
   ],
   "byTicker": {
@@ -18419,8 +18410,7 @@ const EVENT_DATA = {
       "5f5fc4459a1233977caf",
       "c86cf69908bd2a95792e",
       "8ab01f4e41de313a1657",
-      "9a28eafd5560c6eb40b2",
-      "780bb582d173c5e9fe05"
+      "9a28eafd5560c6eb40b2"
     ],
     "TSLA": [
       "8bacf4af39fa264173bf",
@@ -18556,8 +18546,7 @@ const EVENT_DATA = {
       "3de72e930347badb1680",
       "c5c1611e963025cb2e79",
       "5f5fc4459a1233977caf",
-      "1be94a5c1b40f20b0b8e",
-      "78548fb75a8ded080cc8"
+      "1be94a5c1b40f20b0b8e"
     ],
     "NVDA": [
       "bc7fa075db316e024607",
@@ -18670,6 +18659,7 @@ const EVENT_DATA = {
       "8d59d603390a50956268",
       "61594981529c8dd0e88d",
       "3ad6795db84b206b18b6",
+      "7e5f12649f67de902a7c",
       "a2d0c668b34143de0c99",
       "94d2902e2b09865dc521"
     ],
@@ -18689,8 +18679,7 @@ const EVENT_DATA = {
       "4d17b50d53373e22f226",
       "e3cbc0c12957281ca2aa",
       "83fcb9f2ce9e2a8bb0da",
-      "49922df4644a6f8ef5e5",
-      "780bb582d173c5e9fe05"
+      "49922df4644a6f8ef5e5"
     ],
     "ANET": [
       "9b0252a47a9b8d611e06",
@@ -18830,6 +18819,13 @@ const EVENT_DATA = {
       "d379ce5b2fbf2ce4aa8d",
       "3adc9488f16ced45caed"
     ],
+    "CEG": [
+      "329d8ce8a4ed986b66b1",
+      "7ad12d63ebb2f9466e00",
+      "b4f086dbc5f87378e6ff",
+      "520ffa995b9882b597f2",
+      "101709c0d0528c9fe026"
+    ],
     "TSM": [
       "ec818821f029345194ea",
       "054bcbbfec5a0139c324",
@@ -18840,12 +18836,6 @@ const EVENT_DATA = {
     "STX": [
       "e5407db22f4c38da699b",
       "7dd85a98b8cadb1a1b2d"
-    ],
-    "CEG": [
-      "7ad12d63ebb2f9466e00",
-      "b4f086dbc5f87378e6ff",
-      "520ffa995b9882b597f2",
-      "101709c0d0528c9fe026"
     ],
     "PWR": [
       "1b73bed8770b7e5d6a0e"
