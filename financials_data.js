@@ -5557,16 +5557,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796830778.2702646,
-    "_updated_label": "2026-12-10 00:39"
+    "_fetched_at": 1796832736.9648602,
+    "_updated_label": "2026-12-10 01:12"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796830778.2702646,
-    "_updated_label": "2026-12-10 00:39"
+    "_fetched_at": 1796832736.9648602,
+    "_updated_label": "2026-12-10 01:12"
   },
   "ORCL": {
     "annual": [
@@ -11840,10 +11840,10 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796227216.5729127,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796832736.9648602,
+    "_updated_label": "2026-12-10 01:12",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-09-30",
@@ -11866,9 +11866,44 @@ const FINANCIALS_DATA = {
         "eps": 4.81
       }
     ],
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 1칸(Q 2025-12-31 eps)"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 4,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 4,
+        "a_rev": 4,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 4,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 4,
+        "a_rev": 4,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 4,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 4,
+        "a_rev": 4,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      }
+    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796764372.0731456,
+    "_yahoo_verified_at": 1796832745.5584795,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CEG": {
@@ -14119,10 +14154,10 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796227216.5729127,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796832736.9648602,
+    "_updated_label": "2026-12-10 01:12",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-09-30",
@@ -14145,9 +14180,44 @@ const FINANCIALS_DATA = {
         "eps": 4.94
       }
     ],
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 1칸(Q 2025-12-31 eps)"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      }
+    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796764372.0731456,
+    "_yahoo_verified_at": 1796832745.5584795,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VRT": {
