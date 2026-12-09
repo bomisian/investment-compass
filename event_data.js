@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796847015.568543,
+  "generatedAt": 1796848956.333481,
   "events": [
     {
       "id": "c3b90969d71fab1e3704",
@@ -10583,7 +10583,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796826705.476766
+        "collectedAt": 1796848941.344469
       },
       "confirmedFacts": [
         "CEG가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -10647,7 +10647,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796826705.476766
+        "collectedAt": 1796848941.344469
       },
       "confirmedFacts": [
         "MOD가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
