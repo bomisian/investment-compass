@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-10T05:35:46+09:00",
+  "generatedAt": "2026-12-10T06:55:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-10 05:12",
+      "detail": "2026-12-10 06:49",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 24분 전부터)",
+      "detail": "대기 중(다음 주기, 6분 전부터)",
       "kind": "system"
     },
     {
@@ -39,16 +39,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "compass_asof",
-      "status": "green",
+      "status": "red",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-08 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-08 (놓친 거래일 1개: 12/09)",
       "kind": "system"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-10 05:10 생성 → 거래일 2026-12-08 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-10 06:48 생성 → 거래일 2026-12-09 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -123,9 +123,9 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "ttm_eps_rule",
-      "status": "green",
+      "status": "yellow",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 31종목 · 기존 값·없음 8종목 · 적정가 변화 11종목",
+      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 10종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): WDC",
       "kind": "data"
     },
     {
@@ -146,14 +146,14 @@ const OPS_STATUS_DATA = {
       "key": "sec_ttm_autoverify",
       "status": "green",
       "label": "마지막 SEC 대조(분기 EPS)",
-      "detail": "이번 시도 2026-12-09 06:45 · 새로 검증 26 · 직전 값 유지 0(가장 오래된 검증 2026-12-09) · 실패 0",
+      "detail": "이번 시도 2026-12-10 06:49 · 새로 검증 30 · 직전 값 유지 0(가장 오래된 검증 2026-12-10) · 실패 0",
       "kind": "data"
     },
     {
       "key": "top100_outcome_pending",
       "status": "green",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준 2026-12-08 · 대기 0 · 10일 표본 22건",
+      "detail": "확정 기준 2026-12-09 · 대기 0 · 10일 표본 22건",
       "kind": "data"
     },
     {
@@ -167,28 +167,28 @@ const OPS_STATUS_DATA = {
       "key": "price_map_data_deficit",
       "status": "green",
       "label": "가격지도 결측 상향 보류",
-      "detail": "결측 상향 보류 없음 · 세션 2026-12-08",
+      "detail": "결측 상향 보류 없음 · 세션 2026-12-09",
       "kind": "data"
     },
     {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
-      "detail": "계산 34/39종목 · 계산 불가 0종목 · 10년물 5.01%(2026-12-07, fresh) · 생성 2026-12-09T06:45",
+      "detail": "계산 34/39종목 · 계산 불가 0종목 · 10년물 5.01%(2026-12-08, fresh) · 생성 2026-12-10T06:49",
       "kind": "data"
     },
     {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/10 05:35)",
+      "detail": "정상(마지막 성공 12/10 06:55)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 25.0GB / 전체 237GB",
+      "detail": "D:\\ 여유 24.9GB / 전체 237GB",
       "kind": "system"
     },
     {
@@ -209,14 +209,14 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-08(기대 2026-12-08, 실행 2026-12-09 11:11:25)",
+      "detail": "마지막 성공 세션 2026-12-09(기대 2026-12-09, 실행 2026-12-10 06:49:19)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-10 05:01 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-10 06:46 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
