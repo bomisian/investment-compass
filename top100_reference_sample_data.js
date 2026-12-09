@@ -6,10 +6,10 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
   "benchmarkNote": "TOP100 유니버스는 섹터 ETF가 지정돼 있지 않아 전부 SPY 대비로 계산함",
   "minSampleForRate": 20,
   "aggregate": {
-    "n": 11,
-    "label": "표본 부족(11개)",
-    "hit_rate": 54.5,
-    "avg_excess": -1.43
+    "n": 13,
+    "label": "표본 부족(13개)",
+    "hit_rate": 61.5,
+    "avg_excess": -0.66
   },
   "rows": [
     {
@@ -110,28 +110,36 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
       "excess": 23.74,
       "hit": true,
       "benchmark": "SPY"
+    },
+    {
+      "t": "XOM",
+      "d": "2026-11-09",
+      "ret": -1.21,
+      "benchmark_ret": -3.76,
+      "excess": 2.56,
+      "hit": true,
+      "benchmark": "SPY"
+    },
+    {
+      "t": "CVX",
+      "d": "2026-11-09",
+      "ret": 0.79,
+      "benchmark_ret": -3.76,
+      "excess": 4.56,
+      "hit": true,
+      "benchmark": "SPY"
     }
   ],
   "skipped": [
     {
       "t": "XOM",
-      "d": "2026-11-09",
+      "d": "2026-11-10",
       "reason": "SPY 20거래일 뒤 데이터 아직 없음"
     },
     {
       "t": "CVX",
-      "d": "2026-11-09",
+      "d": "2026-11-10",
       "reason": "SPY 20거래일 뒤 데이터 아직 없음"
-    },
-    {
-      "t": "XOM",
-      "d": "2026-11-10",
-      "reason": "20거래일 뒤 데이터 아직 없음"
-    },
-    {
-      "t": "CVX",
-      "d": "2026-11-10",
-      "reason": "20거래일 뒤 데이터 아직 없음"
     },
     {
       "t": "CRWD",
