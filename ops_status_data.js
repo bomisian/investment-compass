@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-09T23:15:44+09:00",
+  "generatedAt": "2026-12-10T00:15:58+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-09 23:01",
+      "detail": "2026-12-10 00:09",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 15분 전부터)",
+      "detail": "대기 중(다음 주기, 7분 전부터)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-09 23:00 생성 → 거래일 2026-12-08 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-10 00:07 생성 → 거래일 2026-12-08 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -104,7 +104,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "32종목: FIX(48일), BE(48일), WDC(47일), HUBB(43일·2건), STX(43일·2건), GEV(42일), VRT(42일·2건), MSFT(42일), GOOGL(42일·2건), KLAC(42일·2건), PWR(41일), EME(41일·2건), AMZN(41일·2건), INTC(41일·2건), SNDK(41일·2건), MRVL(37일·2건), LITE(37일·2건), AAPL(37일·2건), PLTR(37일·2건), ETN(36일), AMD(36일·2건), ANET(36일·2건), MOD(36일·2건), QCOM(35일), ARM(35일·2건), COHR(35일), VST(33일·2건), CEG(30일·2건), TSM(29일·3건), AMAT(27일), NVDA(22일), CRM(6일) — approve_evidence.py 실행 필요",
+      "detail": "32종목: FIX(49일), BE(49일), WDC(48일), HUBB(44일·2건), STX(44일·2건), GEV(43일), VRT(43일·2건), MSFT(43일), GOOGL(43일·2건), KLAC(43일·2건), PWR(42일), EME(42일·2건), AMZN(42일·2건), INTC(42일·2건), SNDK(42일·2건), MRVL(38일·2건), LITE(38일·2건), AAPL(38일·2건), PLTR(38일·2건), ETN(37일), AMD(37일·2건), ANET(37일·2건), MOD(37일·2건), QCOM(36일), ARM(36일·2건), COHR(36일), VST(34일·2건), CEG(31일·2건), TSM(30일·3건), AMAT(28일), NVDA(23일), CRM(7일) — approve_evidence.py 실행 필요",
       "kind": "data"
     },
     {
@@ -160,7 +160,7 @@ const OPS_STATUS_DATA = {
       "key": "financials_refetch_guard",
       "status": "yellow",
       "label": "재무자료 재조회 보호",
-      "detail": "재조회가 값을 비우거나 최신 분기를 되돌림 → 기존 값 유지 3종목(CEG, LITE, MRVL)",
+      "detail": "재조회가 값을 비우거나 최신 분기를 되돌림 → 기존 값 유지 5종목(AMD, ANET, CEG, LITE, MRVL)",
       "kind": "data"
     },
     {
@@ -179,9 +179,9 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "telegram_send",
-      "status": "green",
+      "status": "yellow",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/09 23:15)",
+      "detail": "최근 실패 1회(마지막 성공 12/09 23:55)",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-09 22:51 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-10 00:03 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
