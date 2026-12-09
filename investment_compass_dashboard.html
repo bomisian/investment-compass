@@ -3702,26 +3702,31 @@ function pmApplyCashflowCap(pm, pd){
     out.action = dca + a2.slice(aggr.length);
     out.actionCapReason = 'low_confidence_cap';
   }
-  // [2026-12-09 R15, 봄이 승인 지시] 데이터 결측 상향 보류: 엔진이 직전 세션보다 입력이 줄었다고 판단한 종목
-  // (dataDeficitPrevAction 있음)은 실시간 재판정에서도 행동을 직전 행동보다 올리지 않는다. 가격 판정은 그대로.
+  // [2026-12-09 P0-1 R19] 모든 행동 제한은 '하향만'(min). 순서는 엔진과 같음: 현금흐름 → 신뢰도 낮음 → 모델 민감도 → 데이터 결측.
+  const rk = x => { const b = String(x || '').split(' · ')[0];
+    return b.indexOf('적극 모아가기') === 0 ? 3 : b.indexOf('분할매수') === 0 ? 2 : b.indexOf('관망') === 0 ? 1 : b.indexOf('신규 추격 금지') === 0 ? 0 : null; };
+  // [WO32-2] model_split(엔진 wo32_research.model_split=on일 때만): 후보 정확히 2개 & min<현재가<max & max/min≥1.5
+  if(pm.wo32 && pm.wo32.modelSplitMode === 'on' && typeof pd.displayPrice === 'number'){
+    const cs = pmFairCandidates(pm).map(c => c.fairPrice).sort((x, y) => x - y);
+    if(cs.length === 2 && cs[0] > 0 && cs[0] < pd.displayPrice && pd.displayPrice < cs[1] && cs[1] / cs[0] >= 1.5){
+      const a3 = String(out.action || ''), tail = a3.indexOf(' · ') >= 0 ? a3.slice(a3.indexOf(' · ')) : '';
+      const r3 = rk(a3);
+      if(r3 != null && r3 > 1){
+        out.action = '관망(모델 민감도 높음)' + tail;
+        out.actionCapReason = 'model_split';
+      }
+    }
+  }
+  // [2026-12-09 R15·P0-1] 데이터 결측 상향 보류: 엔진이 입력 결측을 감지한 종목은 상한(dataDeficitPrevAction = 직전 세션 행동,
+  // 직전 기록 없으면 '관망')을 항상 받는다. 실시간 가격이 내려가도 이 상한보다 올리지 않는다. 가격 판정은 그대로. 마지막에 적용.
   if(pm.dataDeficitPrevAction){
-    const rk = x => { const b = String(x || '').split(' · ')[0];
-      return b.indexOf('적극 모아가기') === 0 ? 3 : b.indexOf('분할매수') === 0 ? 2 : b.indexOf('관망') === 0 ? 1 : b.indexOf('신규 추격 금지') === 0 ? 0 : null; };
     const cur = String(out.action || ''), prevBase = String(pm.dataDeficitPrevAction).split(' · ')[0];
     const rc = rk(cur), rp = rk(prevBase);
     if(rc != null && rp != null && rc > rp){
       const tail = cur.indexOf(' · ') >= 0 ? cur.slice(cur.indexOf(' · ')) : '';
       out.action = prevBase + tail;
       out.actionCapReason = 'data_deficit_cap';
-    }
-  }
-  // [WO32-2] model_split(엔진 wo32_research.model_split=on일 때만): 후보 정확히 2개 & min<현재가<max & max/min≥1.5
-  if(pm.wo32 && pm.wo32.modelSplitMode === 'on' && typeof pd.displayPrice === 'number'){
-    const cs = pmFairCandidates(pm).map(c => c.fairPrice).sort((x, y) => x - y);
-    if(cs.length === 2 && cs[0] > 0 && cs[0] < pd.displayPrice && pd.displayPrice < cs[1] && cs[1] / cs[0] >= 1.5){
-      const a3 = String(out.action || ''), tail = a3.indexOf(' · ') >= 0 ? a3.slice(a3.indexOf(' · ')) : '';
-      out.action = '관망(모델 민감도 높음)' + tail;
-      out.actionCapReason = 'model_split';
+      out.dataDeficit = Array.isArray(pm.dataDeficit) ? pm.dataDeficit.slice() : [];
     }
   }
   return out;
@@ -3781,7 +3786,9 @@ function pmCapExplain(pd){
   if(!pd || !pd.actionCapReason) return null;
   if(pd.actionCapReason === 'low_confidence_cap') return `신뢰도 낮음(적정가 후보 괴리 ±40% 밖): 가격은 ${pd.actionRaw} 구간이지만 행동은 최대 ${pd.action}까지`;
   if(pd.actionCapReason === 'model_split') return `모델 민감도 높음(후보 2개 사이에 현재가, 차이 1.5배 이상): 가격은 ${pd.actionRaw} 구간이지만 행동은 관망`;
-  if(pd.actionCapReason === 'data_deficit_cap') return `데이터 결측으로 행동 상향 보류: 가격은 ${pd.actionRaw} 구간이지만 행동은 직전 세션 ${pd.action}까지`;
+  if(pd.actionCapReason === 'data_deficit_cap') return (pd.dataDeficit || []).some(x => String(x).indexOf('직전 기록 없음') >= 0)
+    ? `데이터 결측으로 행동 상향 보류: 가격은 ${pd.actionRaw} 구간이지만 비교할 직전 기록이 없어 매수 행동을 보류해요(최대 ${pd.action})`
+    : `데이터 결측으로 행동 상향 보류: 가격은 ${pd.actionRaw} 구간이지만 행동은 직전 세션 ${pd.action}까지`;
   return `현금흐름 거부권: 가격은 ${pd.actionRaw} 구간이지만 행동은 최대 ${pd.action}까지`;
 }
 const PM_CF_BADGE = ' <span style="font-size:10px;font-weight:700;color:#b3261e;background:#fdecea;border:1px solid #e9b3a8;border-radius:5px;padding:0 4px;white-space:nowrap;" title="현금흐름 거부권 발동 - 가격이 싸도 행동은 최대 분할매수까지">⚠ 현금흐름 경고</span>';
@@ -4212,7 +4219,7 @@ function v2Verdict(r, pm, pd){
   const ratioTxt = v2num(pd.ratio) ? `현재가는 적정가의 <b>${(pd.ratio * 100).toFixed(0)}%</b>` : '';
   return `<div style="border-radius:14px;padding:13px 14px;background:var(--panel-2);">
     <div style="font-size:21px;font-weight:800;color:${vColor};line-height:1.3;">${esc(pd.verdict)} · ${esc(pd.action)}${pmBadges(pm, pd)}</div>
-    <div style="margin-top:6px;font-size:13px;">${ratioTxt}${ratioTxt ? ' — ' : ''}${pd.actionCapReason === 'model_split' ? (pd.verdict === '매수' ? '가격은 적정가보다 싸지만 두 모델 결론이 엇갈려 기다려요' : '적정가 근처이고 두 모델 결론이 엇갈려 기다려요') : pd.verdict === '고평가' ? '적정가보다 비싸서 새로 사지 않아요' : pd.verdict === '적정' ? '적정가 근처라 기다려요' : '적정가보다 싸서 구간대로 모아요'}</div>
+    <div style="margin-top:6px;font-size:13px;">${ratioTxt}${ratioTxt ? ' — ' : ''}${pd.actionCapReason === 'model_split' ? (pd.verdict === '매수' ? '가격은 적정가보다 싸지만 두 모델 결론이 엇갈려 기다려요' : '적정가 근처이고 두 모델 결론이 엇갈려 기다려요') : pd.actionCapReason === 'data_deficit_cap' ? '가격은 적정가보다 싸지만 입력 데이터가 줄어 행동을 올리지 않아요' : pd.verdict === '고평가' ? '적정가보다 비싸서 새로 사지 않아요' : pd.verdict === '적정' ? '적정가 근처라 기다려요' : '적정가보다 싸서 구간대로 모아요'}</div>
     ${v2kv([['현재가', v2usd(pd.displayPrice), esc(pd.priceIsLive ? priceTimingLabel(r) : pmFallbackPriceTxt(pm))], ['가격 지도 위치', v2usd(pm.fairPrice), upper + esc(pmCalcBasisTxt(pm))], ['신뢰도', esc(pm.confidence || '—'), pd.modelCheckNeeded ? '⚠ 모델 점검 필요' : '']])}
     ${cap ? `<div class="sub" style="margin-top:6px;color:#b3261e;">${esc(cap)}</div>` : ''}
     ${(() => { const md = pmModelDirection(pm, pd.displayPrice); return md ? `<div class="sub" style="margin-top:4px;">모델 방향: <b>${esc(md.txt)}</b> <span style="font-size:10px;">(신뢰도와 별개)</span></div>` : ''; })()}
