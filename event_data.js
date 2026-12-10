@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796893202.7957652,
+  "generatedAt": 1796895125.7787292,
   "events": [
     {
       "id": "81f75c5b5e5874280a23",
@@ -13931,7 +13931,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796872371.6953628
+        "collectedAt": 1796895106.370557
       },
       "confirmedFacts": [
         "MSFT가 2026-12-09에 SEC Form 8-K을 제출했습니다."
@@ -13994,7 +13994,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796872371.6953628
+        "collectedAt": 1796895106.370557
       },
       "confirmedFacts": [
         "NVDA가 2026-12-09에 SEC Form 10-Q을 제출했습니다."
@@ -14057,7 +14057,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796872371.6953628
+        "collectedAt": 1796895106.370557
       },
       "confirmedFacts": [
         "NVDA가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -14121,7 +14121,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796872371.6953628
+        "collectedAt": 1796895106.370557
       },
       "confirmedFacts": [
         "AVGO가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -14161,7 +14161,7 @@ const EVENT_DATA = {
       ],
       "earningsEvidence": {
         "version": 9,
-        "analyzedAt": 1796885217.2908695,
+        "analyzedAt": 1796895106.370557,
         "officialActuals": {
           "status": "available",
           "source": "SEC Company Facts",
@@ -14251,7 +14251,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796872371.6953628
+        "collectedAt": 1796895106.370557
       },
       "confirmedFacts": [
         "CEG가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -14315,7 +14315,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796872371.6953628
+        "collectedAt": 1796895106.370557
       },
       "confirmedFacts": [
         "MOD가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
