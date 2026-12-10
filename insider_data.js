@@ -4,13 +4,13 @@
 const INSIDER_DATA = {
   "QQQ": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "SPY": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "MSFT": {
     "transactions": [
@@ -123,8 +123,8 @@ const INSIDER_DATA = {
         "filingId": "0000789019-26-000212"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "GOOGL": {
     "transactions": [
@@ -165,8 +165,8 @@ const INSIDER_DATA = {
         "filingId": "0001193125-26-412669"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "AMZN": {
     "transactions": [
@@ -666,8 +666,8 @@ const INSIDER_DATA = {
         "filingId": "0001936006-26-000026"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "META": {
     "transactions": [
@@ -1455,8 +1455,8 @@ const INSIDER_DATA = {
         "filingId": "0000950103-26-014061"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "AAPL": {
     "transactions": [
@@ -1785,13 +1785,23 @@ const INSIDER_DATA = {
         "filingId": "0001140361-26-037020"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "TSLA": {
-    "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "transactions": [
+      {
+        "name": "Taneja Vaibhav",
+        "share": 2898,
+        "transactionPrice": 364.722,
+        "transactionDate": "2026-12-07",
+        "filingDate": "2026-12-08",
+        "code": "S",
+        "filingId": "0001104659-26-135696"
+      }
+    ],
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "ORCL": {
     "transactions": [
@@ -1832,8 +1842,8 @@ const INSIDER_DATA = {
         "filingId": "0001341439-26-000083"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "CRM": {
     "transactions": [
@@ -1847,8 +1857,8 @@ const INSIDER_DATA = {
         "filingId": "0001108524-26-000212"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "PLTR": {
     "transactions": [
@@ -2753,8 +2763,8 @@ const INSIDER_DATA = {
         "filingId": "0001211060-26-000012"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09",
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10",
     "_truncated": true,
     "_rows_total": 149
   },
@@ -2941,8 +2951,8 @@ const INSIDER_DATA = {
         "filingId": "0001588670-26-000014"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "AMD": {
     "transactions": [
@@ -3386,208 +3396,10 @@ const INSIDER_DATA = {
         "filingDate": "2026-09-17",
         "code": "S",
         "filingId": "0000002488-26-000180"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 200,
-        "transactionPrice": 513.72,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 100,
-        "transactionPrice": 512.59,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 500,
-        "transactionPrice": 510.94,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 3500,
-        "transactionPrice": 509.74,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 2106,
-        "transactionPrice": 508.9,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 3288,
-        "transactionPrice": 507.75,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 4200,
-        "transactionPrice": 506.6,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 4400,
-        "transactionPrice": 505.57,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 4600,
-        "transactionPrice": 504.76,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 2106,
-        "transactionPrice": 503.72,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 100,
-        "transactionPrice": 515.55,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 400,
-        "transactionPrice": 514.05,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 200,
-        "transactionPrice": 512.47,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 300,
-        "transactionPrice": 511.39,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 2100,
-        "transactionPrice": 510.74,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 8343,
-        "transactionPrice": 509.71,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 7962,
-        "transactionPrice": 508.78,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 8070,
-        "transactionPrice": 507.71,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 10524,
-        "transactionPrice": 506.62,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 12982,
-        "transactionPrice": 505.63,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 13123,
-        "transactionPrice": 504.75,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
-      },
-      {
-        "name": "Su Lisa T",
-        "share": 5896,
-        "transactionPrice": 503.74,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0000002488-26-000178"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "AVGO": {
     "transactions": [
@@ -3736,8 +3548,8 @@ const INSIDER_DATA = {
         "filingId": "0001104659-26-110983"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "QCOM": {
     "transactions": [
@@ -4039,8 +3851,8 @@ const INSIDER_DATA = {
         "filingId": "0000804328-26-000094"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "ARM": {
     "transactions": [
@@ -4072,8 +3884,8 @@ const INSIDER_DATA = {
         "filingId": "0001973239-26-000136"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "MRVL": {
     "transactions": [
@@ -4150,8 +3962,8 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-062124"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "INTC": {
     "transactions": [
@@ -4165,8 +3977,8 @@ const INSIDER_DATA = {
         "filingId": "0000050863-26-000195"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "TSM": {
     "transactions": [
@@ -4774,13 +4586,13 @@ const INSIDER_DATA = {
         "filingId": "0001046179-26-000672"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "ASML": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "AMAT": {
     "transactions": [
@@ -4794,8 +4606,8 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-065097"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "LRCX": {
     "transactions": [
@@ -4827,8 +4639,8 @@ const INSIDER_DATA = {
         "filingId": "0001343600-26-000015"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "KLAC": {
     "transactions": [
@@ -4851,8 +4663,8 @@ const INSIDER_DATA = {
         "filingId": "0001193125-26-393053"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "MU": {
     "transactions": [
@@ -5136,8 +4948,8 @@ const INSIDER_DATA = {
         "filingId": "0001593199-26-000004"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "SNDK": {
     "transactions": [
@@ -5511,8 +5323,8 @@ const INSIDER_DATA = {
         "filingId": "0001242648-26-000032"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "WDC": {
     "transactions": [
@@ -5724,8 +5536,8 @@ const INSIDER_DATA = {
         "filingId": "0001266824-26-000217"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "ANET": {
     "transactions": [
@@ -6630,8 +6442,8 @@ const INSIDER_DATA = {
         "filingId": "0001596532-26-000290"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09",
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10",
     "_truncated": true,
     "_rows_total": 229
   },
@@ -6989,8 +6801,8 @@ const INSIDER_DATA = {
         "filingId": "0000899140-26-001064"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "LITE": {
     "transactions": [
@@ -7191,29 +7003,20 @@ const INSIDER_DATA = {
         "filingDate": "2026-09-15",
         "code": "S",
         "filingId": "0001489550-26-000011"
-      },
-      {
-        "name": "Wupen Yuen",
-        "share": 500,
-        "transactionPrice": 961.44,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-10",
-        "code": "S",
-        "filingId": "0001489550-26-000010"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "GEV": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "CEG": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "VST": {
     "transactions": [
@@ -7236,8 +7039,8 @@ const INSIDER_DATA = {
         "filingId": "0001728553-26-000008"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "ETN": {
     "transactions": [
@@ -7287,18 +7090,18 @@ const INSIDER_DATA = {
         "filingId": "0001104659-26-129065"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "PWR": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "HUBB": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "VRT": {
     "transactions": [
@@ -7312,23 +7115,13 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-077115"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "MOD": {
-    "transactions": [
-      {
-        "name": "Agen Brian Jon",
-        "share": 4306,
-        "transactionPrice": 180.3,
-        "transactionDate": "2026-09-10",
-        "filingDate": "2026-09-14",
-        "code": "S",
-        "filingId": "0001729366-26-000012"
-      }
-    ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "transactions": [],
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "STX": {
     "transactions": [
@@ -8233,18 +8026,27 @@ const INSIDER_DATA = {
         "filingId": "0001137789-26-000316"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09",
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10",
     "_truncated": true,
-    "_rows_total": 250
+    "_rows_total": 243
   },
   "EME": {
     "transactions": [],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "FIX": {
     "transactions": [
+      {
+        "name": "Lane Brian E.",
+        "share": 5000,
+        "transactionPrice": 1131.2865,
+        "transactionDate": "2026-12-07",
+        "filingDate": "2026-12-08",
+        "code": "S",
+        "filingId": "0001448240-26-000025"
+      },
       {
         "name": "SANDBROOK WILLIAM J",
         "share": 1000,
@@ -8264,8 +8066,8 @@ const INSIDER_DATA = {
         "filingId": "0002141345-26-000006"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   },
   "BE": {
     "transactions": [
@@ -8360,7 +8162,7 @@ const INSIDER_DATA = {
         "filingId": "0001193125-26-395790"
       }
     ],
-    "_fetched_at": 1796805394.9261677,
-    "_updated_label": "2026-12-09"
+    "_fetched_at": 1796878177.9939392,
+    "_updated_label": "2026-12-10"
   }
 };
