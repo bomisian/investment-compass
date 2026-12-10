@@ -6,10 +6,10 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
   "benchmarkNote": "TOP100 유니버스는 섹터 ETF가 지정돼 있지 않아 전부 SPY 대비로 계산함",
   "minSampleForRate": 20,
   "aggregate": {
-    "n": 13,
-    "label": "표본 부족(13개)",
-    "hit_rate": 61.5,
-    "avg_excess": -0.66
+    "n": 15,
+    "label": "표본 부족(15개)",
+    "hit_rate": 66.7,
+    "avg_excess": -0.14
   },
   "rows": [
     {
@@ -128,19 +128,27 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
       "excess": 4.56,
       "hit": true,
       "benchmark": "SPY"
-    }
-  ],
-  "skipped": [
+    },
     {
       "t": "XOM",
       "d": "2026-11-10",
-      "reason": "SPY 20거래일 뒤 데이터 아직 없음"
+      "ret": -0.71,
+      "benchmark_ret": -3.36,
+      "excess": 2.65,
+      "hit": true,
+      "benchmark": "SPY"
     },
     {
       "t": "CVX",
       "d": "2026-11-10",
-      "reason": "SPY 20거래일 뒤 데이터 아직 없음"
-    },
+      "ret": 0.54,
+      "benchmark_ret": -3.36,
+      "excess": 3.9,
+      "hit": true,
+      "benchmark": "SPY"
+    }
+  ],
+  "skipped": [
     {
       "t": "CRWD",
       "d": "2026-11-17",
