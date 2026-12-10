@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796916563.382226,
+  "generatedAt": 1796918756.4035485,
   "events": [
     {
       "id": "9e50e2ffb0cede22893b",
@@ -8357,6 +8357,69 @@ const EVENT_DATA = {
       ]
     },
     {
+      "id": "1ce2a91093a9fa8e9296",
+      "schemaVersion": 1,
+      "eventType": "official_filing",
+      "eventLabel": "중요사항 공시",
+      "primaryTicker": "TSM",
+      "relatedTickers": [
+        "TSM"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "TSM SEC Form 6-K filed",
+      "headlineKo": "TSM SEC Form 6-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+        "publishedAt": 1796828400.0,
+        "collectedAt": 1796918737.1099489
+      },
+      "confirmedFacts": [
+        "TSM가 2026-12-10에 SEC Form 6-K을 제출했습니다."
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 조건과 금액은 아직 구조화하지 않았습니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 중요한 내용을 SEC에 공식 제출했다는 뜻입니다. 아직 양식의 세부 항목을 읽기 전이므로 호재·악재로 단정하지 않습니다."
+      ],
+      "whyItMatters": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "TSM",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "공시 Item 번호와 첨부자료",
+        "계약·재무·임원 변화의 실제 내용",
+        "다음 실적과 현금흐름 영향"
+      ],
+      "earningsEvidence": null
+    },
+    {
       "id": "e5730495c515689d1314",
       "schemaVersion": 1,
       "eventType": "regulatory_legal_export",
@@ -16453,7 +16516,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796895106.370557
+        "collectedAt": 1796918737.1099489
       },
       "confirmedFacts": [
         "MSFT가 2026-12-09에 SEC Form 8-K을 제출했습니다."
@@ -16516,7 +16579,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796895106.370557
+        "collectedAt": 1796918737.1099489
       },
       "confirmedFacts": [
         "NVDA가 2026-12-09에 SEC Form 10-Q을 제출했습니다."
@@ -16579,7 +16642,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796895106.370557
+        "collectedAt": 1796918737.1099489
       },
       "confirmedFacts": [
         "NVDA가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -16643,7 +16706,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796895106.370557
+        "collectedAt": 1796918737.1099489
       },
       "confirmedFacts": [
         "AVGO가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -16683,7 +16746,7 @@ const EVENT_DATA = {
       ],
       "earningsEvidence": {
         "version": 9,
-        "analyzedAt": 1796895106.370557,
+        "analyzedAt": 1796918737.1099489,
         "officialActuals": {
           "status": "available",
           "source": "SEC Company Facts",
@@ -16773,7 +16836,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796895106.370557
+        "collectedAt": 1796918737.1099489
       },
       "confirmedFacts": [
         "CEG가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -16837,7 +16900,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796895106.370557
+        "collectedAt": 1796918737.1099489
       },
       "confirmedFacts": [
         "MOD가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -17869,76 +17932,6 @@ const EVENT_DATA = {
         "CAPEX 대비 영업현금흐름",
         "금리와 프로젝트 부채 비용"
       ]
-    },
-    {
-      "id": "0a677b75cdf93523492f",
-      "schemaVersion": 1,
-      "eventType": "dilution_warrant",
-      "eventLabel": "워런트·신주·희석 가능성",
-      "primaryTicker": "QQQ",
-      "relatedTickers": [
-        "QQQ",
-        "SPY"
-      ],
-      "relatedEntities": [],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "headlineKo": "오늘의 주식 시장: 오프닝 벨에서 다우, S&P 500, 나스닥에 초점을 맞췄습니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6f591cb2869c9e07c2b18b05509d2e1a4b6f22b4faca3f32f5ab652d31794d44",
-        "publishedAt": 1796739336,
-        "collectedAt": 1796916028.309502
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "오늘의 주식 시장: 월스트리트 24시간 개장 벨에서 주목받는 다우, S&P 500, 나스닥",
-        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,229.60 +0.07% Dow Jones 50,407.90 −0.07% Nasdaq 100 26,545.20 +0.26% Russell 2000 2,725.53 −0.02% S&P 500 7,229.60 +0.07% 다우존스 50,407.90 −0.07% 나스닥 100 26,545.20 +0.26% 러셀 20",
-        "© William Lovelace / Getty Images 월스트리트에서 가장 널리 보유되고 있는 주식 중 두 개가 이번 월요일에 다시 분위기를 조성하고 있습니다."
-      ],
-      "marketInterpretation": [
-        "신주·워런트는 회사 자금을 늘리지만 기존 주주의 지분과 주당 이익을 희석할 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.07%, 0.26%, 0.02% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "QQQ의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "QQQ에 대한 주식 희석 · 주당가치 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "회사 전체 가치는 같아도 주식 수가 늘면 한 주가 차지하는 몫이 줄 수 있습니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "신주·워런트는 회사 자금을 늘리지만 기존 주주의 지분과 주당 이익을 희석할 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.07%, 0.26%, 0.02% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "QQQ의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "QQQ",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "신규 주식 수·행사가격",
-        "조달 자금 사용처",
-        "완전희석 주식수와 EPS"
-      ]
     }
   ],
   "byTicker": {
@@ -18033,8 +18026,7 @@ const EVENT_DATA = {
       "8a3d965f8652a0ba332f",
       "967de46d3053adf774f3",
       "4b893d0ea626031f437b",
-      "14f9a1c7e65764e69bf9",
-      "0a677b75cdf93523492f"
+      "14f9a1c7e65764e69bf9"
     ],
     "SPY": [
       "9e50e2ffb0cede22893b",
@@ -18105,8 +18097,7 @@ const EVENT_DATA = {
       "8a3d965f8652a0ba332f",
       "967de46d3053adf774f3",
       "4b893d0ea626031f437b",
-      "14f9a1c7e65764e69bf9",
-      "0a677b75cdf93523492f"
+      "14f9a1c7e65764e69bf9"
     ],
     "TSLA": [
       "7e91a567e5e3e4347f74",
@@ -18395,7 +18386,8 @@ const EVENT_DATA = {
       "3335b2af92649a1fc453",
       "99944246b424adde36c1",
       "45451089d6d8f0ba92ab",
-      "206f921ca8a25bb6b8db"
+      "206f921ca8a25bb6b8db",
+      "1ce2a91093a9fa8e9296"
     ],
     "AAPL": [
       "0983a166262867de7f6c",
