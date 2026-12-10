@@ -1180,11 +1180,11 @@ const FINANCIALS_DATA = {
       },
       {
         "period": "Q2'26",
-        "revenue": 119796000000.0,
+        "revenue": 119796000000,
         "netIncome": 112107000000,
-        "opIncome": 40770000000.0,
-        "endDate": "2026-06-30",
+        "opIncome": 40770000000,
         "eps": 9.11,
+        "endDate": "2026-06-30",
         "ocf": 39069000000,
         "capex": -44924000000,
         "fcf": -5855000000,
@@ -1223,10 +1223,10 @@ const FINANCIALS_DATA = {
     "_source": "Finnhub SEC financials-reported",
     "_annual_verified_source": "SEC Company Facts",
     "_quarterly_verified_source": "SEC Company Facts",
-    "_fetched_at": 1796317216.8413782,
-    "_updated_label": "2026-12-08 03:19",
+    "_fetched_at": 1796922672.2754853,
+    "_updated_label": "2026-12-11 02:11",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-09-30",
@@ -1249,9 +1249,44 @@ const FINANCIALS_DATA = {
         "eps": 2.12
       }
     ],
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 1칸(Q 2025-12-31 eps)"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-30",
+        "currency": "USD"
+      }
+    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796904594.1325076,
+    "_yahoo_verified_at": 1796922676.8321087,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MSFT": {
@@ -5662,16 +5697,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796920685.6280465,
-    "_updated_label": "2026-12-11 01:38"
+    "_fetched_at": 1796922672.2754853,
+    "_updated_label": "2026-12-11 02:11"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1796920685.6280465,
-    "_updated_label": "2026-12-11 01:38"
+    "_fetched_at": 1796922672.2754853,
+    "_updated_label": "2026-12-11 02:11"
   },
   "ORCL": {
     "annual": [
@@ -12078,7 +12113,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796832745.5584795,
+    "_yahoo_verified_at": 1796922676.8321087,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CEG": {
@@ -14427,7 +14462,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796832745.5584795,
+    "_yahoo_verified_at": 1796922676.8321087,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VRT": {
