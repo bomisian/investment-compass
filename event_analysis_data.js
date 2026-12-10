@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796870508.4887648,
+  "generatedAt": 1796872389.9532173,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796844188,
       "signal": "우호적 변화",
       "netScore": 3.01,
@@ -108,6 +108,16 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "회사 실적과의 연결고리 확인"
         },
         {
+          "eventId": "3a832d3652ff31a74e4d",
+          "headline": "MSFT SEC Form 8-K 공식 제출",
+          "eventLabel": "중요사항 공시",
+          "publishedAt": 1796742000.0,
+          "verificationStatus": "confirmed",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+          "factorChanges": {},
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기"
+        },
+        {
           "eventId": "6259fd643ca62859c2aa",
           "headline": "AI 음성 상호 작용 서비스 시장 전망은 2026년 97억 7천만 달러에서 2030년까지 134억 7천만 달러로 성장할 것입니다. Amazon, Apple, Google, Microsoft 및 기타 19개 주요 업체를 프로파일링한 결과입니다.",
           "eventLabel": "AI·데이터센터 투자 변화",
@@ -199,30 +209,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "0a9c44af95d80b4f9d4f",
-          "headline": "S&P 500, Nasdaq 종료, Nvidia, Tesla의 약점으로 인해 하락 — NVDA, TSLA, SPCX, MSFT In Focus",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1796689034,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=9cb7233fa143ed34432cbbe60d8e6d90678aed288042d9d264fcf80ba982fa0a",
-          "factorChanges": {
-            "growth": -1,
-            "valuationBurden": -1,
-            "businessRisk": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
         }
       ],
-      "confirmedEvidenceCount": 0,
+      "confirmedEvidenceCount": 1,
       "unverifiedEvidenceCount": 12,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796856532,
       "signal": "중립·확인 대기",
       "netScore": 0.97,
@@ -440,7 +435,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796864522,
       "signal": "중립·확인 대기",
       "netScore": -0.98,
@@ -659,7 +654,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796866442,
       "signal": "주의 강화",
       "netScore": -10,
@@ -882,7 +877,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796866012,
       "signal": "주의 강화",
       "netScore": -4.55,
@@ -1090,7 +1085,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796837858,
       "signal": "주의 강화",
       "netScore": -7.07,
@@ -1273,7 +1268,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796830634,
       "signal": "중립·확인 대기",
       "netScore": -1.74,
@@ -1453,11 +1448,11 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796741040,
-      "signal": "우호적 변화",
-      "netScore": 2.1,
-      "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
+      "signal": "중립·확인 대기",
+      "netScore": 1.4,
+      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
@@ -1466,8 +1461,8 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": 1.05,
-          "level": "우호적"
+          "score": 0.7,
+          "level": "중립"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
@@ -1491,8 +1486,8 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 1.05,
-          "level": "우호적"
+          "score": 0.7,
+          "level": "중립"
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
@@ -1526,28 +1521,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "bdebd3bd460183265477",
-          "headline": "Salesforce, 상위 10대 거래로 AI 에이전트 매출 16억 달러 돌파",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1796685132,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=d31780ec385b2e90e9b850be011e392be23f24dc4bc8f07e089fe5f90ad043a8",
-          "factorChanges": {
-            "growth": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 3,
+      "unverifiedEvidenceCount": 2,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796795935,
       "signal": "중립·확인 대기",
       "netScore": -0.56,
@@ -1630,7 +1612,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796862607,
       "signal": "우호적 변화",
       "netScore": 6.31,
@@ -1837,13 +1819,13 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "AI 컴퓨팅 수요 확대 가능성"
         }
       ],
-      "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 57,
+      "confirmedEvidenceCount": 2,
+      "unverifiedEvidenceCount": 56,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796856598,
       "signal": "우호적 변화",
       "netScore": 6.71,
@@ -2051,12 +2033,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 39,
+      "unverifiedEvidenceCount": 38,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796866012,
       "signal": "주의 강화",
       "netScore": -3.5,
@@ -2201,6 +2183,16 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "회사 실적과의 연결고리 확인"
         },
         {
+          "eventId": "424fd4763169533f8239",
+          "headline": "AVGO SEC Form 8-K 공식 제출",
+          "eventLabel": "매출",
+          "publishedAt": 1796742000.0,
+          "verificationStatus": "confirmed",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "factorChanges": {},
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기"
+        },
+        {
           "eventId": "9784aa8b6207401ed640",
           "headline": "AI 기반 네트워크 운영 시장 전망은 2026년 193억 7천만 달러에서 2030년까지 420억 8천만 달러로 성장할 것입니다(Cisco, Broadcom, IBM, Huawei 및 기타 16개 주요 업체 프로파일링).",
           "eventLabel": "AI·데이터센터 투자 변화",
@@ -2228,13 +2220,13 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "사업·실적 연결 경로 확인 필요"
         }
       ],
-      "confirmedEvidenceCount": 0,
+      "confirmedEvidenceCount": 1,
       "unverifiedEvidenceCount": 9,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796845739,
       "signal": "중립·확인 대기",
       "netScore": 0.22,
@@ -2342,7 +2334,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796856181,
       "signal": "중립·확인 대기",
       "netScore": -1.12,
@@ -2439,7 +2431,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796848910,
       "signal": "우호적 변화",
       "netScore": 5.59,
@@ -2605,7 +2597,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796854355,
       "signal": "우호적 변화",
       "netScore": 2.24,
@@ -2797,7 +2789,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796737834,
       "signal": "중립·확인 대기",
       "netScore": -0.21,
@@ -2880,7 +2872,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796766057,
       "signal": "중립·확인 대기",
       "netScore": -0.35,
@@ -2947,7 +2939,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796853002,
       "signal": "주의 강화",
       "netScore": -5.04,
@@ -3044,7 +3036,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796825151,
       "signal": "중립·확인 대기",
       "netScore": 0.9,
@@ -3165,7 +3157,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796825151,
       "signal": "주의 강화",
       "netScore": -2.58,
@@ -3258,7 +3250,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796856598,
       "signal": "우호적 변화",
       "netScore": 10,
@@ -3463,12 +3455,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 39,
+      "unverifiedEvidenceCount": 37,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796866012,
       "signal": "우호적 변화",
       "netScore": 9.69,
@@ -3622,7 +3614,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796856181,
       "signal": "우호적 변화",
       "netScore": 2.23,
@@ -3719,7 +3711,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796760567,
       "signal": "중립·확인 대기",
       "netScore": 1.05,
@@ -3812,7 +3804,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796858298,
       "signal": "주의 강화",
       "netScore": -4.83,
@@ -3909,7 +3901,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796848910,
       "signal": "우호적 변화",
       "netScore": 8.64,
@@ -4075,7 +4067,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796822881,
       "signal": "중립·확인 대기",
       "netScore": -0.28,
@@ -4186,7 +4178,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796742000.0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4251,7 +4243,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796814432,
       "signal": "우호적 변화",
       "netScore": 2.09,
@@ -4320,7 +4312,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796738700,
       "signal": "우호적 변화",
       "netScore": 2.1,
@@ -4414,7 +4406,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4468,7 +4460,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4522,7 +4514,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796841360,
       "signal": "중립·확인 대기",
       "netScore": 1.19,
@@ -4655,7 +4647,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796794774,
       "signal": "우호적 변화",
       "netScore": 6.3,
@@ -4775,7 +4767,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796833294,
       "signal": "중립·확인 대기",
       "netScore": -0.7,
@@ -4854,7 +4846,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 1796751000,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -4923,7 +4915,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4977,7 +4969,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1796870508.4887648,
+      "updatedAt": 1796872389.9532173,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,

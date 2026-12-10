@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796870508.4552097,
+  "generatedAt": 1796872389.9194822,
   "events": [
     {
       "id": "e67ae3fa7f6a06d4d188",
@@ -13142,6 +13142,326 @@ const EVENT_DATA = {
       ]
     },
     {
+      "id": "3a832d3652ff31a74e4d",
+      "schemaVersion": 1,
+      "eventType": "official_filing",
+      "eventLabel": "중요사항 공시",
+      "primaryTicker": "MSFT",
+      "relatedTickers": [
+        "MSFT"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "MSFT SEC Form 8-K filed",
+      "headlineKo": "MSFT SEC Form 8-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+        "publishedAt": 1796742000.0,
+        "collectedAt": 1796872371.6953628
+      },
+      "confirmedFacts": [
+        "MSFT가 2026-12-09에 SEC Form 8-K을 제출했습니다."
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 조건과 금액은 아직 구조화하지 않았습니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 중요한 내용을 SEC에 공식 제출했다는 뜻입니다. 아직 양식의 세부 항목을 읽기 전이므로 호재·악재로 단정하지 않습니다."
+      ],
+      "whyItMatters": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "공시 Item 번호와 첨부자료",
+        "계약·재무·임원 변화의 실제 내용",
+        "다음 실적과 현금흐름 영향"
+      ],
+      "earningsEvidence": null
+    },
+    {
+      "id": "1216ccf528888de1a023",
+      "schemaVersion": 1,
+      "eventType": "earnings_result",
+      "eventLabel": "정기 실적 공시",
+      "primaryTicker": "NVDA",
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "relatedEntities": [],
+      "importance": "high",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "NVDA SEC Form 10-Q filed",
+      "headlineKo": "NVDA SEC Form 10-Q 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "publishedAt": 1796742000.0,
+        "collectedAt": 1796872371.6953628
+      },
+      "confirmedFacts": [
+        "NVDA가 2026-12-09에 SEC Form 10-Q을 제출했습니다."
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "정기보고서는 실적과 위험요인에 대한 공식 근거지만, 양식 제출 사실만으로 실적 방향을 판단하지 않습니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 조건과 금액은 아직 구조화하지 않았습니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 SEC에 공식 정기보고서를 냈다는 뜻입니다. 기사 숫자보다 이 원문에 적힌 매출·이익·현금흐름을 우선 확인합니다."
+      ],
+      "whyItMatters": [
+        "정기보고서는 실적과 위험요인에 대한 공식 근거지만, 양식 제출 사실만으로 실적 방향을 판단하지 않습니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "매출·영업이익·OCF·FCF",
+        "가이던스와 위험요인 변화",
+        "일회성 손익·회계정책 변화"
+      ],
+      "earningsEvidence": null
+    },
+    {
+      "id": "f6127bd91dd7d3cda64b",
+      "schemaVersion": 1,
+      "eventType": "official_filing",
+      "eventLabel": "중요사항 공시",
+      "primaryTicker": "NVDA",
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "NVDA SEC Form 8-K filed",
+      "headlineKo": "NVDA SEC Form 8-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "publishedAt": 1796742000.0,
+        "collectedAt": 1796872371.6953628
+      },
+      "confirmedFacts": [
+        "NVDA가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
+        "SEC 원문에서 확인된 항목: 임원·이사 변경 또는 보상"
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 금액·조건·사업 영향은 원문 항목과 첨부자료를 추가 검증해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 중요한 내용을 SEC에 공식 제출했다는 뜻입니다. 아직 양식의 세부 항목을 읽기 전이므로 호재·악재로 단정하지 않습니다."
+      ],
+      "whyItMatters": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "공시 Item 번호와 첨부자료",
+        "계약·재무·임원 변화의 실제 내용",
+        "다음 실적과 현금흐름 영향"
+      ],
+      "earningsEvidence": null
+    },
+    {
+      "id": "424fd4763169533f8239",
+      "schemaVersion": 1,
+      "eventType": "earnings_result",
+      "eventLabel": "매출",
+      "primaryTicker": "AVGO",
+      "relatedTickers": [
+        "AVGO"
+      ],
+      "relatedEntities": [],
+      "importance": "high",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "AVGO SEC Form 8-K filed",
+      "headlineKo": "AVGO SEC Form 8-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+        "publishedAt": 1796742000.0,
+        "collectedAt": 1796872371.6953628
+      },
+      "confirmedFacts": [
+        "AVGO가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
+        "SEC 원문에서 확인된 항목: 실적·재무상태 발표 · 기타 중요 사건 · 재무제표·첨부자료",
+        "SEC Company Facts Q3'26: 매출 $29.59B · 영업이익 $15.96B · 순이익 $13.09B"
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "공식 실적 숫자와 향후 가이던스는 이익 전망과 적정가 판단의 기준점이지만, 일회성 항목과 회계기간을 함께 확인해야 합니다.",
+        "Finnhub 시장 EPS 컨센서스 대비 예상 부합: 실제 3.91 / 예상 3.8908 (+0.49%). SEC 공식 수치와는 별도 출처입니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다.",
+        "공식 첨부자료에서 현재 가이던스를 확인해 기준점 2회를 저장했습니다. 같은 대상기간의 이전 공식 가이던스가 없어 아직 상향·유지·하향으로 판정하지 않았습니다."
+      ],
+      "unverified": [
+        "시장 EPS 컨센서스의 제공자 회계기간 표기와 다음 분기 사업 영향은 추가 확인이 필요합니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 실적을 SEC에 공식 제출했습니다. 매출·영업이익·순이익은 SEC 검증 수치를 우선하고, EPS 예상 상회·하회는 별도 시장 컨센서스와 비교합니다."
+      ],
+      "whyItMatters": [
+        "공식 실적 숫자와 향후 가이던스는 이익 전망과 적정가 판단의 기준점이지만, 일회성 항목과 회계기간을 함께 확인해야 합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "AVGO",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "매출·영업이익·순이익의 전년 대비 변화",
+        "현재 가이던스와 다음 분기 실제 결과",
+        "일회성 손익·OCF·FCF"
+      ],
+      "earningsEvidence": {
+        "version": 8,
+        "analyzedAt": 1796872371.6953628,
+        "officialActuals": {
+          "status": "available",
+          "source": "SEC Company Facts",
+          "period": "Q3'26",
+          "endDate": "2026-08-02",
+          "metrics": {
+            "revenue": 29591000000.0,
+            "opIncome": 15955000000.0,
+            "netIncome": 13088000000.0
+          }
+        },
+        "guidance": {
+          "status": "available",
+          "metrics": [
+            {
+              "metric": "revenue",
+              "value": 38.7,
+              "unit": "billion"
+            }
+          ],
+          "targetPeriod": "first quarter 2027",
+          "comparison": "no_prior_guidance"
+        },
+        "consensusComparison": {
+          "status": "available",
+          "source": "Finnhub earnings consensus",
+          "metric": "eps",
+          "actual": 3.91,
+          "estimate": 3.8908,
+          "providerPeriod": "2026-12-31",
+          "label": "in_line",
+          "surprisePct": 0.49,
+          "notice": "시장 데이터 제공자의 최근 EPS 컨센서스입니다. SEC 공식 숫자와 출처가 다르며 제공자 회계기간 표기가 공시일과 다를 수 있습니다."
+        },
+        "notice": "확인된 사실(SEC)과 시장 컨센서스(Finnhub)를 분리했습니다. 이전 공식 가이던스가 없으면 상향·하향으로 판정하지 않습니다.",
+        "exhibit": {
+          "status": "available",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        "guidanceComparison": {
+          "status": "unavailable",
+          "reason": "같은 대상기간의 이전 공식 가이던스 없음"
+        },
+        "guidanceHistory": [
+          {
+            "filingDate": "2026-09-02",
+            "targetPeriod": "fourth quarter 2026",
+            "status": "available",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+            "outcome": null
+          },
+          {
+            "filingDate": "2026-12-09",
+            "targetPeriod": "first quarter 2027",
+            "status": "available",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "outcome": null
+          }
+        ],
+        "guidanceOutcome": null
+      }
+    },
+    {
       "id": "329d8ce8a4ed986b66b1",
       "schemaVersion": 1,
       "eventType": "official_filing",
@@ -13168,7 +13488,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796848941.344469
+        "collectedAt": 1796872371.6953628
       },
       "confirmedFacts": [
         "CEG가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -13232,7 +13552,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
         "publishedAt": 1796742000.0,
-        "collectedAt": 1796848941.344469
+        "collectedAt": 1796872371.6953628
       },
       "confirmedFacts": [
         "MOD가 2026-12-09에 SEC Form 8-K을 제출했습니다.",
@@ -17726,317 +18046,6 @@ const EVENT_DATA = {
         "공급업체 수주·매출",
         "투자 기업 OCF·FCF·부채"
       ]
-    },
-    {
-      "id": "33593f5dd285a47c4c64",
-      "schemaVersion": 1,
-      "eventType": "earnings_result",
-      "eventLabel": "실적 발표",
-      "primaryTicker": "LRCX",
-      "relatedTickers": [
-        "LRCX",
-        "MU"
-      ],
-      "relatedEntities": [],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Bernstein Says Micron’s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
-      "headlineKo": "Bernstein은 Micron의 DRAM 추세가 덜 우호적이라고 말합니다. Lam Research, 2026 회계연도 매출의 16%를 Micron으로부터 획득",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=711c5c3fd6e46cb1399a7b38129658e1723cd730dda26ceddf8e36800e2d3581",
-        "publishedAt": 1796686693,
-        "collectedAt": 1796870038.918317
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "Bernstein은 Micron의 DRAM 추세가 덜 우호적이라고 말합니다.",
-        "Lam Research, Micron으로부터 2026 회계연도 매출 16% 획득 | TIKR.com General Investing Bernstein은 Micron의 DRAM 추세가 덜 우호적이라고 말합니다.",
-        "Lam Research는 Micron Roxanna Maglangit에서 2026년 회계연도 매출의 16%를 기록했습니다. • 5분 읽기 검토자: Michael Douglass 최종 업데이트: 2026년 12월 7일 Virrage Images Inc 및 Aflo 이미지(Afro(Aflo))(Canva 사용) Bernstein 다운그레이드"
-      ],
-      "marketInterpretation": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 16%, $760, $1,300 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "LRCX의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "LRCX에 대한 회사 전망 변경 · 추정치 재평가 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "회사가 앞으로 벌 돈의 예상치를 바꾼 뉴스입니다. 실제 실적이 새 전망을 달성하는지 확인해야 합니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 16%, $760, $1,300 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "LRCX의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "LRCX",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "공식 매출·EPS 가이던스",
-        "컨센서스 추정치 변경",
-        "마진·FCF 전망"
-      ]
-    },
-    {
-      "id": "608d56d4d3596292bac3",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "TSLA",
-      "relatedTickers": [
-        "QQQ",
-        "SPY",
-        "TSLA"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Tesla",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-      "headlineKo": "Tesla 배터리 책임자는 셀 제약이 지속되면서 퇴장하고 SpaceX 합병 협상은 무너진 것으로 알려졌습니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=de61bd2d5faf660157bccbf3ddbc03efd083e64028b89fa079bb6ac3ed29c32f",
-        "publishedAt": 1796686480,
-        "collectedAt": 1796870038.918317
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "셀 제약이 지속되면서 Tesla 배터리 최고 책임자가 퇴장하고 SpaceX 합병 협상으로 인해 AI 에이전트가 붕괴됨 트렌드 뉴스 수익 전체 DIA 0.81% SPY 1.05% QQQ 1.61% Trending TSLA 10.71% SMCI 8.72% RBLX 7.43% ROOT 7.26% RH 7.03% COGT 33.38% REGN",
-        "블룸버그는 이 문제에 정통한 소식통을 인용해 테슬라 배터리 최고경영자(CEO)가 셀 제약이 지속되면서 퇴장했다고 보도했고, 스페이스X 합병 협상 붕괴 테슬라 부사장 본 이글스톤(Bonne Eggleston)이 약 한 달 전에 퇴임했다고 블룸버그가 보도했다.",
-        "2026년 1월 29일 캘리포니아주 산라파엘에 위치한 Tesla Fremont 공장의 항공 사진."
-      ],
-      "marketInterpretation": [
-        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.81%, 1.05%, 1.61% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "TSLA의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "TSLA에 대한 AI 투자 변화 · 수요와 현금 부담 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI 투자가 늘면 공급업체에는 주문 기회지만, 투자하는 회사에는 현금 부담이 커질 수 있습니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.81%, 1.05%, 1.61% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "TSLA의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "TSLA",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 CAPEX 집행",
-        "공급업체 수주·매출",
-        "투자 기업 OCF·FCF·부채"
-      ]
-    },
-    {
-      "id": "e77762922622167a7dac",
-      "schemaVersion": 1,
-      "eventType": "analyst_target_change",
-      "eventLabel": "애널리스트 목표주가 변경",
-      "primaryTicker": "GEV",
-      "relatedTickers": [
-        "GEV",
-        "QQQ",
-        "SPY"
-      ],
-      "relatedEntities": [],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Why GE Vernova Stock Got Mashed on Monday",
-      "headlineKo": "GE Vernova 주식이 월요일에 망가진 이유",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=73e825ad6a61550b93239db17fe48c4cea896f8b56602cda96eb6c00df3c95ff",
-        "publishedAt": 1796686028,
-        "collectedAt": 1796870038.918317
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "GE Vernova 주식이 월요일에 망가진 이유 | The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 7,222.54 -1.0% -74.53 DJI 50,420.61 -0.7% -340.18 NASDAQ 23,826.04 -1.5% -360.74 Bitcoin $",
-        "이 회사는 AI 데이터 센터의 인기 공급업체입니다.",
-        "GE Vernova보다 더 좋아하는 10가지 주식 > 캐나다의 중요한 프로젝트에 대한 새로운 계약 체결은 월요일 GE Vernova(GEV -6.85%) 주식에 대한 애널리스트의 하향 조정에 대한 하락세를 지울 수 없었습니다."
-      ],
-      "marketInterpretation": [
-        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 6.85%, 7%, 0.97% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "GEV의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "GEV에 대한 목표주가 변경 · 근거 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "증권사가 생각하는 적정 가격을 바꾼 것입니다. 회사가 실제로 그 가격을 보장하는 것은 아닙니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 6.85%, 7%, 0.97% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "GEV의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "GEV",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "목표주가 산식의 EPS",
-        "적용 PER 변화",
-        "회사 공식 가이던스"
-      ]
-    },
-    {
-      "id": "bdebd3bd460183265477",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "CRM",
-      "relatedTickers": [
-        "AMD",
-        "CRM",
-        "MU",
-        "NVDA",
-        "ORCL"
-      ],
-      "relatedEntities": [],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "positive",
-      "expectedHorizon": "중기 투자 사이클",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion",
-      "headlineKo": "Salesforce, 상위 10대 거래로 AI 에이전트 매출 16억 달러 돌파",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d31780ec385b2e90e9b850be011e392be23f24dc4bc8f07e089fe5f90ad043a8",
-        "publishedAt": 1796685132,
-        "collectedAt": 1796870038.918317
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "AI 데이터센터·반도체·전력·에너지저장 등으로 자금 공급 범위가 넓어지는 내용입니다.",
-        "구체적인 투자 규모와 집행 시점은 원문 확인이 필요합니다.",
-        "대출·투자은행·자본시장 조달 등 여러 방식의 자금 공급이 포함될 수 있습니다."
-      ],
-      "marketInterpretation": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "aiInference": [
-        "이 기사는 CRM의 사업과 관련된 'Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion' 이슈입니다. 기사에 나온 전망은 아직 회사가 공시한 실적이 아니므로, 뉴스 → 매출·EPS·영업이익률 → 주가 반영 순서로 확인해야 합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI에 돈을 대는 주체가 많아졌다는 뜻입니다.",
-        "반도체뿐 아니라 전력·가스·배터리·핵심광물 기업도 수혜를 받을 수 있습니다.",
-        "투자금액보다 실제 매출·현금흐름으로 돌아오는지가 더 중요합니다."
-      ],
-      "whyItMatters": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "긍정",
-          "reason": "AI 컴퓨팅 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "AMD",
-          "direction": "긍정",
-          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "MU",
-          "direction": "긍정",
-          "reason": "AI 서버 메모리 수요와 가격 강세",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "ORCL",
-          "direction": "혼합",
-          "reason": "클라우드 수요와 자본 부담 동시 확대",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 수주·가동 데이터센터",
-        "관련 기업 매출·수주잔고",
-        "CAPEX 대비 영업현금흐름",
-        "금리와 프로젝트 부채 비용"
-      ]
     }
   ],
   "byTicker": {
@@ -18058,6 +18067,7 @@ const EVENT_DATA = {
       "32390083f157526dd18b",
       "76be0896fbf8460854fb",
       "d85792a4afccc2509b47",
+      "424fd4763169533f8239",
       "9784aa8b6207401ed640",
       "6fde1d0813ac9860f21d",
       "a15a5502fb00ccfc0d39",
@@ -18100,6 +18110,8 @@ const EVENT_DATA = {
       "150b90fa6a83b8b66fc3",
       "3c2d80b57ca515c1ee62",
       "b543473f861c0516e028",
+      "1216ccf528888de1a023",
+      "f6127bd91dd7d3cda64b",
       "4d17b50d53373e22f226",
       "a560ec690eec42690907",
       "9784aa8b6207401ed640",
@@ -18121,8 +18133,7 @@ const EVENT_DATA = {
       "d28bc9c953d2922fc0d1",
       "54bbd88b86ca398603cf",
       "0a9c44af95d80b4f9d4f",
-      "745073c7b09835c2ced9",
-      "bdebd3bd460183265477"
+      "745073c7b09835c2ced9"
     ],
     "META": [
       "3cb99a614e8dfdfd5e01",
@@ -18251,9 +18262,7 @@ const EVENT_DATA = {
       "1d6197eb7fb90b35d37a",
       "0b5b15357095b9b411d2",
       "69f2a46f2e9dc60ba927",
-      "0a9c44af95d80b4f9d4f",
-      "608d56d4d3596292bac3",
-      "e77762922622167a7dac"
+      "0a9c44af95d80b4f9d4f"
     ],
     "SNDK": [
       "d76845c187bfc4a5499f",
@@ -18343,9 +18352,7 @@ const EVENT_DATA = {
       "1d6197eb7fb90b35d37a",
       "0b5b15357095b9b411d2",
       "69f2a46f2e9dc60ba927",
-      "0a9c44af95d80b4f9d4f",
-      "608d56d4d3596292bac3",
-      "e77762922622167a7dac"
+      "0a9c44af95d80b4f9d4f"
     ],
     "KLAC": [
       "e15f3ec314c64de92ae9",
@@ -18388,8 +18395,7 @@ const EVENT_DATA = {
       "fd145593dea568c3b91b",
       "1d6197eb7fb90b35d37a",
       "0a9c44af95d80b4f9d4f",
-      "29125f8002379dbca53d",
-      "608d56d4d3596292bac3"
+      "29125f8002379dbca53d"
     ],
     "COHR": [
       "30b22576bc47f5c0efff",
@@ -18439,8 +18445,7 @@ const EVENT_DATA = {
       "c5ccb6eb61a2f2505e60",
       "78c2f3b043889eb57bbb",
       "d28bc9c953d2922fc0d1",
-      "54bbd88b86ca398603cf",
-      "bdebd3bd460183265477"
+      "54bbd88b86ca398603cf"
     ],
     "MU": [
       "3d8114a8ceaf150344aa",
@@ -18491,9 +18496,7 @@ const EVENT_DATA = {
       "78c2f3b043889eb57bbb",
       "d28bc9c953d2922fc0d1",
       "54bbd88b86ca398603cf",
-      "fa323c6293fd2f7202d7",
-      "33593f5dd285a47c4c64",
-      "bdebd3bd460183265477"
+      "fa323c6293fd2f7202d7"
     ],
     "ORCL": [
       "3d8114a8ceaf150344aa",
@@ -18542,8 +18545,7 @@ const EVENT_DATA = {
       "78c2f3b043889eb57bbb",
       "d28bc9c953d2922fc0d1",
       "54bbd88b86ca398603cf",
-      "93ac8da17ab2887b7080",
-      "bdebd3bd460183265477"
+      "93ac8da17ab2887b7080"
     ],
     "ARM": [
       "e3fc1440764eed9b1a02",
@@ -18584,8 +18586,7 @@ const EVENT_DATA = {
       "3a86d1a0f48395ad99d9",
       "a560ec690eec42690907",
       "b3d06f4450864dcbbd3d",
-      "bd1202ed82f3288e4018",
-      "bdebd3bd460183265477"
+      "bd1202ed82f3288e4018"
     ],
     "LITE": [
       "e746a5c612b3cb47b636",
@@ -18638,6 +18639,7 @@ const EVENT_DATA = {
       "b1b7e5c8ceb0d5c949e8",
       "150b90fa6a83b8b66fc3",
       "e5c2a7e10242cb9d91ed",
+      "3a832d3652ff31a74e4d",
       "6259fd643ca62859c2aa",
       "07094d2c658549402a70",
       "b3d06f4450864dcbbd3d",
@@ -18693,8 +18695,7 @@ const EVENT_DATA = {
       "dd8f7955e64a3f8d5756",
       "ad0b7b64d23e55e466a8",
       "eccaf12b740dfba5f2c8",
-      "4aa26f2f4fcc479d0258",
-      "33593f5dd285a47c4c64"
+      "4aa26f2f4fcc479d0258"
     ],
     "PWR": [
       "d27e00480b991e992236"
@@ -18706,8 +18707,7 @@ const EVENT_DATA = {
       "d4802b7f129ec519f535",
       "21f372d73f6575f51f63",
       "c0f484fa874f1305b8a9",
-      "595aadc66679a5030d96",
-      "e77762922622167a7dac"
+      "595aadc66679a5030d96"
     ],
     "MOD": [
       "763b13f0f4b807c4a025",
