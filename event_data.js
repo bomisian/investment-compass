@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796938978.0551078,
+  "generatedAt": 1796940923.402237,
   "events": [
     {
       "id": "7df1eef0322e7afa7935",
@@ -11132,6 +11132,70 @@ const EVENT_DATA = {
       ]
     },
     {
+      "id": "b113f1873ec5eb278032",
+      "schemaVersion": 1,
+      "eventType": "official_filing",
+      "eventLabel": "중요사항 공시",
+      "primaryTicker": "MRVL",
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "high",
+        "score": 100,
+        "kind": "official",
+        "reason": "SEC 제출 원문"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "내용 확인 필요",
+      "verificationStatus": "confirmed",
+      "headline": "MRVL SEC Form 8-K filed",
+      "headlineKo": "MRVL SEC Form 8-K 공식 제출",
+      "source": {
+        "name": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+        "publishedAt": 1796828400.0,
+        "collectedAt": 1796940905.9753618
+      },
+      "confirmedFacts": [
+        "MRVL가 2026-12-10에 SEC Form 8-K을 제출했습니다.",
+        "SEC 원문에서 확인된 항목: 기타 중요 사건 · 재무제표·첨부자료"
+      ],
+      "reportedClaims": [],
+      "marketInterpretation": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "aiInference": [
+        "공시 제출 사실은 확인됐지만 세부 내용의 투자 영향은 원문 Item·첨부자료를 읽기 전까지 확정하지 않습니다."
+      ],
+      "unverified": [
+        "공시의 세부 금액·조건·사업 영향은 원문 항목과 첨부자료를 추가 검증해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 중요한 내용을 SEC에 공식 제출했다는 뜻입니다. 아직 양식의 세부 항목을 읽기 전이므로 호재·악재로 단정하지 않습니다."
+      ],
+      "whyItMatters": [
+        "8-K·6-K는 계약·임원·재무·실적 등 여러 내용을 담을 수 있어 원문의 Item과 첨부자료 확인이 필요합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MRVL",
+          "direction": "중립·원문 확인",
+          "reason": "SEC 제출 사실 확인, 세부 내용 분석 대기",
+          "basis": "official_filing"
+        }
+      ],
+      "watch": [
+        "공시 Item 번호와 첨부자료",
+        "계약·재무·임원 변화의 실제 내용",
+        "다음 실적과 현금흐름 영향"
+      ],
+      "earningsEvidence": null
+    },
+    {
       "id": "1ce2a91093a9fa8e9296",
       "schemaVersion": 1,
       "eventType": "official_filing",
@@ -11158,7 +11222,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
         "publishedAt": 1796828400.0,
-        "collectedAt": 1796918737.1099489
+        "collectedAt": 1796940905.9753618
       },
       "confirmedFacts": [
         "TSM가 2026-12-10에 SEC Form 6-K을 제출했습니다."
@@ -17786,68 +17850,6 @@ const EVENT_DATA = {
         "적용 PER 변화",
         "회사 공식 가이던스"
       ]
-    },
-    {
-      "id": "e5c2a7e10242cb9d91ed",
-      "schemaVersion": 1,
-      "eventType": "earnings_result",
-      "eventLabel": "실적 발표",
-      "primaryTicker": "MSFT",
-      "relatedTickers": [
-        "MSFT"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Microsoft",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "mixed",
-      "expectedHorizon": "단기·중기",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
-      "headlineKo": "의견: Microsoft는 최고치보다 19% 낮습니다. 2028 회계연도 수익이 23배 증가하면 556달러로 돌아갈 것",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=de72e9e956213320e2af2074c90f0cd09c80ae79657a95eb5fe842b35fbd57ff",
-        "publishedAt": 1796748794,
-        "collectedAt": 1796938484.7757802
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "의견: Microsoft는 최고치보다 19% 낮습니다. 2028 회계연도 수익이 23배 증가하면 556달러로 돌아갈 것"
-      ],
-      "marketInterpretation": [],
-      "aiInference": [
-        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
-      ],
-      "whyItMatters": [
-        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "MSFT",
-          "direction": "mixed",
-          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
-          "basis": "rule"
-        }
-      ],
-      "watch": []
     }
   ],
   "byTicker": {
@@ -18326,8 +18328,7 @@ const EVENT_DATA = {
       "f9c946d30485e8b6952a",
       "bc0888d6f5f09a779443",
       "b1b7e5c8ceb0d5c949e8",
-      "150b90fa6a83b8b66fc3",
-      "e5c2a7e10242cb9d91ed"
+      "150b90fa6a83b8b66fc3"
     ],
     "CEG": [
       "005e853163b12e0200bb",
@@ -18365,6 +18366,7 @@ const EVENT_DATA = {
       "9af49a938c2bfd8a40f2",
       "8834a5aabfc44ea485fb",
       "3c0f47a835e0355fe1b1",
+      "b113f1873ec5eb278032",
       "15fcba00eab25a06a81b",
       "4899d11c9cab07ef53fd"
     ],
