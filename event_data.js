@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796880197.1750646,
+  "generatedAt": 1796885252.0505435,
   "events": [
     {
       "id": "e67ae3fa7f6a06d4d188",
@@ -13397,8 +13397,8 @@ const EVENT_DATA = {
         "일회성 손익·OCF·FCF"
       ],
       "earningsEvidence": {
-        "version": 8,
-        "analyzedAt": 1796872371.6953628,
+        "version": 9,
+        "analyzedAt": 1796885217.2908695,
         "officialActuals": {
           "status": "available",
           "source": "SEC Company Facts",
