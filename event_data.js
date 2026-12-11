@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796962189.59979,
+  "generatedAt": 1796964068.539169,
   "events": [
     {
       "id": "757194a011763ec4148c",
@@ -13493,7 +13493,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
         "publishedAt": 1796828400.0,
-        "collectedAt": 1796940905.9753618
+        "collectedAt": 1796964049.0626826
       },
       "confirmedFacts": [
         "MRVL가 2026-12-10에 SEC Form 8-K을 제출했습니다.",
@@ -13557,7 +13557,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
         "publishedAt": 1796828400.0,
-        "collectedAt": 1796940905.9753618
+        "collectedAt": 1796964049.0626826
       },
       "confirmedFacts": [
         "TSM가 2026-12-10에 SEC Form 6-K을 제출했습니다."
