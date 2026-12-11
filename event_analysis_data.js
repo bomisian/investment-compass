@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796950398.7422154,
+  "generatedAt": 1796952313.324735,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796924733,
       "signal": "중립·확인 대기",
       "netScore": 0.42,
@@ -154,7 +154,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796929808,
       "signal": "중립·확인 대기",
       "netScore": 0.88,
@@ -370,7 +370,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796925682,
       "signal": "우호적 변화",
       "netScore": 2.95,
@@ -575,7 +575,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796899894,
       "signal": "주의 강화",
       "netScore": -10,
@@ -795,7 +795,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796923047,
       "signal": "주의 강화",
       "netScore": -3.29,
@@ -932,7 +932,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796910002,
       "signal": "주의 강화",
       "netScore": -6.86,
@@ -1143,7 +1143,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796830634,
       "signal": "중립·확인 대기",
       "netScore": -0.36,
@@ -1267,7 +1267,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796926400,
       "signal": "우호적 변화",
       "netScore": 2.1,
@@ -1349,7 +1349,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796928884,
       "signal": "중립·확인 대기",
       "netScore": 0.14,
@@ -1433,7 +1433,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796926400,
       "signal": "우호적 변화",
       "netScore": 7.83,
@@ -1644,7 +1644,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796926400,
       "signal": "우호적 변화",
       "netScore": 6.15,
@@ -1858,7 +1858,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796922244,
       "signal": "주의 강화",
       "netScore": -10,
@@ -2075,7 +2075,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796845739,
       "signal": "중립·확인 대기",
       "netScore": -1.18,
@@ -2157,7 +2157,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796856181,
       "signal": "중립·확인 대기",
       "netScore": -1.12,
@@ -2254,7 +2254,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796888290,
       "signal": "우호적 변화",
       "netScore": 5.11,
@@ -2458,7 +2458,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796919540,
       "signal": "우호적 변화",
       "netScore": 5.94,
@@ -2649,7 +2649,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796907512,
       "signal": "우호적 변화",
       "netScore": 4.19,
@@ -2755,7 +2755,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796766057,
       "signal": "중립·확인 대기",
       "netScore": -0.35,
@@ -2822,7 +2822,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796888290,
       "signal": "주의 강화",
       "netScore": -5.03,
@@ -2920,7 +2920,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796825151,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -3013,7 +3013,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796825151,
       "signal": "중립·확인 대기",
       "netScore": -0.7,
@@ -3092,7 +3092,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796928721,
       "signal": "우호적 변화",
       "netScore": 10,
@@ -3306,7 +3306,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796922160,
       "signal": "우호적 변화",
       "netScore": 8.4,
@@ -3417,7 +3417,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796922474,
       "signal": "중립·확인 대기",
       "netScore": 1.88,
@@ -3526,7 +3526,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796760567,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -3594,7 +3594,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796858298,
       "signal": "중립·확인 대기",
       "netScore": -1.26,
@@ -3663,7 +3663,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796853736,
       "signal": "우호적 변화",
       "netScore": 8.98,
@@ -3829,7 +3829,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796822881,
       "signal": "중립·확인 대기",
       "netScore": 1.12,
@@ -3954,7 +3954,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796922810,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -4023,7 +4023,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796919407,
       "signal": "우호적 변화",
       "netScore": 3.49,
@@ -4106,7 +4106,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4160,7 +4160,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4214,7 +4214,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4268,7 +4268,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796841360,
       "signal": "중립·확인 대기",
       "netScore": 1.05,
@@ -4361,7 +4361,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796794774,
       "signal": "우호적 변화",
       "netScore": 6.3,
@@ -4471,7 +4471,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796833294,
       "signal": "중립·확인 대기",
       "netScore": -0.35,
@@ -4538,7 +4538,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 1796751000,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -4607,7 +4607,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4661,7 +4661,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1796950398.7422154,
+      "updatedAt": 1796952313.324735,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,

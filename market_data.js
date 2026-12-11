@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 81.01000213623047,
+      "current": 80.75,
       "prevClose": 82.01000213623047,
-      "changeAbs": -1.0,
-      "changePct": -1.2193634604945571,
-      "pctRank": 60.859188544152744,
+      "changeAbs": -1.2600021362304688,
+      "changePct": -1.5364005650645187,
+      "pctRank": 60.14319809069213,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -28.277995285513637,
-      "ma20": 83.93350067138672,
-      "ma60": 91.28316701253256,
-      "chg1m": -5.029998779296875,
-      "chg3m": -19.040000915527344,
-      "chg1mPct": -5.846116603642583,
-      "chg3mPct": -19.03048509221692,
+      "drawdown1y": -28.508187532751684,
+      "ma20": 83.92050056457519,
+      "ma60": 91.27883364359538,
+      "chg1m": -5.290000915527344,
+      "chg3m": -19.300003051757812,
+      "chg1mPct": -6.148304113479705,
+      "chg3mPct": -19.29035728442062,
       "lastDate": "2026-12-11",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,22 +95,22 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 105.6969985961914,
+      "current": 105.62200164794922,
       "prevClose": 104.6500015258789,
-      "changeAbs": 1.0469970703125,
-      "changePct": 1.0004749689884982,
-      "pctRank": 82.10023866348448,
+      "changeAbs": 0.9720001220703125,
+      "changePct": 0.9288104232181463,
+      "pctRank": 81.7024661893397,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
-      "high1y": 105.6969985961914,
+      "high1y": 105.62200164794922,
       "drawdown1y": 0.0,
-      "ma20": 104.23084983825683,
-      "ma60": 102.5717835744222,
-      "chg1m": 3.4669952392578125,
-      "chg3m": 6.576995849609375,
-      "chg1mPct": 3.3913676273225604,
-      "chg3mPct": 6.635387073610801,
-      "lastDate": "2026-12-10",
+      "ma20": 104.22709999084472,
+      "ma60": 102.57053362528482,
+      "chg1m": 3.391998291015625,
+      "chg3m": 6.5019989013671875,
+      "chg1mPct": 3.3180066317444448,
+      "chg3mPct": 6.559724294994934,
+      "lastDate": "2026-12-11",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3687.0,
+      "current": 3684.800048828125,
       "prevClose": 3801.800048828125,
-      "changeAbs": -114.800048828125,
-      "changePct": -3.019623529741161,
-      "pctRank": 75.9141494435612,
+      "changeAbs": -117.0,
+      "changePct": -3.077489570659149,
+      "pctRank": 75.75516693163752,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -30.674637716220122,
-      "ma20": 3720.9099975585937,
-      "ma60": 4007.624991861979,
-      "chg1m": -343.199951171875,
-      "chg3m": -721.89990234375,
-      "chg1mPct": -8.51570530817166,
-      "chg3mPct": -16.37369680268748,
+      "drawdown1y": -30.71600262318971,
+      "ma20": 3720.8,
+      "ma60": 4007.5883260091146,
+      "chg1m": -345.39990234375,
+      "chg3m": -724.099853515625,
+      "chg1mPct": -8.570291958921713,
+      "chg3mPct": -16.423594764097434,
       "lastDate": "2026-12-11",
       "bars": 1258,
       "symbol": "GC=F",
@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": -7.776345147295438,
-        "ret3m": -10.36102718056613,
-        "ret6m": 0.6958411309971657,
-        "ret1y": -9.450708721832225,
+        "ret1m": -5.665849955737967,
+        "ret3m": -7.103467938686226,
+        "ret6m": 2.8555152311622534,
+        "ret1y": -6.752742981251069,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": -12.137254951486987,
-        "ret3m": -32.73256945456573,
-        "ret6m": -38.01624625340525,
-        "ret1y": 47.16064357564353,
+        "ret1m": -7.190857729305488,
+        "ret3m": -28.243469490749973,
+        "ret6m": -28.498375814163136,
+        "ret1y": 55.97680558542733,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 2.744292608972021,
-        "ret3m": -22.56815250106693,
-        "ret6m": -18.032283958431993,
-        "ret1y": 53.2975497257528,
+        "ret1m": 3.5532637981047888,
+        "ret3m": -17.718799074292157,
+        "ret6m": -12.629538378866666,
+        "ret1y": 63.299277276684826,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 3.211482785799591,
-        "ret3m": -17.5087440595177,
-        "ret6m": -17.54809991389602,
-        "ret1y": 14.644534132395016,
+        "ret1m": 6.5143595754241,
+        "ret3m": -10.007034666483028,
+        "ret6m": -8.951167033724428,
+        "ret1y": 19.574078203184662,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,22 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7896889135738719,
-    "corrPctRank": 68.25795644891123,
+    "corr60": 0.7843336102791871,
+    "corrPctRank": 67.14165968147528,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6870860331148898,
+    "corrMedian5y": 0.6866874354255742,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+      "datetime": 1796947873,
+      "headlineKo": "이스라엘의 새 지도자, 트럼프에게 가자지구와 이란 외교에 대한 개방 제안 - 로이터 통신",
+      "summaryKo": "이스라엘의 새 지도자, 트럼프에게 가자지구와 이란 외교에 대한 개방 제안 - 로이터"
+    },
     {
       "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
       "summary": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill Reuters",
@@ -244,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1796945396,
       "headlineKo": "정부 폐쇄 시계가 똑딱거리면서 상원 의원들은 지출 법안 축소에 초점을 맞췄습니다 - Reuters",
       "summaryKo": "정부 폐쇄 시계가 똑딱거리면서 상원 의원들은 지출 법안 축소에 초점을 맞췄습니다."
+    },
+    {
+      "headline": "US House backs resolution seeking to end Iran war - Reuters",
+      "summary": "US House backs resolution seeking to end Iran war Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+      "datetime": 1796944935,
+      "headlineKo": "미 하원, 이란 전쟁 종식 결의안 지지 - 로이터",
+      "summaryKo": "미국 하원,이란 전쟁 종식을위한 결의안지지 - 최신"
     },
     {
       "headline": "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
@@ -300,6 +318,24 @@ const MARKET_DATA = {
       "summaryKo": "FTSE 100은 금융, 원자재 관련 주식의 하락으로 마감 - Reuters"
     },
     {
+      "headline": "Ukraine's central bank governor tenders resignation - Reuters",
+      "summary": "Ukraine's central bank governor tenders resignation Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGtLQzZPLU9hZHI5NlhGTFF2QW9CS2pNYjM5d25MVzFrdlFhSURfMUNTUFdfQ3pSYzFJVElyTWRTU2UwQlBCb3RmU2E5WDAzdnVFSndHMWxaUml0cTg2UnAtOVVQaExDbVBKNEp2NU44MURYUTVwaXd6aUh6eG9qSlJNNHBSNm5VUERLbzlHYmtiS3k0TVJF?oc=5",
+      "datetime": 1796941184,
+      "headlineKo": "우크라이나 중앙은행 총재, 사임 신청 - 로이터",
+      "summaryKo": "우크라이나 중앙은행 총재 사임 제안 - 최신"
+    },
+    {
+      "headline": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
+      "summary": "The challenges awaiting Gadi Eisenkot, Israel's new leader Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
+      "datetime": 1796940901,
+      "headlineKo": "이스라엘의 새 지도자 가디 아이젠코트를 기다리는 과제 - 로이터 통신",
+      "summaryKo": "이스라엘의 새 지도자 가디 아이젠코트를 기다리는 도전들 - 최신"
+    },
+    {
       "headline": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit - Reuters",
       "summary": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796940390,
       "headlineKo": "러시아군, 키예프 등 우크라이나 도시 공격, 인프라 타격 - 로이터 통신",
       "summaryKo": "러시아군이 키예프와 다른 우크라이나 도시를 공격하고 인프라가 타격을 입었습니다."
-    },
-    {
-      "headline": "Israel's Netanyahu loses power, faces uncertain future - Reuters",
-      "summary": "Israel's Netanyahu loses power, faces uncertain future Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVV3MTkyNmFIWERXYV9yemNWMVZlUUJOMkZzZGF4dXhISnEwM1JSemxSNzNkUnMxYlZyQ1FacjdXRmdPN1hVMUg4TXdlZ2trZEcxdHdUdHBkdlZKZlFuY1dxMzlaR3hCRWx0N05TVGZ3OGhFOUtyMlo3SmV6YnozVy1TbDRmdklPa2JDUXJyajJ6YUEta1pvMXVR?oc=5",
-      "datetime": 1796940149,
-      "headlineKo": "이스라엘 네타냐후, 권력 상실, 불확실한 미래 직면 - 로이터 통신",
-      "summaryKo": "이스라엘 네타냐후, 권력 상실, 불확실한 미래에 직면 - 최신"
-    },
-    {
-      "headline": "New York law firm Cahill to merge with Hogan Lovells Cadwalader - Reuters",
-      "summary": "New York law firm Cahill to merge with Hogan Lovells Cadwalader Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0I1ak9sT2IydXg5ejRPeFNlSTNQVjFxN2RqQ2VhVEJlNlh1SEhmbllOR0hUanc5QVBzaEdMdjZHbDFyVEgxNTVKTWdRS2tZZjdCd2ZVMGR3enNKcXVnYUhvckVNanJobFZodzRPTXc4Q2RMWUJLN3RYOTFQOHhHUVFTOTJtVkt0WVhFS01RNEVlLW9oOFlhZy1ZRWk4ZlJmcGNiTQ?oc=5",
-      "datetime": 1796938134,
-      "headlineKo": "뉴욕 로펌 Cahill, Hogan Lovells Cadwalader와 합병 - Reuters",
-      "summaryKo": "뉴욕 법률 회사 Cahill, Hogan Lovells Cadwalader와 합병 Reuters"
-    },
-    {
-      "headline": "US terminating deportation protections for Lebanese nationals - Reuters",
-      "summary": "US terminating deportation protections for Lebanese nationals Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnJXU19XMGdFQkVNT2dDdldsS1A5U0VPWG1XR24wMEViVGVMWlVVdXJDaGRFYUpfYUl6S1lLSzZwYmxpNkZNVklMX0lSZDFwdld5cjA3ZXFrdnlaRURsV2dVZEc1YV9GaVZaeXBUZmw1MmdPY0I4VEEzS0FyNHZkQ3JSVWN0bk9pNC1PeWNLcnZXcWtIVmI4c05nY1FoLS0tSHlnYmw2TjVlT3M5c183RA?oc=5",
-      "datetime": 1796937446,
-      "headlineKo": "미국, 레바논 국민에 대한 추방 보호 종료 - 로이터 통신",
-      "summaryKo": "미국, 레바논 국민에 대한 추방 보호 종료 - 최신"
-    },
-    {
-      "headline": "Explainer: The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
-      "summary": "Explainer: The challenges awaiting Gadi Eisenkot, Israel's new leader Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
-      "datetime": 1796936728,
-      "headlineKo": "설명: 이스라엘의 새로운 지도자 Gadi Eisenkot를 기다리는 과제 - Reuters",
-      "summaryKo": "설명: 이스라엘의 새로운 지도자 Gadi Eisenkot를 기다리는 과제 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796948508.2668862,
+  "_news_last_success_at": 1796952324.7598956,
   "fgi": {
     "score": 24.1142857142857,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1796948493.5656314,
-  "_updated_label": "2026-12-11 09:22",
-  "_last_attempt_at": 1796948493.5656314,
-  "_last_success_at": 1796948493.5656314,
+  "_fetched_at": 1796952313.5792527,
+  "_updated_label": "2026-12-11 10:25",
+  "_last_attempt_at": 1796952313.5792527,
+  "_last_success_at": 1796952313.5792527,
   "_collection_status": "ok",
   "_collection_errors": []
 };
