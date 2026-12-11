@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 105.4990005493164,
+      "current": 105.49299621582031,
       "prevClose": 105.66999816894531,
-      "changeAbs": -0.17099761962890625,
-      "changePct": -0.16182229827951267,
+      "changeAbs": -0.177001953125,
+      "changePct": -0.16750445366906233,
       "pctRank": 80.50914876690533,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.66999816894531,
-      "drawdown1y": -0.16182229827951256,
-      "ma20": 104.34594993591308,
-      "ma60": 102.65931688944498,
-      "chg1m": 2.5889968872070312,
-      "chg3m": 6.03900146484375,
-      "chg1mPct": 2.515787382252595,
-      "chg3mPct": 6.071789182015523,
+      "drawdown1y": -0.16750445366906508,
+      "ma20": 104.34564971923828,
+      "ma60": 102.65921681722006,
+      "chg1m": 2.5829925537109375,
+      "chg3m": 6.032997131347656,
+      "chg1mPct": 2.5099528343151487,
+      "chg3mPct": 6.065752249026017,
       "lastDate": "2026-12-11",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3753.5,
+      "current": 3753.39990234375,
       "prevClose": 3745.800048828125,
-      "changeAbs": 7.699951171875,
-      "changePct": 0.2055622583027071,
+      "changeAbs": 7.599853515625,
+      "changePct": 0.2028899945687869,
       "pctRank": 76.31160572337043,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -29.42426164031251,
-      "ma20": 3717.2599975585936,
-      "ma60": 3997.834989420573,
-      "chg1m": -247.0,
-      "chg3m": -598.39990234375,
-      "chg1mPct": -6.174228221472315,
-      "chg3mPct": -13.750314018515844,
+      "drawdown1y": -29.426143741284385,
+      "ma20": 3717.254992675781,
+      "ma60": 3997.833321126302,
+      "chg1m": -247.10009765625,
+      "chg3m": -598.5,
+      "chg1mPct": -6.176730350112486,
+      "chg3mPct": -13.752614109476028,
       "lastDate": "2026-12-11",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+      "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "datetime": 1797026504,
+      "headlineKo": "이란 전쟁 억제를 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 로이터 통신",
+      "summaryKo": "이란 전쟁을 억제하기 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 최신"
+    },
+    {
       "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
       "summary": "The agency first cleared Foundayo for weight management in April.",
       "source": "CNBC",
@@ -244,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1797025404,
       "headlineKo": "FDA, Eli Lilly의 제2형 당뇨병 치료용 Foundayo 알약 승인, 비만 이외의 용도로 확대",
       "summaryKo": "회사는 지난 4월 처음으로 체중 관리를 위해 파운데이요(Foundayo)를 승인했습니다."
+    },
+    {
+      "headline": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
+      "summary": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
+      "datetime": 1797024959,
+      "headlineKo": "예멘 후티 반군, 리야드 금융지구와 제다 항구 공격 위협 - 로이터 통신",
+      "summaryKo": "예멘 후티 반군, 리야드 금융지구와 제다 항구 공격 위협 - 중앙일보"
     },
     {
       "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
@@ -291,15 +309,6 @@ const MARKET_DATA = {
       "summaryKo": "미국 상원은 정부 폐쇄를 막기 위해 지출 법안을 통과시킬 준비가 되어 있습니다 - 최신"
     },
     {
-      "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-      "summary": "Oil falls after US House vote to curb Iran war, Netanyahu ouster Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "datetime": 1797010127,
-      "headlineKo": "미 하원에서 이란 전쟁을 억제하기 위한 표결과 네타냐후 축출 이후 유가 하락 - 로이터 통신",
-      "summaryKo": "미 하원에서 이란 전쟁을 억제하기 위한 투표가 진행되고 네타냐후가 축출된 후 유가 하락 - 최신"
-    },
-    {
       "headline": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
       "summary": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797006224,
       "headlineKo": "굴스비 시카고 연준 총재는 인플레이션이 '더 악화되고 있다'고 우려하고 있다.",
       "summaryKo": "굴스비는 우려되는 부분으로 서비스 인플레이션과 인공지능 구축과 관련된 품목을 꼽았다."
-    },
-    {
-      "headline": "US stocks bounce back as oil prices tumble - Reuters",
-      "summary": "US stocks bounce back as oil prices tumble Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-      "datetime": 1797006183,
-      "headlineKo": "유가 폭락으로 미국 증시 반등 - Reuters",
-      "summaryKo": "미국 증시는 유가 폭락으로 반등했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797026806.8474665,
+  "_news_last_success_at": 1797031079.2934797,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797026797.3927522,
-  "_updated_label": "2026-12-12 07:07",
-  "_last_attempt_at": 1797026797.3927522,
-  "_last_success_at": 1797026797.3927522,
+  "_fetched_at": 1797031070.054542,
+  "_updated_label": "2026-12-12 08:18",
+  "_last_attempt_at": 1797031070.054542,
+  "_last_success_at": 1797031070.054542,
   "_collection_status": "ok",
   "_collection_errors": []
 };
