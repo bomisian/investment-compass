@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-12T06:35:44+09:00",
+  "generatedAt": "2026-12-12T07:35:44+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-12 06:03",
+      "detail": "2026-12-12 07:07",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "'buy_signal_telegram' 진행 중(2분 전 시작)",
+      "detail": "대기 중(다음 주기, 28분 전부터)",
       "kind": "system"
     },
     {
@@ -39,16 +39,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "compass_asof",
-      "status": "red",
+      "status": "green",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-10 (놓친 거래일 1개: 12/11)",
+      "detail": "2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-12 06:34 생성 → 거래일 2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-12 07:07 생성 → 거래일 2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -151,16 +151,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "top100_outcome_pending",
-      "status": "yellow",
+      "status": "green",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준일 지연: 2026-12-10 (기대 2026-12-11) · 대기 0 · 10일 표본 22건",
+      "detail": "확정 기준 2026-12-11 · 대기 0 · 10일 표본 22건",
       "kind": "data"
     },
     {
       "key": "financials_refetch_guard",
       "status": "yellow",
       "label": "재무자료 재조회 보호",
-      "detail": "재조회가 값을 비우거나 최신 분기를 되돌림 → 기존 값 유지 26종목(AMD, AMZN, ANET, CEG, CRM, EME, ETN, FIX 등)",
+      "detail": "재조회가 값을 비우거나 최신 분기를 되돌림 → 기존 값 유지 27종목(AMD, AMZN, ANET, CEG, COHR, CRM, EME, ETN 등)",
       "kind": "data"
     },
     {
@@ -181,7 +181,7 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/12 06:35)",
+      "detail": "정상(마지막 성공 12/12 07:35)",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-12 06:33 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-12 07:06 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
