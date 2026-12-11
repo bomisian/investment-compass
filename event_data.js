@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1796971680.1900928,
+  "generatedAt": 1796973582.1740327,
   "events": [
     {
       "id": "757194a011763ec4148c",
