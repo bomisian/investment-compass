@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-12T05:15:45+09:00",
+  "generatedAt": "2026-12-12T06:35:44+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-12 04:58",
+      "detail": "2026-12-12 06:03",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 17분 전부터)",
+      "detail": "'buy_signal_telegram' 진행 중(2분 전 시작)",
       "kind": "system"
     },
     {
@@ -39,16 +39,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "compass_asof",
-      "status": "green",
+      "status": "red",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-10 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-10 (놓친 거래일 1개: 12/11)",
       "kind": "system"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-12 04:56 생성 → 거래일 2026-12-10 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-12 06:34 생성 → 거래일 2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -118,14 +118,14 @@ const OPS_STATUS_DATA = {
       "key": "quarterly_cashflow_gap",
       "status": "green",
       "label": "최신 분기 현금흐름(OCF·CAPEX·FCF)",
-      "detail": "비어 있음(아직 기다리는 중): NVDA Q4'26(2026-12-09부터 1거래일), AMAT Q4'26(2026-12-09부터 1거래일)",
+      "detail": "비어 있음(아직 기다리는 중): NVDA Q4'26(2026-12-09부터 2거래일), AMAT Q4'26(2026-12-09부터 2거래일)",
       "kind": "data"
     },
     {
       "key": "ttm_eps_rule",
-      "status": "green",
+      "status": "yellow",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 33종목 · 기존 값·없음 6종목 · 적정가 변화 11종목",
+      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 10종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): WDC",
       "kind": "data"
     },
     {
@@ -146,14 +146,14 @@ const OPS_STATUS_DATA = {
       "key": "sec_ttm_autoverify",
       "status": "green",
       "label": "마지막 SEC 대조(분기 EPS)",
-      "detail": "이번 시도 2026-12-11 06:43 · 새로 검증 30 · 직전 값 유지 0(가장 오래된 검증 2026-12-11) · 실패 0",
+      "detail": "이번 시도 2026-12-12 06:34 · 새로 검증 31 · 직전 값 유지 0(가장 오래된 검증 2026-12-12) · 실패 0",
       "kind": "data"
     },
     {
       "key": "top100_outcome_pending",
-      "status": "green",
+      "status": "yellow",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준 2026-12-10 · 대기 0 · 10일 표본 22건",
+      "detail": "확정 기준일 지연: 2026-12-10 (기대 2026-12-11) · 대기 0 · 10일 표본 22건",
       "kind": "data"
     },
     {
@@ -167,21 +167,21 @@ const OPS_STATUS_DATA = {
       "key": "price_map_data_deficit",
       "status": "green",
       "label": "가격지도 결측 상향 보류",
-      "detail": "결측 상향 보류 없음 · 세션 2026-12-10",
+      "detail": "결측 상향 보류 없음 · 세션 2026-12-11",
       "kind": "data"
     },
     {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
-      "detail": "계산 34/39종목 · 계산 불가 0종목 · 10년물 4.92%(2026-12-09, fresh) · 생성 2026-12-11T06:44",
+      "detail": "계산 34/39종목 · 계산 불가 0종목 · 10년물 4.93%(2026-12-10, fresh) · 생성 2026-12-12T06:35",
       "kind": "data"
     },
     {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/12 05:15)",
+      "detail": "정상(마지막 성공 12/12 06:35)",
       "kind": "system"
     },
     {
@@ -209,14 +209,14 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-10(기대 2026-12-10, 실행 2026-12-11 06:44:08)",
+      "detail": "마지막 성공 세션 2026-12-11(기대 2026-12-11, 실행 2026-12-12 06:35:07)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-12 04:56 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-12 06:33 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
