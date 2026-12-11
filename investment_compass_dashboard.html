@@ -4379,7 +4379,7 @@ function tabV2Glance(r){
 // ---------- ② 근거 ----------
 function v2RevDcf(r){
   const t = r.ticker;
-  const fin = (typeof FINANCIALS_DATA !== 'undefined' && FINANCIALS_DATA) ? FINANCIALS_DATA[t] : null;
+  const fin = pvFinAsOf((typeof FINANCIALS_DATA !== 'undefined' && FINANCIALS_DATA) ? FINANCIALS_DATA[t] : null, pvPriceDate(r));   // [보완3]
   const fund = (typeof FUNDAMENTALS_DATA !== 'undefined' && FUNDAMENTALS_DATA) ? FUNDAMENTALS_DATA[t] : null;
   const est = (typeof ESTIMATES_DATA !== 'undefined' && ESTIMATES_DATA) ? ESTIMATES_DATA[t] : null;
   let rr = null; try{ rr = pvReverseDcfModelB(t, r, fin, fund, est); }catch(e){ rr = {ok: false, blockReason: '계산 오류: ' + e.message}; }
@@ -4388,8 +4388,9 @@ function v2RevDcf(r){
   // 역DCF 환산 가격(참고): 같은 가정(할인율 9%·영구성장 3%·10년)에 컨센서스 10년 성장률을 넣은 주당 가치
   let perShare = null;
   if(rr && rr.ok && v2num(rr.consensus10yGrowthPct) && v2num(rr.fcfBasis)){
-    const sh = fin && Array.isArray(fin.sharesOutstanding) && fin.sharesOutstanding.length ? fin.sharesOutstanding[fin.sharesOutstanding.length - 1].shares
-      : (fund && v2num(fund.marketCapitalization) && v2num(r.price) ? fund.marketCapitalization * 1e6 / r.price : null);
+    const shU = pvSharesCurrentUnit(t, fin, fund, r.price, pvPriceDate(r));   // [2026-12-10 P0-2 R20] 분할 전 주식 수면 ×비율, 단위 미확인이면 보류
+    const sh = shU.status === 'unknown' ? null : shU.shares;
+    if(rr) rr.sharesNote = shU.note;
     if(v2num(sh) && sh > 0){
       const g = rr.consensus10yGrowthPct / 100, D = 0.09, TG = 0.03; let pv = 0, f = rr.fcfBasis;
       for(let y = 1; y <= 10; y++){ f = f * (1 + g); pv += f / Math.pow(1 + D, y); }
@@ -7031,6 +7032,159 @@ function pvTtmEps(fin){
 }
 
 // TTM FCF = 최근 4개 분기 FCF 합. 분기 데이터가 부족하면 최근 회계연도 FCF로 폴백(그 사실을 표시).
+// [2026-12-10 P0-2 R20·R21] 주식분할 단위 맞춤 + 공식 EPS 가이던스(기간·기준·형식) 선택 — 판정 무관(교차검증·역DCF 표시용)
+function pvCorpSplits(t){
+  const m = (typeof PRICE_MAP_DATA !== 'undefined' && PRICE_MAP_DATA && PRICE_MAP_DATA._meta) ? PRICE_MAP_DATA._meta : {};
+  if(m.corpSplits){ const s = m.corpSplits[t]; return Array.isArray(s) ? s : []; }
+  // 엔진이 분할 목록을 아직 안 내보낸 데이터면 화면 상수(SPLIT_NOTES, 분할 안내 표시와 같은 출처)를 쓴다
+  const n = (typeof SPLIT_NOTES !== 'undefined' && SPLIT_NOTES) ? SPLIT_NOTES[t] : null;
+  return n ? [[n.date, n.ratio]] : [];
+}
+// [2026-12-10 P0-2 보완1 R20·R30] 분할 적용 기준일 = 그 값과 짝지어지는 가격의 거래일(브라우저 오늘 날짜 아님).
+function pvPriceDate(r){
+  const d = (r && r.series && Array.isArray(r.series.dates) && r.series.dates.length) ? r.series.dates[r.series.dates.length - 1]
+          : (r && r.dataHealth && r.dataHealth.lastDate) ? r.dataHealth.lastDate : null;
+  const s = String(d || '').slice(0, 10);
+  return /^\d{4}-\d{2}-\d{2}$/.test(s) ? s : null;
+}
+// fromDate(값의 기준일) < 분할 시작일 ≤ toDate 인 분할 비율의 곱. 날짜가 없으면 null.
+// 날짜 비교만 하는 함수 — 이 값만으로 '분할 전 단위'라고 단정하지 않는다(단위 판정은 pvSharesSeriesUnit·pvQuarterEpsCurrentUnit).
+function pvSplitFactorBetween(t, fromDate, toDate){
+  const a = String(fromDate || '').slice(0, 10), b = String(toDate || '').slice(0, 10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(a) || !/^\d{4}-\d{2}-\d{2}$/.test(b)) return null;
+  let f = 1;
+  for(const x of pvCorpSplits(t)){ const d = String(x[0]).slice(0, 10), r = Number(x[1]); if(a < d && d <= b && r > 0) f *= r; }
+  return f;
+}
+// [2026-12-10 P0-2b 보완3 R31] 가격 기준일 이후 자료 차단: 주식 수(date)·분기/연간 실적(endDate)이 가격 거래일 이후면 뺀다.
+//   (분기 실적은 공시일 필드가 데이터에 없어 기간 종료일로만 거른다.) 기준일을 모르면 그대로 두고, 분할 단위 판정이 보류한다.
+function pvFinAsOf(fin, priceDate){
+  if(!fin || !priceDate) return fin;
+  const late = d => { const x = String(d || '').slice(0, 10); return /^\d{4}-\d{2}-\d{2}$/.test(x) && x > priceDate; };
+  const f = k => Array.isArray(fin[k]) ? fin[k].filter(r => !(r && late(k === 'sharesOutstanding' ? r.date : r.endDate))) : fin[k];
+  const out = {};
+  let changed = false;
+  for(const k of ['quarterly', 'annual', 'sharesOutstanding']){ const v = f(k); if(Array.isArray(fin[k]) && v.length !== fin[k].length){ out[k] = v; changed = true; } }
+  return changed ? Object.assign({}, fin, out) : fin;
+}
+// 시가총액÷현재가 주식 수(단위 대조 자료). 시가총액 조회일(_fetched_at)을 모르거나, 조회일과 가격 거래일 사이에 분할이 있으면
+// 두 값의 주식 단위가 달라 대조 자료로 쓰지 않는다(null).
+function pvMcapShares(fund, price, t, priceDate){
+  if(!(fund && typeof fund.marketCapitalization === 'number' && fund.marketCapitalization > 0 && typeof price === 'number' && price > 0)) return null;
+  const fa = fund._fetched_at;   // 수집기가 남기는 조회 시각(epoch 초) 또는 ISO 문자열
+  const fd = (typeof fa === 'number' && isFinite(fa)) ? new Date(fa * 1000).toISOString().slice(0, 10) : String(fa || '').slice(0, 10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(fd) || !priceDate) return null;
+  const lo = fd < priceDate ? fd : priceDate, hi = fd < priceDate ? priceDate : fd;
+  if(pvSplitFactorBetween(t, lo, hi) !== 1) return null;
+  return fund.marketCapitalization * 1e6 / price;
+}
+// 공시 주식 수 시계열의 분할 단위 판정. 날짜만으로 단정하지 않고 근거가 있을 때만 보정한다.
+//  근거A(인접 행): 분할일 직전 공시와 직후 공시의 비율 ≈ 분할 비율 → 분할 전 원본(×비율) / ≈1 → 이미 보정된 값(×1)
+//  근거B(시가총액): 분할일 직전 공시 ×비율 또는 ×1 이 시가총액÷현재가(같은 단위 확인된 것)와 25% 안
+//  근거가 없거나, 두 근거가 다르거나, 어느 단위에도 맞지 않으면 'unknown' → 그 분할을 사이에 둔 값은 보류.
+function pvSharesSeriesUnit(t, rowsIn, refDate, mcs){
+  const rows = (rowsIn || []).filter(d => d && /^\d{4}-\d{2}-\d{2}/.test(String(d.date || '')) && typeof d.shares === 'number' && d.shares > 0)
+    .map(d => ({date: String(d.date).slice(0, 10), shares: d.shares})).filter(d => !refDate || d.date <= refDate)   // [보완3] 가격 기준일 이후 공시 제외
+    .sort((a, b) => a.date < b.date ? -1 : (a.date > b.date ? 1 : 0));
+  const out = {verdicts: [], refDate: refDate || null, factorFor: null, status: 'ok'};
+  if(!rows.length){ out.status = 'none'; out.factorFor = () => null; return out; }
+  if(!refDate){ out.status = 'unknown'; out.reason = '가격 거래일 미확인 — 분할 단위 판정 보류'; out.factorFor = d => null; return out; }
+  const pend = pvCorpSplits(t).map(x => [String(x[0]).slice(0, 10), Number(x[1])])
+    .filter(([d, r]) => r > 0 && rows[0].date < d && d <= refDate).sort((a, b) => a[0] < b[0] ? -1 : 1);
+  const near = (x, y) => Math.abs(x / y - 1) <= 0.25;
+  pend.forEach(([sd, sr], k) => {
+    const pre = [...rows].reverse().find(x => x.date < sd) || null;
+    const post = rows.find(x => x.date >= sd && (k + 1 >= pend.length || x.date < pend[k + 1][0])) || null;
+    let evA = null, evB = null;
+    if(pre && post){ const q = post.shares / pre.shares; evA = near(q, sr) ? 'raw' : (near(q, 1) ? 'adjusted' : 'mismatch'); }
+    if(mcs && pre && k === pend.length - 1 && !post){   // 직후 공시가 없을 때만 시가총액과 대조(마지막 분할)
+      evB = near(pre.shares * sr, mcs) ? 'raw' : (near(pre.shares, mcs) ? 'adjusted' : 'mismatch');
+    }
+    const ev = [evA, evB].filter(Boolean);
+    let v = 'unknown', why = '';
+    if(!ev.length) why = '분할 전후 공시·시가총액 대조 자료 없음';
+    else if(ev.includes('mismatch')) why = '대조 자료가 분할 비율·1배 어느 쪽과도 안 맞음';
+    else if(new Set(ev).size > 1) why = '근거끼리 결과가 다름';
+    else v = ev[0];
+    out.verdicts.push({date: sd, ratio: sr, verdict: v, evidence: evA ? `인접 공시(${pre.date} ${Math.round(pre.shares).toLocaleString('en-US')} → ${post.date} ${Math.round(post.shares).toLocaleString('en-US')})` : (evB ? `시가총액÷현재가 ${Math.round(mcs).toLocaleString('en-US')}주` : ''), why});
+  });
+  if(out.verdicts.some(v => v.verdict === 'unknown')){
+    out.status = 'unknown';
+    const u = out.verdicts.find(v => v.verdict === 'unknown');
+    out.reason = `${u.date} ${u.ratio}대1 분할 단위 미확인(${u.why}) — 분할 전 날짜 값 비교·보정 보류`;
+  }
+  out.factorFor = date => {
+    const d = String(date || '').slice(0, 10);
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return null;
+    let f = 1;
+    for(const v of out.verdicts){ if(d < v.date){ if(v.verdict === 'unknown') return null; if(v.verdict === 'raw') f *= v.ratio; } }
+    return f;
+  };
+  return out;
+}
+// 현재 주식 단위 발행주식수. 근거(인접 공시·시가총액)로 분할 전 원본이 확인되면 ×비율, 이미 보정된 값이면 ×1, 근거가 없으면 보류.
+function pvSharesCurrentUnit(t, fin, fund, price, priceDate){
+  fin = pvFinAsOf(fin, priceDate);   // [보완3] 가격 기준일 이후 주식 수 공시는 쓰지 않음
+  const arr = (fin && Array.isArray(fin.sharesOutstanding)) ? fin.sharesOutstanding : [];
+  const last = arr.length ? arr[arr.length - 1] : null;
+  const mcs = pvMcapShares(fund, price, t, priceDate);
+  const n0 = v => Math.round(v).toLocaleString('en-US');
+  if(!last || typeof last.shares !== 'number' || !(last.shares > 0)){
+    return mcs ? {shares: mcs, rawShares: null, factor: 1, asOf: null, status: 'proxy', note: '발행주식수 공시 없음 — 시가총액÷현재가로 역산'}
+               : {shares: null, rawShares: null, factor: null, asOf: null, status: 'none', note: '발행주식수 미확보'};
+  }
+  const su = pvSharesSeriesUnit(t, arr, priceDate, mcs);
+  const f = su.factorFor(last.date);
+  if(f == null) return {shares: null, rawShares: last.shares, factor: null, asOf: last.date, status: 'unknown', note: `주식 수 단위 미확인 — ${su.reason || '기준일 미확인'} · 계산 보류`, unit: su};
+  const adj = last.shares * f;
+  if(mcs){
+    const r = adj / mcs;
+    if(Math.abs(r - 1) > 0.25){
+      return {shares: null, rawShares: last.shares, factor: f, asOf: last.date, status: 'unknown', unit: su,
+        note: `주식 수 단위 미확인 — ${last.date} 공시 ${n0(last.shares)}주${f !== 1 ? ` ×${f}` : ''}가 시가총액÷현재가(${n0(mcs)}주)와 ${Math.round((r - 1) * 100)}% 차이 · 계산 보류`};
+    }
+  }
+  const v = su.verdicts.find(x => last.date < x.date);
+  return {shares: adj, rawShares: last.shares, factor: f, asOf: last.date, status: f !== 1 ? 'adjusted' : (v ? 'ok_already_adjusted' : 'ok'), unit: su,
+    note: f !== 1 ? `${last.date} 공시 ${n0(last.shares)}주(분할 전 원본 — 근거: ${v ? v.evidence : ''}) ×${f} = ${n0(adj)}주 — 현재 단위 환산값(분할 후 실측 공시 아님)`
+                  : (v ? `${last.date} 공시 ${n0(last.shares)}주 — 이미 분할 후 단위(근거: ${v.evidence})` : `${last.date} 공시 ${n0(last.shares)}주`)};
+}
+// 분기 실적 EPS를 현재 주식 단위로. 순이익÷EPS로 그 분기 주식 수를 역산해 시가총액÷현재가와 비교 → 분할 전 단위면 ÷비율,
+// 이미 맞으면 ÷1, 판단 불가(대조 자료 없음 포함)면 null(배수 보류).
+function pvQuarterEpsCurrentUnit(t, q, fund, price, priceDate){
+  if(!q || typeof q.eps !== 'number') return {eps: null, factor: null, status: 'none'};
+  const f = pvSplitFactorBetween(t, q.endDate, priceDate);
+  if(f == null) return {eps: null, factor: null, status: 'unknown'};
+  if(f === 1) return {eps: q.eps, factor: 1, status: 'ok'};
+  const mcs = pvMcapShares(fund, price, t, priceDate);
+  const implied = (typeof q.netIncome === 'number' && q.eps !== 0) ? q.netIncome / q.eps : null;
+  if(mcs && implied && implied > 0){
+    if(Math.abs(implied * f / mcs - 1) <= 0.25) return {eps: q.eps / f, factor: f, status: 'adjusted'};
+    if(Math.abs(implied / mcs - 1) <= 0.25) return {eps: q.eps, factor: 1, status: 'ok_already_adjusted'};
+  }
+  return {eps: null, factor: f, status: 'unknown'};
+}
+// guidance.v2.eps 목록에서 교차검증용 값: 공식 연간 비GAAP(가장 늦은 회계연도) + 분기 비GAAP(가장 늦은 분기). 기간·기준 미확인 값은 쓰지 않음.
+function pvPickGuidanceEps(list){
+  const ok = (list || []).filter(e => e && e.basis === 'non_gaap' && (e.periodType === 'annual' || e.periodType === 'quarter') && typeof e.mid === 'number');
+  const key = e => (e.fiscalYear || 0) * 10 + (e.quarter || 0);
+  const best = xs => xs.length ? xs.reduce((a, b) => key(b) > key(a) ? b : a) : null;
+  const gaap = (list || []).filter(e => e && e.basis === 'gaap' && typeof e.mid === 'number');
+  return {annual: best(ok.filter(e => e.periodType === 'annual')), quarter: best(ok.filter(e => e.periodType === 'quarter')),
+          gaapAnnual: best(gaap.filter(e => e.periodType === 'annual')), gaapQuarter: best(gaap.filter(e => e.periodType === 'quarter')),
+          unresolved: (list || []).filter(e => e && (e.basis === 'unknown' || e.periodType === 'unknown')).length};
+}
+function pvGuidancePeriodLabel(e){
+  if(!e) return '—';
+  const fy = e.fiscalYear ? 'FY' + e.fiscalYear : '';
+  return e.periodType === 'annual' ? `${fy} 연간` : (e.quarter ? `${fy} Q${e.quarter}` : fy);
+}
+function pvGuidanceValueText(e, f){
+  const d = v => '$' + (v / (f || 1)).toFixed(2);
+  if(e.form === 'center_pm') return `${d(e.center)}±${d(e.plusMinus)}`;
+  if(e.form === 'range') return `${d(e.low)}~${d(e.high)}(중간값 ${d(e.mid)})`;
+  return d(e.mid);
+}
 function pvTtmFcf(fin){
   const q = (fin && Array.isArray(fin.quarterly)) ? fin.quarterly : [];
   const last4 = q.slice(-4).map(x => x && x.fcf);
@@ -7196,6 +7350,7 @@ function pvStockTypeV2(t, fin, fund, est){
 // 유효 관측치 부족)은 산출 제한으로 두고 avgPe3Y로 대체하지 않는다(같은 결함을 다시 끌어오지
 // 않기 위함).
 function pvNormalizedModelA_v2(t, fin, fund, est, r){
+  fin = pvFinAsOf(fin, pvPriceDate(r));   // [2026-12-10 P0-2b 보완3]
   const annual = (fin && Array.isArray(fin.annual)) ? fin.annual : [];
   const margins = annual.filter(a => a && typeof a.netIncome === 'number' && typeof a.revenue === 'number' && a.revenue > 0)
     .map(a => ({period: a.period, margin: a.netIncome / a.revenue}));
@@ -7212,15 +7367,14 @@ function pvNormalizedModelA_v2(t, fin, fund, est, r){
   if(ntmRevenue == null){
     return {ok: false, blockReason: 'NTM 매출 컨센서스(REVENUE_ESTIMATE_HISTORY_DATA) 미확보'};
   }
-  const sharesArr = (fin && Array.isArray(fin.sharesOutstanding)) ? fin.sharesOutstanding : [];
-  let shares = sharesArr.length ? sharesArr[sharesArr.length - 1].shares : null;
-  let sharesIsMarketCapProxy = false;
-  if(!(typeof shares === 'number') && fund && typeof fund.marketCapitalization === 'number' && typeof r.price === 'number' && r.price > 0){
-    shares = (fund.marketCapitalization * 1e6) / r.price;
-    sharesIsMarketCapProxy = true;
-  }
+  const shU = pvSharesCurrentUnit(t, fin, fund, r && r.price, pvPriceDate(r));   // [2026-12-10 P0-2 R20] 분할 단위 맞춤
+  if(shU.status === 'unknown') return {ok: false, blockReason: shU.note};
+  // [2026-12-10 P0-2c 보완 R7·R30] 시가총액 대체는 pvMcapShares 검사(조회일↔가격 거래일 사이 분할 없음)를 통과한 값(shU 'proxy')만.
+  //   fund.marketCapitalization 원시 값으로 다시 역산하던 우회 경로 제거.
+  const shares = shU.shares;
+  const sharesIsMarketCapProxy = shU.status === 'proxy';
   if(!(typeof shares === 'number') || shares <= 0){
-    return {ok: false, blockReason: '발행주식수(시가총액 환산 포함) 미확보'};
+    return {ok: false, blockReason: shU.status === 'none' ? ((fund && typeof fund.marketCapitalization === 'number' && fund.marketCapitalization > 0) ? '발행주식수 미확보 — 시가총액 대체도 검사 통과 못함(조회일 모름 또는 가격 거래일과 사이에 분할)' : '발행주식수·시가총액 모두 미확보') : '발행주식수(시가총액 환산 포함) 미확보'};
   }
   const revPerShare = ntmRevenue / shares;
   const marginVals = margins.map(m => m.margin).slice().sort((a,b) => a-b);
@@ -7272,20 +7426,19 @@ function pvNormalizedModelA_v2(t, fin, fund, est, r){
 // 현금 항목이 FINANCIALS_DATA/FUNDAMENTALS_DATA 어디에도 없음 - 지어내지 않고 생략)
 // EV 대신 시가총액(marketCap=price×shares)을 목표값으로 역산한다 - 아래 note로 명시.
 function pvReverseDcfModelB(t, r, fin, fund, est){
-  const sharesArr = (fin && Array.isArray(fin.sharesOutstanding)) ? fin.sharesOutstanding : [];
-  let shares = sharesArr.length ? sharesArr[sharesArr.length-1].shares : null;
-  let sharesIsMarketCapProxy = false;
-  // FINANCIALS_DATA에 sharesOutstanding 이력이 없는 종목(예: ARM)은 FUNDAMENTALS_DATA의
-  // marketCapitalization(Finnhub, 백만달러 단위)÷현재가로 발행주식수를 역산한다 - 새 데이터를
-  // 지어내는 게 아니라 이미 있는 두 실측값(시가총액·현재가)의 재조합.
-  if(!(typeof shares === 'number') && fund && typeof fund.marketCapitalization === 'number' && typeof r.price === 'number' && r.price > 0){
-    shares = (fund.marketCapitalization*1e6)/r.price;
-    sharesIsMarketCapProxy = true;
-  }
+  fin = pvFinAsOf(fin, pvPriceDate(r));   // [2026-12-10 P0-2b 보완3] 가격 기준일 이후 실적·주식 수 제외
+  // [2026-12-10 P0-2 R20] 공시 주식 수가 분할 전 단위면 현재 단위로(×비율). 시가총액과 어긋나면 계산 보류.
+  const shU = pvSharesCurrentUnit(t, fin, fund, r && r.price, pvPriceDate(r));
+  if(shU.status === 'unknown') return {ok: false, blockReason: shU.note};
+  // FINANCIALS_DATA에 sharesOutstanding 이력이 없는 종목(예: ARM)은 시가총액÷현재가로 발행주식수를 역산한다.
+  // [2026-12-10 P0-2c 보완 R7·R30] 이 역산은 pvSharesCurrentUnit 안의 pvMcapShares 검사(시가총액 조회일↔가격 거래일 사이
+  //   분할 없음)를 통과한 값(status 'proxy')만 쓴다. fund.marketCapitalization 원시 값으로 다시 역산하던 우회 경로 제거.
+  const shares = shU.shares;
+  const sharesIsMarketCapProxy = shU.status === 'proxy';
   if(!(typeof r.price === 'number') || !(typeof shares === 'number') || shares <= 0){
-    return {ok: false, blockReason: '현재가 또는 발행주식수(시가총액 환산 포함) 미확보'};
+    return {ok: false, blockReason: shU.status === 'none' ? ((fund && typeof fund.marketCapitalization === 'number' && fund.marketCapitalization > 0) ? '발행주식수 미확보 — 시가총액 대체도 검사 통과 못함(조회일 모름 또는 가격 거래일과 사이에 분할)' : '발행주식수·시가총액 모두 미확보') : '현재가 또는 발행주식수(시가총액 환산 포함) 미확보'};
   }
-  const marketCap = sharesIsMarketCapProxy ? fund.marketCapitalization*1e6 : r.price*shares;
+  const marketCap = r.price*shares;   // proxy면 = 검사 통과한 시가총액(shares = 시가총액÷현재가)
   const ttmFcf = pvTtmFcf(fin);
   let fcf0 = ttmFcf.value, fcfSource = ttmFcf.source, fcfIsEpsProxy = false;
   if(!(typeof fcf0 === 'number') || fcf0 <= 0){
@@ -7671,8 +7824,13 @@ function computePriceValidity(r){
     if(debtHigh) cfDetail.push('부채/자본 '+fund['totalDebt/totalEquityQuarterly'].toFixed(2));
   }
   if(fin && fin.sharesOutstanding && fin.sharesOutstanding.length>=3){
-    const s = fin.sharesOutstanding.slice(-3).map(x=>x.shares);
-    if(s.every(v=>typeof v==='number') && s[0]>0){
+    // [2026-12-10 P0-2 R20] 분할을 사이에 둔 공시 주식 수는 현재 단위로 맞춰 비교(분할을 희석으로 오인 방지)
+    // [보완1] 날짜만으로 단정하지 않고 인접 공시·시가총액 근거로 판정(pvSharesSeriesUnit). 근거 없으면 비교 보류.
+    const pd = pvPriceDate(r);
+    const su = pvSharesSeriesUnit(r.ticker, fin.sharesOutstanding, pd, pvMcapShares(fund, r.price, r.ticker, pd));
+    const sAsOf = fin.sharesOutstanding.filter(x => !(pd && x && /^\d{4}-\d{2}-\d{2}/.test(String(x.date || '')) && String(x.date).slice(0, 10) > pd));   // [보완3]
+    const s = sAsOf.slice(-3).map(x=>{ const f = su.factorFor(x && x.date); return (x && typeof x.shares==='number' && f) ? x.shares*f : null; });
+    if(s.length===3 && s.every(v=>typeof v==='number') && s[0]>0){
       const pct = (s[2]-s[0])/s[0]*100;
       dilution = pct > 2.0;
       if(dilution) cfDetail.push('발행주식수 +'+pct.toFixed(1)+'%(3개분기)');
@@ -8059,7 +8217,7 @@ function computePriceValidity(r){
   //     의존하는 가격 라벨이 기대가 선반영된 성장주를 과도하게 "매력적"으로, 현금흐름이 괜찮은
   //     기업을 과도하게 "접근 회피"로 보이게 할 위험을 상식적으로 검산한다. 새 가격대·목표가·DCF가
   //     아니며, 기존 가격 라벨/종합 행동을 바꾸지 않는다 -- 참고 배지만 추가. ---
-  const crossCheck = pvCrossCheck(t, r.price, price, fin, fund, iv, (ntmSourceOk?ntmPer:null));
+  const crossCheck = pvCrossCheck(t, r.price, price, fin, fund, iv, (ntmSourceOk?ntmPer:null), pvPriceDate(r));
 
   return {
     ticker: t, price, currentPrice: (typeof r.price==='number' ? r.price : null), priceHoldReason, highRiskCombo, gaapBasisOnly, epsOneTimeFlag, business, cashflow, chart,
@@ -8110,8 +8268,10 @@ function pvTtmFcfYield(fin, fund){
   return sumFcf/mktCapUsd*100;
 }
 
-function pvCrossCheck(t, price, perLabel, fin, fund, iv, ntmPerForCheck){
+function pvCrossCheck(t, price, perLabel, fin, fund, iv, ntmPerForCheck, priceDate){
   const num = v => typeof v === 'number' && isFinite(v);
+  fin = pvFinAsOf(fin, priceDate);   // [보완3] 가격 기준일 이후 분기 실적은 쓰지 않음
+  const asOfOk = d => !priceDate || !/^\d{4}-\d{2}-\d{2}$/.test(String(d || '').slice(0, 10)) || String(d).slice(0, 10) <= priceDate;
   const out = { eps: null, fcf: null };
   if(!num(price)) return out;
 
@@ -8131,50 +8291,79 @@ function pvCrossCheck(t, price, perLabel, fin, fund, iv, ntmPerForCheck){
   // ="unavailable_date_only_period")를 구분해 보여주기 위해 lastCheck도 읽는다. 날짜→분기
   // 정식 환산은 10/26 실적주간 이후로 보류(봄이 지시) - 지금은 숫자를 추측해서 배수를 내지
   // 않고, "가이던스가 있다는 사실"과 원문 기간 문구만 투명하게 보여준다.
-  const lastCheckRec = (typeof GUIDANCE_LAST_CHECK_DATA!=='undefined') ? GUIDANCE_LAST_CHECK_DATA[t] : null;
-  let epsGuideRec = null;
-  if(Array.isArray(gh)){
-    for(let i=gh.length-1;i>=0;i--){
-      const rec = gh[i];
-      if(!rec || rec.quarantined) continue;
-      if(!rec.guidance || rec.guidance.status!=='available' || !Array.isArray(rec.guidance.metrics)) continue;
-      const epsM = rec.guidance.metrics.find(m=>m && m.metric==='eps' && typeof m.low==='number' && typeof m.high==='number' && m.basis==='non_gaap');
-      if(epsM){ epsGuideRec = {rec, epsM}; break; }
-    }
-  }
-  const eps = { multiple:null, tier:null, basisKind:null, basisLabel:null, badge:'계산 불가(데이터 없음)' }; // WO-13
-  if(epsGuideRec){
-    const mid = (epsGuideRec.epsM.low + epsGuideRec.epsM.high)/2;
-    const tp = epsGuideRec.rec.guidance.targetPeriod || '';
-    // WO-01(수정지시서#01) -- 가이던스 대상기간이 실제로는 연간(FY)인데 파서가 분기로
-    // 잘못 저장한 사례(ETN 실측: 2026-07-31 8-K FY2026 연간 비GAAP EPS가
-    // "first quarter 2027"로 저장돼 ×4 되며 배수가 7.9배로 1/4 축소 표시됨). 문구로
-    // 연간을 못 잡아도, ×4한 값이 올해 컨센서스 EPS의 2.5배를 넘으면 이미 연간 규모라는
-    // 뜻이므로 안전장치로 ×4를 건너뛴다(지어낸 보정이 아니라 명백한 규모 불일치 차단).
-    const isAnnualText = /\b(full\s*year|fiscal\s*year|\bfy\b|annual)\b/i.test(tp);
-    const epsGForAnnualCheck = (typeof EPS_DATA!=='undefined') ? EPS_DATA[t] : null;
-    const curFyAvg = (epsGForAnnualCheck && Array.isArray(epsGForAnnualCheck.fiscalYears) && epsGForAnnualCheck.fiscalYears[0] && typeof epsGForAnnualCheck.fiscalYears[0].epsAvg==='number') ? epsGForAnnualCheck.fiscalYears[0].epsAvg : null;
-    const sizeImpliesAnnual = !isAnnualText && curFyAvg!=null && mid>0 && (mid*4) > curFyAvg*2.5;
-    const treatAsAnnual = isAnnualText || sizeImpliesAnnual;
-    const annualized = treatAsAnnual ? mid : mid*4;
-    if(annualized>0){
-      eps.multiple = price/annualized;
-      eps.basisKind = 'guidance_nongaap';
-      eps.basisLabel = treatAsAnnual
-        ? `공식 비GAAP 가이던스(연간 EPS 중간값 $${mid.toFixed(2)}${sizeImpliesAnnual ? ` — 대상기간 문구는 "${tp||'—'}"이나 ×4 시 올해 컨센서스 EPS의 2.5배를 넘어 규모상 연간으로 판단(×4 생략, 대상기간 의심)` : ''})`
-        : `공식 비GAAP 가이던스(${tp||'—'} EPS 중간값 $${mid.toFixed(2)} ×4)`;
-      eps.tier = eps.multiple>=60 ? '높은 이익 가속 필요' : (eps.multiple>=40 ? '성장 프리미엄 반영' : '이익 기준 추가 확인');
-      // 51747 -- price 라벨이 '매력적'에서 '저평가'로 바뀜(가격 판단 4분류 재정의).
-      eps.badge = (perLabel==='저평가' && eps.tier==='높은 이익 가속 필요') ? '기대 선반영 확인 필요' : '일치';
-      // WO-01 item3 -- 교차검증 배수가 NTM PER과 50% 이상 벌어지면 "일치" 배지를 주지 않는다
-      // (서로 다른 잣대인데 우연히 겹친 걸 "일치"로 오인시키지 않음).
-      if(eps.badge==='일치' && typeof ntmPerForCheck==='number' && ntmPerForCheck>0 && eps.multiple!=null){
-        const diffRatio = Math.abs(eps.multiple - ntmPerForCheck) / ntmPerForCheck;
-        if(diffRatio >= 0.5) eps.badge = '기대 선반영 확인 필요';
-      }
+  const lastCheckRec0 = (typeof GUIDANCE_LAST_CHECK_DATA!=='undefined') ? GUIDANCE_LAST_CHECK_DATA[t] : null;
+  const lastCheckRec = (lastCheckRec0 && asOfOk(lastCheckRec0.filingDate)) ? lastCheckRec0 : null;   // [보완3] 가격 기준일 뒤 공시는 제외
+  // [2026-12-10 P0-2 R21] 가이던스는 새 파서(guidance.v2: 값마다 기간·GAAP/비GAAP·형식)를 쓴 최신 기록만 사용.
+  //   예전 형식 기록(기간을 문서 전체에서 하나만 뽑아 EPS와 짝지음 — VRT 4분기 값을 연간으로, CRM GAAP 값을 비GAAP으로 저장한 사례)은
+  //   배수를 내지 않고 '원문 확인 필요'로 둔다. 공시일 뒤 주식분할이 있으면 EPS를 현재 주식 단위로 나눈다(SNDK 8대1).
+  //   [보완3] 새 파서 결과는 GUIDANCE_V2_DATA(수집기가 accession별로 저장: 기존 파서 상태와 무관)에서 읽는다.
+  //   그 종목의 '가장 최근 실적 공시'(이력·lastCheck·v2 중 공시일 최신)의 v2 상태로 판단:
+  //     ok → 배수 / unresolved → 원문 확인 필요 / no_eps·no_exhibit → 아래 GAAP 대체 / fetch_error → 수집 실패 / parse_error → 파싱 실패
+  //     v2 미수집(예전 형식 기록만) → 원문 확인 필요. 더 오래된 공시의 가이던스로 거슬러 올라가 배수를 내지 않는다.
+  const v2Store = (typeof GUIDANCE_V2_DATA !== 'undefined' && GUIDANCE_V2_DATA) ? (GUIDANCE_V2_DATA[t] || {}) : {};
+  const recs = Array.isArray(gh) ? gh.filter(rec => rec && !rec.quarantined && rec.accessionNumber && asOfOk(rec.filingDate)) : [];
+  const cands = recs.map(rec => ({fd: String(rec.filingDate || ''), acc: rec.accessionNumber}))
+    .concat(lastCheckRec && lastCheckRec.accessionNumber ? [{fd: String(lastCheckRec.filingDate || ''), acc: lastCheckRec.accessionNumber}] : [])
+    .concat(Object.values(v2Store).filter(e => e && e.accessionNumber && asOfOk(e.filingDate)).map(e => ({fd: String(e.filingDate || ''), acc: e.accessionNumber})));
+  const newest = cands.reduce((m, c) => (!m || c.fd > m.fd || (c.fd === m.fd && c.acc > m.acc)) ? c : m, null);
+  const v2Ent = newest ? v2Store[newest.acc] : null;
+  const v2State = v2Ent ? v2Ent.state : null;
+  const v2Rec = (v2Ent && (v2State === 'ok' || v2State === 'unresolved') && v2Ent.v2 && Array.isArray(v2Ent.v2.eps))
+    ? {filingDate: v2Ent.filingDate, accessionNumber: v2Ent.accessionNumber, guidance: {v2: v2Ent.v2}} : null;
+  const failRec = (v2Ent && (v2State === 'fetch_error' || v2State === 'parse_error')) ? v2Ent : null;
+  const newestLegacy = (!v2Ent && newest) ? recs.find(rec => rec.accessionNumber === newest.acc) : null;
+  const legacyRec = (newestLegacy && newestLegacy.guidance && newestLegacy.guidance.status === 'available' && Array.isArray(newestLegacy.guidance.metrics)
+    && newestLegacy.guidance.metrics.some(m => m && m.metric === 'eps')) ? newestLegacy : null;
+  const eps = { multiple:null, tier:null, basisKind:null, basisLabel:null, badge:'계산 불가(데이터 없음)', annualMultiple:null, quarterAnnualizedMultiple:null }; // WO-13
+  const gPick = v2Rec ? pvPickGuidanceEps(v2Rec.guidance.v2.eps) : null;
+  if(gPick && (gPick.annual || gPick.quarter)){
+    const f = pvSplitFactorBetween(t, v2Rec.filingDate, priceDate);   // 가이던스 원문 공시일 단위 → 가격 거래일 단위(원문이라 공시일 단위가 확실)
+    const fx = f || 1;
+    const splitNote = (f && f !== 1) ? ` — 공시일(${v2Rec.filingDate}) 뒤 ${f}대1 분할이 있어 ÷${f}로 현재 주식 단위 환산` : '';
+    const gaapNote = e => e ? ` · GAAP ${pvGuidancePeriodLabel(e)} ${pvGuidanceValueText(e, fx)}` : '';
+    const parts = [];
+    if(f == null){
+      eps.basisKind = 'guidance_unit_unknown';
+      eps.basisLabel = '공식 가이던스 있음 — 공시일 미확인으로 주식분할 단위를 확인하지 못해 배수 보류(원문 확인 필요)';
+      eps.badge = '원문 확인 필요';
     } else {
-      eps.basisLabel = '공식 비GAAP 가이던스 중간값이 0 이하(적자 가이던스)라 연환산 불가';
+      if(gPick.annual && gPick.annual.mid / fx > 0){
+        eps.annualMultiple = price / (gPick.annual.mid / fx);
+        parts.push(`공식 연간 배수 ${eps.annualMultiple.toFixed(1)}배 — ${pvGuidancePeriodLabel(gPick.annual)} 비GAAP EPS ${pvGuidanceValueText(gPick.annual, fx)}${gaapNote(gPick.gaapAnnual)}`);
+      }
+      if(gPick.quarter && gPick.quarter.mid / fx > 0){
+        eps.quarterAnnualizedMultiple = price / (gPick.quarter.mid / fx * 4);
+        parts.push(`분기 연환산 참고치 ${eps.quarterAnnualizedMultiple.toFixed(1)}배 — ${pvGuidancePeriodLabel(gPick.quarter)} 비GAAP EPS ${pvGuidanceValueText(gPick.quarter, fx)} ×4${gaapNote(gPick.gaapQuarter)}`);
+      }
+      eps.multiple = eps.annualMultiple != null ? eps.annualMultiple : eps.quarterAnnualizedMultiple;
+      if(eps.multiple != null){
+        eps.basisKind = eps.annualMultiple != null ? 'guidance_nongaap_annual' : 'guidance_nongaap_quarter_x4';
+        eps.basisLabel = `공식 비GAAP 가이던스(${v2Rec.filingDate} 공시) — ` + parts.join(' / ') + splitNote;
+        eps.tier = eps.multiple>=60 ? '높은 이익 가속 필요' : (eps.multiple>=40 ? '성장 프리미엄 반영' : '이익 기준 추가 확인');
+        eps.badge = (perLabel==='저평가' && eps.tier==='높은 이익 가속 필요') ? '기대 선반영 확인 필요' : '일치';
+        if(eps.badge==='일치' && typeof ntmPerForCheck==='number' && ntmPerForCheck>0){
+          const diffRatio = Math.abs(eps.multiple - ntmPerForCheck) / ntmPerForCheck;
+          if(diffRatio >= 0.5) eps.badge = '기대 선반영 확인 필요';
+        }
+      } else {
+        eps.basisKind = 'guidance_nonpositive';
+        eps.basisLabel = '공식 비GAAP 가이던스 중간값이 0 이하(적자 가이던스)라 연환산 불가';
+      }
     }
+  } else if(v2Rec){
+    eps.basisKind = 'guidance_unresolved';
+    const bw = b => b==='non_gaap' ? '비GAAP' : (b==='gaap' ? 'GAAP' : '기준 미확인');
+    const shown = v2Rec.guidance.v2.eps.slice(0, 3).map(e => `${bw(e.basis)} ${e.periodType==='unknown' ? '기간 미확인' : pvGuidancePeriodLabel(e)} ${pvGuidanceValueText(e, 1)}`);
+    eps.basisLabel = `공식 가이던스 있음(${v2Rec.filingDate} 공시) — EPS의 대상 기간 또는 GAAP/비GAAP 기준을 원문에서 확정하지 못해 배수를 내지 않음(원문 확인 필요)` + (shown.length ? ` — 읽힌 값: ${shown.join(' / ')}` : '');
+    eps.badge = '원문 확인 필요';
+  } else if(failRec){
+    eps.basisKind = failRec.state === 'fetch_error' ? 'guidance_fetch_failed' : 'guidance_parse_failed';
+    eps.basisLabel = `가장 최근 실적 공시(${failRec.filingDate || '—'}) 원문을 ${failRec.state === 'fetch_error' ? 'SEC에서 가져오지 못했어요(수집 실패)' : '새 파서로 읽지 못했어요(파싱 실패)'} — 다음 자동 실행 때 다시 시도해요(${failRec.failures || 1}회 실패). 이전 공시 가이던스로 대신 계산하지 않음`;
+    eps.badge = failRec.state === 'fetch_error' ? '수집 실패' : '파싱 실패';
+  } else if(legacyRec){
+    eps.basisKind = 'guidance_legacy_unverified';
+    eps.basisLabel = `공식 가이던스 있음(${legacyRec.filingDate} 공시) — 예전 형식 기록이라 기간·GAAP/비GAAP 구분을 다시 확인하기 전까지 배수 보류(원문 확인 필요)`;
+    eps.badge = '원문 확인 필요';
   } else if(lastCheckRec && lastCheckRec.guidanceStatus==='unavailable_date_only_period' && Array.isArray(lastCheckRec.metrics)){
     // [WO18-B1 2026-10-21, 봄이 지시] LRCX·PWR 같은 케이스 - 숫자는 뽑혔지만 분기 환산이
     // 아직 안 됐으므로 배수(multiple)는 내지 않고, "가이던스는 존재한다"는 사실과 원문 기간
@@ -8207,10 +8396,16 @@ function pvCrossCheck(t, price, perLabel, fin, fund, iv, ntmPerForCheck){
     // 비용·일회성 항목 처리가 달라 같은 40/60배 기준으로 비교할 수 없으므로, 배수는 참고로만
     // 보여주고 badge는 항상 "비교 기준 제한"(40/60배 자동 경고 대상에서 제외).
     const q = fin && Array.isArray(fin.quarterly) && fin.quarterly.length ? fin.quarterly[fin.quarterly.length-1] : null;
-    if(q && typeof q.eps==='number' && q.eps>0){
-      eps.multiple = price/(q.eps*4);
+    const qU = pvQuarterEpsCurrentUnit(t, q, fund, price, priceDate);   // [2026-12-10 P0-2 R20] 분할 전 단위면 ÷비율, 판단 불가면 보류
+    if(q && typeof q.eps==='number' && q.eps>0 && qU.status==='unknown'){
+      eps.basisKind = 'gaap_unit_unknown';
+      eps.basisLabel = `최근 보고 분기(${q.endDate ? q.endDate + ' 종료' : (q.period||'—')}) GAAP EPS는 그 뒤 주식분할 전 단위일 수 있는데 단위를 확인하지 못해 배수 보류`;
+      eps.badge = '원문 확인 필요';
+    } else if(q && typeof q.eps==='number' && q.eps>0){
+      const qEps = qU.eps != null ? qU.eps : q.eps;
+      eps.multiple = price/(qEps*4);
       eps.basisKind = 'gaap_actual_substitute';
-      eps.basisLabel = `조정(Non-GAAP) EPS 미수집 — GAAP 기준 참고치(컨센서스는 조정 기준일 수 있어 비교 제한), 최근 보고 분기(${q.period||q.endDate||'—'}) 실제 GAAP EPS $${q.eps.toFixed(2)} ×4(스톡옵션 비용 등 처리 방식 차이로 배수가 부풀려질 수 있음)`;
+      eps.basisLabel = `조정(Non-GAAP) EPS 미수집 — GAAP 기준 참고치(컨센서스는 조정 기준일 수 있어 비교 제한), 최근 보고 분기(${q.endDate ? q.endDate + ' 종료' : (q.period||'—')}) 실제 GAAP EPS $${qEps.toFixed(2)}${qU.factor && qU.factor!==1 ? `(분할 전 $${q.eps.toFixed(2)} ÷${qU.factor})` : ''} ×4(스톡옵션 비용 등 처리 방식 차이로 배수가 부풀려질 수 있음)`;
       eps.tier = null; // GAAP 대체값은 40/60배 자동 분류·경고 대상에서 제외
       // WO-13(수정지시서#01) -- "비교 기준 제한"은 서로 다른 세 상황(데이터 없음·통화
       // 다름·회계 기준 다름)에 똑같이 쓰여 뭘 의미하는지 알 수 없었다. 이 분기는 구체적으로
@@ -18077,14 +18272,20 @@ function shortInterestComment(ticker){
   items.push(`<span class="sub">FINRA가 격주로 공개하는 공식 공매도 데이터예요(참고용) · 공매도가 많다고 곧 하락한다는 뜻은 아니고(숏스퀴즈로 반등하는 경우도 있어요), 적다고 안전하다는 뜻도 아니에요 - 아직 백테스트로 검증되지 않았고 그 자체로 매수·매도 신호는 아니에요.</span>`);
   return cmtBox(items, 'plain');
 }
-function sharesOutstandingComment(fin){
+function sharesOutstandingComment(fin, ticker, r){
   // 2026-09-04 추가(사용자 요청 "유통주식수·자사주매입 데이터 확보 가능한지 조사") - SEC 공시
   // 표지에 적힌 값(dei:EntityCommonStockSharesOutstanding, 자기주식 제외 발행주식수 - free float과는
   // 다름. 2026-09-10 외부 검토로 "유통주식수"라는 이름이 부정확하다는 지적을 받아 용어 정정함)이
   // 시간에 따라 줄면 자사주매입
   // 등으로 주식수가 감소하는 추세, 늘면 신주발행 등으로 증가(희석)하는 추세라는 뜻이에요.
   // 아직 백테스트로 검증되지 않은 새 참고 지표라 tone은 항상 'plain'(색상 강조 없음)으로 고정.
-  const rows = (fin?.sharesOutstanding || []).filter(d=>d && d.date && typeof d.shares === 'number' && d.shares > 0);
+  // [2026-12-10 P0-2 R20] 분할 전 공시 값은 현재 주식 단위로 환산해 비교(분할을 희석·감소로 오인 방지)
+  //   [보완1] 날짜만 보고 ×비율 하지 않음 — 인접 공시·시가총액 근거로 판정(pvSharesSeriesUnit), 근거 없으면 그 분할을 사이에 둔 비교는 보류.
+  const pd = pvPriceDate(r);
+  const fundS = (typeof FUNDAMENTALS_DATA !== 'undefined' && FUNDAMENTALS_DATA && ticker) ? FUNDAMENTALS_DATA[ticker] : null;
+  const su = ticker ? pvSharesSeriesUnit(ticker, fin?.sharesOutstanding || [], pd, pvMcapShares(fundS, r && r.price, ticker, pd)) : null;
+  const rows = (fin?.sharesOutstanding || []).filter(d=>d && d.date && typeof d.shares === 'number' && d.shares > 0 && !(pd && String(d.date).slice(0, 10) > pd))   // [보완3] 가격 기준일 이후 공시 제외
+    .map(d => { const f = su ? su.factorFor(d.date) : 1; return f == null ? Object.assign({}, d, {unitUnknown: true}) : ((f !== 1) ? Object.assign({}, d, {shares: d.shares * f, splitFactor: f}) : d); });
   if(rows.length < 2) return '';
   const sorted = [...rows].sort((a,b)=> a.date < b.date ? -1 : (a.date > b.date ? 1 : 0));
   const last = sorted[sorted.length-1];
@@ -18104,8 +18305,10 @@ function sharesOutstandingComment(fin){
   const y3 = closestBeforeYears(3);
   const fmtShares = n => (n/1e6).toFixed(1) + '백만주';
   const items = [];
-  items.push(`가장 최근(${last.date}) 발행주식수(자기주식 제외)는 <b>${fmtShares(last.shares)}</b>예요(SEC 공시 표지 기준 - free float·유통가능주식수와는 다른 개념이에요).`);
-  if(y1){
+  items.push(`가장 최근(${last.date}) 발행주식수(자기주식 제외)는 <b>${fmtShares(last.shares)}</b>예요(SEC 공시 표지 기준 - free float·유통가능주식수와는 다른 개념이에요)${last.splitFactor ? ` — 분할 전 원본 공시를 현재 주식 단위로 ×${last.splitFactor} 환산한 값` : ''}.`);
+  const unitHold = (last.unitUnknown || (y1 && y1.unitUnknown) || (y3 && y3.unitUnknown));
+  if(unitHold) items.push(`<span class="sub">${esc((su && su.reason) || '주식분할 단위 미확인')} — 분할을 사이에 둔 증감 비교는 보류해요(분할을 감소·희석으로 오인하지 않도록).</span>`);
+  if(y1 && !last.unitUnknown && !y1.unitUnknown){
     const pct = (last.shares/y1.shares - 1) * 100;
     items.push(Math.abs(pct) < 0.3
       ? `1년 전(${y1.date})과 거의 같은 수준이에요(${pct>=0?'+':''}${pct.toFixed(1)}%).`
@@ -18113,7 +18316,7 @@ function sharesOutstandingComment(fin){
         ? `1년 전(${y1.date}, ${fmtShares(y1.shares)})보다 <b>${Math.abs(pct).toFixed(1)}% 줄었어요</b> — 자사주매입 등으로 주식수가 감소하는 추세예요.`
         : `1년 전(${y1.date}, ${fmtShares(y1.shares)})보다 <b>${pct.toFixed(1)}% 늘었어요</b> — 신주 발행 등으로 주식수가 증가하는 추세예요(주당 가치가 희석될 수 있어요).`));
   }
-  if(y3){
+  if(y3 && !last.unitUnknown && !y3.unitUnknown){
     const pct3 = (last.shares/y3.shares - 1) * 100;
     items.push(`3년 전(${y3.date}, ${fmtShares(y3.shares)})과 비교하면 ${pct3>=0?'+':''}${pct3.toFixed(1)}%예요.`);
   }
@@ -18881,7 +19084,7 @@ function tabFinancials(r){
     <canvas id="finCfCanvas"></canvas>
     <div class="sub" style="margin-top:2px;">막대·점을 누르면 아래 표에서 그 연도가 강조돼요 · 정확한 숫자는 표에서 확인하세요</div>
     ${cashflowComment(annual, r.ticker)}
-    ${sharesOutstandingComment(fin)}
+    ${sharesOutstandingComment(fin, r.ticker, r)}
     ${segmentRevenueComment(r.ticker)}
     ${financialDirectionComment(r, fin)}
     <div style="overflow-x:auto;">
@@ -19164,7 +19367,10 @@ function guidanceStatusCard(ticker){
   const checkedAt = check.checkedAt ? new Date(check.checkedAt*1000).toISOString().slice(0,10) : '-';
   let stateLabel, stateText, overrideSourceUrl = null;
   const unsupportedNote = check.guidanceStatus === 'unavailable' ? _GUIDANCE_UNSUPPORTED_METRIC_NOTES[ticker] : null;
-  if(check.exhibitStatus === 'error'){
+  if(check.exhibitStatus === 'parse_error'){   // [2026-12-10 P0-2b 보완2]
+    stateLabel = '파싱 실패';
+    stateText = `가장 최근 실적 공시(${esc(check.filingDate||'-')}) 원문은 받았지만 새 파서로 읽지 못했어요. 다음 자동 실행 때 다시 시도해요.`;
+  } else if(check.exhibitStatus === 'error'){
     stateLabel = '수집 실패';
     stateText = `가장 최근 실적 공시(${esc(check.filingDate||'-')})의 원문을 SEC에서 가져오는 데 실패했어요. 다음 자동 실행 때 다시 시도해요.`;
   } else if(check.guidanceStatus === 'unavailable_no_target_period'){
