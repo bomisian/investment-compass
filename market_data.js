@@ -3,21 +3,21 @@
 const MARKET_DATA = {
   "indicators": {
     "vix": {
-      "current": 27.1200008392334,
+      "current": 25.75,
       "prevClose": 26.229999542236328,
-      "changeAbs": 0.8900012969970703,
-      "changePct": 3.393066384023239,
-      "pctRank": 90.30206677265501,
+      "changeAbs": -0.4799995422363281,
+      "changePct": -1.8299639748884422,
+      "pctRank": 87.28139904610492,
       "min5y": 11.859999656677246,
       "max5y": 52.33000183105469,
       "high1y": 35.88999938964844,
-      "drawdown1y": -24.435772358760545,
-      "ma20": 24.401999855041502,
-      "ma60": 19.83799999554952,
-      "chg1m": 8.420000076293945,
-      "chg3m": 9.920000076293945,
-      "chg1mPct": 45.026736538862075,
-      "chg3mPct": 57.67441648995969,
+      "drawdown1y": -28.252994043162516,
+      "ma20": 24.333499813079833,
+      "ma60": 19.815166648228963,
+      "chg1m": 7.049999237060547,
+      "chg3m": 8.549999237060547,
+      "chg1mPct": 37.700529141328,
+      "chg3mPct": 49.7092956849344,
       "lastDate": "2026-12-11",
       "bars": 1258,
       "symbol": "^VIX",
@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 78.0,
+      "current": 77.22000122070312,
       "prevClose": 81.91000366210938,
-      "changeAbs": -3.910003662109375,
-      "changePct": -4.773536182758221,
-      "pctRank": 50.83532219570406,
+      "changeAbs": -4.69000244140625,
+      "changePct": -5.7257993306326656,
+      "pctRank": 48.21002386634845,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -30.942893220490785,
-      "ma20": 83.44150085449219,
-      "ma60": 90.89966697692871,
-      "chg1m": -8.529998779296875,
-      "chg3m": -23.389999389648438,
-      "chg1mPct": -9.857851496165464,
-      "chg3mPct": -23.069335763342032,
+      "drawdown1y": -31.633463207539393,
+      "ma20": 83.40250091552734,
+      "ma60": 90.88666699727376,
+      "chg1m": -9.30999755859375,
+      "chg3m": -24.169998168945312,
+      "chg1mPct": -10.759271570475574,
+      "chg3mPct": -23.838641201740636,
       "lastDate": "2026-12-11",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 105.10600280761719,
+      "current": 105.08300018310547,
       "prevClose": 105.66999816894531,
-      "changeAbs": -0.563995361328125,
-      "changePct": -0.5337327255617139,
-      "pctRank": 77.96340493237868,
+      "changeAbs": -0.5869979858398438,
+      "changePct": -0.5555010845191374,
+      "pctRank": 77.56563245823389,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.66999816894531,
-      "drawdown1y": -0.5337327255617086,
-      "ma20": 104.32630004882813,
-      "ma60": 102.65276692708333,
-      "chg1m": 2.1959991455078125,
-      "chg3m": 5.646003723144531,
-      "chg1mPct": 2.1339025044815556,
-      "chg3mPct": 5.676657726840825,
+      "drawdown1y": -0.5555010845191388,
+      "ma20": 104.32514991760254,
+      "ma60": 102.65238355000814,
+      "chg1m": 2.1729965209960938,
+      "chg3m": 5.6230010986328125,
+      "chg1mPct": 2.1115503290922275,
+      "chg3mPct": 5.653530213545573,
       "lastDate": "2026-12-11",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3747.39990234375,
+      "current": 3753.300048828125,
       "prevClose": 3745.800048828125,
-      "changeAbs": 1.599853515625,
-      "changePct": 0.0427105957277542,
+      "changeAbs": 7.5,
+      "changePct": 0.2002242485512909,
       "pctRank": 76.31160572337043,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -29.53895962783244,
-      "ma20": 3716.9549926757813,
-      "ma60": 3997.733321126302,
-      "chg1m": -253.10009765625,
-      "chg3m": -604.5,
-      "chg1mPct": -6.326711602455943,
-      "chg3mPct": -13.890484927616138,
+      "drawdown1y": -29.42802125176608,
+      "ma20": 3717.25,
+      "ma60": 3997.8316569010417,
+      "chg1m": -247.199951171875,
+      "chg3m": -598.599853515625,
+      "chg1mPct": -6.179226375999876,
+      "chg3mPct": -13.754908590458259,
       "lastDate": "2026-12-11",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows - Reuters",
+      "summary": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmNpMlM4Nno4bGh4ZFlBYXlLWTdDeU05MHgwSDFuTlRSZTBRblZBdTZ3c0g2X1MtcjJuMm8zVlp0S1ItTXk3NlZTanEyY2ZyN1BUeDAwbEtVWDhwcU5WMURyUHk1cjI0dmV0UWtreXZnRkpFVDdvVm1pVG43VjQxVVR3NHVOSTVnY1RWTUduRmg5MW9VTjlncXYxUlRyTmtQOXY4VDl1aGFFV3YxeG4wR2dTYjNlRDZCeVRkM3VyeW9LR28?oc=5",
+      "datetime": 1796983480,
+      "headlineKo": "유가 하락으로 인도 루피 상승, AI 우려로 해외 유입 우려 - 로이터",
+      "summaryKo": "유가 하락으로 인도 루피 상승, AI 우려로 해외 유입 로이터"
+    },
+    {
+      "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+      "datetime": 1796982979,
+      "headlineKo": "이스라엘의 새 지도자, 트럼프에게 가자지구와 이란 외교에 대한 개방 제안 - 로이터 통신",
+      "summaryKo": "이스라엘의 새 지도자, 트럼프에게 가자지구와 이란 외교에 대한 개방 제안 - 로이터"
+    },
+    {
+      "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "summary": "Oil falls after US House vote to curb Iran war, Netanyahu ouster Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "datetime": 1796981237,
+      "headlineKo": "미 하원에서 이란 전쟁을 억제하기 위한 표결과 네타냐후 축출 이후 유가 하락 - 로이터 통신",
+      "summaryKo": "미 하원에서 이란 전쟁을 억제하기 위한 투표가 진행되고 네타냐후가 축출된 후 유가 하락 - 최신"
+    },
+    {
       "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
       "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
       "source": "CNBC",
@@ -246,13 +273,22 @@ const MARKET_DATA = {
       "summaryKo": "이 계획에서는 테네시주 공장 2곳에 7억 달러를, 미시시피주 캔턴에 있는 닛산 조립공장에 7억 달러를 할당했다."
     },
     {
-      "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-      "summary": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster Reuters",
+      "headline": "UN chief encouraged after Cyprus leaders agree to open more border crossings - Reuters",
+      "summary": "UN chief encouraged after Cyprus leaders agree to open more border crossings Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "datetime": 1796978638,
-      "headlineKo": "미 하원이 이란 전쟁을 억제하기로 의결하고 네타냐후가 축출된 후 유가는 5% 하락 - 로이터 통신",
-      "summaryKo": "미 하원이 이란 전쟁을 억제하기로 의결하고 네타냐후가 축출된 후 유가는 5% 하락 - 로이터"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUUQ4S2dDLUhGeWpjYWVSWWxRVldqeF9NaG11VzBIZDBFXy15VnNXbFk0ZG5tWk9QWHduZjV1WjJPUHQ4ZnJzMGQ0RUNOLWdEcnVQRGwwUmhVYWxRVjNPZHp4X0NzWGlqUG1td2UzX0ROMWwyOEwtaGlSa2JRWmlCeTNyQ3JFMFJGSFJtNHNKRjcyWVZBMFM0MFVQam9oZkw0WVhqREtFMlhQWjBSek5JaVljTWdfR1ljMHE4aE1mQkZEY29aeXc?oc=5",
+      "datetime": 1796976103,
+      "headlineKo": "키프로스 지도자들이 더 많은 국경 통과를 허용하기로 합의한 후 유엔 사무총장이 격려를 받았습니다 - Reuters",
+      "summaryKo": "키프로스 지도자들이 더 많은 국경 통과를 허용하기로 합의한 후 유엔 사무총장이 격려를 받았습니다 - 최신"
+    },
+    {
+      "headline": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
+      "summary": "The challenges awaiting Gadi Eisenkot, Israel's new leader Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
+      "datetime": 1796975988,
+      "headlineKo": "이스라엘의 새 지도자 가디 아이젠코트를 기다리는 과제 - 로이터 통신",
+      "summaryKo": "이스라엘의 새 지도자 가디 아이젠코트를 기다리는 도전들 - 최신"
     },
     {
       "headline": "US House backs resolution seeking to end Iran war - Reuters",
@@ -264,15 +300,6 @@ const MARKET_DATA = {
       "summaryKo": "미국 하원,이란 전쟁 종식을위한 결의안지지 - 최신"
     },
     {
-      "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-      "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-      "datetime": 1796972971,
-      "headlineKo": "이스라엘의 새 지도자, 트럼프에게 가자지구와 이란 외교에 대한 개방 제안 - 로이터 통신",
-      "summaryKo": "이스라엘의 새 지도자, 트럼프에게 가자지구와 이란 외교에 대한 개방 제안 - 로이터"
-    },
-    {
       "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters",
       "summary": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe Reuters",
       "source": "Reuters",
@@ -280,15 +307,6 @@ const MARKET_DATA = {
       "datetime": 1796972344,
       "headlineKo": "네타냐후는 아이젠콧이 국가 조사에 나서면서 10월 7일 계산을 해야 할 수도 있다 - 로이터",
       "summaryKo": "네타냐후는 아이젠콧이 국가 조사에 나서면서 10월 7일 계산을 해야 할 수도 있다 - 로이터"
-    },
-    {
-      "headline": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
-      "summary": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-      "datetime": 1796972093,
-      "headlineKo": "이스라엘 아이젠코트는 네타냐후를 축출하고 취약한 새 정부로 정권을 잡았습니다.",
-      "summaryKo": "이스라엘의 아이젠코트는 네타냐후를 축출하고 취약한 새 정부로 권력을 잡았습니다 - 최신"
     },
     {
       "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
@@ -309,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "남아프리카공화국, 미국 광물 거래 제의, 관계 재설정을 위해 LNG 구매, FT 보도 - Reuters"
     },
     {
+      "headline": "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
+      "summary": "China flexes military muscle at Zhuhai air show as US rivalry intensifies Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
+      "datetime": 1796962767,
+      "headlineKo": "미국의 경쟁이 심화됨에 따라 중국은 주하이 에어쇼에서 군사력을 과시했습니다.",
+      "summaryKo": "미국의 경쟁이 심화됨에 따라 중국은 주하이 에어쇼에서 군사력을 과시했습니다."
+    },
+    {
       "headline": "Texas grid operator disqualifies 18 data center projects after review - Reuters",
       "summary": "Texas grid operator disqualifies 18 data center projects after review Reuters",
       "source": "Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1796951996,
       "headlineKo": "텍사스 그리드 운영자, 검토 후 18개 데이터 센터 프로젝트 부적격 - Reuters",
       "summaryKo": "텍사스 그리드 운영자, 검토 후 18개 데이터 센터 프로젝트 부적격 Reuters"
-    },
-    {
-      "headline": "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
-      "summary": "Stocks sell off with AI shares, bonds get safe-haven bid Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-      "datetime": 1796943659,
-      "headlineKo": "주식은 AI주로 매도, 채권은 안전자산으로 낙찰 - Reuters",
-      "summaryKo": "주식은 AI 주식으로 매도되고 채권은 안전자산으로 입찰됨 Reuters"
-    },
-    {
-      "headline": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 - Reuters",
-      "summary": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5",
-      "datetime": 1796943463,
-      "headlineKo": "포크 록 서사시 '아메리칸 파이'를 부른 돈 맥린(Don McLean)이 81세의 나이로 사망 - 로이터",
-      "summaryKo": "포크 록 서사시 '아메리칸 파이'를 부른 돈 맥린(Don McLean)이 81세의 나이로 사망했습니다."
-    },
-    {
-      "headline": "Venezuela says no significant damage from shallow quake, logged as 4.6 magnitude by USGS - Reuters",
-      "summary": "Venezuela says no significant damage from shallow quake, logged as 4.6 magnitude by USGS Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmxPd1VHc3lCUFdZQUlJdEIzdUp3Y0luc3ZoNGN6TGY1bnlVSTVic2c4NkNuNEJCWElKSDhjMG5hZU1rZkdkYlFqT3pTVDVtODJIZVhyYVY1WGxmSktfSmFYR1VTd0hVckRzbENMaE52NXhjYnlHWmQxM0JEOHdySElNdTVLa0JLRF90VTAza3FWb25XN0tzT1JEQjlpWVQ4VV9VMEl4aXJMdw?oc=5",
-      "datetime": 1796942979,
-      "headlineKo": "베네수엘라는 USGS가 기록한 규모 4.6의 얕은 지진으로 인한 큰 피해는 없다고 밝혔습니다.",
-      "summaryKo": "베네수엘라는 USGS 로이터가 집계한 규모 4.6의 얕은 지진으로 인한 큰 피해는 없다고 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1796982960.910591,
+  "_news_last_success_at": 1796987148.4964106,
   "fgi": {
     "score": 24.0857142857143,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1796982951.7736962,
-  "_updated_label": "2026-12-11 18:56",
-  "_last_attempt_at": 1796982951.7736962,
-  "_last_success_at": 1796982951.7736962,
+  "_fetched_at": 1796987136.1030943,
+  "_updated_label": "2026-12-11 20:06",
+  "_last_attempt_at": 1796987136.1030943,
+  "_last_success_at": 1796987136.1030943,
   "_collection_status": "ok",
   "_collection_errors": []
 };
