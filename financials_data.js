@@ -3321,7 +3321,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796908373.9574003,
+    "_yahoo_verified_at": 1797002325.1664915,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "TSLA": {
@@ -3823,7 +3823,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796908373.9574003,
+    "_yahoo_verified_at": 1797002325.1664915,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MU": {
@@ -4247,10 +4247,10 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796396417.0043285,
-    "_updated_label": "2026-12-08 01:06",
+    "_fetched_at": 1797002319.7292967,
+    "_updated_label": "2026-12-12 00:18",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-08-31",
@@ -4273,9 +4273,44 @@ const FINANCIALS_DATA = {
         "eps": 32.87
       }
     ],
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 2칸(Q 2025-08-28 eps, Q 2026-09-03 eps)"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 11,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-03",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-03",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 11,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-03",
+        "currency": "USD"
+      }
+    },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796994708.513833,
+    "_yahoo_verified_at": 1797002325.1664915,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AMD": {
@@ -5697,16 +5732,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797000362.8412442,
-    "_updated_label": "2026-12-11 23:46"
+    "_fetched_at": 1797002319.7292967,
+    "_updated_label": "2026-12-12 00:18"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797000362.8412442,
-    "_updated_label": "2026-12-11 23:46"
+    "_fetched_at": 1797002319.7292967,
+    "_updated_label": "2026-12-12 00:18"
   },
   "ORCL": {
     "annual": [
@@ -6675,7 +6710,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796908373.9574003,
+    "_yahoo_verified_at": 1797002325.1664915,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "PLTR": {
@@ -11790,7 +11825,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796908373.9574003,
+    "_yahoo_verified_at": 1797002325.1664915,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "GEV": {
@@ -12633,7 +12668,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1796908373.9574003,
+    "_yahoo_verified_at": 1797002325.1664915,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VST": {

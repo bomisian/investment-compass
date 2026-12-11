@@ -721,7 +721,7 @@
 <script>document.write('<script src="market_position_card_data.js?v=' + Date.now() + '" onerror="void 0"><\/script>');</script>
 <script>document.write('<script src="verdict_scorecard_data.js?v=' + Date.now() + '" onerror="void 0"><\/script>');</script>  <!-- 2026-10-16 WO8-A: 없어도 조용히 건너뜀 -->
 <script>document.write('<script src="top100_reference_sample_data.js?v=' + Date.now() + '" onerror="void 0"><\/script>');</script>  <!-- 2026-10-18 WO12-4: 없어도 조용히 건너뜀 -->
-<script>document.write('<script src="price_map_data.js?v=' + Date.now() + '" onerror="void 0"><\/script>');</script>  <!-- WO17-5(2026-10-20): 가격 지도(price_map) 화면용 데이터. 142 판단 엔진과 완전히 독립 산출물, 없어도 조용히 건너뜀. -->
+<script>document.write('<script src="price_map_data.js?v=' + Date.now() + '" onerror="void 0"><\/script>');</script>
 <script>document.write('<script src="ev_sales_history_data.js?v=' + Date.now() + '" onerror="void 0"><\/script>');</script>  <!-- WO10-3: EV/Sales 5년 이력(이익훼손형 모델 입력). 없어도 조용히 건너뜀. WO10-FOLLOWUP: 캐시 무효화 추가(smart_money_data.js와 동일 패턴) -->
 <script>
 // ============ 워치리스트 (지수ETF 제외 - 개별 종목 판단용) ============
@@ -4481,6 +4481,134 @@ function v2SliderMove(t, v){
   const el = document.getElementById('v2sl_' + t + '_out');
   if(el) el.innerHTML = v2SliderText(Number(v), pm.epsUsedForCandidates, pmEpsName(nb ? nb.epsBasis : 'NTM'));
 }
+
+// ===== [P0-5 격리 1단계] 요구 EPS 계산기 — 참고 계산(판정·행동·알림 미사용) =====
+// 요구 EPS = 기준 종가 × (1 + 목표 연수익률)^기간 ÷ 말기 PER. 배당·세금·비용 제외. 예측·확률·적정 배수 아님.
+const REQ_EPS_STATE = {};   // 사용자가 넣은 값(종목별) — 시세 재조회로 상세가 다시 그려져도 유지
+const REQ_EPS_PERS = [20, 25, 30];
+function reqEpsNum(s){ if(s == null) return null; const x = String(s).trim(); if(x === '') return null; const v = Number(x); return isFinite(v) ? v : NaN; }
+function reqEpsCompute(P, rPct, H, M, unit){
+  if([P, rPct, H, M].some(v => v == null)) return {ok: false, reason: '입력 누락'};
+  if([P, rPct, H, M].some(v => Number.isNaN(v))) return {ok: false, reason: '숫자가 아닌 입력'};
+  if(unit && !unit.ok) return {ok: false, reason: '주식 단위 불일치 — ' + unit.why};
+  if(!(M > 0)) return {ok: false, reason: '말기 PER 0 이하'};
+  if(!(P > 0)) return {ok: false, reason: '기준 종가 0 이하'};
+  if(!(H > 0)) return {ok: false, reason: '기간 0 이하'};
+  if(!(rPct > -100)) return {ok: false, reason: '목표 연수익률 −100% 이하'};
+  const target = P * Math.pow(1 + rPct / 100, H);
+  return {ok: true, target, eps: target / M, epsAt: m => target / m};
+}
+// 주식 단위 확인: 기준 종가(가격지도 세션 종가) 이후 등록된 분할이 있거나, 현재가와 2.5배 넘게 차이 나면(미등록 분할 의심) 보류
+function reqEpsUnit(t, base, isSessionClose, live){
+  const M = (typeof PRICE_MAP_DATA !== 'undefined' && PRICE_MAP_DATA._meta) || {};
+  const sd = M.session_date || '';
+  const sp = ((M.corpSplits || {})[t] || []).filter(x => isSessionClose && x && x[0] > sd);
+  if(sp.length) return {ok: false, why: `기준 종가(${sd}) 뒤 분할 ${sp.map(x => x[0] + ' ×' + x[1]).join(', ')} — 분할 전 가격`};
+  if(v2num(live) && live > 0 && v2num(base) && base > 0){ const q = base / live; if(q > 2.5 || q < 0.4) return {ok: false, why: `기준 종가 $${base.toFixed(2)}와 현재가 $${live.toFixed(2)}가 ${q > 1 ? q.toFixed(1) : (1 / q).toFixed(1)}배 차이(분할 등 단위 확인 필요)`}; }
+  return {ok: true};
+}
+function reqEpsDefaults(pm){ return {P: v2num(pm.currentPrice) ? pm.currentPrice.toFixed(2) : '', r: '10', H: '3', M: '25'}; }
+function reqEpsOutHtml(t){
+  const pm = pmData(t); const r = (typeof results !== 'undefined' && results) ? results[t] : null; if(!pm) return '';
+  const s = REQ_EPS_STATE[t] || reqEpsDefaults(pm);
+  const P = reqEpsNum(s.P), rp = reqEpsNum(s.r), H = reqEpsNum(s.H), Mv = reqEpsNum(s.M);
+  const sd = ((PRICE_MAP_DATA._meta || {}).session_date) || '?';
+  const isSess = v2num(pm.currentPrice) && v2num(P) && Math.abs(P - Number(pm.currentPrice.toFixed(2))) < 0.005;
+  const unit = reqEpsUnit(t, P, isSess, r && v2num(r.price) ? r.price : null);
+  const c = reqEpsCompute(P, rp, H, Mv, unit);
+  if(!c.ok) return `<div class="req-out" data-ok="0" style="margin-top:6px;font-size:13px;font-weight:700;color:#876000;">산출 보류 — ${esc(c.reason)}</div>`;
+  const f2 = v => '$' + v.toFixed(2);
+  const pers = REQ_EPS_PERS.map(m => `<span style="white-space:nowrap;${m === Mv ? 'font-weight:800;' : ''}">${m}배 → ${f2(c.epsAt(m))}</span>`).join(' · ');
+  let gap = '';
+  try{
+    const tr = ((typeof ESTIMATES_DATA !== 'undefined' && ESTIMATES_DATA[t]) || {}).trend || [];
+    const f1 = tr.find(x => x.period === '+1y');
+    if(f1 && v2num(f1.epsAvg) && f1.endDate && sd !== '?'){
+      const e0 = new Date(sd + 'T00:00:00Z'); if(Number.isInteger(H)) e0.setUTCFullYear(e0.getUTCFullYear() + H); else e0.setTime(e0.getTime() + H * 365.25 * 86400000);
+      const end = e0.toISOString().slice(0, 10);
+      const yrs = (Date.parse(end) - Date.parse(f1.endDate)) / (365.25 * 86400000);
+      gap = `<div class="sub" style="font-size:10.5px;margin-top:3px;">비교 참고: 공급자 +1y 전망 EPS ${f2(f1.epsAvg)}(회계연도 말 ${esc(f1.endDate)}) — 요구 EPS 시점 ${esc(end)}과 약 ${yrs.toFixed(1)}년 차이라 같은 시점 비교 아님</div>`;
+    }
+  }catch(e){}
+  return `<div class="req-out" data-ok="1" data-eps="${c.eps.toFixed(2)}" data-target="${c.target.toFixed(2)}" style="margin-top:6px;font-size:12.5px;">
+      ${H}년 뒤 목표 주가 <b>${f2(c.target)}</b> = ${f2(P)} × (1 + ${rp}%)^${H} → 말기 PER ${Mv}배일 때 요구 EPS <b style="font-size:14px;">${f2(c.eps)}</b></div>
+    <div style="font-size:11.5px;margin-top:4px;"><span class="sub">말기 PER별 요구 EPS</span> ${pers}</div>${gap}`;
+}
+function v2ReqEps(r, pm){
+  const t = r.ticker; const s = REQ_EPS_STATE[t] || reqEpsDefaults(pm);
+  const sd = ((PRICE_MAP_DATA._meta || {}).session_date) || '?';
+  const inp = (k, label, unit, w) => `<label style="display:flex;flex-direction:column;font-size:10.5px;min-width:0;flex:1 1 ${w}px;" class="sub">${label}<span style="display:flex;align-items:center;gap:2px;min-width:0;"><input type="number" inputmode="decimal" step="any" data-k="${k}" aria-label="${label}" value="${esc(s[k])}" oninput="v2ReqEpsInput('${t}')" style="width:100%;min-width:0;box-sizing:border-box;font-size:13px;padding:3px 4px;"><span>${unit}</span></span></label>`;
+  return v2card('', '요구 EPS 계산기(참고)', v2badge('판정 미사용', 'neutral'), `
+    <div id="reqEps_${t}" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;min-width:0;">
+      ${inp('P', `기준 종가(${esc(sd)})`, '$', 96)}${inp('r', '목표 연수익률', '%', 60)}${inp('H', '기간', '년', 48)}${inp('M', '말기 PER', '배', 56)}</div>
+    <div id="reqEpsOut_${t}">${reqEpsOutHtml(t)}</div>
+    <div class="sub" style="font-size:10.5px;line-height:1.5;margin-top:4px;">요구 EPS = 기준 종가 × (1+연수익률)^기간 ÷ 말기 PER · 배당·세금·비용 제외 · 이 가격에서 원하는 수익을 얻으려면 기간 끝에 필요한 주당이익(예측·확률·적정 배수 아님) · 판정·행동·알림에 쓰지 않음</div>`);
+}
+function v2ReqEpsInput(t){
+  const box = document.getElementById('reqEps_' + t); if(!box) return;
+  const s = {}; box.querySelectorAll('input[data-k]').forEach(i => { s[i.getAttribute('data-k')] = i.value; });
+  REQ_EPS_STATE[t] = s;
+  const o = document.getElementById('reqEpsOut_' + t); if(o) o.innerHTML = reqEpsOutHtml(t);
+}
+
+// ===== [P0-5 격리] GPT 참고의견 — 별도 원장(GPT_OPINION_LEDGER_DATA)만 읽음, 엔진 판정·행동·목록 묶음·알림과 무관 =====
+const GPT_OPINION_SHOW = !!(typeof window !== 'undefined' && window.__GPT_OPINION_SHOW);   // 공개 노출은 봄이 결정 후 켬(기본 꺼짐)
+function gptOpRecords(t){
+  const D = (typeof GPT_OPINION_LEDGER_DATA !== 'undefined') ? GPT_OPINION_LEDGER_DATA : null;
+  return D && Array.isArray(D.records) ? D.records.filter(x => x.ticker === t).sort((a, b) => a.version - b.version) : [];
+}
+function gptOpToday(){
+  const M = (typeof PRICE_MAP_DATA !== 'undefined' && PRICE_MAP_DATA._meta) || {};
+  let d = M.session_date || '';
+  try{ for(const k in (PRICES_DATA || {})){ const x = (PRICES_DATA[k].dates || []).slice(-1)[0]; if(x && x > d) d = x; } }catch(e){}
+  return d;
+}
+// 저장 의견이 아직 유효한지: 새 실적·분할·실적 분기 변경이면 '갱신 필요'(지난 의견을 최신 판단으로 재사용 금지)
+function gptOpStatus(rec, pm){
+  if(!rec) return {state: 'none', why: ['의견 없음']};
+  const why = [], b = rec.basisSnapshot || {};
+  const M = (typeof PRICE_MAP_DATA !== 'undefined' && PRICE_MAP_DATA._meta) || {};
+  const known = JSON.stringify(b.splitsKnown || []);
+  const sp = ((M.corpSplits || {})[rec.ticker] || []).filter(x => x[0] > rec.priceSession && JSON.stringify(b.splitsKnown || []).indexOf(x[0]) < 0);
+  if(sp.length) why.push(`의견 뒤 분할(${sp.map(x => x[0] + ' ×' + x[1]).join(', ')}) — 주당 단위 변경`);
+  const today = gptOpToday();
+  if(b.nextEarningsDate && today && today >= b.nextEarningsDate) why.push(`의견 뒤 실적 발표(${b.nextEarningsDate})`);
+  const te = pm && pm.ttmEpsSelection && (pm.ttmEpsSelection.endDates || []).slice(-1)[0];
+  if(te && b.ttmLastEnd && te !== b.ttmLastEnd) why.push(`가격지도 실적 분기 변경(${b.ttmLastEnd} → ${te})`);
+  if(why.length) return {state: 'stale', why};
+  const sess = M.session_date || '';
+  return {state: 'ok', why: [], old: !!(sess && sess !== rec.priceSession), sess};
+}
+function gptOpLatest(t){ const rs = gptOpRecords(t); return rs.length ? rs[rs.length - 1] : null; }
+function gptOpTone(j){ return j === '매수 검토에 적합' ? 'good' : j === '비싼 편' ? 'bad' : 'neutral'; }
+function gptOpCard(t, pm){
+  if(!GPT_OPINION_SHOW) return '';
+  const rs = gptOpRecords(t), rec = rs.length ? rs[rs.length - 1] : null, st = gptOpStatus(rec, pm);
+  const md = d => String(d || '').slice(5).replace('-', '/');
+  const title = `GPT 참고의견 · ${rec ? md(rec.priceSession) : '—'} 종가 기준`;
+  if(!rec) return v2card('', 'GPT 참고의견', v2badge('의견 없음', 'neutral'), '<div class="sub">이 종목의 GPT 참고의견 기록이 없어요.</div>');
+  const badge = st.state === 'stale' ? v2badge('갱신 필요', 'warn') : v2badge(rec.judgment, rec.judgment === '판단 보류' ? 'neutral' : gptOpTone(rec.judgment));
+  let body = '';
+  if(st.state === 'stale') body += `<div class="gptop-stale" style="font-size:12px;font-weight:700;color:#876000;margin-top:6px;">갱신 필요 — ${esc(st.why.join(' · '))}. 아래는 지난 의견이며 지금 판단이 아니에요.</div>`;
+  if(rec.judgment === '판단 보류') body += `<div style="font-size:12.5px;margin-top:6px;">판단 보류 — ${esc(rec.holdReason || '')}</div>`;
+  else body += `<div style="font-size:12.5px;margin-top:6px;${st.state === 'stale' ? 'opacity:.6;' : ''}"><b>${esc(rec.judgment)}</b> · 당시 종가 $${rec.closeAtOpinion.toFixed(2)}는 GPT 기준가격 약 $${Math.round(rec.refPrice).toLocaleString()}보다 ${Math.abs(Math.round(rec.gapPct))}% ${rec.gapPct < 0 ? '낮음' : '높음'}</div>
+      <div class="sub" style="font-size:10.5px;line-height:1.5;">기준가격 = EPS $${rec.eps.value.toFixed(2)}(${esc(rec.eps.period)} · ${esc(rec.eps.basis)}) × PER ${Number(rec.per).toFixed(2)}배(${esc(rec.perReason)})</div>`;
+  if(st.state === 'ok' && st.old) body += `<div class="sub" style="font-size:10.5px;color:#7a5c00;">${md(rec.priceSession)} 종가 기준 의견 — 이후 시세 변화(현재 세션 ${md(st.sess)})는 반영 안 됨, 오늘 의견 아님</div>`;
+  body += `<div class="sub" style="font-size:10px;margin-top:4px;">${esc(rec.opinionId)} · 작성 ${esc(rec.author)} · 의견일 ${esc(rec.opinionDate)} · 엔진 판정·행동·알림과 별개(합산 안 함)</div>`;
+  if(rs.length > 1) body += `<details style="margin-top:4px;"><summary class="sub" style="font-size:10.5px;">이전 의견 ${rs.length - 1}개</summary>${rs.slice(0, -1).reverse().map(x => `<div class="sub" style="font-size:10.5px;">v${x.version} ${esc(x.opinionDate)} · ${esc(x.judgment)}${x.refPrice != null ? ' · 기준 $' + Math.round(x.refPrice) : ''} · ${esc(x.changeReason || '')}</div>`).join('')}</details>`;
+  return v2card('', title, badge, body);
+}
+function gptOpTableHtml(){
+  const D = (typeof GPT_OPINION_LEDGER_DATA !== 'undefined') ? GPT_OPINION_LEDGER_DATA : null;
+  if(!D || !Array.isArray(D.records)) return '<div class="sub">GPT 참고의견 원장 없음</div>';
+  const P = (typeof PRICE_MAP_DATA !== 'undefined') ? PRICE_MAP_DATA : {tickers: {}};
+  const ts = Array.from(new Set(D.records.map(x => x.ticker)));
+  const rows = ts.map(t => { const rec = gptOpLatest(t), st = gptOpStatus(rec, (P.tickers || {})[t]);
+    const j = st.state === 'stale' ? '갱신 필요' : rec.judgment;
+    return `<tr class="gptop-row" data-t="${esc(t)}"><td><b>${esc(t)}</b></td><td>${esc(j)}</td><td class="n">$${rec.closeAtOpinion.toFixed(2)}</td><td class="n">${rec.refPrice != null ? '$' + Math.round(rec.refPrice).toLocaleString() : '—'}</td><td class="n">${rec.gapPct != null ? (rec.gapPct >= 0 ? '+' : '−') + Math.abs(Math.round(rec.gapPct)) + '%' : '—'}</td><td class="sub" style="white-space:normal;font-size:10.5px;">${esc(st.state === 'stale' ? st.why.join(' · ') : (rec.holdReason || rec.perReason || ''))}</td></tr>`; }).join('');
+  return `<table class="rl-tbl" style="font-size:11.5px;"><thead><tr><td class="sub">종목</td><td class="sub">의견</td><td class="sub n">당시 종가</td><td class="sub n">기준가</td><td class="sub n">차이</td><td class="sub">이유·보류 사유</td></tr></thead><tbody>${rows}</tbody></table>
+    <div class="sub" style="font-size:10.5px;margin-top:4px;">GPT 주관 배수 기반 참고의견(별도 원장) · 엔진의 적극·분할 행동과 다른 출력이라 합산하지 않음 · 비교율 ±10%는 반올림 전 값으로 분류</div>`;
+}
 function v2Summary(r, pm, pd){
   const veto = pmHasCashflowVeto(pm), comp = v2compass(r);
   const cell = (k, v, tone) => `<div style="min-width:0;border-radius:10px;padding:7px 6px;background:${(V2_TONE[tone] || V2_TONE.neutral)[0]};text-align:center;"><div class="sub" style="font-size:10.5px;">${esc(k)}</div><div style="font-weight:800;font-size:12.5px;color:${(V2_TONE[tone] || V2_TONE.neutral)[1]};overflow-wrap:anywhere;">${esc(v)}</div></div>`;
@@ -4499,7 +4627,7 @@ function tabV2Glance(r){
   const {pm, pd} = x;
   return `<div style="max-width:100%;overflow-wrap:anywhere;">${v2Verdict(r, pm, pd)}${v2PriceGuide(pm, pd)}
     ${v2CardForecast(r)}${v2CardEarnings(r)}${v2CardCash(r, pm)}${v2CardRisk(r, pm, pd)}
-    ${v2FairBars(pm, pd)}${v2PerSlider(r, pm)}${v2Summary(r, pm, pd)}
+    ${v2FairBars(pm, pd)}${v2PerSlider(r, pm)}${v2ReqEps(r, pm)}${gptOpCard(r.ticker, pm)}${v2Summary(r, pm, pd)}
     <div class="sub" style="font-size:10.5px;margin-top:8px;">142 판단 엔진(기존 모델) 결과와 차트는 ② 근거 → "01 판단·차트"에 그대로 있어요.</div></div>`;
 }
 
@@ -7428,12 +7556,17 @@ function pvStockTypeV2(t, fin, fund, est){
   }
   const epsLast10 = epsArr.slice(-10);
   const epsMedian10Y = pvMedian(epsLast10);
-  const ntmEpsEst = (est && est.trend && est.trend[0] && typeof est.trend[0].epsAvg === 'number') ? est.trend[0].epsAvg : null;
+  // [P0-6] 공급자 trend에서 당해 회계연도(period '0y')를 명시적으로 고름 — 이 값은 NTM이 아니라 당해 회계연도 예상 EPS
+  const fy0Est = (est && Array.isArray(est.trend)) ? (est.trend.find(x => x && x.period === '0y') || null) : null;
+  const fy0End = (fy0Est && fy0Est.endDate) ? fy0Est.endDate : '결산일 미상';
+  const ntmEpsEst = (fy0Est && typeof fy0Est.epsAvg === 'number') ? fy0Est.epsAvg : null;   // 변수명은 기존 유지(의미: 당해 회계연도 예상 EPS)
   const peakCheckEps = ntmEpsEst != null ? ntmEpsEst : ttmEps;
   let peakSuspect = false, peakSuspectDetail = null;
   if(peakCheckEps != null && epsMedian10Y != null && epsMedian10Y > 0 && peakCheckEps > 3 * epsMedian10Y){
     peakSuspect = true;
-    peakSuspectDetail = `${ntmEpsEst != null ? 'NTM' : 'TTM'} EPS $${peakCheckEps.toFixed(2)}가 과거 ${epsLast10.length}년 EPS 중앙값 $${epsMedian10Y.toFixed(2)}의 3배 초과`;
+    peakSuspectDetail = ntmEpsEst != null
+      ? `당해 회계연도 예상 EPS $${peakCheckEps.toFixed(2)} · ${fy0End} 결산이 과거 ${epsLast10.length}년 EPS 중앙값 $${epsMedian10Y.toFixed(2)}의 3배 초과`
+      : `TTM EPS $${peakCheckEps.toFixed(2)}가 과거 ${epsLast10.length}년 EPS 중앙값 $${epsMedian10Y.toFixed(2)}의 3배 초과`;
   }
 
   // WO8-B 4차 반려 수정(결정#1 최종, 2026-10-16 사용자 지시) -- 경기순환형 판정을
@@ -7451,11 +7584,11 @@ function pvStockTypeV2(t, fin, fund, est){
   const cyclical = cyclicalReasons.length > 0;
 
   const ntmPerForType = (fund && typeof fund.forwardPE === 'number') ? fund.forwardPE : null;
-  const nextFyGrowthPct = (est && est.trend && est.trend[0] && typeof est.trend[0].epsGrowth === 'number') ? est.trend[0].epsGrowth*100 : null;
+  const nextFyGrowthPct = (fy0Est && typeof fy0Est.epsGrowth === 'number') ? fy0Est.epsGrowth*100 : null;   // [P0-6] 당해 회계연도(0y) 성장률
   const highGrowthReasons = [];
   if(!baseEffectGuard){
     if(ntmPerForType != null && ntmPerForType > 40) highGrowthReasons.push(`NTM PER ${ntmPerForType.toFixed(1)}배(기준 40 초과)`);
-    if(nextFyGrowthPct != null && nextFyGrowthPct > 30) highGrowthReasons.push(`다음 회계연도 성장률 ${nextFyGrowthPct.toFixed(1)}%(기준 30% 초과)`);
+    if(nextFyGrowthPct != null && nextFyGrowthPct > 30) highGrowthReasons.push(`당해 회계연도 예상 EPS 성장률 ${nextFyGrowthPct.toFixed(1)}% · ${fy0End} 결산(기준 30% 초과)`);
   }
   const highGrowth = highGrowthReasons.length > 0;
 
@@ -19954,6 +20087,12 @@ if(!_scanCacheIsFresh) scanAll();
   const ACT_COL = {'적극 모아가기':'#1e6b3a','분할매수':'#2f7d4f','관망':'#5b6472','신규 추격 금지':'#a3402a'};
   const ACT_OPEN_DEFAULT = {'적극 모아가기':true,'분할매수':true};
   const grpOpen = {};
+  // [P0-5 격리 ②] 첫 화면 접기: 최종 행동 '적극 모아가기' 묶음만 펼치고 나머지는 버튼 하나로. 열림 상태는 재조회·재그리기 후에도 유지.
+  const RL_FOLD_FIRST = true;
+  let rlRestOpen = false, rlGptOpen = false;
+  window.__rlGptOpen = function(v){ rlGptOpen = !!v; };
+  window.rlRestToggle = function(){ rlRestOpen = !rlRestOpen; renderGlance(); try{ const b = document.querySelector('#rlGlance .rl-rest-btn'); if(b) b.focus(); }catch(e){} };
+  window.rlGrpKey = function(ev, el){ if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); el.click(); } };
   const RL_WHY = {};
   // [2026-12-10 P0-3 ①] 목록 빨간 점: 한 번 터치(클릭)하면 행 아래에 실제 경고·근거를 펼친다(행 클릭=상세 열기와 분리).
   window.rlToggleWhy = function(el, t){
@@ -20001,19 +20140,31 @@ if(!_scanCacheIsFresh) scanAll();
     const pxTxt = cacheN ? `현재가 캐시 ${E(String(cacheDate||'?').slice(5).replace('-','/'))} 종가(실시간 조회 실패 ${cacheN}종목${live ? ` · 실시간 ${live}종목` : ''})`
       : live ? `현재가 실시간·최근 종가(${live}종목 조회됨)` : `현재가 ${E(String(closeDate||'').slice(5).replace('-','/'))} 종가`;
     let body='';
+    const nAggr = rows.filter(r => r.act === '적극 모아가기').length, nRest = rows.length - nAggr;
+    const folded = RL_FOLD_FIRST && !rlRestOpen;
     for(const a of ACT_ORDER.concat(['기타'])){
+      if(folded && a !== '적극 모아가기') continue;
       const g = rows.filter(r => a==='기타' ? !ACT_ORDER.includes(r.act) : r.act===a).sort((x,y)=>(x.ratio??9)-(y.ratio??9));
       if(!g.length) continue;
       const open = (a in grpOpen) ? grpOpen[a] : !!ACT_OPEN_DEFAULT[a];
-      body += `<tr class="rl-grp" data-g="${E(a)}"><td colspan="4"><span class="rl-act" style="background:${ACT_COL[a]||'#5b6472'}">${E(a)}</span> ${g.length}종목 <span class="sub" style="font-weight:400;">${open?'▾':'▸ '+g.map(r=>r.t).join(' ')}</span></td></tr>`;
-      if(open) body += g.map(r=>`<tr class="rl-r" onclick="openDetail('${E(r.t)}')"><td><b>${E(r.t)}</b>${r.actNote?' <span class="sub" style="font-size:10px;white-space:nowrap;">('+E(r.actNote)+')</span>':''}${r.check?' <span class="rl-mc" role="button" tabindex="0" title="'+E((pmModelCheckExplain((RL_WHY[r.t]||{}).pm,(RL_WHY[r.t]||{}).pd)||{text:'현재가/적정가가 정상 범위(0.5~2배) 밖 - 모델 점검 필요'}).text)+'" onclick="event.stopPropagation();rlToggleWhy(this,\''+E(r.t)+'\')" style="color:#b3261e;font-size:10.5px;font-weight:700;display:inline-block;min-height:22px;line-height:22px;cursor:pointer;white-space:nowrap;">⚠ 모델 점검</span>':''}${r.risk?' <span class="rl-dot" role="button" tabindex="0" title="'+E('사업 경고: '+pmBizRiskExplain((RL_WHY[r.t]||{}).pm).text)+'" onclick="event.stopPropagation();rlToggleWhy(this,\''+E(r.t)+'\')" style="color:#b3261e;display:inline-block;min-width:22px;min-height:22px;text-align:center;cursor:pointer;">●</span>':''}${eps.has(r.t)?' <span title="EPS 전망 자료 갱신 멈춤" style="color:#876000">⏳</span>':''}</td>
+      body += `<tr class="rl-grp" data-g="${E(a)}" tabindex="0" role="button" aria-expanded="${open}" onkeydown="rlGrpKey(event,this)"><td colspan="4"><span class="rl-act" style="background:${ACT_COL[a]||'#5b6472'}">${E(a)}</span> ${g.length}종목 <span class="sub" style="font-weight:400;">${open?'▾':'▸ '+g.map(r=>r.t).join(' ')}</span></td></tr>`;
+      if(open) body += g.map(r=>`<tr class="rl-r" tabindex="0" onkeydown="rlGrpKey(event,this)" onclick="openDetail('${E(r.t)}')"><td><b>${E(r.t)}</b>${r.actNote?' <span class="sub" style="font-size:10px;white-space:nowrap;">('+E(r.actNote)+')</span>':''}${r.check?' <span class="rl-mc" role="button" tabindex="0" title="'+E((pmModelCheckExplain((RL_WHY[r.t]||{}).pm,(RL_WHY[r.t]||{}).pd)||{text:'현재가/적정가가 정상 범위(0.5~2배) 밖 - 모델 점검 필요'}).text)+'" onclick="event.stopPropagation();rlToggleWhy(this,\''+E(r.t)+'\')" style="color:#b3261e;font-size:10.5px;font-weight:700;display:inline-block;min-height:22px;line-height:22px;cursor:pointer;white-space:nowrap;">⚠ 모델 점검</span>':''}${r.risk?' <span class="rl-dot" role="button" tabindex="0" title="'+E('사업 경고: '+pmBizRiskExplain((RL_WHY[r.t]||{}).pm).text)+'" onclick="event.stopPropagation();rlToggleWhy(this,\''+E(r.t)+'\')" style="color:#b3261e;display:inline-block;min-width:22px;min-height:22px;text-align:center;cursor:pointer;">●</span>':''}${eps.has(r.t)?' <span title="EPS 전망 자료 갱신 멈춤" style="color:#876000">⏳</span>':''}</td>
         <td class="n">${r.price!=null?'$'+r.price.toFixed(2):'-'}</td><td class="n">${r.fair!=null?'$'+Math.round(r.fair).toLocaleString():'-'}</td>
         <td class="n" style="color:${r.ratio!=null&&r.ratio<1?'#2f7d4f':'#a3402a'}">${r.ratio!=null?((r.ratio-1)*100>=0?'+':'')+((r.ratio-1)*100).toFixed(0)+'%':'-'}</td></tr>`).join('');
+    }
+    if(RL_FOLD_FIRST){
+      if(folded && !nAggr) body += `<tr class="rl-none"><td colspan="4" class="sub" style="font-size:11.5px;">오늘 최종 행동 '적극 모아가기' 종목 없음</td></tr>`;
+      const lbl = rlRestOpen ? '나머지 접기 ▴' : (nAggr ? `나머지 ${nRest}종목 보기 ▾` : `전체 ${rows.length}종목 보기 ▾`);
+      body += `<tr class="rl-rest"><td colspan="4" style="padding-top:6px;"><button type="button" class="rl-rest-btn" data-n="${rlRestOpen ? 0 : (nAggr ? nRest : rows.length)}" aria-expanded="${rlRestOpen}" onclick="rlRestToggle()" style="width:100%;min-height:36px;border:1px solid #c9ced6;border-radius:8px;background:#eef0f3;color:#1f2a37;font-weight:700;font-size:12.5px;cursor:pointer;">${lbl}</button></td></tr>`;
+    }
+    let gptHtml = '';
+    if(typeof GPT_OPINION_SHOW !== 'undefined' && GPT_OPINION_SHOW){
+      try{ gptHtml = `<details id="gptOpTable" ${rlGptOpen ? 'open' : ''} ontoggle="window.__rlGptOpen&&window.__rlGptOpen(this.open)" style="margin-top:8px;"><summary style="font-weight:700;font-size:12.5px;cursor:pointer;">GPT 참고의견 · ${E(String((GPT_OPINION_LEDGER_DATA.records[0]||{}).priceSession||'?').slice(5).replace('-','/'))} 종가 기준(전체 표)</summary>${gptOpTableHtml()}</details>`; }catch(e){ gptHtml=''; }
     }
     const lagWarn = lagDays > 5 ? `<div style="margin:4px 0 2px;padding:5px 8px;border-radius:6px;background:#fdecea;color:#b3261e;font-size:11.5px;font-weight:700;">⚠ 적정가가 ${E(sd)} 기준이라 오래됐어요(가격지도 갱신 멈춤) — 행동은 현재가로만 다시 고른 값</div>` : '';
     card.innerHTML = `<h2 style="margin-bottom:2px;">39종목 한눈표 <span style="font-weight:400;font-size:11.5px;color:var(--sub);">${pxTxt} · 적정가 미국 ${E(sd)} 세션</span></h2>${lagWarn}
       <table class="rl-tbl"><thead><tr><td class="sub">종목</td><td class="sub n">현재가</td><td class="sub n">적정가</td><td class="sub n">괴리</td></tr></thead><tbody>${body}</tbody></table>
-      <div class="sub" style="margin-top:6px;font-size:11px;">종목을 누르면 상세 · 묶음 제목을 누르면 펼치기/접기 · ⚠ 모델 점검 필요 · ● 사업 경고 · ⏳ EPS 전망 갱신 멈춤</div>`;
+      <div class="sub" style="margin-top:6px;font-size:11px;">종목을 누르면 상세 · 묶음 제목을 누르면 펼치기/접기 · ⚠ 모델 점검 필요 · ● 사업 경고 · ⏳ EPS 전망 갱신 멈춤</div>${gptHtml}`;
     card.querySelectorAll('tr.rl-grp').forEach(tr=>tr.onclick=()=>{ const a=tr.getAttribute('data-g'); const cur=(a in grpOpen)?grpOpen[a]:!!ACT_OPEN_DEFAULT[a]; grpOpen[a]=!cur; renderGlance(); });
   }
   function renderChanges(){
