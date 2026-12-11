@@ -1086,8 +1086,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "kind": "independent_value_dcf_scenario_engine",
       "asOf": "2026-12-12",
       "valuationAnchorDate": "2026-10-25",
-      "runId": "AMAT_REAL_20261212T081747211851",
-      "scenarioFamilyId": "AMAT_SCEN_FAMILY_20261212T081747159925",
+      "runId": "AMAT_REAL_20261212T084943473740",
+      "scenarioFamilyId": "AMAT_SCEN_FAMILY_20261212T084943440237",
       "engineVersion": "amat_calc_engine v4 (2026-09-18, 모델 채택 검토) -- D&A/CapEx 비율 곡선을 FY2025 실측 대조로 조정(min(0.60,0.20+0.10*(i+1)) -> min(0.45,0.19+0.065*i)), 계산 결과가 달라짐(v3 대비). 과거 실행은 각자 저장된 code_snapshots로 그 시점 값 그대로 재현 가능.",
       "isReplayFixture": false,
       "px": 224.7397336113285,
@@ -1098,21 +1098,21 @@ const INDEPENDENT_VALUATION_DATA = {
           "growthY1": 0.3665326197526564,
           "roic": 0.18,
           "ntmValue": 47071582620.0,
-          "runId": "AMAT_REAL_20261212T081747172947"
+          "runId": "AMAT_REAL_20261212T084943453177"
         },
         "base": {
           "px": 224.7397336113285,
           "growthY1": 0.43677465017708883,
           "roic": 0.22,
           "ntmValue": 49491139600.0,
-          "runId": "AMAT_REAL_20261212T081747211851"
+          "runId": "AMAT_REAL_20261212T084943473740"
         },
         "optimistic": {
           "px": 238.38765237787254,
           "growthY1": 0.5070166806015213,
           "roic": 0.26,
           "ntmValue": 51910696580.0,
-          "runId": "AMAT_REAL_20261212T081747229114"
+          "runId": "AMAT_REAL_20261212T084943495251"
         }
       },
       "priorDeliveredPx": 129.13,
@@ -1281,7 +1281,7 @@ const INDEPENDENT_VALUATION_DATA = {
           "commercial_paper": null
         }
       },
-      "changeReasonVsPrevious": "실적 전망(향후 12개월 전망, 1년차 성장률) 상향 갱신 (42.3%→43.7%); 순부채 신규 분기 자료로 추정 갱신(기준일 2026-07-26→2026-10-25, $-2.79B→$-3.00B) -- accession 대조 불가로 완전히 확정하지는 않음; 시장가 변동($296.90→$309.87); 발행주식수 변경(793.6M주→787.1M주)",
+      "changeReasonVsPrevious": "직전 실행과 입력값 동일(변경 없음)",
       "summaryCard": {
         "fairValueRangeLow": 210.10998176772674,
         "fairValueRangeHigh": 238.38765237787254,
@@ -1291,7 +1291,7 @@ const INDEPENDENT_VALUATION_DATA = {
         "currentPriceNote": "이 실행이 계산 당시 비교한 가격(위 asOf 시점) -- 화면을 여는 시점의 실시간 가격과 다를 수 있음",
         "diffVsCurrentPricePct": 37.87948848114495,
         "diffVsCurrentPriceLabel": "높음",
-        "inputChangeSummary": "실적 전망(향후 12개월 전망, 1년차 성장률) 상향 갱신 (42.3%→43.7%); 순부채 신규 분기 자료로 추정 갱신(기준일 2026-07-26→2026-10-25, $-2.79B→$-3.00B) -- accession 대조 불가로 완전히 확정하지는 않음; 시장가 변동($296.90→$309.87); 발행주식수 변경(793.6M주→787.1M주)",
+        "inputChangeSummary": "직전 실행과 입력값 동일(변경 없음)",
         "dataStatusLevel": "확인_필요",
         "dataStatusLabel": "일부 자료 확인 필요",
         "dataStatusDetail": "자료 반영 대기 -- 사유: 예상 다음 실적 발표일이 지남. 이 실행을 최신 평가처럼 표시하지 말고 과거 참고값으로 분리해야 한다.",
@@ -1806,7 +1806,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "updateStatus": {
         "attemptStatus": "SUCCESS",
         "failureType": null,
-        "attemptedAt": "2026-12-12T08:17:47.216227",
+        "attemptedAt": "2026-12-12T08:49:43.479762",
         "dataAsOf": "2026-12-11",
         "holdPrice": false,
         "reason": ""

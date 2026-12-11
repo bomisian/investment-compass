@@ -5326,18 +5326,6 @@ const FINANCIALS_DATA = {
   "AMAT": {
     "annual": [
       {
-        "period": "2018",
-        "revenue": 16705000000,
-        "netIncome": 3038000000,
-        "opIncome": 4491000000,
-        "eps": 2.96,
-        "ocf": 3787000000,
-        "capex": -622000000,
-        "fcf": 3165000000,
-        "endDate": "2018-10-28",
-        "_fcfIsProxy": true
-      },
-      {
         "period": "2019",
         "revenue": 14608000000.0,
         "netIncome": 2706000000.0,
@@ -5456,6 +5444,18 @@ const FINANCIALS_DATA = {
         "specialIncomeCharges": -181000000.0,
         "restructuring": 181000000.0,
         "stockComp": 668000000.0
+      },
+      {
+        "period": "2026",
+        "revenue": 34446000000,
+        "netIncome": 10088000000,
+        "opIncome": 11087000000,
+        "eps": 12.62,
+        "ocf": 8868000000,
+        "capex": -2672000000,
+        "fcf": 6196000000,
+        "_fcfIsProxy": true,
+        "endDate": "2026-10-25"
       }
     ],
     "quarterly": [
@@ -5664,10 +5664,6 @@ const FINANCIALS_DATA = {
     "_quarterly_verified_source": "SEC Company Facts",
     "sharesOutstanding": [
       {
-        "date": "2020-12-04",
-        "shares": 914344189.0
-      },
-      {
         "date": "2021-01-31",
         "shares": 917660832.0
       },
@@ -5758,17 +5754,17 @@ const FINANCIALS_DATA = {
       {
         "date": "2026-07-26",
         "shares": 793597443.0
+      },
+      {
+        "date": "2026-12-04",
+        "shares": 787127571.0
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796739826.0535626,
-    "_updated_label": "2026-12-08 23:24",
+    "_fetched_at": 1797032957.5054991,
+    "_updated_label": "2026-12-12 08:49",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
-    "_special_items_version": 1,
-    "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797010940.0028949,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-10-31",
@@ -5795,23 +5791,62 @@ const FINANCIALS_DATA = {
       "period": "Q4'26",
       "endDate": "2026-10-31"
     },
-    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 1칸(Q 2025-10-26 eps)",
+      "같은 기간 날짜 변경 + 값 빔 → 기존 행 유지(Q 2026-10-31(새 2026-10-25 eps 빔))"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 11,
+        "q_rev": 11,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-10-31",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-10-25",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 11,
+        "q_rev": 11,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-10-31",
+        "currency": "USD"
+      }
+    },
+    "_special_items_version": 1,
+    "_yahoo_enrich_version": 4,
+    "_yahoo_verified_at": 1797032963.2452853,
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "QQQ": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797030547.9475265,
-    "_updated_label": "2026-12-12 08:09"
+    "_fetched_at": 1797032957.5054991,
+    "_updated_label": "2026-12-12 08:49"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797030547.9475265,
-    "_updated_label": "2026-12-12 08:09"
+    "_fetched_at": 1797032957.5054991,
+    "_updated_label": "2026-12-12 08:49"
   },
   "ORCL": {
     "annual": [
