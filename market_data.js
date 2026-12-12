@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
+      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
+      "datetime": 1797054295,
+      "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
+      "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
+    },
+    {
       "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
       "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters",
       "source": "Reuters",
@@ -262,15 +271,6 @@ const MARKET_DATA = {
       "datetime": 1797026951,
       "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
       "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
-    },
-    {
-      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-      "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "datetime": 1797026504,
-      "headlineKo": "이란 전쟁 억제를 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 로이터 통신",
-      "summaryKo": "이란 전쟁을 억제하기 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 최신"
     },
     {
       "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797069302.671637,
+  "_news_last_success_at": 1797073062.8509197,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797069295.461626,
-  "_updated_label": "2026-12-12 18:55",
-  "_last_attempt_at": 1797069295.461626,
-  "_last_success_at": 1797069295.461626,
+  "_fetched_at": 1797073054.746069,
+  "_updated_label": "2026-12-12 19:58",
+  "_last_attempt_at": 1797073054.746069,
+  "_last_success_at": 1797073054.746069,
   "_collection_status": "ok",
   "_collection_errors": []
 };
