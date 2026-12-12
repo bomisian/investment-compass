@@ -2,11 +2,11 @@
 const FUNDAMENTAL_WINDOW_SCORES_DATA = {
   "schemaVersion": 1,
   "scoringVersion": "fundamental-window-v1",
-  "generatedAt": 1797096518.7417886,
+  "generatedAt": 1797098952.550467,
   "records": {
     "MSFT": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -74,7 +74,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "GOOGL": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -142,7 +142,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "AMZN": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -240,7 +240,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "META": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -338,7 +338,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "AAPL": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -406,7 +406,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "TSLA": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -476,7 +476,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "ORCL": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": false,
       "windows": {
         "7": {
@@ -559,7 +559,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "CRM": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -635,7 +635,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "PLTR": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -733,7 +733,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "NVDA": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": false,
       "windows": {
         "7": {
@@ -816,7 +816,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "AMD": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -914,7 +914,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "AVGO": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": false,
       "windows": {
         "7": {
@@ -997,7 +997,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "QCOM": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1067,7 +1067,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "ARM": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1135,7 +1135,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "MRVL": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1248,7 +1248,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "INTC": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1346,7 +1346,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "TSM": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1459,7 +1459,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "ASML": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1557,7 +1557,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "AMAT": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1729,7 +1729,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "LRCX": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1871,7 +1871,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "KLAC": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -1990,7 +1990,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "MU": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2088,7 +2088,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "SNDK": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2230,7 +2230,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "WDC": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2372,7 +2372,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "ANET": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2470,7 +2470,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "COHR": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2612,7 +2612,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "LITE": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2754,7 +2754,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "GEV": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2852,7 +2852,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "CEG": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -2950,7 +2950,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "VST": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3048,7 +3048,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "ETN": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3116,7 +3116,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "PWR": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3184,7 +3184,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "HUBB": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3252,7 +3252,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "VRT": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3350,7 +3350,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "MOD": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3418,7 +3418,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "STX": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3511,56 +3511,12 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
             "changePercentagePoints": 22.361874949285877,
             "periodKind": "quarter"
           }
-        },
-        {
-          "ticker": "STX",
-          "category": "Growth",
-          "eventType": "official_revenue_growth",
-          "direction": 1,
-          "baseScore": 2,
-          "periodEnd": "2026-07-03",
-          "periodKind": "annual",
-          "filedAt": "2026-08-04",
-          "effectiveAt": 1785801600.0,
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm",
-          "form": "10-K",
-          "summary": "2026-07-03 기준(10-K, 2026-08-04 공시) 매출이 전년 동기 대비 +34.1% 변했어요.",
-          "evidence": {
-            "metric": "revenue",
-            "current": 12195000000.0,
-            "previous": 9097000000.0,
-            "changePct": 34.05518302737167,
-            "periodKind": "annual"
-          }
-        },
-        {
-          "ticker": "STX",
-          "category": "Margin",
-          "eventType": "official_operating_margin_expansion",
-          "direction": 1,
-          "baseScore": 2,
-          "periodEnd": "2026-07-03",
-          "periodKind": "annual",
-          "filedAt": "2026-08-04",
-          "effectiveAt": 1785801600.0,
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm",
-          "form": "10-K",
-          "summary": "2026-07-03 기준(10-K, 2026-08-04 공시) 영업이익률이 전년 동기 대비 +12.8%p 변했어요(매출총이익 데이터가 없어 영업이익률로 대체).",
-          "evidence": {
-            "metric": "operating_margin",
-            "currentOpIncome": 4094000000,
-            "currentRevenue": 12195000000.0,
-            "previousOpIncome": 1890000000,
-            "previousRevenue": 9097000000.0,
-            "changePercentagePoints": 12.795055684974791,
-            "periodKind": "annual"
-          }
         }
       ]
     },
     "EME": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3628,7 +3584,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "FIX": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
@@ -3696,7 +3652,7 @@ const FUNDAMENTAL_WINDOW_SCORES_DATA = {
     },
     "BE": {
       "asOfDate": "2026-12-12",
-      "calculatedAt": 1797096518.7417886,
+      "calculatedAt": 1797098952.550467,
       "hasConfirmedEvidence": true,
       "windows": {
         "7": {
