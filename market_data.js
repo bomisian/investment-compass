@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+      "datetime": 1797026951,
+      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
+      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
+    },
+    {
       "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
       "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
       "source": "Reuters",
@@ -262,15 +271,6 @@ const MARKET_DATA = {
       "datetime": 1797024959,
       "headlineKo": "예멘 후티 반군, 리야드 금융지구와 제다 항구 공격 위협 - 로이터 통신",
       "summaryKo": "예멘 후티 반군, 리야드 금융지구와 제다 항구 공격 위협 - 중앙일보"
-    },
-    {
-      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-      "datetime": 1797021170,
-      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
-      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
     },
     {
       "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797031079.2934797,
+  "_news_last_success_at": 1797034882.4818428,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797031070.054542,
-  "_updated_label": "2026-12-12 08:18",
-  "_last_attempt_at": 1797031070.054542,
-  "_last_success_at": 1797031070.054542,
+  "_fetched_at": 1797034874.9806602,
+  "_updated_label": "2026-12-12 09:21",
+  "_last_attempt_at": 1797034874.9806602,
+  "_last_success_at": 1797034874.9806602,
   "_collection_status": "ok",
   "_collection_errors": []
 };
