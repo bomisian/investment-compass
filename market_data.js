@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+      "summary": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+      "datetime": 1797108859,
+      "headlineKo": "예멘 후티 반군, 제다 항구와 사우디 송유관 공격 주장 - 로이터 통신",
+      "summaryKo": "예멘 후티 반군, 제다 항구와 사우디 송유관 공격 주장 - 최신"
+    },
+    {
       "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
       "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797085801,
       "headlineKo": "주요 고객: 며칠 동안 401(k)를 볼 수 없었습니다. Norm Macdonald가 내가 이 모든 것을 이해하는 데 어떻게 도움이 되었는가",
       "summaryKo": "Principal Financial Group의 가동 중단으로 인해 고객의 계정이 잠겼으며 업계에서 누락된 보호 장치가 무엇인지에 대한 더 많은 질문이 제기되었습니다."
-    },
-    {
-      "headline": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
-      "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
-      "datetime": 1797084229,
-      "headlineKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활 다짐 - 로이터 통신",
-      "summaryKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활하겠다고 다짐 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797116066.46171,
+  "_news_last_success_at": 1797119863.4999192,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797116059.4411285,
-  "_updated_label": "2026-12-13 07:54",
-  "_last_attempt_at": 1797116059.4411285,
-  "_last_success_at": 1797116059.4411285,
+  "_fetched_at": 1797119855.354049,
+  "_updated_label": "2026-12-13 08:58",
+  "_last_attempt_at": 1797119855.354049,
+  "_last_success_at": 1797119855.354049,
   "_collection_status": "ok",
   "_collection_errors": []
 };
