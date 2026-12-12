@@ -26,21 +26,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "us10y": {
-      "current": 4.883000373840332,
+      "current": 4.882999897003174,
       "prevClose": 4.928999900817871,
-      "changeAbs": -0.04599952697753906,
-      "changePct": -0.9332426030259473,
+      "changeAbs": -0.046000003814697266,
+      "changePct": -0.9332522771417476,
       "pctRank": 94.7410358565737,
       "min5y": 1.4019999504089355,
       "max5y": 5.310999870300293,
       "high1y": 5.310999870300293,
-      "drawdown1y": -8.058736714594595,
-      "ma20": 4.9961000204086305,
-      "ma60": 5.057416677474976,
-      "chg1m": -0.11499977111816406,
-      "chg3m": -0.07799959182739258,
-      "chg1mPct": -2.3009157219446026,
-      "chg3mPct": -1.5722554397739095,
+      "drawdown1y": -8.058745692888136,
+      "ma20": 4.996099996566772,
+      "ma60": 5.057416669527689,
+      "chg1m": -0.11500024795532227,
+      "chg3m": -0.07800006866455078,
+      "chg1mPct": -2.3009252625037138,
+      "chg3mPct": -1.5722650514885133,
       "lastDate": "2026-12-11",
       "bars": 1255,
       "symbol": "^TNX",
@@ -141,21 +141,21 @@ const MARKET_DATA = {
       "digits": 0
     },
     "us30y": {
-      "current": 5.2669997215271,
+      "current": 5.267000198364258,
       "prevClose": 5.302999973297119,
-      "changeAbs": -0.03600025177001953,
-      "changePct": -0.6788657731717188,
+      "changeAbs": -0.03599977493286133,
+      "changePct": -0.6788567813338798,
       "pctRank": 94.5019920318725,
       "min5y": 1.812000036239624,
       "max5y": 5.664999961853027,
       "high1y": 5.664999961853027,
-      "drawdown1y": -7.025600053062342,
-      "ma20": 5.361000013351441,
-      "ma60": 5.409833343823751,
-      "chg1m": -0.08900022506713867,
-      "chg3m": -0.062000274658203125,
-      "chg1mPct": -1.6616920454551525,
-      "chg3mPct": -1.1634504541674842,
+      "drawdown1y": -7.025591635813244,
+      "ma20": 5.361000037193298,
+      "ma60": 5.409833351771037,
+      "chg1m": -0.08899974822998047,
+      "chg3m": -0.06199979782104492,
+      "chg1mPct": -1.6616831425955005,
+      "chg3mPct": -1.1634415062005383,
       "lastDate": "2026-12-11",
       "bars": 1255,
       "symbol": "^TYX",
@@ -187,7 +187,7 @@ const MARKET_DATA = {
       "digits": 0
     }
   },
-  "yieldSpread": 0.63800048828125,
+  "yieldSpread": 0.6380000114440918,
   "sector": {
     "groups": {
       "빅테크·SW": {
@@ -253,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1797026951,
       "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
       "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
+    },
+    {
+      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+      "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "datetime": 1797026504,
+      "headlineKo": "이란 전쟁 억제를 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 로이터 통신",
+      "summaryKo": "이란 전쟁을 억제하기 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 최신"
     },
     {
       "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797007150,
       "headlineKo": "짐 크레이머(Jim Cramer)가 시장의 '부정성이 이상할 정도로 높은 수준'이라고 느끼는 이유를 설명합니다.",
       "summaryKo": "Investing Club은 매주 평일 오전 10시 20분(ET)에 \"아침 모임\"을 개최합니다."
-    },
-    {
-      "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "datetime": 1797006224,
-      "headlineKo": "굴스비 시카고 연준 총재는 인플레이션이 '더 악화되고 있다'고 우려하고 있다.",
-      "summaryKo": "굴스비는 우려되는 부분으로 서비스 인플레이션과 인공지능 구축과 관련된 품목을 꼽았다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797054215.772522,
+  "_news_last_success_at": 1797058021.5242732,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797054207.4824347,
-  "_updated_label": "2026-12-12 14:44",
-  "_last_attempt_at": 1797054207.4824347,
-  "_last_success_at": 1797054207.4824347,
+  "_fetched_at": 1797058013.3902013,
+  "_updated_label": "2026-12-12 15:47",
+  "_last_attempt_at": 1797058013.3902013,
+  "_last_success_at": 1797058013.3902013,
   "_collection_status": "ok",
   "_collection_errors": []
 };
