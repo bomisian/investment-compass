@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "datetime": 1797073501,
+      "headlineKo": "스포츠 콤보부터 선거 계약까지 Kalshi의 대규모 블록 거래가 이루어지는 곳은 다음과 같습니다.",
+      "summaryKo": "CNBC 분석에 따르면 기관이 이벤트 관련 위험을 헤지하기 위해 플랫폼을 사용함에 따라 스포츠 계약과 관련된 Kalshi 대량 거래가 집중적으로 집중되어 있는 것으로 나타났습니다."
+    },
+    {
       "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
       "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
       "source": "Reuters",
@@ -262,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1797038200,
       "headlineKo": "나스닥, S&P 500, 기술주 매도 중단, 유가 하락으로 상승 마감 - Reuters",
       "summaryKo": "나스닥, S&P 500, 기술주 매도 중단, 원유 하락으로 상승 마감 Reuters"
+    },
+    {
+      "headline": "US stocks end mostly higher and bonds gain as oil drops - Reuters",
+      "summary": "US stocks end mostly higher and bonds gain as oil drops Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "datetime": 1797031958,
+      "headlineKo": "미국 주식은 유가 하락으로 대부분 상승하고 채권은 상승합니다 - Reuters",
+      "summaryKo": "미국 주식은 대부분 상승세로 마감하고 유가 하락으로 채권은 상승합니다 - 로이터"
     },
     {
       "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797014400,
       "headlineKo": "2026년 매주 사진 한 장 - 로이터",
       "summaryKo": "2026년 매주 사진 한 장 Reuters"
-    },
-    {
-      "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
-      "summary": "US Senate poised to pass spending bill to avert government shutdown Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "datetime": 1797010903,
-      "headlineKo": "미국 상원, 정부 폐쇄를 막기 위해 지출 법안 통과 준비 - 로이터",
-      "summaryKo": "미국 상원은 정부 폐쇄를 막기 위해 지출 법안을 통과시킬 준비가 되어 있습니다 - 최신"
-    },
-    {
-      "headline": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
-      "summary": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
-      "datetime": 1797007501,
-      "headlineKo": "직장 휴가 파티를 건너 뛰는 것이 무례합니까? 에티켓 전문가들은 '필수적 재미'라고 말한다",
-      "summaryKo": "전문가들에 따르면 사무실 휴일 파티는 지루해 보일 수 있지만 건너뛰면 결과가 발생할 수 있다고 합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797073062.8509197,
+  "_news_last_success_at": 1797077266.8120735,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797073054.746069,
-  "_updated_label": "2026-12-12 19:58",
-  "_last_attempt_at": 1797073054.746069,
-  "_last_success_at": 1797073054.746069,
+  "_fetched_at": 1797077257.182572,
+  "_updated_label": "2026-12-12 21:08",
+  "_last_attempt_at": 1797077257.182572,
+  "_last_success_at": 1797077257.182572,
   "_collection_status": "ok",
   "_collection_errors": []
 };
