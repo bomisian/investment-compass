@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "datetime": 1797076801,
+      "headlineKo": "미국 최대 중고차 경매가 카바나를 걱정하지 않는 이유",
+      "summaryKo": "2026년에는 거의 1,200만 대에 달하는 중고차가 경매를 통해 유통될 것입니다. 업계 최대 기업인 Manheim은 ​​경쟁업체를 물리치기 위해 투자하고 있습니다."
+    },
+    {
+      "headline": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "datetime": 1797076801,
+      "headlineKo": "'듄스데이' 티켓이 300달러라고요? '어벤져스'와 '듄' 개봉을 앞두고 영화 재판매 목록 급증",
+      "summaryKo": "'어벤져스: 둠스데이'와 '듄: 파트 3'의 개봉을 앞두고 기대감이 커지면서 일부 영화 관객들은 좌석을 찾기 위해 재판매 웹사이트로 눈을 돌리고 있다."
+    },
+    {
+      "headline": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "datetime": 1797076801,
+      "headlineKo": "사이버 공격으로 인해 회사에서는 직원을 채용하고 채용 경쟁을 벌이고 있습니다.",
+      "summaryKo": "보안 회사는 워싱턴에서 사이버 공격과 경고가 심화되는 동안 인력을 채용하기 위해 쉬지 않고 일하고 있습니다."
+    },
+    {
       "headline": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
       "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
       "source": "CNBC",
@@ -244,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1797073501,
       "headlineKo": "스포츠 콤보부터 선거 계약까지 Kalshi의 대규모 블록 거래가 이루어지는 곳은 다음과 같습니다.",
       "summaryKo": "CNBC 분석에 따르면 기관이 이벤트 관련 위험을 헤지하기 위해 플랫폼을 사용함에 따라 스포츠 계약과 관련된 Kalshi 대량 거래가 집중적으로 집중되어 있는 것으로 나타났습니다."
+    },
+    {
+      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+      "datetime": 1797073375,
+      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
+      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
     },
     {
       "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
@@ -282,15 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "미국 주식은 대부분 상승세로 마감하고 유가 하락으로 채권은 상승합니다 - 로이터"
     },
     {
-      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-      "datetime": 1797026951,
-      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
-      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
-    },
-    {
       "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
       "summary": "The agency first cleared Foundayo for weight management in April.",
       "source": "CNBC",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797018659,
       "headlineKo": "이란, 가스 부족과 독감 확산으로 인해 토요일에 두 번째 폐쇄 발표 - 로이터",
       "summaryKo": "이란, 가스 부족과 독감 확산으로 인해 토요일에 두 번째 폐쇄 발표 - 최신"
-    },
-    {
-      "headline": "Meta soars in a tough week for the market. What's going right there",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-      "datetime": 1797017002,
-      "headlineKo": "시장이 어려운 한 주에 메타가 급등했습니다. 거기 무슨 일이야?",
-      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "datetime": 1797015171,
-      "headlineKo": "이란에 대한 미국의 해군 봉쇄로 인해 테헤란의 석유 수입이 고갈되면서 상황이 확대될 수 있습니다.",
-      "summaryKo": "중동의 대규모 군사적 확대는 원유 가격을 하락시켰던 원유 공급 전망을 무너뜨릴 것입니다."
-    },
-    {
-      "headline": "One photo from every week of 2026 - Reuters",
-      "summary": "One photo from every week of 2026 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Z2YzVTVXWUJKRGpSMndQTHdoTFF5R0RhX2FfMWlEaHNtYWxoQ1lxWVJZZWk2WVVfWFFkVXBqc0ZuWWRwSFM0N1JDdGRVSzdTRUotSmp5ZjNSZ01RYzh1RkFzOE5FWmN3S2E4blZqd1NQRU9mSF9jbnF3?oc=5",
-      "datetime": 1797014400,
-      "headlineKo": "2026년 매주 사진 한 장 - 로이터",
-      "summaryKo": "2026년 매주 사진 한 장 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797077266.8120735,
+  "_news_last_success_at": 1797081074.74147,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797077257.182572,
-  "_updated_label": "2026-12-12 21:08",
-  "_last_attempt_at": 1797077257.182572,
-  "_last_success_at": 1797077257.182572,
+  "_fetched_at": 1797081064.4916415,
+  "_updated_label": "2026-12-12 22:11",
+  "_last_attempt_at": 1797081064.4916415,
+  "_last_success_at": 1797081064.4916415,
   "_collection_status": "ok",
   "_collection_errors": []
 };
