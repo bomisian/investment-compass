@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+      "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+      "datetime": 1797085801,
+      "headlineKo": "주요 고객: 며칠 동안 401(k)를 볼 수 없었습니다. Norm Macdonald가 내가 이 모든 것을 이해하는 데 어떻게 도움이 되었는가",
+      "summaryKo": "Principal Financial Group의 가동 중단으로 인해 고객의 계정이 잠겼으며 업계에서 누락된 보호 장치가 무엇인지에 대한 더 많은 질문이 제기되었습니다."
+    },
+    {
       "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
       "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797031958,
       "headlineKo": "미국 주식은 유가 하락으로 대부분 상승하고 채권은 상승합니다 - Reuters",
       "summaryKo": "미국 주식은 대부분 상승세로 마감하고 유가 하락으로 채권은 상승합니다 - 로이터"
-    },
-    {
-      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-      "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "datetime": 1797026504,
-      "headlineKo": "이란 전쟁 억제를 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 로이터 통신",
-      "summaryKo": "이란 전쟁을 억제하기 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797084964.7651768,
+  "_news_last_success_at": 1797088853.8752348,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797084954.5335586,
-  "_updated_label": "2026-12-12 23:16",
-  "_last_attempt_at": 1797084954.5335586,
-  "_last_success_at": 1797084954.5335586,
+  "_fetched_at": 1797088845.448713,
+  "_updated_label": "2026-12-13 00:21",
+  "_last_attempt_at": 1797088845.448713,
+  "_last_success_at": 1797088845.448713,
   "_collection_status": "ok",
   "_collection_errors": []
 };
