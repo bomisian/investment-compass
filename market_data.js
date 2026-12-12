@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "datetime": 1797080401,
+      "headlineKo": "Amazon의 Fauna는 '모두를 위한 로봇'을 만들고 싶어합니다. 휴머노이드는 아직 갈 길이 멀습니다.",
+      "summaryKo": "Fauna Robotics의 CEO인 Rob Cochran은 회사의 \"북극성\"은 모든 가정에 로봇을 두는 것이라고 말했습니다."
+    },
+    {
+      "headline": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+      "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+      "datetime": 1797080401,
+      "headlineKo": "16세 소년이 '밤새도록' AI 부업을 구축해 하루 만에 23,000달러를 벌었습니다.",
+      "summaryKo": "AI는 사업을 시작하는 것을 더 쉽게 만들지만 앞서나가는 것을 더 어렵게 만듭니다. 아이다호 주 보이시에 사는 십대 청소년인 에반 콕슨은 이 사실을 직접 알고 있습니다."
+    },
+    {
       "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana",
       "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
       "source": "CNBC",
@@ -318,43 +336,25 @@ const MARKET_DATA = {
       "summaryKo": "미국 주식은 대부분 상승세로 마감하고 유가 하락으로 채권은 상승합니다 - 로이터"
     },
     {
-      "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "summary": "The agency first cleared Foundayo for weight management in April.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "datetime": 1797025404,
-      "headlineKo": "FDA, Eli Lilly의 제2형 당뇨병 치료용 Foundayo 알약 승인, 비만 이외의 용도로 확대",
-      "summaryKo": "회사는 지난 4월 처음으로 체중 관리를 위해 파운데이요(Foundayo)를 승인했습니다."
-    },
-    {
-      "headline": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
-      "summary": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port Reuters",
+      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+      "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-      "datetime": 1797024959,
-      "headlineKo": "예멘 후티 반군, 리야드 금융지구와 제다 항구 공격 위협 - 로이터 통신",
-      "summaryKo": "예멘 후티 반군, 리야드 금융지구와 제다 항구 공격 위협 - 중앙일보"
-    },
-    {
-      "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
-      "summary": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
-      "datetime": 1797018659,
-      "headlineKo": "이란, 가스 부족과 독감 확산으로 인해 토요일에 두 번째 폐쇄 발표 - 로이터",
-      "summaryKo": "이란, 가스 부족과 독감 확산으로 인해 토요일에 두 번째 폐쇄 발표 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "datetime": 1797026504,
+      "headlineKo": "이란 전쟁 억제를 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 로이터 통신",
+      "summaryKo": "이란 전쟁을 억제하기 위한 미국 하원 투표로 유가 하락, 네타냐후 출발 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797081074.74147,
+  "_news_last_success_at": 1797084964.7651768,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797081064.4916415,
-  "_updated_label": "2026-12-12 22:11",
-  "_last_attempt_at": 1797081064.4916415,
-  "_last_success_at": 1797081064.4916415,
+  "_fetched_at": 1797084954.5335586,
+  "_updated_label": "2026-12-12 23:16",
+  "_last_attempt_at": 1797084954.5335586,
+  "_last_success_at": 1797084954.5335586,
   "_collection_status": "ok",
   "_collection_errors": []
 };
