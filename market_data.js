@@ -7,19 +7,19 @@ const MARKET_DATA = {
       "prevClose": 26.229999542236328,
       "changeAbs": -2.979999542236328,
       "changePct": -11.361035433637138,
-      "pctRank": 80.20667726550079,
+      "pctRank": 80.2390438247012,
       "min5y": 11.859999656677246,
       "max5y": 52.33000183105469,
       "high1y": 35.88999938964844,
       "drawdown1y": -35.21872277683607,
-      "ma20": 24.208499813079833,
-      "ma60": 19.773499981562296,
-      "chg1m": 4.549999237060547,
-      "chg3m": 6.049999237060547,
-      "chg1mPct": 24.33154572954858,
-      "chg3mPct": 35.17441260872719,
+      "ma20": 23.833499813079833,
+      "ma60": 19.573666667938234,
+      "chg1m": 5.760000228881836,
+      "chg3m": 6.149999618530273,
+      "chg1mPct": 32.93310637083896,
+      "chg3mPct": 35.96490924757329,
       "lastDate": "2026-12-11",
-      "bars": 1258,
+      "bars": 1255,
       "symbol": "^VIX",
       "label": "VIX (공포지수)",
       "unit": "",
@@ -309,6 +309,15 @@ const MARKET_DATA = {
       "summaryKo": "중동의 대규모 군사적 확대는 원유 가격을 하락시켰던 원유 공급 전망을 무너뜨릴 것입니다."
     },
     {
+      "headline": "One photo from every week of 2026 - Reuters",
+      "summary": "One photo from every week of 2026 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Z2YzVTVXWUJKRGpSMndQTHdoTFF5R0RhX2FfMWlEaHNtYWxoQ1lxWVJZZWk2WVVfWFFkVXBqc0ZuWWRwSFM0N1JDdGRVSzdTRUotSmp5ZjNSZ01RYzh1RkFzOE5FWmN3S2E4blZqd1NQRU9mSF9jbnF3?oc=5",
+      "datetime": 1797014400,
+      "headlineKo": "2026년 매주 사진 한 장 - 로이터",
+      "summaryKo": "2026년 매주 사진 한 장 Reuters"
+    },
+    {
       "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
       "summary": "US Senate poised to pass spending bill to avert government shutdown Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797007150,
       "headlineKo": "짐 크레이머(Jim Cramer)가 시장의 '부정성이 이상할 정도로 높은 수준'이라고 느끼는 이유를 설명합니다.",
       "summaryKo": "Investing Club은 매주 평일 오전 10시 20분(ET)에 \"아침 모임\"을 개최합니다."
-    },
-    {
-      "headline": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
-      "summary": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-      "datetime": 1797006447,
-      "headlineKo": "이스라엘 새 지도자, 트럼프에게 가자지구와 이란 외교에 관해 언급 - Reuters",
-      "summaryKo": "이스라엘 새 지도자, 트럼프에게 가자지구와 이란 외교에 관해 언급 -로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797042400.8397965,
+  "_news_last_success_at": 1797046181.0216234,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797042392.7894928,
-  "_updated_label": "2026-12-12 11:27",
-  "_last_attempt_at": 1797042392.7894928,
-  "_last_success_at": 1797042392.7894928,
+  "_fetched_at": 1797046172.6963844,
+  "_updated_label": "2026-12-12 12:30",
+  "_last_attempt_at": 1797046172.6963844,
+  "_last_success_at": 1797046172.6963844,
   "_collection_status": "ok",
   "_collection_errors": []
 };
