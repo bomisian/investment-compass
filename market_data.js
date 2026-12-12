@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": -7.776345147295438,
-        "ret3m": -10.36102718056613,
-        "ret6m": 0.6958411309971657,
-        "ret1y": -9.450708721832225,
+        "ret1m": -9.017492097136625,
+        "ret3m": -11.14525243015022,
+        "ret6m": 1.2666145756214053,
+        "ret1y": -9.875893800460013,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": -12.137254951486987,
-        "ret3m": -32.73256945456573,
-        "ret6m": -38.01624625340525,
-        "ret1y": 47.16064357564353,
+        "ret1m": -15.181043071509082,
+        "ret3m": -26.545757854323014,
+        "ret6m": -37.9602201986785,
+        "ret1y": 48.22472270516776,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 2.744292608972021,
-        "ret3m": -22.56815250106693,
-        "ret6m": -18.032283958431993,
-        "ret1y": 53.2975497257528,
+        "ret1m": -1.8093053174287332,
+        "ret3m": -11.06714335401473,
+        "ret6m": -18.58176220095088,
+        "ret1y": 56.28331401641044,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 3.2096688869358125,
-        "ret3m": -17.51019380901633,
-        "ret6m": -17.549548971731888,
-        "ret1y": 14.642519302411117,
+        "ret1m": -0.9393780998983248,
+        "ret3m": -12.58296508362643,
+        "ret6m": -19.205171422277058,
+        "ret1y": 11.522862337383488,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,22 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7896889135738719,
-    "corrPctRank": 68.25795644891123,
+    "corr60": 0.785135971673595,
+    "corrPctRank": 67.28033472803348,
     "corrMin5y": 0.036257837878636255,
     "corrMedian5y": 0.6870860331148898,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+      "summary": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+      "datetime": 1797038200,
+      "headlineKo": "나스닥, S&P 500, 기술주 매도 중단, 유가 하락으로 상승 마감 - Reuters",
+      "summaryKo": "나스닥, S&P 500, 기술주 매도 중단, 원유 하락으로 상승 마감 Reuters"
+    },
     {
       "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
       "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797006447,
       "headlineKo": "이스라엘 새 지도자, 트럼프에게 가자지구와 이란 외교에 관해 언급 - Reuters",
       "summaryKo": "이스라엘 새 지도자, 트럼프에게 가자지구와 이란 외교에 관해 언급 -로이터"
-    },
-    {
-      "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "datetime": 1797006224,
-      "headlineKo": "굴스비 시카고 연준 총재는 인플레이션이 '더 악화되고 있다'고 우려하고 있다.",
-      "summaryKo": "굴스비는 우려되는 부분으로 서비스 인플레이션과 인공지능 구축과 관련된 품목을 꼽았다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797038640.8785353,
+  "_news_last_success_at": 1797042400.8397965,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797038633.5797534,
-  "_updated_label": "2026-12-12 10:24",
-  "_last_attempt_at": 1797038633.5797534,
-  "_last_success_at": 1797038633.5797534,
+  "_fetched_at": 1797042392.7894928,
+  "_updated_label": "2026-12-12 11:27",
+  "_last_attempt_at": 1797042392.7894928,
+  "_last_success_at": 1797042392.7894928,
   "_collection_status": "ok",
   "_collection_errors": []
 };
