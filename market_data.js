@@ -237,13 +237,22 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen - Reuters",
-      "summary": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen Reuters",
+      "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "datetime": 1797107294,
+      "headlineKo": "트럼프, 베트남 무역협정 서명하고 G20 정상회담에서 중국 시과 만날 것으로 예상",
+      "summaryKo": "도널드 트럼프 대통령은 월요일 플로리다에서 열리는 G20 정상회담에서 베트남과 무역협정에 서명할 것으로 예상된다."
+    },
+    {
+      "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
+      "summary": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-      "datetime": 1797097200,
-      "headlineKo": "후티 반군 통신사, 사우디의 예멘 공습으로 55명 사망 보도 - 로이터",
-      "summaryKo": "후티 반군 통신사, 예멘에 대한 사우디 공습으로 55명 사망 보도 - 로이터통신"
+      "datetime": 1797100460,
+      "headlineKo": "사우디가 예멘 구금시설을 공격해 수십 명이 사망했다고 후티 반군이 운영하는 기관이 밝혔습니다.",
+      "summaryKo": "사우디가 예멘 구금시설을 공습해 수십 명이 사망했다고 후티 반군 기관이 로이터 통신을 통해 밝혔습니다."
     },
     {
       "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797084229,
       "headlineKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활 다짐 - 로이터 통신",
       "summaryKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활하겠다고 다짐 - 최신"
-    },
-    {
-      "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "datetime": 1797080401,
-      "headlineKo": "Amazon의 Fauna는 '모두를 위한 로봇'을 만들고 싶어합니다. 휴머노이드는 아직 갈 길이 멀습니다.",
-      "summaryKo": "Fauna Robotics의 CEO인 Rob Cochran은 회사의 \"북극성\"은 모든 가정에 로봇을 두는 것이라고 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797104687.2122061,
+  "_news_last_success_at": 1797108480.9050066,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797104679.1305437,
-  "_updated_label": "2026-12-13 04:45",
-  "_last_attempt_at": 1797104679.1305437,
-  "_last_success_at": 1797104679.1305437,
+  "_fetched_at": 1797108471.706773,
+  "_updated_label": "2026-12-13 05:48",
+  "_last_attempt_at": 1797108471.706773,
+  "_last_success_at": 1797108471.706773,
   "_collection_status": "ok",
   "_collection_errors": []
 };
