@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "datetime": 1797089594,
+      "headlineKo": "AI 자금 조달에 대한 두려움과 매파적인 연준 망치 주식. 우리가 사고 파는 것은 다음과 같습니다",
+      "summaryKo": "우리는 여러 트림 위치를 다듬고 다른 이름으로 딥을 선택적으로 구입했습니다."
+    },
+    {
+      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+      "datetime": 1797087223,
+      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
+      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
+    },
+    {
+      "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
+      "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
+      "datetime": 1797085898,
+      "headlineKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 로이터 통신",
+      "summaryKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 최신"
+    },
+    {
       "headline": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
       "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
       "source": "CNBC",
@@ -300,13 +327,13 @@ const MARKET_DATA = {
       "summaryKo": "CNBC 분석에 따르면 기관이 이벤트 관련 위험을 헤지하기 위해 플랫폼을 사용함에 따라 스포츠 계약과 관련된 Kalshi 대량 거래가 집중적으로 집중되어 있는 것으로 나타났습니다."
     },
     {
-      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+      "headline": "Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters",
+      "summary": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-      "datetime": 1797073375,
-      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
-      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
+      "datetime": 1797066104,
+      "headlineKo": "일본 팬들, 외로운 원숭이 펀치의 죽음을 꽃과 함께 애도하다 - 로이터",
+      "summaryKo": "일본 팬들은 꽃과 함께 외로운 원숭이 펀치의 죽음을 애도하고 있습니다."
     },
     {
       "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797054295,
       "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
       "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
-    },
-    {
-      "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
-      "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
-      "datetime": 1797053486,
-      "headlineKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 로이터 통신",
-      "summaryKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 최신"
-    },
-    {
-      "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-      "summary": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-      "datetime": 1797038200,
-      "headlineKo": "나스닥, S&P 500, 기술주 매도 중단, 유가 하락으로 상승 마감 - Reuters",
-      "summaryKo": "나스닥, S&P 500, 기술주 매도 중단, 원유 하락으로 상승 마감 Reuters"
-    },
-    {
-      "headline": "US stocks end mostly higher and bonds gain as oil drops - Reuters",
-      "summary": "US stocks end mostly higher and bonds gain as oil drops Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-      "datetime": 1797031958,
-      "headlineKo": "미국 주식은 유가 하락으로 대부분 상승하고 채권은 상승합니다 - Reuters",
-      "summaryKo": "미국 주식은 대부분 상승세로 마감하고 유가 하락으로 채권은 상승합니다 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797088853.8752348,
+  "_news_last_success_at": 1797092661.0730798,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797088845.448713,
-  "_updated_label": "2026-12-13 00:21",
-  "_last_attempt_at": 1797088845.448713,
-  "_last_success_at": 1797088845.448713,
+  "_fetched_at": 1797092651.8518631,
+  "_updated_label": "2026-12-13 01:24",
+  "_last_attempt_at": 1797092651.8518631,
+  "_last_success_at": 1797092651.8518631,
   "_collection_status": "ok",
   "_collection_errors": []
 };
