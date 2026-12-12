@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
+      "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
+      "datetime": 1797053486,
+      "headlineKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 로이터 통신",
+      "summaryKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 최신"
+    },
+    {
       "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
       "summary": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797007501,
       "headlineKo": "직장 휴가 파티를 건너 뛰는 것이 무례합니까? 에티켓 전문가들은 '필수적 재미'라고 말한다",
       "summaryKo": "전문가들에 따르면 사무실 휴일 파티는 지루해 보일 수 있지만 건너뛰면 결과가 발생할 수 있다고 합니다."
-    },
-    {
-      "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
-      "datetime": 1797007150,
-      "headlineKo": "짐 크레이머(Jim Cramer)가 시장의 '부정성이 이상할 정도로 높은 수준'이라고 느끼는 이유를 설명합니다.",
-      "summaryKo": "Investing Club은 매주 평일 오전 10시 20분(ET)에 \"아침 모임\"을 개최합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797058021.5242732,
+  "_news_last_success_at": 1797061785.4522498,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797058013.3902013,
-  "_updated_label": "2026-12-12 15:47",
-  "_last_attempt_at": 1797058013.3902013,
-  "_last_success_at": 1797058013.3902013,
+  "_fetched_at": 1797061777.04655,
+  "_updated_label": "2026-12-12 16:50",
+  "_last_attempt_at": 1797061777.04655,
+  "_last_success_at": 1797061777.04655,
   "_collection_status": "ok",
   "_collection_errors": []
 };
