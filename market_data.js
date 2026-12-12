@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
+      "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
+      "datetime": 1797094249,
+      "headlineKo": "이란 하메네이, 시아파 무슬림 최고 권위자 역할 요청 거부 - 로이터 통신",
+      "summaryKo": "이란 하메네이, 시아파 무슬림 최고 권위자 역할 요청 거부 - 최신"
+    },
+    {
+      "headline": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
+      "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
+      "datetime": 1797093871,
+      "headlineKo": "미국은 리야드가 이스라엘을 인정할 때까지 사우디의 최종 원자력 계약은 없을 것이라고 밝혔습니다 - 로이터",
+      "summaryKo": "리야드가 이스라엘을 인정할 때까지 최종 사우디 원자력 계약은 없을 것이라고 미국은 로이터 통신을 통해 밝혔습니다."
+    },
+    {
       "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters",
       "summary": "Trump to host Xi for dinner at end of G20 summit Reuters",
       "source": "Reuters",
@@ -262,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797089176,
       "headlineKo": "IMF가 최종 검토를 완료한 후 이집트는 23억 달러의 자금을 확보하게 되었습니다 - Reuters",
       "summaryKo": "IMF가 최종 검토를 완료한 후 이집트는 23억 달러에 대한 접근권을 확보했습니다."
+    },
+    {
+      "headline": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
+      "summary": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
+      "datetime": 1797087694,
+      "headlineKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망 - 로이터 통신",
+      "summaryKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망"
     },
     {
       "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797080401,
       "headlineKo": "16세 소년이 '밤새도록' AI 부업을 구축해 하루 만에 23,000달러를 벌었습니다.",
       "summaryKo": "AI는 사업을 시작하는 것을 더 쉽게 만들지만 앞서나가는 것을 더 어렵게 만듭니다. 아이다호 주 보이시에 사는 십대 청소년인 에반 콕슨은 이 사실을 직접 알고 있습니다."
-    },
-    {
-      "headline": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
-      "summary": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5",
-      "datetime": 1797080046,
-      "headlineKo": "우간다, 헬리콥터 추락 후 소말리아에 남아있는 항공 승무원 철수 예정 - 로이터 통신",
-      "summaryKo": "우간다, 헬리콥터 추락 후 소말리아에서 남은 항공 승무원 철수"
-    },
-    {
-      "headline": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
-      "summary": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
-      "datetime": 1797078674,
-      "headlineKo": "Alice 'Boss Huang'은 공식적으로 떠난 후 몇 달 동안 Megaspeed와 연계된 중국 회사를 운영했습니다. 그것은 잘 끝나지 않았습니다. - 로이터",
-      "summaryKo": "Alice 'Boss Huang'은 공식적으로 떠난 후 몇 달 동안 Megaspeed와 연계된 중국 회사를 운영했습니다. 그것은 잘 끝나지 않았습니다. 로이터"
-    },
-    {
-      "headline": "Eastern German state premier nominated to lead struggling centre-left SPD - Reuters",
-      "summary": "Eastern German state premier nominated to lead struggling centre-left SPD Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXRYTmpKMW9iaVJHaG9WYjdpdHoyYllDOEFqT2xQbHp2ZW94eTN6a0ZISHRKa3NpRXR2X3ZoN1JxelVHanRTVEJtQTVKeXRSUmltdTJQZDBfa1JDUGZ2UENHQmFUWFdEX1hLSzVZNGRldlpubzYtNXBCOEJmUXloUXJkd0xBeHREWDc0Y3NkTEJOcXZEdDUzSmRPUzdtQ2NzRkVka2c0MExJR2tOdGp1dm1R?oc=5",
-      "datetime": 1797077143,
-      "headlineKo": "동독 총리, 분투 중인 중도좌파 사민당 대표로 지명 - 로이터",
-      "summaryKo": "동독 총리, 분투 중인 중도좌파 사민당 대표로 지명 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797096490.7764647,
+  "_news_last_success_at": 1797100879.8100476,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797096475.2098303,
-  "_updated_label": "2026-12-13 02:28",
-  "_last_attempt_at": 1797096475.2098303,
-  "_last_success_at": 1797096475.2098303,
+  "_fetched_at": 1797100869.2041295,
+  "_updated_label": "2026-12-13 03:41",
+  "_last_attempt_at": 1797100869.2041295,
+  "_last_success_at": 1797100869.2041295,
   "_collection_status": "ok",
   "_collection_errors": []
 };
