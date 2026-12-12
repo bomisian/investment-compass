@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+      "summary": "Trump to host Xi for dinner at end of G20 summit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "datetime": 1797092637,
+      "headlineKo": "트럼프, G20 정상회담 말미 만찬에 시진핑 초대 - 로이터",
+      "summaryKo": "트럼프, G20 정상회담 말미 만찬에 시진핑 초대 - 최신"
+    },
+    {
       "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
       "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
       "source": "CNBC",
@@ -244,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1797089594,
       "headlineKo": "AI 자금 조달에 대한 두려움과 매파적인 연준 망치 주식. 우리가 사고 파는 것은 다음과 같습니다",
       "summaryKo": "우리는 여러 트림 위치를 다듬고 다른 이름으로 딥을 선택적으로 구입했습니다."
+    },
+    {
+      "headline": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
+      "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+      "datetime": 1797089176,
+      "headlineKo": "IMF가 최종 검토를 완료한 후 이집트는 23억 달러의 자금을 확보하게 되었습니다 - Reuters",
+      "summaryKo": "IMF가 최종 검토를 완료한 후 이집트는 23억 달러에 대한 접근권을 확보했습니다."
     },
     {
       "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
@@ -273,6 +291,15 @@ const MARKET_DATA = {
       "summaryKo": "Principal Financial Group의 가동 중단으로 인해 고객의 계정이 잠겼으며 업계에서 누락된 보호 장치가 무엇인지에 대한 더 많은 질문이 제기되었습니다."
     },
     {
+      "headline": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
+      "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
+      "datetime": 1797084229,
+      "headlineKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활 다짐 - 로이터 통신",
+      "summaryKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활하겠다고 다짐 - 최신"
+    },
+    {
       "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
       "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
       "source": "CNBC",
@@ -291,70 +318,43 @@ const MARKET_DATA = {
       "summaryKo": "AI는 사업을 시작하는 것을 더 쉽게 만들지만 앞서나가는 것을 더 어렵게 만듭니다. 아이다호 주 보이시에 사는 십대 청소년인 에반 콕슨은 이 사실을 직접 알고 있습니다."
     },
     {
-      "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-      "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-      "datetime": 1797076801,
-      "headlineKo": "미국 최대 중고차 경매가 카바나를 걱정하지 않는 이유",
-      "summaryKo": "2026년에는 거의 1,200만 대에 달하는 중고차가 경매를 통해 유통될 것입니다. 업계 최대 기업인 Manheim은 ​​경쟁업체를 물리치기 위해 투자하고 있습니다."
-    },
-    {
-      "headline": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-      "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-      "datetime": 1797076801,
-      "headlineKo": "'듄스데이' 티켓이 300달러라고요? '어벤져스'와 '듄' 개봉을 앞두고 영화 재판매 목록 급증",
-      "summaryKo": "'어벤져스: 둠스데이'와 '듄: 파트 3'의 개봉을 앞두고 기대감이 커지면서 일부 영화 관객들은 좌석을 찾기 위해 재판매 웹사이트로 눈을 돌리고 있다."
-    },
-    {
-      "headline": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-      "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-      "datetime": 1797076801,
-      "headlineKo": "사이버 공격으로 인해 회사에서는 직원을 채용하고 채용 경쟁을 벌이고 있습니다.",
-      "summaryKo": "보안 회사는 워싱턴에서 사이버 공격과 경고가 심화되는 동안 인력을 채용하기 위해 쉬지 않고 일하고 있습니다."
-    },
-    {
-      "headline": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-      "datetime": 1797073501,
-      "headlineKo": "스포츠 콤보부터 선거 계약까지 Kalshi의 대규모 블록 거래가 이루어지는 곳은 다음과 같습니다.",
-      "summaryKo": "CNBC 분석에 따르면 기관이 이벤트 관련 위험을 헤지하기 위해 플랫폼을 사용함에 따라 스포츠 계약과 관련된 Kalshi 대량 거래가 집중적으로 집중되어 있는 것으로 나타났습니다."
-    },
-    {
-      "headline": "Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters",
-      "summary": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters",
+      "headline": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
+      "summary": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
-      "datetime": 1797066104,
-      "headlineKo": "일본 팬들, 외로운 원숭이 펀치의 죽음을 꽃과 함께 애도하다 - 로이터",
-      "summaryKo": "일본 팬들은 꽃과 함께 외로운 원숭이 펀치의 죽음을 애도하고 있습니다."
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5",
+      "datetime": 1797080046,
+      "headlineKo": "우간다, 헬리콥터 추락 후 소말리아에 남아있는 항공 승무원 철수 예정 - 로이터 통신",
+      "summaryKo": "우간다, 헬리콥터 추락 후 소말리아에서 남은 항공 승무원 철수"
     },
     {
-      "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
-      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
+      "headline": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+      "summary": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
-      "datetime": 1797054295,
-      "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
-      "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+      "datetime": 1797078674,
+      "headlineKo": "Alice 'Boss Huang'은 공식적으로 떠난 후 몇 달 동안 Megaspeed와 연계된 중국 회사를 운영했습니다. 그것은 잘 끝나지 않았습니다. - 로이터",
+      "summaryKo": "Alice 'Boss Huang'은 공식적으로 떠난 후 몇 달 동안 Megaspeed와 연계된 중국 회사를 운영했습니다. 그것은 잘 끝나지 않았습니다. 로이터"
+    },
+    {
+      "headline": "Eastern German state premier nominated to lead struggling centre-left SPD - Reuters",
+      "summary": "Eastern German state premier nominated to lead struggling centre-left SPD Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXRYTmpKMW9iaVJHaG9WYjdpdHoyYllDOEFqT2xQbHp2ZW94eTN6a0ZISHRKa3NpRXR2X3ZoN1JxelVHanRTVEJtQTVKeXRSUmltdTJQZDBfa1JDUGZ2UENHQmFUWFdEX1hLSzVZNGRldlpubzYtNXBCOEJmUXloUXJkd0xBeHREWDc0Y3NkTEJOcXZEdDUzSmRPUzdtQ2NzRkVka2c0MExJR2tOdGp1dm1R?oc=5",
+      "datetime": 1797077143,
+      "headlineKo": "동독 총리, 분투 중인 중도좌파 사민당 대표로 지명 - 로이터",
+      "summaryKo": "동독 총리, 분투 중인 중도좌파 사민당 대표로 지명 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797092661.0730798,
+  "_news_last_success_at": 1797096490.7764647,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797092651.8518631,
-  "_updated_label": "2026-12-13 01:24",
-  "_last_attempt_at": 1797092651.8518631,
-  "_last_success_at": 1797092651.8518631,
+  "_fetched_at": 1797096475.2098303,
+  "_updated_label": "2026-12-13 02:28",
+  "_last_attempt_at": 1797096475.2098303,
+  "_last_success_at": 1797096475.2098303,
   "_collection_status": "ok",
   "_collection_errors": []
 };
