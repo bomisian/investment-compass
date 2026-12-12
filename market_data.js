@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797065544.0171747,
+  "_news_last_success_at": 1797069302.671637,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797065536.954691,
-  "_updated_label": "2026-12-12 17:52",
-  "_last_attempt_at": 1797065536.954691,
-  "_last_success_at": 1797065536.954691,
+  "_fetched_at": 1797069295.461626,
+  "_updated_label": "2026-12-12 18:55",
+  "_last_attempt_at": 1797069295.461626,
+  "_last_success_at": 1797069295.461626,
   "_collection_status": "ok",
   "_collection_errors": []
 };
