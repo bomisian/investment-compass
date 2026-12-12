@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen - Reuters",
+      "summary": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+      "datetime": 1797097200,
+      "headlineKo": "후티 반군 통신사, 사우디의 예멘 공습으로 55명 사망 보도 - 로이터",
+      "summaryKo": "후티 반군 통신사, 예멘에 대한 사우디 공습으로 55명 사망 보도 - 로이터통신"
+    },
+    {
       "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
       "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797080401,
       "headlineKo": "Amazon의 Fauna는 '모두를 위한 로봇'을 만들고 싶어합니다. 휴머노이드는 아직 갈 길이 멀습니다.",
       "summaryKo": "Fauna Robotics의 CEO인 Rob Cochran은 회사의 \"북극성\"은 모든 가정에 로봇을 두는 것이라고 말했습니다."
-    },
-    {
-      "headline": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-      "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-      "datetime": 1797080401,
-      "headlineKo": "16세 소년이 '밤새도록' AI 부업을 구축해 하루 만에 23,000달러를 벌었습니다.",
-      "summaryKo": "AI는 사업을 시작하는 것을 더 쉽게 만들지만 앞서나가는 것을 더 어렵게 만듭니다. 아이다호 주 보이시에 사는 십대 청소년인 에반 콕슨은 이 사실을 직접 알고 있습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797100879.8100476,
+  "_news_last_success_at": 1797104687.2122061,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797100869.2041295,
-  "_updated_label": "2026-12-13 03:41",
-  "_last_attempt_at": 1797100869.2041295,
-  "_last_success_at": 1797100869.2041295,
+  "_fetched_at": 1797104679.1305437,
+  "_updated_label": "2026-12-13 04:45",
+  "_last_attempt_at": 1797104679.1305437,
+  "_last_success_at": 1797104679.1305437,
   "_collection_status": "ok",
   "_collection_errors": []
 };
