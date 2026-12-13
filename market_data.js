@@ -255,6 +255,15 @@ const MARKET_DATA = {
       "summaryKo": "앞으로 고통이 있을 수 있지만 그 과정을 계속 유지해야 할 이유가 너무 많습니다."
     },
     {
+      "headline": "Iran says five tankers hit naval mines in Strait of Hormuz - Reuters",
+      "summary": "Iran says five tankers hit naval mines in Strait of Hormuz Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+      "datetime": 1797181895,
+      "headlineKo": "이란, 유조선 5척이 호르무즈 해협 기뢰 공격했다고 밝혔습니다.",
+      "summaryKo": "이란, 유조선 5척이 호르무즈 해협 기뢰 공격했다고 밝혔습니다."
+    },
+    {
       "headline": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
       "summary": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797167844,
       "headlineKo": "교황 레오, 뉴욕 대주교 등 교황권 첫 추기경 7명 임명 - 로이터",
       "summaryKo": "교황 레오, 뉴욕 대주교 등 교황권 첫 추기경 7명 임명"
-    },
-    {
-      "headline": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
-      "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-      "datetime": 1797167823,
-      "headlineKo": "우크라이나 젤렌스키 총리, 동맹국들에게 러시아의 강화되는 공격을 무시하지 말 것을 촉구 - 로이터",
-      "summaryKo": "우크라이나 젤렌스키 총리, 동맹국들에 러시아의 공격 강화를 무시하지 말 것을 촉구 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797186321.1553137,
+  "_news_last_success_at": 1797190619.6930482,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797186309.8799808,
-  "_updated_label": "2026-12-14 03:25",
-  "_last_attempt_at": 1797186309.8799808,
-  "_last_success_at": 1797186309.8799808,
+  "_fetched_at": 1797190611.5495927,
+  "_updated_label": "2026-12-14 04:37",
+  "_last_attempt_at": 1797190611.5495927,
+  "_last_success_at": 1797190611.5495927,
   "_collection_status": "ok",
   "_collection_errors": []
 };
