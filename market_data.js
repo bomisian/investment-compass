@@ -237,11 +237,38 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "datetime": 1797169075,
+      "headlineKo": "헤지펀드는 2026년 주식시장의 급격한 위험 가격 조정에 대한 초기 힌트를 제공했습니다.",
+      "summaryKo": "엄청난 주식 매도와 높은 시장 변동성으로 인해 일부 투자 전문가들은 대규모 헤지 펀드 움직임을 변동 요인으로 자세히 살펴보고 있습니다."
+    },
+    {
+      "headline": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+      "summary": "What exactly happens in your brain when you ask \"Chat\" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
+      "datetime": 1797166801,
+      "headlineKo": "AI를 사용하면 생각하는 방식이 바뀔 수 있다고 신경과학자는 말합니다. '뇌가 하는 일을 통제해야 합니다.'",
+      "summaryKo": "무엇을 입을지 같은 간단한 작업에도 \"채팅\"으로 도움을 요청할 때 뇌에서는 정확히 어떤 일이 발생하나요? 인지 신경과학자 아담 그린(Adam Green)이 몇 가지 답을 제시합니다."
+    },
+    {
+      "headline": "AI is changing how shoppers find gifts this holiday season",
+      "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "datetime": 1797166801,
+      "headlineKo": "AI는 이번 휴가 시즌에 쇼핑객이 선물을 찾는 방식을 바꾸고 있습니다.",
+      "summaryKo": "더 많은 소비자가 인공 지능을 사용하여 쇼핑함에 따라 소매업체 및 제품과 상호 작용하는 방식이 변화하고 있습니다."
+    },
+    {
       "headline": "Explainer: What to expect from this week's G20 summit - Reuters",
       "summary": "Explainer: What to expect from this week's G20 summit Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-      "datetime": 1797162113,
+      "datetime": 1797165225,
       "headlineKo": "설명: 이번 주 G20 정상회담에서 기대할 사항 - 로이터",
       "summaryKo": "설명: 이번 주 G20 정상회담에서 기대할 사항 Reuters"
     },
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797092637,
       "headlineKo": "트럼프, G20 정상회담 말미 만찬에 시진핑 초대 - 로이터",
       "summaryKo": "트럼프, G20 정상회담 말미 만찬에 시진핑 초대 - 최신"
-    },
-    {
-      "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-      "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-      "datetime": 1797089594,
-      "headlineKo": "AI 자금 조달에 대한 두려움과 매파적인 연준 망치 주식. 우리가 사고 파는 것은 다음과 같습니다",
-      "summaryKo": "우리는 여러 트림 위치를 다듬고 다른 이름으로 딥을 선택적으로 구입했습니다."
-    },
-    {
-      "headline": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
-      "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
-      "datetime": 1797089176,
-      "headlineKo": "IMF가 최종 검토를 완료한 후 이집트는 23억 달러의 자금을 확보하게 되었습니다 - Reuters",
-      "summaryKo": "IMF가 최종 검토를 완료한 후 이집트는 23억 달러에 대한 접근권을 확보했습니다."
-    },
-    {
-      "headline": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-      "summary": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
-      "datetime": 1797087694,
-      "headlineKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망 - 로이터 통신",
-      "summaryKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797166545.3428655,
+  "_news_last_success_at": 1797170848.8100939,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797166536.1436956,
-  "_updated_label": "2026-12-13 21:56",
-  "_last_attempt_at": 1797166536.1436956,
-  "_last_success_at": 1797166536.1436956,
+  "_fetched_at": 1797170838.427697,
+  "_updated_label": "2026-12-13 23:07",
+  "_last_attempt_at": 1797170838.427697,
+  "_last_success_at": 1797170838.427697,
   "_collection_status": "ok",
   "_collection_errors": []
 };
