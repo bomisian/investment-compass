@@ -318,24 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망"
     },
     {
-      "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-      "datetime": 1797087223,
-      "headlineKo": "이스라엘 가자지구 공습으로 사망한 10명 중 팔레스타인 농구선수 - 로이터",
-      "summaryKo": "가자 지구에서 이스라엘 공습으로 사망한 10명 중 팔레스타인 농구 선수 - 최신"
-    },
-    {
-      "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
-      "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
-      "datetime": 1797085898,
-      "headlineKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 로이터 통신",
-      "summaryKo": "만자문을 든 총잡이가 밀워키 모스크에서 1명을 살해한 후 총에 맞아 사망 - 최신"
-    },
-    {
       "headline": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
       "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
       "source": "CNBC",
@@ -343,18 +325,36 @@ const MARKET_DATA = {
       "datetime": 1797085801,
       "headlineKo": "주요 고객: 며칠 동안 401(k)를 볼 수 없었습니다. Norm Macdonald가 내가 이 모든 것을 이해하는 데 어떻게 도움이 되었는가",
       "summaryKo": "Principal Financial Group의 가동 중단으로 인해 고객의 계정이 잠겼으며 업계에서 누락된 보호 장치가 무엇인지에 대한 더 많은 질문이 제기되었습니다."
+    },
+    {
+      "headline": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
+      "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
+      "datetime": 1797084229,
+      "headlineKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활 다짐 - 로이터 통신",
+      "summaryKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활하겠다고 다짐 - 최신"
+    },
+    {
+      "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "datetime": 1797080401,
+      "headlineKo": "Amazon의 Fauna는 '모두를 위한 로봇'을 만들고 싶어합니다. 휴머노이드는 아직 갈 길이 멀습니다.",
+      "summaryKo": "Fauna Robotics의 CEO인 Rob Cochran은 회사의 \"북극성\"은 모든 가정에 로봇을 두는 것이라고 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797119863.4999192,
+  "_news_last_success_at": 1797124133.8648489,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797119855.354049,
-  "_updated_label": "2026-12-13 08:58",
-  "_last_attempt_at": 1797119855.354049,
-  "_last_success_at": 1797119855.354049,
+  "_fetched_at": 1797124124.6042666,
+  "_updated_label": "2026-12-13 10:09",
+  "_last_attempt_at": 1797124124.6042666,
+  "_last_success_at": 1797124124.6042666,
   "_collection_status": "ok",
   "_collection_errors": []
 };

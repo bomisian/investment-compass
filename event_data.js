@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1797122223.054597,
+  "generatedAt": 1797124124.3144267,
   "events": [
     {
       "id": "15d8e282510a0eec3382",
@@ -904,6 +904,81 @@ const EVENT_DATA = {
         "신규 주식 수·행사가격",
         "조달 자금 사용처",
         "완전희석 주식수와 EPS"
+      ]
+    },
+    {
+      "id": "e394e737c8d8b0f0de8f",
+      "schemaVersion": 1,
+      "eventType": "long_term_supply",
+      "eventLabel": "장기 공급계약",
+      "primaryTicker": "TSLA",
+      "relatedTickers": [
+        "TSLA"
+      ],
+      "relatedEntities": [
+        {
+          "name": "Tesla",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+      "headlineKo": "\"6주 동안 이 주식을 보유했던 입찰이 사라졌습니다\": SpaceX 회담이 끝나자 Tesla는 한 달 만에 11% 하락했습니다",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=1643e6feb62941d4231c0b4d489088fdd241a0055fb2eb650d671f059f1a3338",
+        "publishedAt": 1797095953,
+        "collectedAt": 1797121770.4654684
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "“6주 동안 이 주식을 보유했던 입찰이 사라졌습니다”: SpaceX 회담이 끝나자 Tesla는 한 달 만에 11% 하락 | TIKR.com 일반 투자 \"6주 동안 이 주식을 보유한 입찰이 사라졌습니다\": SpaceX가 Dav를 종료하면서 Tesla는 한 달 만에 11% 하락했습니다.",
+        "Canva 주요 내용을 통해 Pexels에서 Trevor Cokley와 Bl∡ke가 찍은 공군 사진 Tesla 주가는 지난달 11% 하락했습니다.",
+        "스페이스X와의 합병 협상이 종료됐다고 7일 밝혔다."
+      ],
+      "marketInterpretation": [
+        "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: 11%, $3.26, $3.12 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "TSLA의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "TSLA에 대한 장기 공급계약 · 매출 가시성 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "오랫동안 공급하기로 한 계약입니다. 계약 기간 전체 금액이 한 번에 매출로 잡히는 것은 아닙니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: 11%, $3.26, $3.12 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "TSLA의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "TSLA",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "계약 기간·최소구매 조건",
+        "연도별 매출 인식",
+        "수주잔고·취소 조건"
       ]
     },
     {
@@ -17882,99 +17957,6 @@ const EVENT_DATA = {
         }
       ],
       "watch": []
-    },
-    {
-      "id": "3335b2af92649a1fc453",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "TSM",
-      "relatedTickers": [
-        "AMD",
-        "MU",
-        "NVDA",
-        "ORCL",
-        "TSM"
-      ],
-      "relatedEntities": [],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "positive",
-      "expectedHorizon": "중기 투자 사이클",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Revenue of NT$561.91 billion",
-      "headlineKo": "Taiwan Semiconductor Manufacturing Company Limited, 2026년 11월 순수익 NT$5,619.1억 보고",
-      "source": {
-        "name": "Fintel",
-        "url": "https://finnhub.io/api/news?id=126e89637357b307d146aca669937520a27edcbf9c00a66c2bf83a63a2bfa553",
-        "publishedAt": 1796907512,
-        "collectedAt": 1797121770.4654684
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "AI 데이터센터·반도체·전력·에너지저장 등으로 자금 공급 범위가 넓어지는 내용입니다.",
-        "구체적인 투자 규모와 집행 시점은 원문 확인이 필요합니다.",
-        "대출·투자은행·자본시장 조달 등 여러 방식의 자금 공급이 포함될 수 있습니다."
-      ],
-      "marketInterpretation": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "aiInference": [
-        "이 기사는 TSM의 사업과 관련된 'Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Revenue of NT$561.91 billion' 이슈입니다. 기사에 나온 전망은 아직 회사가 공시한 실적이 아니므로, 뉴스 → 매출·EPS·영업이익률 → 주가 반영 순서로 확인해야 합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI에 돈을 대는 주체가 많아졌다는 뜻입니다.",
-        "반도체뿐 아니라 전력·가스·배터리·핵심광물 기업도 수혜를 받을 수 있습니다.",
-        "투자금액보다 실제 매출·현금흐름으로 돌아오는지가 더 중요합니다."
-      ],
-      "whyItMatters": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "긍정",
-          "reason": "AI 컴퓨팅 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "AMD",
-          "direction": "긍정",
-          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "MU",
-          "direction": "긍정",
-          "reason": "AI 서버 메모리 수요와 가격 강세",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "ORCL",
-          "direction": "혼합",
-          "reason": "클라우드 수요와 자본 부담 동시 확대",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 수주·가동 데이터센터",
-        "관련 기업 매출·수주잔고",
-        "CAPEX 대비 영업현금흐름",
-        "금리와 프로젝트 부채 비용"
-      ]
     }
   ],
   "byTicker": {
@@ -18021,8 +18003,7 @@ const EVENT_DATA = {
       "9dc4f4a3d384521f8442",
       "cb1883b45898c51d4811",
       "a9a309dbea254e55fecf",
-      "1801d32ce7dbe16b5439",
-      "3335b2af92649a1fc453"
+      "1801d32ce7dbe16b5439"
     ],
     "SPY": [
       "15d8e282510a0eec3382",
@@ -18155,8 +18136,7 @@ const EVENT_DATA = {
       "32b095f9339ea68b3f58",
       "1399b53611e44af71dd0",
       "9dc4f4a3d384521f8442",
-      "cb1883b45898c51d4811",
-      "3335b2af92649a1fc453"
+      "cb1883b45898c51d4811"
     ],
     "QQQ": [
       "64e1063dd7ec940f98e8",
@@ -18290,8 +18270,7 @@ const EVENT_DATA = {
       "1399b53611e44af71dd0",
       "985c673b837b9807b592",
       "9dc4f4a3d384521f8442",
-      "cb1883b45898c51d4811",
-      "3335b2af92649a1fc453"
+      "cb1883b45898c51d4811"
     ],
     "MRVL": [
       "e8474a98d201c64345e9",
@@ -18307,6 +18286,7 @@ const EVENT_DATA = {
     ],
     "TSLA": [
       "d6add4027b666853ace0",
+      "e394e737c8d8b0f0de8f",
       "a91621a33bf0bfa5c9be",
       "fc93e0e9e9c401f83331",
       "f4dd8c4fe04e36aa5117",
@@ -18428,8 +18408,7 @@ const EVENT_DATA = {
       "1f039d68a76ad43c4f36",
       "4b0bdab86758b88ac606",
       "423c8f967b95a6812c80",
-      "1313e907c3b529a36c48",
-      "3335b2af92649a1fc453"
+      "1313e907c3b529a36c48"
     ],
     "AAPL": [
       "7d08f96f822bf2559144",
@@ -18468,8 +18447,7 @@ const EVENT_DATA = {
       "1399b53611e44af71dd0",
       "9dc4f4a3d384521f8442",
       "cb1883b45898c51d4811",
-      "9d1ea210d7432eea8d39",
-      "3335b2af92649a1fc453"
+      "9d1ea210d7432eea8d39"
     ],
     "GEV": [
       "6a762de665d6fa25bfb1",
