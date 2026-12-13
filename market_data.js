@@ -95,23 +95,23 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 105.51000213623047,
-      "prevClose": 105.66999816894531,
-      "changeAbs": -0.15999603271484375,
-      "changePct": -0.15141103008163387,
-      "pctRank": 80.50914876690533,
+      "current": 105.49299621582031,
+      "prevClose": 105.51000213623047,
+      "changeAbs": -0.01700592041015625,
+      "changePct": -0.016117827756461287,
+      "pctRank": 80.44515103338632,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.66999816894531,
-      "drawdown1y": -0.15141103008163848,
-      "ma20": 104.34650001525878,
-      "ma60": 102.6595002492269,
-      "chg1m": 2.5999984741210938,
-      "chg3m": 6.0500030517578125,
-      "chg1mPct": 2.526477875423876,
-      "chg3mPct": 6.082850500148775,
-      "lastDate": "2026-12-11",
-      "bars": 1257,
+      "drawdown1y": -0.16750445366906508,
+      "ma20": 104.45064964294434,
+      "ma60": 102.74738349914551,
+      "chg1m": 2.322998046875,
+      "chg3m": 5.842994689941406,
+      "chg1mPct": 2.251621680821386,
+      "chg3mPct": 5.863516909655031,
+      "lastDate": "2026-12-13",
+      "bars": 1258,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
       "unit": "",
@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
+      "summary": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+      "datetime": 1797193872,
+      "headlineKo": "이란은 호르무즈 해협에서 유조선 5척에 지뢰가 피격했다고 밝혔고, 미국은 피격된 선박이 없다고 부인했다.",
+      "summaryKo": "이란은 호르무즈 해협에서 유조선 5척에 지뢰가 피격했다고 밝혔고, 미국은 선박에 피격된 선박이 없다고 부인했다."
+    },
+    {
       "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
       "summary": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
       "source": "CNBC",
@@ -255,15 +264,6 @@ const MARKET_DATA = {
       "summaryKo": "앞으로 고통이 있을 수 있지만 그 과정을 계속 유지해야 할 이유가 너무 많습니다."
     },
     {
-      "headline": "Iran says five tankers hit naval mines in Strait of Hormuz - Reuters",
-      "summary": "Iran says five tankers hit naval mines in Strait of Hormuz Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-      "datetime": 1797181895,
-      "headlineKo": "이란, 유조선 5척이 호르무즈 해협 기뢰 공격했다고 밝혔습니다.",
-      "summaryKo": "이란, 유조선 5척이 호르무즈 해협 기뢰 공격했다고 밝혔습니다."
-    },
-    {
       "headline": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
       "summary": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties Reuters",
       "source": "Reuters",
@@ -280,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797180990,
       "headlineKo": "이스라엘 신임 외무장관, 팔레스타인과의 관계는 '제로섬 게임'이 아니다 - 로이터",
       "summaryKo": "이스라엘 신임 외무장관, 팔레스타인과의 관계는 '제로섬 게임'이 아니다 - 로이터"
+    },
+    {
+      "headline": "What to expect from this week's G20 summit - Reuters",
+      "summary": "What to expect from this week's G20 summit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+      "datetime": 1797180530,
+      "headlineKo": "이번 주 G20 정상회담에서 무엇을 기대할 것인가 - 로이터",
+      "summaryKo": "이번 주 G20 정상회담에서 기대할 사항 Reuters"
     },
     {
       "headline": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
@@ -327,15 +336,6 @@ const MARKET_DATA = {
       "summaryKo": "엄청난 주식 매도와 높은 시장 변동성으로 인해 일부 투자 전문가들은 대규모 헤지 펀드 움직임을 변동 요인으로 자세히 살펴보고 있습니다."
     },
     {
-      "headline": "What to expect from this week's G20 summit - Reuters",
-      "summary": "What to expect from this week's G20 summit Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-      "datetime": 1797168687,
-      "headlineKo": "이번 주 G20 정상회담에서 무엇을 기대할 것인가 - 로이터",
-      "summaryKo": "이번 주 G20 정상회담에서 기대할 사항 Reuters"
-    },
-    {
       "headline": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
       "summary": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
       "source": "Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797198243.4144099,
+  "_news_last_success_at": 1797202042.2663846,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797198236.0499256,
-  "_updated_label": "2026-12-14 06:44",
-  "_last_attempt_at": 1797198236.0499256,
-  "_last_success_at": 1797198236.0499256,
+  "_fetched_at": 1797202034.1773987,
+  "_updated_label": "2026-12-14 07:47",
+  "_last_attempt_at": 1797202034.1773987,
+  "_last_success_at": 1797202034.1773987,
   "_collection_status": "ok",
   "_collection_errors": []
 };
