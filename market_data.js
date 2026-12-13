@@ -241,7 +241,7 @@ const MARKET_DATA = {
       "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
-      "datetime": 1797125294,
+      "datetime": 1797131812,
       "headlineKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했다 - 로이터",
       "summaryKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했습니다."
     },
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797135569.20424,
+  "_news_last_success_at": 1797139368.0701833,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797135561.9778302,
-  "_updated_label": "2026-12-13 13:19",
-  "_last_attempt_at": 1797135561.9778302,
-  "_last_success_at": 1797135561.9778302,
+  "_fetched_at": 1797139360.8552005,
+  "_updated_label": "2026-12-13 14:23",
+  "_last_attempt_at": 1797139360.8552005,
+  "_last_success_at": 1797139360.8552005,
   "_collection_status": "ok",
   "_collection_errors": []
 };
