@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "엄청난 주식 매도와 높은 시장 변동성으로 인해 일부 투자 전문가들은 대규모 헤지 펀드 움직임을 변동 요인으로 자세히 살펴보고 있습니다."
     },
     {
+      "headline": "What to expect from this week's G20 summit - Reuters",
+      "summary": "What to expect from this week's G20 summit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+      "datetime": 1797168687,
+      "headlineKo": "이번 주 G20 정상회담에서 무엇을 기대할 것인가 - 로이터",
+      "summaryKo": "이번 주 G20 정상회담에서 기대할 사항 Reuters"
+    },
+    {
       "headline": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
       "summary": "What exactly happens in your brain when you ask \"Chat\" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.",
       "source": "CNBC",
@@ -264,22 +273,31 @@ const MARKET_DATA = {
       "summaryKo": "더 많은 소비자가 인공 지능을 사용하여 쇼핑함에 따라 소매업체 및 제품과 상호 작용하는 방식이 변화하고 있습니다."
     },
     {
-      "headline": "Explainer: What to expect from this week's G20 summit - Reuters",
-      "summary": "Explainer: What to expect from this week's G20 summit Reuters",
+      "headline": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
+      "summary": "Weakened Trump goes to G20 in Florida in search of win Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-      "datetime": 1797165225,
-      "headlineKo": "설명: 이번 주 G20 정상회담에서 기대할 사항 - 로이터",
-      "summaryKo": "설명: 이번 주 G20 정상회담에서 기대할 사항 Reuters"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "datetime": 1797161593,
+      "headlineKo": "약해진 트럼프, 승리 찾아 플로리다 G20에 간다 - 로이터 통신",
+      "summaryKo": "약해진 트럼프는 승리를 위해 플로리다의 G20에 간다 - 최신"
     },
     {
-      "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
-      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
+      "headline": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
+      "summary": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
-      "datetime": 1797161067,
-      "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
-      "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
+      "datetime": 1797161312,
+      "headlineKo": "Vance는 CEO들에게 근로자 불만 증가에 대해 경고하면서 '세계화 시대는 끝났습니다'라고 말했습니다.",
+      "summaryKo": "Vance는 CEO들에게 근로자 불만 증가에 대해 경고하면서 '세계화 시대는 끝났습니다'라고 말했습니다."
+    },
+    {
+      "headline": "Dubai ruler says he approved record $110 billion budget for 2027-2029 - Reuters",
+      "summary": "Dubai ruler says he approved record $110 billion budget for 2027-2029 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlpHRk92MUpDVEdwQlk1aU8xeDY5RmlIOEpva1Fab0VEQnY3MVBybW13QUFtaGJtTHo3RGgwemZiX19kYkdxSlhEOGVGSHp2SHo0U0sxZHVtVEpYYmhHcmpLTk1sYmZHUDc5ZXJibGVJOVpPOGVwUmRjMVdwZUlkdUljNTk5eVplcEFNSG1hMkc4NjhaWHIycTV5NEFNZGlINzFPMHM4TU8wbzR5WE9pNXhDTkVGTHMwWHc?oc=5",
+      "datetime": 1797152488,
+      "headlineKo": "두바이 통치자는 2027~2029년에 기록적인 1,100억 달러 예산을 승인했다고 밝혔습니다 - Reuters",
+      "summaryKo": "두바이 통치자는 2027~2029년에 기록적인 1,100억 달러 예산을 승인했다고 밝혔습니다."
     },
     {
       "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797094249,
       "headlineKo": "이란 하메네이, 시아파 무슬림 최고 권위자 역할 요청 거부 - 로이터 통신",
       "summaryKo": "이란 하메네이, 시아파 무슬림 최고 권위자 역할 요청 거부 - 최신"
-    },
-    {
-      "headline": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
-      "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
-      "datetime": 1797093871,
-      "headlineKo": "미국은 리야드가 이스라엘을 인정할 때까지 사우디의 최종 원자력 계약은 없을 것이라고 밝혔습니다 - 로이터",
-      "summaryKo": "리야드가 이스라엘을 인정할 때까지 최종 사우디 원자력 계약은 없을 것이라고 미국은 로이터 통신을 통해 밝혔습니다."
-    },
-    {
-      "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters",
-      "summary": "Trump to host Xi for dinner at end of G20 summit Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
-      "datetime": 1797092637,
-      "headlineKo": "트럼프, G20 정상회담 말미 만찬에 시진핑 초대 - 로이터",
-      "summaryKo": "트럼프, G20 정상회담 말미 만찬에 시진핑 초대 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797170848.8100939,
+  "_news_last_success_at": 1797174829.3544786,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797170838.427697,
-  "_updated_label": "2026-12-13 23:07",
-  "_last_attempt_at": 1797170838.427697,
-  "_last_success_at": 1797170838.427697,
+  "_fetched_at": 1797174816.4410646,
+  "_updated_label": "2026-12-14 00:14",
+  "_last_attempt_at": 1797174816.4410646,
+  "_last_success_at": 1797174816.4410646,
   "_collection_status": "ok",
   "_collection_errors": []
 };
