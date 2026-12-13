@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+      "summary": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+      "datetime": 1797183779,
+      "headlineKo": "Vance는 모든 Fortune 100대 기업 CEO에게 Trump 계정을 지원할 것을 요청합니다.",
+      "summaryKo": "G20 비즈니스 라운드테이블에서 JD Vance 부회장은 최고 경영진에게 직원 자녀를 위해 트럼프 계정에 자금을 지원할 것을 촉구했습니다."
+    },
+    {
+      "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+      "datetime": 1797183320,
+      "headlineKo": "Warsh는 연준을 죽였습니다. 주식에 대한 우리의 접근 방식이 어떻게 바뀌었는지 살펴보겠습니다.",
+      "summaryKo": "앞으로 고통이 있을 수 있지만 그 과정을 계속 유지해야 할 이유가 너무 많습니다."
+    },
+    {
+      "headline": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
+      "summary": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
+      "datetime": 1797181764,
+      "headlineKo": "EU의 폰 데어 라이엔은 이스라엘의 아이젠코트를 축하하며 유럽은 관계를 재설정할 준비가 되어 있다고 말했습니다 - 로이터 통신",
+      "summaryKo": "EU의 폰 데어 라이엔은 이스라엘의 아이젠코트를 축하하며 유럽은 관계를 재설정할 준비가 되어 있다고 말했습니다."
+    },
+    {
       "headline": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
       "summary": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters",
       "source": "Reuters",
@@ -262,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1797176454,
       "headlineKo": "이번주 주식시장에서 주목해야 할 4가지 주요 사건",
       "summaryKo": "AI 거래에 대한 스트리트의 이미 흔들리는 신뢰는 중대한 시험에 직면하게 될 것입니다."
-    },
-    {
-      "headline": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties - Reuters",
-      "summary": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
-      "datetime": 1797173145,
-      "headlineKo": "EU 폰 데어 라이엔 총리, 아이젠코트 신임 이스라엘 총리 축하하며 관계 재설정 준비 완료 - 로이터 통신",
-      "summaryKo": "EU의 폰데어라이엔 총리는 아이젠코트 신임 이스라엘 총리를 축하하며 관계를 재설정할 준비가 되었다고 밝혔습니다."
     },
     {
       "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797167823,
       "headlineKo": "우크라이나 젤렌스키 총리, 동맹국들에게 러시아의 강화되는 공격을 무시하지 말 것을 촉구 - 로이터",
       "summaryKo": "우크라이나 젤렌스키 총리, 동맹국들에 러시아의 공격 강화를 무시하지 말 것을 촉구 - 로이터"
-    },
-    {
-      "headline": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says - Reuters",
-      "summary": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEQ4ZnNFX3l4VG5NVklVXzBQd3ROV2hvdDRjWG5JNVhQQmdweUctTFpweFA5bzJjLUFnUzdRSHJfMkl6U1pndUdMSk9qQ2NBMGg2ZUhZbUVCMmhZdm5seEFWQnQzVG5QSVpaX0xtVk1EYXNUajBENy04SXRMLW11TlRQM0xuNl9aTHhFSU04U184VTNqeUJxeXJxOGFDaDBUUUtEcGt5U2JNYUZYajZyZ1F4NjdtR3NiNGFv?oc=5",
-      "datetime": 1797167575,
-      "headlineKo": "나이지리아 야당 지도자 아티쿠의 호송대에 무장병력이 총격을 가했다고 캠페인이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "무장괴한들이 나이지리아 야당 지도자 아티쿠의 호송대에 총격을 가했다고 캠페인이 밝혔습니다."
-    },
-    {
-      "headline": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
-      "summary": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
-      "datetime": 1797167222,
-      "headlineKo": "엑슨, 파푸아뉴기니 모잠비크의 주요 LNG 플랜트 승인, FT 보고서 - Reuters",
-      "summaryKo": "엑슨, 파푸아뉴기니 모잠비크에 주요 LNG 플랜트 승인 예정"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797182463.983191,
+  "_news_last_success_at": 1797186321.1553137,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797182447.583766,
-  "_updated_label": "2026-12-14 02:21",
-  "_last_attempt_at": 1797182447.583766,
-  "_last_success_at": 1797182447.583766,
+  "_fetched_at": 1797186309.8799808,
+  "_updated_label": "2026-12-14 03:25",
+  "_last_attempt_at": 1797186309.8799808,
+  "_last_success_at": 1797186309.8799808,
   "_collection_status": "ok",
   "_collection_errors": []
 };
