@@ -273,6 +273,15 @@ const MARKET_DATA = {
       "summaryKo": "EU의 폰 데어 라이엔은 이스라엘의 아이젠코트를 축하하며 유럽은 관계를 재설정할 준비가 되어 있다고 말했습니다."
     },
     {
+      "headline": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
+      "summary": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+      "datetime": 1797180990,
+      "headlineKo": "이스라엘 신임 외무장관, 팔레스타인과의 관계는 '제로섬 게임'이 아니다 - 로이터",
+      "summaryKo": "이스라엘 신임 외무장관, 팔레스타인과의 관계는 '제로섬 게임'이 아니다 - 로이터"
+    },
+    {
       "headline": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
       "summary": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters",
       "source": "Reuters",
@@ -298,15 +307,6 @@ const MARKET_DATA = {
       "datetime": 1797176454,
       "headlineKo": "이번주 주식시장에서 주목해야 할 4가지 주요 사건",
       "summaryKo": "AI 거래에 대한 스트리트의 이미 흔들리는 신뢰는 중대한 시험에 직면하게 될 것입니다."
-    },
-    {
-      "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
-      "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
-      "datetime": 1797171993,
-      "headlineKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했다 - 로이터",
-      "summaryKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했습니다."
     },
     {
       "headline": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797190619.6930482,
+  "_news_last_success_at": 1797194444.1920419,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797190611.5495927,
-  "_updated_label": "2026-12-14 04:37",
-  "_last_attempt_at": 1797190611.5495927,
-  "_last_success_at": 1797190611.5495927,
+  "_fetched_at": 1797194436.028825,
+  "_updated_label": "2026-12-14 05:41",
+  "_last_attempt_at": 1797194436.028825,
+  "_last_success_at": 1797194436.028825,
   "_collection_status": "ok",
   "_collection_errors": []
 };
