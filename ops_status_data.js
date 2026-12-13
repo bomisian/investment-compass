@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-13T23:35:45+09:00",
+  "generatedAt": "2026-12-14T00:55:45+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-13 23:08",
+      "detail": "2026-12-14 00:46",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 27분 전부터)",
+      "detail": "대기 중(다음 주기, 9분 전부터)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-13 23:07 생성 → 거래일 2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-14 00:45 생성 → 거래일 2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -104,7 +104,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "33종목: FIX(52일), BE(52일), WDC(51일), HUBB(47일·2건), STX(47일·2건), GEV(46일), VRT(46일·2건), MSFT(46일), GOOGL(46일·2건), KLAC(46일·2건), PWR(45일), EME(45일·2건), AMZN(45일·2건), INTC(45일·2건), SNDK(45일·2건), MRVL(41일·2건), LITE(41일·2건), AAPL(41일·2건), PLTR(41일·2건), ETN(40일), AMD(40일·2건), ANET(40일·2건), MOD(40일·2건), QCOM(39일), ARM(39일·2건), COHR(39일), VST(37일·2건), CEG(34일·2건), TSM(33일·3건), AMAT(31일·2건), NVDA(26일·2건), CRM(10일), AVGO(4일) — approve_evidence.py 실행 필요",
+      "detail": "33종목: FIX(53일), BE(53일), WDC(52일), HUBB(48일·2건), STX(48일·2건), GEV(47일), VRT(47일·2건), MSFT(47일), GOOGL(47일·2건), KLAC(47일·2건), PWR(46일), EME(46일·2건), AMZN(46일·2건), INTC(46일·2건), SNDK(46일·2건), MRVL(42일·2건), LITE(42일·2건), AAPL(42일·2건), PLTR(42일·2건), ETN(41일), AMD(41일·2건), ANET(41일·2건), MOD(41일·2건), QCOM(40일), ARM(40일·2건), COHR(40일), VST(38일·2건), CEG(35일·2건), TSM(34일·3건), AMAT(32일·2건), NVDA(27일·2건), CRM(11일), AVGO(5일) — approve_evidence.py 실행 필요",
       "kind": "data"
     },
     {
@@ -181,7 +181,7 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/13 23:35)",
+      "detail": "정상(마지막 성공 12/14 00:55)",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-13 23:06 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-14 00:45 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]

@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
+      "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+      "datetime": 1797177901,
+      "headlineKo": "호스피스 간호사에 따르면, 임종 시 후회하는 일 중 첫 번째는 사람들이 종종 끝까지 성공에 대해 이해하지 못하는 것입니다.",
+      "summaryKo": "Julie McFadden은 10년 동안 호스피스 간호사로 일해 왔습니다. 그녀는 성공과 좋은 삶에 관해 배운 가장 귀중한 교훈을 공유합니다."
+    },
+    {
+      "headline": "4 big things we're watching in the stock market this week",
+      "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "datetime": 1797176454,
+      "headlineKo": "이번주 주식시장에서 주목해야 할 4가지 주요 사건",
+      "summaryKo": "AI 거래에 대한 스트리트의 이미 흔들리는 신뢰는 중대한 시험에 직면하게 될 것입니다."
+    },
+    {
+      "headline": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
+      "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+      "datetime": 1797171847,
+      "headlineKo": "네타냐후는 시위가 폭력사태로 끝난 후 '우리는 이제 막 시작했다'고 말했다 - 로이터",
+      "summaryKo": "네타냐후는 시위가 폭력사태로 끝난 후 '우리는 이제 막 시작했다'고 말했습니다 - 최신"
+    },
+    {
       "headline": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
       "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
       "source": "CNBC",
@@ -253,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797168687,
       "headlineKo": "이번 주 G20 정상회담에서 무엇을 기대할 것인가 - 로이터",
       "summaryKo": "이번 주 G20 정상회담에서 기대할 사항 Reuters"
+    },
+    {
+      "headline": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
+      "summary": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+      "datetime": 1797167222,
+      "headlineKo": "엑슨, 파푸아뉴기니 모잠비크의 주요 LNG 플랜트 승인, FT 보고서 - Reuters",
+      "summaryKo": "엑슨, 파푸아뉴기니 모잠비크에 주요 LNG 플랜트 승인 예정"
     },
     {
       "headline": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
@@ -291,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "Vance는 CEO들에게 근로자 불만 증가에 대해 경고하면서 '세계화 시대는 끝났습니다'라고 말했습니다."
     },
     {
+      "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
+      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
+      "datetime": 1797161067,
+      "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
+      "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
+    },
+    {
       "headline": "Dubai ruler says he approved record $110 billion budget for 2027-2029 - Reuters",
       "summary": "Dubai ruler says he approved record $110 billion budget for 2027-2029 Reuters",
       "source": "Reuters",
@@ -298,63 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797152488,
       "headlineKo": "두바이 통치자는 2027~2029년에 기록적인 1,100억 달러 예산을 승인했다고 밝혔습니다 - Reuters",
       "summaryKo": "두바이 통치자는 2027~2029년에 기록적인 1,100억 달러 예산을 승인했다고 밝혔습니다."
-    },
-    {
-      "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
-      "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
-      "datetime": 1797131812,
-      "headlineKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했다 - 로이터",
-      "summaryKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했습니다."
-    },
-    {
-      "headline": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
-      "summary": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-      "datetime": 1797108859,
-      "headlineKo": "예멘 후티 반군, 제다 항구와 사우디 송유관 공격 주장 - 로이터 통신",
-      "summaryKo": "예멘 후티 반군, 제다 항구와 사우디 송유관 공격 주장 - 최신"
-    },
-    {
-      "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "datetime": 1797107294,
-      "headlineKo": "트럼프, 베트남 무역협정 서명하고 G20 정상회담에서 중국 시과 만날 것으로 예상",
-      "summaryKo": "도널드 트럼프 대통령은 월요일 플로리다에서 열리는 G20 정상회담에서 베트남과 무역협정에 서명할 것으로 예상된다."
-    },
-    {
-      "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
-      "summary": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-      "datetime": 1797100460,
-      "headlineKo": "사우디가 예멘 구금시설을 공격해 수십 명이 사망했다고 후티 반군이 운영하는 기관이 밝혔습니다.",
-      "summaryKo": "사우디가 예멘 구금시설을 공습해 수십 명이 사망했다고 후티 반군 기관이 로이터 통신을 통해 밝혔습니다."
-    },
-    {
-      "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
-      "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
-      "datetime": 1797094249,
-      "headlineKo": "이란 하메네이, 시아파 무슬림 최고 권위자 역할 요청 거부 - 로이터 통신",
-      "summaryKo": "이란 하메네이, 시아파 무슬림 최고 권위자 역할 요청 거부 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797174829.3544786,
+  "_news_last_success_at": 1797178638.7178304,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797174816.4410646,
-  "_updated_label": "2026-12-14 00:14",
-  "_last_attempt_at": 1797174816.4410646,
-  "_last_success_at": 1797174816.4410646,
+  "_fetched_at": 1797178626.6024728,
+  "_updated_label": "2026-12-14 01:17",
+  "_last_attempt_at": 1797178626.6024728,
+  "_last_success_at": 1797178626.6024728,
   "_collection_status": "ok",
   "_collection_errors": []
 };
