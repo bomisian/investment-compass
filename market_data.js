@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+      "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "datetime": 1797125294,
+      "headlineKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했다 - 로이터",
+      "summaryKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했습니다."
+    },
+    {
       "headline": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
       "summary": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797084229,
       "headlineKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활 다짐 - 로이터 통신",
       "summaryKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활하겠다고 다짐 - 최신"
-    },
-    {
-      "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "datetime": 1797080401,
-      "headlineKo": "Amazon의 Fauna는 '모두를 위한 로봇'을 만들고 싶어합니다. 휴머노이드는 아직 갈 길이 멀습니다.",
-      "summaryKo": "Fauna Robotics의 CEO인 Rob Cochran은 회사의 \"북극성\"은 모든 가정에 로봇을 두는 것이라고 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797127950.7201784,
+  "_news_last_success_at": 1797131750.722574,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797127943.2758994,
-  "_updated_label": "2026-12-13 11:12",
-  "_last_attempt_at": 1797127943.2758994,
-  "_last_success_at": 1797127943.2758994,
+  "_fetched_at": 1797131742.708351,
+  "_updated_label": "2026-12-13 12:16",
+  "_last_attempt_at": 1797131742.708351,
+  "_last_success_at": 1797131742.708351,
   "_collection_status": "ok",
   "_collection_errors": []
 };
