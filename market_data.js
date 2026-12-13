@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Explainer: What to expect from this week's G20 summit - Reuters",
+      "summary": "Explainer: What to expect from this week's G20 summit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+      "datetime": 1797162113,
+      "headlineKo": "설명: 이번 주 G20 정상회담에서 기대할 사항 - 로이터",
+      "summaryKo": "설명: 이번 주 G20 정상회담에서 기대할 사항 Reuters"
+    },
+    {
+      "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
+      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
+      "datetime": 1797161067,
+      "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
+      "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
+    },
+    {
       "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
       "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797087694,
       "headlineKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망 - 로이터 통신",
       "summaryKo": "이스라엘 공습으로 제왕절개로 출산한 가자지구 아기, 엄마 사망"
-    },
-    {
-      "headline": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-      "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-      "datetime": 1797085801,
-      "headlineKo": "주요 고객: 며칠 동안 401(k)를 볼 수 없었습니다. Norm Macdonald가 내가 이 모든 것을 이해하는 데 어떻게 도움이 되었는가",
-      "summaryKo": "Principal Financial Group의 가동 중단으로 인해 고객의 계정이 잠겼으며 업계에서 누락된 보호 장치가 무엇인지에 대한 더 많은 질문이 제기되었습니다."
-    },
-    {
-      "headline": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
-      "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
-      "datetime": 1797084229,
-      "headlineKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활 다짐 - 로이터 통신",
-      "summaryKo": "카탈루냐 분리주의자 푸지데몬트, 망명에서 돌아와 독립 운동 부활하겠다고 다짐 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797162745.7088869,
+  "_news_last_success_at": 1797166545.3428655,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797162738.1703029,
-  "_updated_label": "2026-12-13 20:52",
-  "_last_attempt_at": 1797162738.1703029,
-  "_last_success_at": 1797162738.1703029,
+  "_fetched_at": 1797166536.1436956,
+  "_updated_label": "2026-12-13 21:56",
+  "_last_attempt_at": 1797166536.1436956,
+  "_last_success_at": 1797166536.1436956,
   "_collection_status": "ok",
   "_collection_errors": []
 };
