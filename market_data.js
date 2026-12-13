@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
+      "summary": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+      "datetime": 1797179681,
+      "headlineKo": "세르비아 폭발로 인한 사망자 수 13명으로 증가, 정부 원인 모색 - 로이터",
+      "summaryKo": "세르비아 폭발로 인한 사망자 수 13명으로 증가, 정부는 원인 모색 - 로이터"
+    },
+    {
       "headline": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
       "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
       "source": "CNBC",
@@ -253,6 +262,24 @@ const MARKET_DATA = {
       "datetime": 1797176454,
       "headlineKo": "이번주 주식시장에서 주목해야 할 4가지 주요 사건",
       "summaryKo": "AI 거래에 대한 스트리트의 이미 흔들리는 신뢰는 중대한 시험에 직면하게 될 것입니다."
+    },
+    {
+      "headline": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties - Reuters",
+      "summary": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
+      "datetime": 1797173145,
+      "headlineKo": "EU 폰 데어 라이엔 총리, 아이젠코트 신임 이스라엘 총리 축하하며 관계 재설정 준비 완료 - 로이터 통신",
+      "summaryKo": "EU의 폰데어라이엔 총리는 아이젠코트 신임 이스라엘 총리를 축하하며 관계를 재설정할 준비가 되었다고 밝혔습니다."
+    },
+    {
+      "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+      "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "datetime": 1797171993,
+      "headlineKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했다 - 로이터",
+      "summaryKo": "뉴욕 지하철에서 살해된 중국인 이민자 가족이 미국에 도착했다고 트럼프가 말했습니다."
     },
     {
       "headline": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
@@ -282,6 +309,33 @@ const MARKET_DATA = {
       "summaryKo": "이번 주 G20 정상회담에서 기대할 사항 Reuters"
     },
     {
+      "headline": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
+      "summary": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
+      "datetime": 1797167844,
+      "headlineKo": "교황 레오, 뉴욕 대주교 등 교황권 첫 추기경 7명 임명 - 로이터",
+      "summaryKo": "교황 레오, 뉴욕 대주교 등 교황권 첫 추기경 7명 임명"
+    },
+    {
+      "headline": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
+      "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+      "datetime": 1797167823,
+      "headlineKo": "우크라이나 젤렌스키 총리, 동맹국들에게 러시아의 강화되는 공격을 무시하지 말 것을 촉구 - 로이터",
+      "summaryKo": "우크라이나 젤렌스키 총리, 동맹국들에 러시아의 공격 강화를 무시하지 말 것을 촉구 - 로이터"
+    },
+    {
+      "headline": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says - Reuters",
+      "summary": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEQ4ZnNFX3l4VG5NVklVXzBQd3ROV2hvdDRjWG5JNVhQQmdweUctTFpweFA5bzJjLUFnUzdRSHJfMkl6U1pndUdMSk9qQ2NBMGg2ZUhZbUVCMmhZdm5seEFWQnQzVG5QSVpaX0xtVk1EYXNUajBENy04SXRMLW11TlRQM0xuNl9aTHhFSU04U184VTNqeUJxeXJxOGFDaDBUUUtEcGt5U2JNYUZYajZyZ1F4NjdtR3NiNGFv?oc=5",
+      "datetime": 1797167575,
+      "headlineKo": "나이지리아 야당 지도자 아티쿠의 호송대에 무장병력이 총격을 가했다고 캠페인이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "무장괴한들이 나이지리아 야당 지도자 아티쿠의 호송대에 총격을 가했다고 캠페인이 밝혔습니다."
+    },
+    {
       "headline": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
       "summary": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports Reuters",
       "source": "Reuters",
@@ -289,72 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797167222,
       "headlineKo": "엑슨, 파푸아뉴기니 모잠비크의 주요 LNG 플랜트 승인, FT 보고서 - Reuters",
       "summaryKo": "엑슨, 파푸아뉴기니 모잠비크에 주요 LNG 플랜트 승인 예정"
-    },
-    {
-      "headline": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
-      "summary": "What exactly happens in your brain when you ask \"Chat\" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
-      "datetime": 1797166801,
-      "headlineKo": "AI를 사용하면 생각하는 방식이 바뀔 수 있다고 신경과학자는 말합니다. '뇌가 하는 일을 통제해야 합니다.'",
-      "summaryKo": "무엇을 입을지 같은 간단한 작업에도 \"채팅\"으로 도움을 요청할 때 뇌에서는 정확히 어떤 일이 발생하나요? 인지 신경과학자 아담 그린(Adam Green)이 몇 가지 답을 제시합니다."
-    },
-    {
-      "headline": "AI is changing how shoppers find gifts this holiday season",
-      "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-      "datetime": 1797166801,
-      "headlineKo": "AI는 이번 휴가 시즌에 쇼핑객이 선물을 찾는 방식을 바꾸고 있습니다.",
-      "summaryKo": "더 많은 소비자가 인공 지능을 사용하여 쇼핑함에 따라 소매업체 및 제품과 상호 작용하는 방식이 변화하고 있습니다."
-    },
-    {
-      "headline": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
-      "summary": "Weakened Trump goes to G20 in Florida in search of win Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
-      "datetime": 1797161593,
-      "headlineKo": "약해진 트럼프, 승리 찾아 플로리다 G20에 간다 - 로이터 통신",
-      "summaryKo": "약해진 트럼프는 승리를 위해 플로리다의 G20에 간다 - 최신"
-    },
-    {
-      "headline": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
-      "summary": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
-      "datetime": 1797161312,
-      "headlineKo": "Vance는 CEO들에게 근로자 불만 증가에 대해 경고하면서 '세계화 시대는 끝났습니다'라고 말했습니다.",
-      "summaryKo": "Vance는 CEO들에게 근로자 불만 증가에 대해 경고하면서 '세계화 시대는 끝났습니다'라고 말했습니다."
-    },
-    {
-      "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
-      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
-      "datetime": 1797161067,
-      "headlineKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다 - Reuters",
-      "summaryKo": "화난 Z세대에게는 단 한 가지 확실한 사실이 있습니다. 앞으로 더 많은 문제가 발생할 것입니다. Reuters"
-    },
-    {
-      "headline": "Dubai ruler says he approved record $110 billion budget for 2027-2029 - Reuters",
-      "summary": "Dubai ruler says he approved record $110 billion budget for 2027-2029 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlpHRk92MUpDVEdwQlk1aU8xeDY5RmlIOEpva1Fab0VEQnY3MVBybW13QUFtaGJtTHo3RGgwemZiX19kYkdxSlhEOGVGSHp2SHo0U0sxZHVtVEpYYmhHcmpLTk1sYmZHUDc5ZXJibGVJOVpPOGVwUmRjMVdwZUlkdUljNTk5eVplcEFNSG1hMkc4NjhaWHIycTV5NEFNZGlINzFPMHM4TU8wbzR5WE9pNXhDTkVGTHMwWHc?oc=5",
-      "datetime": 1797152488,
-      "headlineKo": "두바이 통치자는 2027~2029년에 기록적인 1,100억 달러 예산을 승인했다고 밝혔습니다 - Reuters",
-      "summaryKo": "두바이 통치자는 2027~2029년에 기록적인 1,100억 달러 예산을 승인했다고 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797178638.7178304,
+  "_news_last_success_at": 1797182463.983191,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797178626.6024728,
-  "_updated_label": "2026-12-14 01:17",
-  "_last_attempt_at": 1797178626.6024728,
-  "_last_success_at": 1797178626.6024728,
+  "_fetched_at": 1797182447.583766,
+  "_updated_label": "2026-12-14 02:21",
+  "_last_attempt_at": 1797182447.583766,
+  "_last_success_at": 1797182447.583766,
   "_collection_status": "ok",
   "_collection_errors": []
 };
