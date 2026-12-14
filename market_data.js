@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 77.52999877929688,
+      "current": 77.66000366210938,
       "prevClose": 77.19999694824219,
-      "changeAbs": 0.3300018310546875,
-      "changePct": 0.42746352862673465,
-      "pctRank": 49.046104928457865,
+      "changeAbs": 0.4600067138671875,
+      "changePct": 0.59586364255376,
+      "pctRank": 49.52305246422893,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -31.35900763695997,
-      "ma20": 82.85000076293946,
-      "ma60": 90.50683352152507,
-      "chg1m": -11.209999084472656,
-      "chg3m": -28.300003051757812,
-      "chg1mPct": -12.632408557955847,
-      "chg3mPct": -26.74100213749923,
+      "drawdown1y": -31.24390813600816,
+      "ma20": 82.85650100708008,
+      "ma60": 90.50900026957194,
+      "chg1m": -11.079994201660156,
+      "chg3m": -28.169998168945312,
+      "chg1mPct": -12.48590767228749,
+      "chg3mPct": -26.618159011199342,
       "lastDate": "2026-12-14",
       "bars": 1258,
       "symbol": "CL=F",
@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 105.53600311279297,
+      "current": 105.5479965209961,
       "prevClose": 105.51000213623047,
-      "changeAbs": 0.0260009765625,
-      "changePct": 0.02464313907313596,
-      "pctRank": 80.60413354531002,
+      "changeAbs": 0.037994384765625,
+      "changePct": 0.0360102208287022,
+      "pctRank": 80.84260731319554,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 105.66999816894531,
-      "drawdown1y": -0.12680520343921753,
-      "ma20": 104.45279998779297,
-      "ma60": 102.74810028076172,
-      "chg1m": 2.3660049438476562,
-      "chg3m": 5.8860015869140625,
-      "chg1mPct": 2.2933071492094252,
-      "chg3mPct": 5.906674858791126,
+      "drawdown1y": -0.11545533269922137,
+      "ma20": 104.45339965820312,
+      "ma60": 102.74830017089843,
+      "chg1m": 2.3779983520507812,
+      "chg3m": 5.8979949951171875,
+      "chg1mPct": 2.3049320483234927,
+      "chg3mPct": 5.918710391173943,
       "lastDate": "2026-12-14",
       "bars": 1258,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3735.60009765625,
+      "current": 3734.699951171875,
       "prevClose": 3743.699951171875,
-      "changeAbs": -8.099853515625,
-      "changePct": -0.21635958066269534,
+      "changeAbs": -9.0,
+      "changePct": -0.2404038816514333,
       "pctRank": 76.0921366163622,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -29.760827198984806,
-      "ma20": 3709.234997558594,
-      "ma60": 3986.1833251953126,
-      "chg1m": -149.699951171875,
-      "chg3m": -597.19970703125,
-      "chg1mPct": -3.852983020372575,
-      "chg3mPct": -13.78322871934127,
+      "drawdown1y": -29.77775233626112,
+      "ma20": 3709.189990234375,
+      "ma60": 3986.168322753906,
+      "chg1m": -150.60009765625,
+      "chg3m": -598.099853515625,
+      "chg1mPct": -3.876151024723912,
+      "chg3mPct": -13.804003888399421,
       "lastDate": "2026-12-14",
       "bars": 1259,
       "symbol": "GC=F",
@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+      "summary": "Trump says he may veto defense spending bill if it restricts military action in Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+      "datetime": 1797214605,
+      "headlineKo": "트럼프, 이란 내 군사행동 제한할 경우 국방비 지출 법안 거부할 수도 있다 - 로이터",
+      "summaryKo": "트럼프는 이란에서 군사 행동을 제한한다면 국방비 지출 법안을 거부할 수도 있다고 말했다 - 로이터"
+    },
+    {
+      "headline": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
+      "summary": "Weakened Trump goes to G20 in Florida in search of win Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "datetime": 1797213315,
+      "headlineKo": "약해진 트럼프, 승리 찾아 플로리다 G20에 간다 - 로이터 통신",
+      "summaryKo": "약해진 트럼프는 승리를 위해 플로리다의 G20에 간다 - 최신"
+    },
+    {
       "headline": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
       "summary": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports Reuters",
       "source": "Reuters",
@@ -255,6 +273,24 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘 신임 외무장관, 팔레스타인과의 관계는 '제로섬 게임'이 아니다 - 로이터"
     },
     {
+      "headline": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
+      "summary": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+      "datetime": 1797211641,
+      "headlineKo": "이란은 호르무즈 해협에서 유조선 5척에 지뢰가 피격했다고 밝혔고, 미국은 피격된 선박이 없다고 부인했다.",
+      "summaryKo": "이란은 호르무즈 해협에서 유조선 5척에 지뢰가 피격했다고 밝혔고, 미국은 선박에 피격된 선박이 없다고 부인했다."
+    },
+    {
+      "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters",
+      "summary": "Australian prime minister urges human control of AI amid wave of cyberattacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
+      "datetime": 1797210368,
+      "headlineKo": "호주 총리, 사이버 공격이 급증하는 가운데 AI에 대한 인간의 통제 촉구 - 로이터 통신",
+      "summaryKo": "호주 총리, 사이버 공격이 급증하는 가운데 AI에 대한 인간의 통제 촉구 - 최신"
+    },
+    {
       "headline": "Asia stocks bounce, eyes on central banks and Nvidia - Reuters",
       "summary": "Asia stocks bounce, eyes on central banks and Nvidia Reuters",
       "source": "Reuters",
@@ -264,13 +300,40 @@ const MARKET_DATA = {
       "summaryKo": "아시아 주식 반등, 중앙은행과 엔비디아에 주목 로이터"
     },
     {
-      "headline": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
-      "summary": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters",
+      "headline": "UK's Burnham vows to call out Putin over Ukraine at G20 - Reuters",
+      "summary": "UK's Burnham vows to call out Putin over Ukraine at G20 Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-      "datetime": 1797193872,
-      "headlineKo": "이란은 호르무즈 해협에서 유조선 5척에 지뢰가 피격했다고 밝혔고, 미국은 피격된 선박이 없다고 부인했다.",
-      "summaryKo": "이란은 호르무즈 해협에서 유조선 5척에 지뢰가 피격했다고 밝혔고, 미국은 선박에 피격된 선박이 없다고 부인했다."
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+      "datetime": 1797209174,
+      "headlineKo": "영국 번햄, G20에서 우크라이나 문제로 푸틴을 비난하겠다고 다짐 - 로이터 통신",
+      "summaryKo": "영국의 번햄은 G20에서 우크라이나에 대해 푸틴을 부르겠다고 맹세했습니다."
+    },
+    {
+      "headline": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says - Reuters",
+      "summary": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+      "datetime": 1797197258,
+      "headlineKo": "GFZ는 규모 5.6의 지진이 중국 간쑤를 강타했다고 밝혔습니다.",
+      "summaryKo": "GFZ는 규모 5.6의 지진이 중국 간쑤를 강타했다고 로이터 통신이 밝혔습니다."
+    },
+    {
+      "headline": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
+      "summary": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
+      "datetime": 1797193766,
+      "headlineKo": "SANA 통신사, 알레포에서 이슬람국가(IS)에 맞서 작전 중 시리아 보안군 병사 사망 - 로이터 통신",
+      "summaryKo": "SANA 통신사, 알레포에서 이슬람국가(IS)에 맞서 작전 중 시리아 보안군 병사 사망했다고 로이터 통신"
+    },
+    {
+      "headline": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87 - Reuters",
+      "summary": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
+      "datetime": 1797184127,
+      "headlineKo": "TV '600만 달러의 사나이'와 '폴 가이'의 스타 리 메이저스가 87세로 사망 - 로이터",
+      "summaryKo": "TV '600만 달러의 사나이'와 '폴 가이'의 스타 리 메이저스가 87세로 사망했습니다."
     },
     {
       "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
@@ -280,81 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797183779,
       "headlineKo": "Vance는 모든 Fortune 100대 기업 CEO에게 Trump 계정을 지원할 것을 요청합니다.",
       "summaryKo": "G20 비즈니스 라운드테이블에서 JD Vance 부회장은 최고 경영진에게 직원 자녀를 위해 트럼프 계정에 자금을 지원할 것을 촉구했습니다."
-    },
-    {
-      "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-      "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-      "datetime": 1797183320,
-      "headlineKo": "Warsh는 연준을 죽였습니다. 주식에 대한 우리의 접근 방식이 어떻게 바뀌었는지 살펴보겠습니다.",
-      "summaryKo": "앞으로 고통이 있을 수 있지만 그 과정을 계속 유지해야 할 이유가 너무 많습니다."
-    },
-    {
-      "headline": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
-      "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-      "datetime": 1797182513,
-      "headlineKo": "우크라이나 젤렌스키 총리, 동맹국들에게 러시아의 강화되는 공격을 무시하지 말 것을 촉구 - 로이터",
-      "summaryKo": "우크라이나 젤렌스키 총리, 동맹국들에 러시아의 공격 강화를 무시하지 말 것을 촉구 - 로이터"
-    },
-    {
-      "headline": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
-      "summary": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
-      "datetime": 1797181764,
-      "headlineKo": "EU의 폰 데어 라이엔은 이스라엘의 아이젠코트를 축하하며 유럽은 관계를 재설정할 준비가 되어 있다고 말했습니다 - 로이터 통신",
-      "summaryKo": "EU의 폰 데어 라이엔은 이스라엘의 아이젠코트를 축하하며 유럽은 관계를 재설정할 준비가 되어 있다고 말했습니다."
-    },
-    {
-      "headline": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
-      "summary": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
-      "datetime": 1797181544,
-      "headlineKo": "교황 레오, 뉴욕 대주교 등 교황권 첫 추기경 7명 임명 - 로이터",
-      "summaryKo": "교황 레오, 뉴욕 대주교 등 교황권 첫 추기경 7명 임명"
-    },
-    {
-      "headline": "What to expect from this week's G20 summit - Reuters",
-      "summary": "What to expect from this week's G20 summit Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-      "datetime": 1797180530,
-      "headlineKo": "이번 주 G20 정상회담에서 무엇을 기대할 것인가 - 로이터",
-      "summaryKo": "이번 주 G20 정상회담에서 기대할 사항 Reuters"
-    },
-    {
-      "headline": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
-      "summary": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
-      "datetime": 1797179681,
-      "headlineKo": "세르비아 폭발로 인한 사망자 수 13명으로 증가, 정부 원인 모색 - 로이터",
-      "summaryKo": "세르비아 폭발로 인한 사망자 수 13명으로 증가, 정부는 원인 모색 - 로이터"
-    },
-    {
-      "headline": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
-      "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
-      "datetime": 1797177901,
-      "headlineKo": "호스피스 간호사에 따르면, 임종 시 후회하는 일 중 첫 번째는 사람들이 종종 끝까지 성공에 대해 이해하지 못하는 것입니다.",
-      "summaryKo": "Julie McFadden은 10년 동안 호스피스 간호사로 일해 왔습니다. 그녀는 성공과 좋은 삶에 관해 배운 가장 귀중한 교훈을 공유합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797214042.789472,
+  "_news_last_success_at": 1797217890.1959913,
   "fgi": {
     "score": 24.4571428571429,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797214033.3470404,
-  "_updated_label": "2026-12-14 11:07",
-  "_last_attempt_at": 1797214033.3470404,
-  "_last_success_at": 1797214033.3470404,
+  "_fetched_at": 1797217876.5049336,
+  "_updated_label": "2026-12-14 12:11",
+  "_last_attempt_at": 1797217876.5049336,
+  "_last_success_at": 1797217876.5049336,
   "_collection_status": "ok",
   "_collection_errors": []
 };
