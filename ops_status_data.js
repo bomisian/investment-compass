@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-15T11:35:43+09:00",
+  "generatedAt": "2026-12-15T12:55:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-15 11:24",
+      "detail": "2026-12-15 12:28",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 11분 전부터)",
+      "detail": "대기 중(다음 주기, 27분 전부터)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-15 11:23 생성 → 거래일 2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-15 12:27 생성 → 거래일 2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -125,14 +125,14 @@ const OPS_STATUS_DATA = {
       "key": "ttm_eps_rule",
       "status": "yellow",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 10종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): WDC",
+      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 9종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): WDC",
       "kind": "data"
     },
     {
       "key": "earnings_reflection",
       "status": "yellow",
       "label": "실적 반영 상태(가격지도)",
-      "detail": "가격지도 반영 대기 1종목: AVGO(12/09 발표, 최신 2026-12-31 / 반영 2026-08-02)",
+      "detail": "가격지도 반영 대기 2종목: AVGO(12/09 발표, 최신 2026-12-31 / 반영 2026-08-02), ORCL(12/14 발표, 최신 2026-12-31 / 반영 2026-08-31) / EPS 컨센서스가 발표 전 추정치 1종목: ORCL",
       "kind": "data"
     },
     {
@@ -144,16 +144,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "sec_ttm_autoverify",
-      "status": "yellow",
+      "status": "green",
       "label": "마지막 SEC 대조(분기 EPS)",
-      "detail": "이번 시도 2026-12-12 06:34 · 새로 검증 31 · 직전 값 유지 0(가장 오래된 검증 2026-12-12) · 실패 0",
+      "detail": "이번 시도 2026-12-15 12:27 · 새로 검증 31 · 직전 값 유지 0(가장 오래된 검증 2026-12-15) · 실패 0",
       "kind": "data"
     },
     {
       "key": "top100_outcome_pending",
-      "status": "yellow",
+      "status": "green",
       "label": "TOP100 확정 요약",
-      "detail": "재계산 대기 2건(MSFT 11-20, TXN 11-20) · 확정 요약 제외 0개 값 · 2사이클 넘게 대기: MSFT, TXN · 확정 기준 2026-12-11",
+      "detail": "확정 기준 2026-12-14 · 대기 0 · 10일 표본 22건",
       "kind": "data"
     },
     {
@@ -167,28 +167,28 @@ const OPS_STATUS_DATA = {
       "key": "price_map_data_deficit",
       "status": "green",
       "label": "가격지도 결측 상향 보류",
-      "detail": "결측 상향 보류 없음 · 세션 2026-12-11",
+      "detail": "결측 상향 보류 없음 · 세션 2026-12-14",
       "kind": "data"
     },
     {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
-      "detail": "계산 34/39종목 · 계산 불가 0종목 · 10년물 4.93%(2026-12-10, fresh) · 생성 2026-12-12T06:35",
+      "detail": "계산 33/39종목 · 계산 불가 0종목 · 10년물 4.88%(2026-12-11, fresh) · 생성 2026-12-15T12:28",
       "kind": "data"
     },
     {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/15 11:35)",
+      "detail": "정상(마지막 성공 12/15 12:55)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 241.9GB / 전체 465GB",
+      "detail": "D:\\ 여유 241.8GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -207,16 +207,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "price_map_daily_run",
-      "status": "yellow",
+      "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-11(기대 2026-12-14, 1거래일 뒤처짐) / 확정 봉 없음 39종목: AMAT(마지막 봉 2026-12-11), LRCX(마지막 봉 2026-12-11), KLAC(마지막 봉 2026-12-11), ASML(마지막 봉 2026-12-11), MU(마지막 봉 2026-12-11), SNDK(마지막 봉 2026-12-11), WDC(마지막 봉 2026-12-11), STX(마지막 봉 2026-12-11) 외 / 최근 실패 3회+, 마지막 2026-12-07 09:01: 이력 쓰기 전 정합성 검증: 통과 / ne 352, in loads",
+      "detail": "마지막 성공 세션 2026-12-14(기대 2026-12-14, 실행 2026-12-15 12:27:55)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-15 11:22 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-15 12:25 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
