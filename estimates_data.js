@@ -2,7 +2,7 @@
 // Yahoo Finance 애널리스트 컨센서스 - 비로그인 접근 제한으로 조회 실패가 정상일 수 있음.
 const ESTIMATES_DATA = {
   "NVDA": {
-    "targetMean": 233.15932,
+    "targetMean": 232.0731,
     "targetMedian": 230.0,
     "targetLow": 135.0,
     "targetHigh": 350.0,
@@ -13,8 +13,8 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2027-01-31",
-        "epsAvg": 9.65545,
-        "epsGrowth": 1.0242,
+        "epsAvg": 9.64922,
+        "epsGrowth": 1.0229,
         "revenueAvg": 423218221840,
         "revenueGrowth": 0.95989996,
         "analysts": 53
@@ -22,34 +22,23 @@ const ESTIMATES_DATA = {
       {
         "period": "+1y",
         "endDate": "2028-01-31",
-        "epsAvg": 16.65172,
-        "epsGrowth": 0.7246,
-        "revenueAvg": 726526676760,
-        "revenueGrowth": 0.71669996,
+        "epsAvg": 16.62243,
+        "epsGrowth": 0.72269994,
+        "revenueAvg": 725818778320,
+        "revenueGrowth": 0.715,
         "analysts": 56
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 3060719943680,
+    "quoteMarketCap": 2966879993856,
     "week52High": 243.37,
-    "week52Low": 123.88,
+    "week52Low": 123.54,
     "financialCurrency": "USD",
     "ttmRevenue": 361808003072,
     "ttmNetIncome": 226256994304,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 302.82758,
-        "analystCount": 58,
-        "eps0": 8.95773,
-        "eps1": 12.79836,
-        "revenue1": 562143085840,
-        "epsGrowth1": 0.42880002,
-        "revenueGrowth1": 0.42700002
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -1398,11 +1387,23 @@ const ESTIMATES_DATA = {
         "revenue1": 726526676760,
         "epsGrowth1": 0.7246,
         "revenueGrowth1": 0.71669996
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 232.0731,
+        "analystCount": 58,
+        "eps0": 9.64922,
+        "endDate0": "2027-01-31",
+        "eps1": 16.62243,
+        "revenue1": 725818778320,
+        "epsGrowth1": 0.72269994,
+        "revenueGrowth1": 0.715
       }
     ]
   },
   "AAPL": {
-    "targetMean": 349.41104,
+    "targetMean": 350.33212,
     "targetMedian": 360.0,
     "targetLow": 250.0,
     "targetHigh": 425.0,
@@ -1430,26 +1431,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 4921323159552,
+    "quoteMarketCap": 4834421374976,
     "week52High": 360.83,
     "week52Low": 243.42,
     "financialCurrency": "USD",
     "ttmRevenue": 478833999872,
     "ttmNetIncome": 132175003648,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 322.2844,
-        "analystCount": 41,
-        "eps0": 8.80268,
-        "eps1": 9.53474,
-        "revenue1": 523204888660,
-        "epsGrowth1": 0.0832,
-        "revenueGrowth1": 0.0955
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -2798,6 +2788,18 @@ const ESTIMATES_DATA = {
         "revenue1": 571336260870,
         "epsGrowth1": 0.123500004,
         "revenueGrowth1": 0.080699995
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 350.33212,
+        "analystCount": 38,
+        "eps0": 9.43394,
+        "endDate0": "2027-09-30",
+        "eps1": 10.5986,
+        "revenue1": 571336260870,
+        "epsGrowth1": 0.123500004,
+        "revenueGrowth1": 0.080699995
       }
     ]
   },
@@ -2815,7 +2817,7 @@ const ESTIMATES_DATA = {
         "endDate": "2026-12-31",
         "epsAvg": 19.53501,
         "epsGrowth": 0.8071,
-        "revenueAvg": 499641254860,
+        "revenueAvg": 499641258980,
         "revenueGrowth": 0.2403,
         "analysts": 51
       },
@@ -2824,32 +2826,21 @@ const ESTIMATES_DATA = {
         "endDate": "2027-12-31",
         "epsAvg": 14.88784,
         "epsGrowth": -0.2379,
-        "revenueAvg": 638296740580,
+        "revenueAvg": 638296746240,
         "revenueGrowth": 0.2775,
         "analysts": 53
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 3305241837568,
+    "quoteMarketCap": 3277457195008,
     "week52High": 408.61,
     "week52Low": 262.07,
     "financialCurrency": "USD",
     "ttmRevenue": 471097999360,
     "ttmNetIncome": 235310006272,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 427.52,
-        "analystCount": 55,
-        "eps0": 20.59009,
-        "eps1": 14.78067,
-        "revenue1": 607274711880,
-        "epsGrowth1": -0.2821,
-        "revenueGrowth1": 0.2201
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -4198,6 +4189,18 @@ const ESTIMATES_DATA = {
         "revenue1": 638296740580,
         "epsGrowth1": -0.2379,
         "revenueGrowth1": 0.2775
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 392.16037,
+        "analystCount": 55,
+        "eps0": 19.53501,
+        "endDate0": "2026-12-31",
+        "eps1": 14.88784,
+        "revenue1": 638296746240,
+        "epsGrowth1": -0.2379,
+        "revenueGrowth1": 0.2775
       }
     ]
   },
@@ -4230,26 +4233,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 3266857140224,
+    "quoteMarketCap": 3179822186496,
     "week52High": 559.15,
     "week52Low": 349.2,
     "financialCurrency": "USD",
     "ttmRevenue": 346444988416,
     "ttmNetIncome": 142630993920,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 569.5583,
-        "analystCount": 53,
-        "eps0": 19.7106,
-        "eps1": 23.57328,
-        "revenue1": 468371043880,
-        "epsGrowth1": 0.19600001,
-        "revenueGrowth1": 0.1974
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -5598,12 +5590,24 @@ const ESTIMATES_DATA = {
         "revenue1": 478442064270,
         "epsGrowth1": 0.20809999,
         "revenueGrowth1": 0.2078
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 636.5469,
+        "analystCount": 54,
+        "eps0": 20.08407,
+        "endDate0": "2027-06-30",
+        "eps1": 24.26357,
+        "revenue1": 478442064270,
+        "epsGrowth1": 0.20809999,
+        "revenueGrowth1": 0.2078
       }
     ]
   },
   "AMZN": {
-    "targetMean": 326.64624,
-    "targetMedian": 326.0,
+    "targetMean": 327.2036,
+    "targetMedian": 330.0,
     "targetLow": 230.0,
     "targetHigh": 405.0,
     "analystCount": 61,
@@ -5613,43 +5617,32 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2026-12-31",
-        "epsAvg": 12.79622,
-        "epsGrowth": 0.78470004,
-        "revenueAvg": 829225164570,
+        "epsAvg": 12.79585,
+        "epsGrowth": 0.7846,
+        "revenueAvg": 829215457670,
         "revenueGrowth": 0.1566,
         "analysts": 54
       },
       {
         "period": "+1y",
         "endDate": "2027-12-31",
-        "epsAvg": 10.69209,
-        "epsGrowth": -0.16440001,
-        "revenueAvg": 960557018650,
+        "epsAvg": 10.69057,
+        "epsGrowth": -0.16450001,
+        "revenueAvg": 960600115430,
         "revenueGrowth": 0.1584,
         "analysts": 59
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 2729127968768,
+    "quoteMarketCap": 2738751537152,
     "week52High": 287.2,
     "week52Low": 196.0,
     "financialCurrency": "USD",
     "ttmRevenue": 797455024128,
     "ttmNetIncome": 134779002880,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 326.82068,
-        "analystCount": 60,
-        "eps0": 12.34194,
-        "eps1": 10.47055,
-        "revenue1": 946029410320,
-        "epsGrowth1": -0.1516,
-        "revenueGrowth1": 0.14220001
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -6998,6 +6991,18 @@ const ESTIMATES_DATA = {
         "revenue1": 960557018650,
         "epsGrowth1": -0.16440001,
         "revenueGrowth1": 0.1584
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 327.2036,
+        "analystCount": 61,
+        "eps0": 12.79585,
+        "endDate0": "2026-12-31",
+        "eps1": 10.69057,
+        "revenue1": 960600115430,
+        "epsGrowth1": -0.16450001,
+        "revenueGrowth1": 0.1584
       }
     ]
   },
@@ -7030,26 +7035,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 1716567015424,
+    "quoteMarketCap": 1676268142592,
     "week52High": 487.47,
     "week52Low": 275.08,
     "financialCurrency": "TWD",
     "ttmRevenue": 4944817553408,
     "ttmNetIncome": 2527571476480,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 547.09375,
-        "analystCount": 18,
-        "eps0": 16.89809,
-        "eps1": 21.78127,
-        "revenue1": 7243962192840,
-        "epsGrowth1": 0.289,
-        "revenueGrowth1": 0.3346
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -8398,12 +8392,24 @@ const ESTIMATES_DATA = {
         "revenue1": 7714634664310,
         "epsGrowth1": 0.3377,
         "revenueGrowth1": 0.3809
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 590.09296,
+        "analystCount": 20,
+        "eps0": 17.50426,
+        "endDate0": "2026-12-31",
+        "eps1": 23.41529,
+        "revenue1": 7714634664310,
+        "epsGrowth1": 0.3377,
+        "revenueGrowth1": 0.3809
       }
     ]
   },
   "AVGO": {
-    "targetMean": 503.98,
-    "targetMedian": 500.0,
+    "targetMean": 503.12894,
+    "targetMedian": 490.0,
     "targetLow": 350.0,
     "targetHigh": 690.0,
     "analystCount": 47,
@@ -8415,8 +8421,8 @@ const ESTIMATES_DATA = {
         "endDate": "2026-10-31",
         "epsAvg": 19.75731,
         "epsGrowth": 0.6858,
-        "revenueAvg": 179152657930,
-        "revenueGrowth": 0.6817,
+        "revenueAvg": 179119477990,
+        "revenueGrowth": 0.6814,
         "analysts": 0
       },
       {
@@ -8424,32 +8430,21 @@ const ESTIMATES_DATA = {
         "endDate": "2027-10-31",
         "epsAvg": 30.68667,
         "epsGrowth": 0.5532,
-        "revenueAvg": 280089419800,
-        "revenueGrowth": 0.56340003,
+        "revenueAvg": 280170632560,
+        "revenueGrowth": 0.5642,
         "analysts": 49
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 1674589372416,
+    "quoteMarketCap": 1661796089856,
     "week52High": 495.0,
     "week52Low": 278.0,
     "financialCurrency": "USD",
     "ttmRevenue": 106530996224,
     "ttmNetIncome": 45466001408,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 527.88446,
-        "analystCount": 45,
-        "eps0": 11.62543,
-        "eps1": 19.53066,
-        "revenue1": 173526945620,
-        "epsGrowth1": 0.68,
-        "revenueGrowth1": 0.6364
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -9798,6 +9793,18 @@ const ESTIMATES_DATA = {
         "revenue1": 280089419800,
         "epsGrowth1": 0.5532,
         "revenueGrowth1": 0.56340003
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 503.12894,
+        "analystCount": 47,
+        "eps0": 19.75731,
+        "endDate0": "2026-10-31",
+        "eps1": 30.68667,
+        "revenue1": 280170632560,
+        "epsGrowth1": 0.5532,
+        "revenueGrowth1": 0.5642
       }
     ]
   },
@@ -9830,26 +9837,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 1757006921728,
+    "quoteMarketCap": 1684920860672,
     "week52High": 779.82,
     "week52Low": 520.26,
     "financialCurrency": "USD",
     "ttmRevenue": 241605001216,
     "ttmNetIncome": 75249000448,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 754.14246,
-        "analystCount": 57,
-        "eps0": 31.83917,
-        "eps1": 33.948,
-        "revenue1": 305527099140,
-        "epsGrowth1": 0.066199996,
-        "revenueGrowth1": 0.2014
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -11198,12 +11194,24 @@ const ESTIMATES_DATA = {
         "revenue1": 313315892300,
         "epsGrowth1": 0.1634,
         "revenueGrowth1": 0.21959999
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 842.9173,
+        "analystCount": 59,
+        "eps0": 28.99357,
+        "endDate0": "2026-12-31",
+        "eps1": 33.73001,
+        "revenue1": 313315892300,
+        "epsGrowth1": 0.1634,
+        "revenueGrowth1": 0.21959999
       }
     ]
   },
   "TSLA": {
-    "targetMean": 408.23373,
-    "targetMedian": 435.0,
+    "targetMean": 406.72208,
+    "targetMedian": 430.0,
     "targetLow": 128.11,
     "targetHigh": 600.0,
     "analystCount": 43,
@@ -11215,8 +11223,8 @@ const ESTIMATES_DATA = {
         "endDate": "2026-12-31",
         "epsAvg": 1.72745,
         "epsGrowth": 0.040599998,
-        "revenueAvg": 107130266830,
-        "revenueGrowth": 0.1297,
+        "revenueAvg": 107094964500,
+        "revenueGrowth": 0.1294,
         "analysts": 33
       },
       {
@@ -11224,32 +11232,21 @@ const ESTIMATES_DATA = {
         "endDate": "2027-12-31",
         "epsAvg": 2.16499,
         "epsGrowth": 0.2533,
-        "revenueAvg": 122219740930,
-        "revenueGrowth": 0.1409,
+        "revenueAvg": 122379849630,
+        "revenueGrowth": 0.1427,
         "analysts": 33
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 1380184621056,
+    "quoteMarketCap": 1433151471616,
     "week52High": 498.83,
     "week52Low": 297.38,
     "financialCurrency": "USD",
     "ttmRevenue": 103569997824,
     "ttmNetIncome": 3220000000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 395.3405,
-        "analystCount": 40,
-        "eps0": 1.78059,
-        "eps1": 2.17498,
-        "revenue1": 120771986210,
-        "epsGrowth1": 0.2215,
-        "revenueGrowth1": 0.1391
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -12598,11 +12595,23 @@ const ESTIMATES_DATA = {
         "revenue1": 122219740930,
         "epsGrowth1": 0.2533,
         "revenueGrowth1": 0.1409
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 406.72208,
+        "analystCount": 43,
+        "eps0": 1.72745,
+        "endDate0": "2026-12-31",
+        "eps1": 2.16499,
+        "revenue1": 122379849630,
+        "epsGrowth1": 0.2533,
+        "revenueGrowth1": 0.1427
       }
     ]
   },
   "MU": {
-    "targetMean": 1420.5778,
+    "targetMean": 1394.5778,
     "targetMedian": 1500.0,
     "targetLow": 361.0,
     "targetHigh": 3000.0,
@@ -12613,43 +12622,32 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2027-08-31",
-        "epsAvg": 175.03812,
-        "epsGrowth": 1.3178,
-        "revenueAvg": 276249097410,
-        "revenueGrowth": 1.0741,
-        "analysts": 35
+        "epsAvg": 175.04932,
+        "epsGrowth": 1.3179,
+        "revenueAvg": 275701929960,
+        "revenueGrowth": 1.07,
+        "analysts": 37
       },
       {
         "period": "+1y",
         "endDate": "2028-08-31",
-        "epsAvg": 203.59242,
-        "epsGrowth": 0.16309999,
-        "revenueAvg": 314449504930,
-        "revenueGrowth": 0.1383,
-        "analysts": 36
+        "epsAvg": 203.72305,
+        "epsGrowth": 0.16379999,
+        "revenueAvg": 315101671310,
+        "revenueGrowth": 0.1429,
+        "analysts": 35
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 858861535232,
+    "quoteMarketCap": 839454162944,
     "week52High": 1255.0,
     "week52Low": 221.69,
     "financialCurrency": "USD",
     "ttmRevenue": 133188001792,
     "ttmNetIncome": 84968996864,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 1501.9767,
-        "analystCount": 43,
-        "eps0": 73.38748,
-        "eps1": 154.88959,
-        "revenue1": 239843800520,
-        "epsGrowth1": 1.1106,
-        "revenueGrowth1": 0.84860003
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -13998,11 +13996,23 @@ const ESTIMATES_DATA = {
         "revenue1": 314449504930,
         "epsGrowth1": 0.16309999,
         "revenueGrowth1": 0.1383
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 1394.5778,
+        "analystCount": 45,
+        "eps0": 175.04932,
+        "endDate0": "2027-08-31",
+        "eps1": 203.72305,
+        "revenue1": 315101671310,
+        "epsGrowth1": 0.16379999,
+        "revenueGrowth1": 0.1429
       }
     ]
   },
   "AMD": {
-    "targetMean": 646.19183,
+    "targetMean": 643.1306,
     "targetMedian": 650.0,
     "targetLow": 500.0,
     "targetHigh": 1250.0,
@@ -14022,34 +14032,23 @@ const ESTIMATES_DATA = {
       {
         "period": "+1y",
         "endDate": "2027-12-31",
-        "epsAvg": 17.6388,
+        "epsAvg": 17.63819,
         "epsGrowth": 1.1819999,
-        "revenueAvg": 95950403430,
+        "revenueAvg": 95949102070,
         "revenueGrowth": 0.8364,
         "analysts": 49
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 695590977536,
+    "quoteMarketCap": 676094279680,
     "week52High": 658.52,
     "week52Low": 188.22,
     "financialCurrency": "USD",
     "ttmRevenue": 45435998208,
     "ttmNetIncome": 7725000192,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 612.8383,
-        "analystCount": 47,
-        "eps0": 7.56141,
-        "eps1": 15.45987,
-        "revenue1": 87336149860,
-        "epsGrowth1": 1.0446,
-        "revenueGrowth1": 0.71980006
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -15398,11 +15397,23 @@ const ESTIMATES_DATA = {
         "revenue1": 95950403430,
         "epsGrowth1": 1.1819999,
         "revenueGrowth1": 0.8364
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 643.1306,
+        "analystCount": 49,
+        "eps0": 8.08363,
+        "endDate0": "2026-12-31",
+        "eps1": 17.63819,
+        "revenue1": 95949102070,
+        "epsGrowth1": 1.1819999,
+        "revenueGrowth1": 0.8364
       }
     ]
   },
   "INTC": {
-    "targetMean": 88.71429,
+    "targetMean": 88.2381,
     "targetMedian": 85.0,
     "targetLow": 60.0,
     "targetHigh": 160.0,
@@ -15415,41 +15426,30 @@ const ESTIMATES_DATA = {
         "endDate": "2026-12-31",
         "epsAvg": 1.48572,
         "epsGrowth": 2.5374,
-        "revenueAvg": 61785290050,
+        "revenueAvg": 61785075580,
         "revenueGrowth": 0.169,
         "analysts": 40
       },
       {
         "period": "+1y",
         "endDate": "2027-12-31",
-        "epsAvg": 1.79134,
-        "epsGrowth": 0.2057,
-        "revenueAvg": 69169900350,
-        "revenueGrowth": 0.1195,
+        "epsAvg": 1.79401,
+        "epsGrowth": 0.2075,
+        "revenueAvg": 69212077160,
+        "revenueGrowth": 0.12020001,
         "analysts": 45
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 290464759808,
+    "quoteMarketCap": 275635896320,
     "week52High": 142.35,
     "week52Low": 34.95,
     "financialCurrency": "USD",
     "ttmRevenue": 59891998720,
     "ttmNetIncome": -12032000000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 114.87805,
-        "analystCount": 41,
-        "eps0": 1.5129,
-        "eps1": 2.04013,
-        "revenue1": 71220796210,
-        "epsGrowth1": 0.34849998,
-        "revenueGrowth1": 0.1306
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -16798,11 +16798,23 @@ const ESTIMATES_DATA = {
         "revenue1": 69169900350,
         "epsGrowth1": 0.2057,
         "revenueGrowth1": 0.1195
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 88.2381,
+        "analystCount": 42,
+        "eps0": 1.48572,
+        "endDate0": "2026-12-31",
+        "eps1": 1.79401,
+        "revenue1": 69212077160,
+        "epsGrowth1": 0.2075,
+        "revenueGrowth1": 0.12020001
       }
     ]
   },
   "AMAT": {
-    "targetMean": 555.5714,
+    "targetMean": 549.54285,
     "targetMedian": 560.0,
     "targetLow": 370.0,
     "targetHigh": 900.0,
@@ -16813,43 +16825,32 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2027-10-31",
-        "epsAvg": 19.40226,
+        "epsAvg": 19.40198,
         "epsGrowth": 0.5052,
-        "revenueAvg": 48204651460,
+        "revenueAvg": 48203794650,
         "revenueGrowth": 0.3994,
         "analysts": 36
       },
       {
         "period": "+1y",
         "endDate": "2028-10-31",
-        "epsAvg": 24.93668,
-        "epsGrowth": 0.2852,
-        "revenueAvg": 58360536840,
-        "revenueGrowth": 0.21069999,
+        "epsAvg": 24.89535,
+        "epsGrowth": 0.2831,
+        "revenueAvg": 58304541630,
+        "revenueGrowth": 0.20950001,
         "analysts": 30
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 245912027136,
+    "quoteMarketCap": 235912708096,
     "week52High": 739.67,
     "week52Low": 246.92,
     "financialCurrency": "USD",
     "ttmRevenue": 34446000128,
     "ttmNetIncome": 10087999488,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 638.17145,
-        "analystCount": 35,
-        "eps0": 12.7897,
-        "eps1": 18.15682,
-        "revenue1": 45648500750,
-        "epsGrowth1": 0.41959998,
-        "revenueGrowth1": 0.3369
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -18198,6 +18199,18 @@ const ESTIMATES_DATA = {
         "revenue1": 58360536840,
         "epsGrowth1": 0.2852,
         "revenueGrowth1": 0.21069999
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 549.54285,
+        "analystCount": 35,
+        "eps0": 19.40198,
+        "endDate0": "2027-10-31",
+        "eps1": 24.89535,
+        "revenue1": 58304541630,
+        "epsGrowth1": 0.2831,
+        "revenueGrowth1": 0.20950001
       }
     ]
   },
@@ -18217,20 +18230,9 @@ const ESTIMATES_DATA = {
     "financialCurrency": null,
     "ttmRevenue": null,
     "ttmNetIncome": null,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": null,
-        "analystCount": null,
-        "eps0": null,
-        "eps1": null,
-        "revenue1": null,
-        "epsGrowth1": null,
-        "revenueGrowth1": null
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -19571,6 +19573,18 @@ const ESTIMATES_DATA = {
       {
         "date": "2026-12-14",
         "fetchedAt": 1797186252.529721,
+        "targetMean": null,
+        "analystCount": null,
+        "eps0": null,
+        "endDate0": null,
+        "eps1": null,
+        "revenue1": null,
+        "epsGrowth1": null,
+        "revenueGrowth1": null
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
         "targetMean": null,
         "analystCount": null,
         "eps0": null,
@@ -19598,20 +19612,9 @@ const ESTIMATES_DATA = {
     "financialCurrency": null,
     "ttmRevenue": null,
     "ttmNetIncome": null,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": null,
-        "analystCount": null,
-        "eps0": null,
-        "eps1": null,
-        "revenue1": null,
-        "epsGrowth1": null,
-        "revenueGrowth1": null
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -20960,11 +20963,23 @@ const ESTIMATES_DATA = {
         "revenue1": null,
         "epsGrowth1": null,
         "revenueGrowth1": null
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": null,
+        "analystCount": null,
+        "eps0": null,
+        "endDate0": null,
+        "eps1": null,
+        "revenue1": null,
+        "epsGrowth1": null,
+        "revenueGrowth1": null
       }
     ]
   },
   "ORCL": {
-    "targetMean": 224.32585,
+    "targetMean": 222.4478,
     "targetMedian": 225.0,
     "targetLow": 100.0,
     "targetHigh": 400.0,
@@ -20977,7 +20992,7 @@ const ESTIMATES_DATA = {
         "endDate": "2027-05-31",
         "epsAvg": 8.15156,
         "epsGrowth": 0.0684,
-        "revenueAvg": 90458927780,
+        "revenueAvg": 90458919890,
         "revenueGrowth": 0.343,
         "analysts": 39
       },
@@ -20992,26 +21007,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 302978859008,
+    "quoteMarketCap": 307406012416,
     "week52High": 250.25,
     "week52Low": 92.27,
     "financialCurrency": "USD",
     "ttmRevenue": 71776002048,
     "ttmNetIncome": 18736001024,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 246.42635,
-        "analystCount": 41,
-        "eps0": 8.05313,
-        "eps1": 10.91494,
-        "revenue1": 130637237920,
-        "epsGrowth1": 0.3554,
-        "revenueGrowth1": 0.4623
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -22360,58 +22364,59 @@ const ESTIMATES_DATA = {
         "revenue1": 131476788030,
         "epsGrowth1": 0.3543,
         "revenueGrowth1": 0.45340002
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 222.4478,
+        "analystCount": 41,
+        "eps0": 8.15156,
+        "endDate0": "2027-05-31",
+        "eps1": 11.03991,
+        "revenue1": 131476788030,
+        "epsGrowth1": 0.3543,
+        "revenueGrowth1": 0.45340002
       }
     ]
   },
   "CRM": {
-    "targetMean": 250.41212,
-    "targetMedian": 250.0,
+    "targetMean": 249.08357,
+    "targetMedian": 240.0,
     "targetLow": 165.0,
     "targetHigh": 475.0,
-    "analystCount": 52,
+    "analystCount": 53,
     "recommendationMean": 1.65455,
     "recommendationKey": "buy",
     "trend": [
       {
         "period": "0y",
         "endDate": "2027-01-31",
-        "epsAvg": 17.28948,
-        "epsGrowth": 0.3809,
-        "revenueAvg": 46342491040,
+        "epsAvg": 17.29009,
+        "epsGrowth": 0.38099998,
+        "revenueAvg": 46342463770,
         "revenueGrowth": 0.116000004,
-        "analysts": 49
+        "analysts": 50
       },
       {
         "period": "+1y",
         "endDate": "2028-01-31",
-        "epsAvg": 16.0997,
-        "epsGrowth": -0.0688,
-        "revenueAvg": 50559566940,
+        "epsAvg": 16.10291,
+        "epsGrowth": -0.0687,
+        "revenueAvg": 50561235600,
         "revenueGrowth": 0.091000006,
-        "analysts": 52
+        "analysts": 53
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 130981806080,
+    "quoteMarketCap": 130942001152,
     "week52High": 269.11,
     "week52Low": 146.32,
     "financialCurrency": "USD",
     "ttmRevenue": 45309001728,
     "ttmNetIncome": 9610000384,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 242.4287,
-        "analystCount": 54,
-        "eps0": 14.13399,
-        "eps1": 15.52155,
-        "revenue1": 50508440120,
-        "epsGrowth1": 0.09819999,
-        "revenueGrowth1": 0.0955
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -23760,6 +23765,18 @@ const ESTIMATES_DATA = {
         "revenue1": 50559566940,
         "epsGrowth1": -0.0688,
         "revenueGrowth1": 0.091000006
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 249.08357,
+        "analystCount": 53,
+        "eps0": 17.29009,
+        "endDate0": "2027-01-31",
+        "eps1": 16.10291,
+        "revenue1": 50561235600,
+        "epsGrowth1": -0.0687,
+        "revenueGrowth1": 0.091000006
       }
     ]
   },
@@ -23792,26 +23809,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 433299947520,
+    "quoteMarketCap": 423806533632,
     "week52High": 212.94,
     "week52Low": 106.37,
     "financialCurrency": "USD",
     "ttmRevenue": 7288260096,
     "ttmNetIncome": 3669104896,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 191.68,
-        "analystCount": 27,
-        "eps0": 1.60272,
-        "eps1": 2.31424,
-        "revenue1": 12175359690,
-        "epsGrowth1": 0.4439,
-        "revenueGrowth1": 0.48680001
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -25160,6 +25166,18 @@ const ESTIMATES_DATA = {
         "revenue1": 13211108920,
         "epsGrowth1": 0.5035,
         "revenueGrowth1": 0.5447
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 223.06032,
+        "analystCount": 31,
+        "eps0": 1.7068,
+        "endDate0": "2026-12-31",
+        "eps1": 2.56615,
+        "revenue1": 13211108920,
+        "epsGrowth1": 0.5035,
+        "revenueGrowth1": 0.5447
       }
     ]
   },
@@ -25192,26 +25210,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 166545489920,
+    "quoteMarketCap": 158734499840,
     "week52High": 259.92,
     "week52Low": 121.99,
     "financialCurrency": "USD",
     "ttmRevenue": 43120001024,
     "ttmNetIncome": 13628000256,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 193.1,
-        "analystCount": 30,
-        "eps0": 10.52302,
-        "eps1": 10.20195,
-        "revenue1": 44809220420,
-        "epsGrowth1": -0.0305,
-        "revenueGrowth1": 0.0433
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -26560,11 +26567,23 @@ const ESTIMATES_DATA = {
         "revenue1": 52365154320,
         "epsGrowth1": 0.2618,
         "revenueGrowth1": 0.1539
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 185.42857,
+        "analystCount": 28,
+        "eps0": 9.62328,
+        "endDate0": "2027-09-30",
+        "eps1": 12.14303,
+        "revenue1": 52365154320,
+        "epsGrowth1": 0.2618,
+        "revenueGrowth1": 0.1539
       }
     ]
   },
   "ARM": {
-    "targetMean": 269.105,
+    "targetMean": 267.73,
     "targetMedian": 265.0,
     "targetLow": 125.0,
     "targetHigh": 500.0,
@@ -26584,34 +26603,23 @@ const ESTIMATES_DATA = {
       {
         "period": "+1y",
         "endDate": "2028-03-31",
-        "epsAvg": 3.09429,
-        "epsGrowth": 0.36720002,
-        "revenueAvg": 8394623149,
-        "revenueGrowth": 0.3729,
+        "epsAvg": 3.09137,
+        "epsGrowth": 0.3659,
+        "revenueAvg": 8388718080,
+        "revenueGrowth": 0.372,
         "analysts": 41
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 167936491520,
+    "quoteMarketCap": 162532999168,
     "week52High": 452.7,
     "week52Low": 100.02,
     "financialCurrency": "USD",
     "ttmRevenue": 5464000000,
     "ttmNetIncome": 936000000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 287.79474,
-        "analystCount": 38,
-        "eps0": 2.22634,
-        "eps1": 3.05823,
-        "revenue1": 8193367890,
-        "epsGrowth1": 0.3737,
-        "revenueGrowth1": 0.35549998
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -27960,11 +27968,23 @@ const ESTIMATES_DATA = {
         "revenue1": 8394623149,
         "epsGrowth1": 0.36720002,
         "revenueGrowth1": 0.3729
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 267.73,
+        "analystCount": 40,
+        "eps0": 2.26325,
+        "endDate0": "2027-03-31",
+        "eps1": 3.09137,
+        "revenue1": 8388718080,
+        "epsGrowth1": 0.3659,
+        "revenueGrowth1": 0.372
       }
     ]
   },
   "MRVL": {
-    "targetMean": 254.33058,
+    "targetMean": 254.8569,
     "targetMedian": 250.0,
     "targetLow": 145.0,
     "targetHigh": 370.0,
@@ -27984,34 +28004,23 @@ const ESTIMATES_DATA = {
       {
         "period": "+1y",
         "endDate": "2028-01-31",
-        "epsAvg": 8.66345,
-        "epsGrowth": 0.9944,
-        "revenueAvg": 21975535440,
-        "revenueGrowth": 0.8008,
+        "epsAvg": 8.66589,
+        "epsGrowth": 0.995,
+        "revenueAvg": 21980137900,
+        "revenueGrowth": 0.8011,
         "analysts": 37
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 133970722816,
+    "quoteMarketCap": 132755750912,
     "week52High": 329.88,
     "week52Low": 70.69,
     "financialCurrency": "USD",
     "ttmRevenue": 10531000320,
     "ttmNetIncome": 1431699968,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:58",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 257.2892,
-        "analystCount": 40,
-        "eps0": 4.05065,
-        "eps1": 6.24248,
-        "revenue1": 16748467290,
-        "epsGrowth1": 0.5411,
-        "revenueGrowth1": 0.45130002
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -29360,14 +29369,26 @@ const ESTIMATES_DATA = {
         "revenue1": 21975535440,
         "epsGrowth1": 0.9944,
         "revenueGrowth1": 0.8008
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 254.8569,
+        "analystCount": 38,
+        "eps0": 4.34378,
+        "endDate0": "2027-01-31",
+        "eps1": 8.66589,
+        "revenue1": 21980137900,
+        "epsGrowth1": 0.995,
+        "revenueGrowth1": 0.8011
       }
     ]
   },
   "ASML": {
-    "targetMean": 2066.925,
-    "targetMedian": 2140.628,
-    "targetLow": 834.8333,
-    "targetHigh": 2857.6917,
+    "targetMean": 1980.9703,
+    "targetMedian": 2042.2369,
+    "targetLow": 831.2453,
+    "targetHigh": 2824.288,
     "analystCount": 16,
     "recommendationMean": 1.36585,
     "recommendationKey": "strong_buy",
@@ -29375,43 +29396,32 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2026-12-31",
-        "epsAvg": 41.37124,
-        "epsGrowth": 0.6743,
-        "revenueAvg": 44444461910,
-        "revenueGrowth": 0.36049998,
+        "epsAvg": 41.45844,
+        "epsGrowth": 0.6778,
+        "revenueAvg": 44457787610,
+        "revenueGrowth": 0.3609,
         "analysts": 25
       },
       {
         "period": "+1y",
         "endDate": "2027-12-31",
-        "epsAvg": 56.9816,
-        "epsGrowth": 0.3773,
-        "revenueAvg": 57649005970,
-        "revenueGrowth": 0.29709998,
+        "epsAvg": 57.1042,
+        "epsGrowth": 0.3774,
+        "revenueAvg": 57674599810,
+        "revenueGrowth": 0.29729998,
         "analysts": 27
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 506095861760,
+    "quoteMarketCap": 490085613568,
     "week52High": 1999.96,
     "week52Low": 1010.01,
     "financialCurrency": "EUR",
     "ttmRevenue": 39473500160,
     "ttmNetIncome": 13474299904,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 2176.091,
-        "analystCount": 15,
-        "eps0": 38.02898,
-        "eps1": 51.42462,
-        "revenue1": 54330005020,
-        "epsGrowth1": 0.3522,
-        "revenueGrowth1": 0.2573
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -30760,13 +30770,25 @@ const ESTIMATES_DATA = {
         "revenue1": 57649005970,
         "epsGrowth1": 0.3773,
         "revenueGrowth1": 0.29709998
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 1980.9703,
+        "analystCount": 16,
+        "eps0": 41.45844,
+        "endDate0": "2026-12-31",
+        "eps1": 57.1042,
+        "revenue1": 57674599810,
+        "epsGrowth1": 0.3774,
+        "revenueGrowth1": 0.29729998
       }
     ]
   },
   "LRCX": {
-    "targetMean": 352.06668,
+    "targetMean": 344.4,
     "targetMedian": 350.0,
-    "targetLow": 230.0,
+    "targetLow": 204.0,
     "targetHigh": 500.0,
     "analystCount": 30,
     "recommendationMean": 1.38235,
@@ -30792,26 +30814,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 227536486400,
+    "quoteMarketCap": 217967837184,
     "week52High": 438.5,
     "week52Low": 153.6,
     "financialCurrency": "USD",
     "ttmRevenue": 26127935488,
     "ttmNetIncome": 8449873920,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 368.9355,
-        "analystCount": 31,
-        "eps0": 9.45969,
-        "eps1": 11.55714,
-        "revenue1": 40234462420,
-        "epsGrowth1": 0.2217,
-        "revenueGrowth1": 0.1574
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -32160,11 +32171,23 @@ const ESTIMATES_DATA = {
         "revenue1": 42470080550,
         "epsGrowth1": 0.2647,
         "revenueGrowth1": 0.2
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 344.4,
+        "analystCount": 30,
+        "eps0": 9.65622,
+        "endDate0": "2027-06-30",
+        "eps1": 12.21254,
+        "revenue1": 42470080550,
+        "epsGrowth1": 0.2647,
+        "revenueGrowth1": 0.2
       }
     ]
   },
   "KLAC": {
-    "targetMean": 212.11539,
+    "targetMean": 210.0,
     "targetMedian": 210.0,
     "targetLow": 145.0,
     "targetHigh": 260.0,
@@ -32184,34 +32207,23 @@ const ESTIMATES_DATA = {
       {
         "period": "+1y",
         "endDate": "2028-06-30",
-        "epsAvg": 7.09214,
-        "epsGrowth": 0.2291,
-        "revenueAvg": 22560243640,
-        "revenueGrowth": 0.19479999,
+        "epsAvg": 7.07518,
+        "epsGrowth": 0.22620001,
+        "revenueAvg": 22518097310,
+        "revenueGrowth": 0.1926,
         "analysts": 23
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 185150963712,
+    "quoteMarketCap": 176290824192,
     "week52High": 307.37,
     "week52Low": 116.939,
     "financialCurrency": "USD",
     "ttmRevenue": 14505794560,
     "ttmNetIncome": 5258318848,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 231.77779,
-        "analystCount": 27,
-        "eps0": 5.4484,
-        "eps1": 6.57232,
-        "revenue1": 21056991290,
-        "epsGrowth1": 0.20629999,
-        "revenueGrowth1": 0.1634
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -33560,11 +33572,23 @@ const ESTIMATES_DATA = {
         "revenue1": 22560243640,
         "epsGrowth1": 0.2291,
         "revenueGrowth1": 0.19479999
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 210.0,
+        "analystCount": 26,
+        "eps0": 5.77002,
+        "endDate0": "2027-06-30",
+        "eps1": 7.07518,
+        "revenue1": 22518097310,
+        "epsGrowth1": 0.22620001,
+        "revenueGrowth1": 0.1926
       }
     ]
   },
   "SNDK": {
-    "targetMean": 235.98958,
+    "targetMean": 233.28125,
     "targetMedian": 243.75,
     "targetLow": 85.0,
     "targetHigh": 375.0,
@@ -33575,43 +33599,32 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2027-06-30",
-        "epsAvg": 28.39752,
-        "epsGrowth": 2.2051,
-        "revenueAvg": 49323820110,
-        "revenueGrowth": 1.4360001,
+        "epsAvg": 28.30431,
+        "epsGrowth": 2.1946,
+        "revenueAvg": 49143990110,
+        "revenueGrowth": 1.4271001,
         "analysts": 21
       },
       {
         "period": "+1y",
         "endDate": "2028-06-30",
-        "epsAvg": 35.47951,
-        "epsGrowth": 0.2494,
-        "revenueAvg": 60518324370,
-        "revenueGrowth": 0.22700001,
+        "epsAvg": 35.20751,
+        "epsGrowth": 0.2439,
+        "revenueAvg": 60032069370,
+        "revenueGrowth": 0.2216,
         "analysts": 20
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 97428365312,
+    "quoteMarketCap": 98122735616,
     "week52High": 294.29874,
     "week52Low": 24.9375,
     "financialCurrency": "USD",
     "ttmRevenue": 28970999808,
     "ttmNetIncome": 19421999104,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 2107.6956,
-        "analystCount": 23,
-        "eps0": 214.72667,
-        "eps1": 264.14478,
-        "revenue1": 57869085550,
-        "epsGrowth1": 0.2301,
-        "revenueGrowth1": 0.17889999
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -34960,6 +34973,18 @@ const ESTIMATES_DATA = {
         "revenue1": 60518324370,
         "epsGrowth1": 0.2494,
         "revenueGrowth1": 0.22700001
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 233.28125,
+        "analystCount": 24,
+        "eps0": 28.30431,
+        "endDate0": "2027-06-30",
+        "eps1": 35.20751,
+        "revenue1": 60032069370,
+        "epsGrowth1": 0.2439,
+        "revenueGrowth1": 0.2216
       }
     ]
   },
@@ -34992,26 +35017,15 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 113753104384,
+    "quoteMarketCap": 118042845184,
     "week52High": 799.87,
     "week52Low": 165.47,
     "financialCurrency": "USD",
     "ttmRevenue": 14481999872,
     "ttmNetIncome": 9912999936,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
-      {
-        "date": "2026-08-16",
-        "fetchedAt": 1786840263.5342243,
-        "targetMean": 662.125,
-        "analystCount": 24,
-        "eps0": 20.10436,
-        "eps1": 31.69948,
-        "revenue1": 26157059330,
-        "epsGrowth1": 0.5767,
-        "revenueGrowth1": 0.36150002
-      },
       {
         "date": "2026-08-17",
         "fetchedAt": 1786928309.5439892,
@@ -36360,6 +36374,18 @@ const ESTIMATES_DATA = {
         "revenue1": 29593209280,
         "epsGrowth1": 0.6082,
         "revenueGrowth1": 0.39020002
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 569.5,
+        "analystCount": 24,
+        "eps0": 24.68322,
+        "endDate0": "2027-06-30",
+        "eps1": 39.69512,
+        "revenue1": 29593209280,
+        "epsGrowth1": 0.6082,
+        "revenueGrowth1": 0.39020002
       }
     ]
   },
@@ -36375,31 +36401,31 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2026-12-31",
-        "epsAvg": 4.37688,
+        "epsAvg": 4.37695,
         "epsGrowth": 0.4688,
-        "revenueAvg": 13383127330,
+        "revenueAvg": 13383116210,
         "revenueGrowth": 0.48610002,
         "analysts": 28
       },
       {
         "period": "+1y",
         "endDate": "2027-12-31",
-        "epsAvg": 6.037,
+        "epsAvg": 6.03706,
         "epsGrowth": 0.3793,
-        "revenueAvg": 18746116570,
+        "revenueAvg": 18746111590,
         "revenueGrowth": 0.4007,
         "analysts": 30
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 239490547712,
+    "quoteMarketCap": 239073624064,
     "week52High": 217.41,
     "week52Low": 115.42,
     "financialCurrency": "USD",
     "ttmRevenue": 11890100224,
     "ttmNetIncome": 4752000000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -37727,11 +37753,23 @@ const ESTIMATES_DATA = {
         "revenue1": 18746116570,
         "epsGrowth1": 0.3793,
         "revenueGrowth1": 0.4007
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 249.30179,
+        "analystCount": 29,
+        "eps0": 4.37695,
+        "endDate0": "2026-12-31",
+        "eps1": 6.03706,
+        "revenue1": 18746111590,
+        "epsGrowth1": 0.3793,
+        "revenueGrowth1": 0.4007
       }
     ]
   },
   "COHR": {
-    "targetMean": 367.1185,
+    "targetMean": 370.5185,
     "targetMedian": 350.0,
     "targetLow": 228.0,
     "targetHigh": 524.96234,
@@ -37742,31 +37780,31 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2027-06-30",
-        "epsAvg": 10.3728,
-        "epsGrowth": 0.84900004,
-        "revenueAvg": 11177836910,
-        "revenueGrowth": 0.5703,
+        "epsAvg": 10.37,
+        "epsGrowth": 0.8485,
+        "revenueAvg": 11143377950,
+        "revenueGrowth": 0.5655,
         "analysts": 25
       },
       {
         "period": "+1y",
         "endDate": "2028-06-30",
-        "epsAvg": 15.75139,
-        "epsGrowth": 0.5185,
-        "revenueAvg": 15548830320,
-        "revenueGrowth": 0.39099997,
+        "epsAvg": 15.80097,
+        "epsGrowth": 0.5237,
+        "revenueAvg": 15587452770,
+        "revenueGrowth": 0.39880002,
         "analysts": 24
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 50387939328,
+    "quoteMarketCap": 49657221120,
     "week52High": 440.0,
     "week52Low": 160.23,
     "financialCurrency": "USD",
     "ttmRevenue": 7907126784,
     "ttmNetIncome": 961699008,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -39094,46 +39132,58 @@ const ESTIMATES_DATA = {
         "revenue1": 15548830320,
         "epsGrowth1": 0.5185,
         "revenueGrowth1": 0.39099997
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 370.5185,
+        "analystCount": 25,
+        "eps0": 10.37,
+        "endDate0": "2027-06-30",
+        "eps1": 15.80097,
+        "revenue1": 15587452770,
+        "epsGrowth1": 0.5237,
+        "revenueGrowth1": 0.39880002
       }
     ]
   },
   "LITE": {
-    "targetMean": 1026.0327,
-    "targetMedian": 1066.0,
+    "targetMean": 1027.074,
+    "targetMedian": 1132.0,
     "targetLow": 638.0,
     "targetHigh": 1400.0,
-    "analystCount": 26,
+    "analystCount": 25,
     "recommendationMean": 1.57692,
     "recommendationKey": "buy",
     "trend": [
       {
         "period": "0y",
         "endDate": "2027-06-30",
-        "epsAvg": 25.03936,
-        "epsGrowth": 1.888,
-        "revenueAvg": 6643417510,
-        "revenueGrowth": 1.2042,
-        "analysts": 20
+        "epsAvg": 25.06796,
+        "epsGrowth": 1.8913001,
+        "revenueAvg": 6660031240,
+        "revenueGrowth": 1.2097,
+        "analysts": 21
       },
       {
         "period": "+1y",
         "endDate": "2028-06-30",
-        "epsAvg": 40.09589,
-        "epsGrowth": 0.6013,
-        "revenueAvg": 10556795560,
-        "revenueGrowth": 0.5891,
-        "analysts": 22
+        "epsAvg": 40.16172,
+        "epsGrowth": 0.6021,
+        "revenueAvg": 10561848180,
+        "revenueGrowth": 0.5859,
+        "analysts": 23
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 52123877376,
+    "quoteMarketCap": 52148359168,
     "week52High": 1143.0,
     "week52Low": 309.07,
     "financialCurrency": "USD",
     "ttmRevenue": 3742799872,
     "ttmNetIncome": -6578999808,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -40461,6 +40511,18 @@ const ESTIMATES_DATA = {
         "revenue1": 10556795560,
         "epsGrowth1": 0.6013,
         "revenueGrowth1": 0.5891
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 1027.074,
+        "analystCount": 25,
+        "eps0": 25.06796,
+        "endDate0": "2027-06-30",
+        "eps1": 40.16172,
+        "revenue1": 10561848180,
+        "epsGrowth1": 0.6021,
+        "revenueGrowth1": 0.5859
       }
     ]
   },
@@ -40487,20 +40549,20 @@ const ESTIMATES_DATA = {
         "endDate": "2027-12-31",
         "epsAvg": 26.24713,
         "epsGrowth": -0.17469999,
-        "revenueAvg": 53816470410,
-        "revenueGrowth": 0.1426,
+        "revenueAvg": 53717528160,
+        "revenueGrowth": 0.14050001,
         "analysts": 23
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 181285257216,
+    "quoteMarketCap": 186221494272,
     "week52High": 1195.94,
     "week52Low": 613.09,
     "financialCurrency": "USD",
     "ttmRevenue": 44039999488,
     "ttmNetIncome": 10368000000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -41828,6 +41890,18 @@ const ESTIMATES_DATA = {
         "revenue1": 53816470410,
         "epsGrowth1": -0.17469999,
         "revenueGrowth1": 0.1426
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 1121.4943,
+        "analystCount": 33,
+        "eps0": 31.80436,
+        "endDate0": "2026-12-31",
+        "eps1": 26.24713,
+        "revenue1": 53717528160,
+        "epsGrowth1": -0.17469999,
+        "revenueGrowth1": 0.14050001
       }
     ]
   },
@@ -41860,14 +41934,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 79438905344,
+    "quoteMarketCap": 82874122240,
     "week52High": 378.5,
     "week52Low": 225.43,
     "financialCurrency": "USD",
     "ttmRevenue": 34250000384,
     "ttmNetIncome": 4369999872,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -43195,6 +43269,18 @@ const ESTIMATES_DATA = {
         "revenue1": 36671543680,
         "epsGrowth1": 0.0582,
         "revenueGrowth1": 0.0162
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 336.8626,
+        "analystCount": 23,
+        "eps0": 12.64423,
+        "endDate0": "2026-12-31",
+        "eps1": 13.37993,
+        "revenue1": 36671543680,
+        "epsGrowth1": 0.0582,
+        "revenueGrowth1": 0.0162
       }
     ]
   },
@@ -43227,14 +43313,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 42577063936,
+    "quoteMarketCap": 43306762240,
     "week52High": 182.56,
     "week52Low": 110.89,
     "financialCurrency": "USD",
     "ttmRevenue": 20587999232,
     "ttmNetIncome": 2515000064,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -44562,12 +44648,24 @@ const ESTIMATES_DATA = {
         "revenue1": 23969728180,
         "epsGrowth1": 0.1288,
         "revenueGrowth1": 0.065
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 197.48695,
+        "analystCount": 23,
+        "eps0": 9.0977,
+        "endDate0": "2026-12-31",
+        "eps1": 10.26926,
+        "revenue1": 23969728180,
+        "epsGrowth1": 0.1288,
+        "revenueGrowth1": 0.065
       }
     ]
   },
   "ETN": {
-    "targetMean": 456.84616,
-    "targetMedian": 470.0,
+    "targetMean": 455.26923,
+    "targetMedian": 458.5,
     "targetLow": 333.0,
     "targetHigh": 556.0,
     "analystCount": 26,
@@ -44594,14 +44692,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 124463742976,
+    "quoteMarketCap": 123329331200,
     "week52High": 478.0,
     "week52Low": 301.43,
     "financialCurrency": "USD",
     "ttmRevenue": 31984001024,
     "ttmNetIncome": 3896999936,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -45929,15 +46027,27 @@ const ESTIMATES_DATA = {
         "revenue1": 37746187410,
         "epsGrowth1": 0.19530001,
         "revenueGrowth1": 0.120799996
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 455.26923,
+        "analystCount": 26,
+        "eps0": 13.77618,
+        "endDate0": "2026-12-31",
+        "eps1": 16.46649,
+        "revenue1": 37746187410,
+        "epsGrowth1": 0.19530001,
+        "revenueGrowth1": 0.120799996
       }
     ]
   },
   "PWR": {
-    "targetMean": 769.7837,
+    "targetMean": 763.0165,
     "targetMedian": 800.0,
     "targetLow": 420.0,
-    "targetHigh": 967.0,
-    "analystCount": 30,
+    "targetHigh": 900.0,
+    "analystCount": 31,
     "recommendationMean": 1.4375,
     "recommendationKey": "strong_buy",
     "trend": [
@@ -45953,22 +46063,22 @@ const ESTIMATES_DATA = {
       {
         "period": "+1y",
         "endDate": "2027-12-31",
-        "epsAvg": 21.72309,
-        "epsGrowth": 0.19459999,
-        "revenueAvg": 49020417620,
-        "revenueGrowth": 0.1807,
+        "epsAvg": 21.73169,
+        "epsGrowth": 0.195,
+        "revenueAvg": 49027577530,
+        "revenueGrowth": 0.18090001,
         "analysts": 29
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 89814130688,
+    "quoteMarketCap": 88772943872,
     "week52High": 788.75,
     "week52Low": 408.36,
     "financialCurrency": "USD",
     "ttmRevenue": 37288607744,
     "ttmNetIncome": 1682315008,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -47296,6 +47406,18 @@ const ESTIMATES_DATA = {
         "revenue1": 49020417620,
         "epsGrowth1": 0.19459999,
         "revenueGrowth1": 0.1807
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 763.0165,
+        "analystCount": 31,
+        "eps0": 18.18477,
+        "endDate0": "2026-12-31",
+        "eps1": 21.73169,
+        "revenue1": 49027577530,
+        "epsGrowth1": 0.195,
+        "revenueGrowth1": 0.18090001
       }
     ]
   },
@@ -47328,14 +47450,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 22689478656,
+    "quoteMarketCap": 22389374976,
     "week52High": 565.4999,
     "week52Low": 401.54,
     "financialCurrency": "USD",
     "ttmRevenue": 6593699840,
     "ttmNetIncome": 907600000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -48663,12 +48785,24 @@ const ESTIMATES_DATA = {
         "revenue1": 7681377090,
         "epsGrowth1": 0.1188,
         "revenueGrowth1": 0.1099
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 532.1539,
+        "analystCount": 13,
+        "eps0": 20.5791,
+        "endDate0": "2026-12-31",
+        "eps1": 23.02482,
+        "revenue1": 7681377090,
+        "epsGrowth1": 0.1188,
+        "revenueGrowth1": 0.1099
       }
     ]
   },
   "VRT": {
-    "targetMean": 321.05267,
-    "targetMedian": 330.0,
+    "targetMean": 318.15268,
+    "targetMedian": 327.5,
     "targetLow": 200.0,
     "targetHigh": 416.0,
     "analystCount": 30,
@@ -48695,14 +48829,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 66342055936,
+    "quoteMarketCap": 65683607552,
     "week52High": 379.935,
     "week52Low": 147.82,
     "financialCurrency": "USD",
     "ttmRevenue": 13116600320,
     "ttmNetIncome": 2098000000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -50030,13 +50164,25 @@ const ESTIMATES_DATA = {
         "revenue1": 19593314160,
         "epsGrowth1": 0.37849998,
         "revenueGrowth1": 0.3312
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 318.15268,
+        "analystCount": 30,
+        "eps0": 7.19115,
+        "endDate0": "2026-12-31",
+        "eps1": 9.91331,
+        "revenue1": 19593314160,
+        "epsGrowth1": 0.37849998,
+        "revenueGrowth1": 0.3312
       }
     ]
   },
   "MOD": {
-    "targetMean": 254.725,
+    "targetMean": 264.225,
     "targetMedian": 267.0,
-    "targetLow": 210.0,
+    "targetLow": 250.0,
     "targetHigh": 267.35,
     "analystCount": 6,
     "recommendationMean": 2.55556,
@@ -50045,31 +50191,31 @@ const ESTIMATES_DATA = {
       {
         "period": "0y",
         "endDate": "2027-03-31",
-        "epsAvg": 5.24225,
-        "epsGrowth": 0.044299997,
-        "revenueAvg": 3145980540,
-        "revenueGrowth": -0.011,
-        "analysts": 6
+        "epsAvg": 5.52193,
+        "epsGrowth": 0.1,
+        "revenueAvg": 3240230540,
+        "revenueGrowth": 0.0186,
+        "analysts": 7
       },
       {
         "period": "+1y",
         "endDate": "2028-03-31",
         "epsAvg": 10.59093,
-        "epsGrowth": 1.0203,
+        "epsGrowth": 0.91800004,
         "revenueAvg": 4632655070,
-        "revenueGrowth": 0.47259998,
+        "revenueGrowth": 0.42970002,
         "analysts": 9
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 13460141056,
+    "quoteMarketCap": 13457480704,
     "week52High": 323.25,
     "week52Low": 87.84,
     "financialCurrency": "USD",
     "ttmRevenue": 3627899904,
     "ttmNetIncome": 129800000,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -51397,6 +51543,18 @@ const ESTIMATES_DATA = {
         "revenue1": 4632655070,
         "epsGrowth1": 1.0203,
         "revenueGrowth1": 0.47259998
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 264.225,
+        "analystCount": 6,
+        "eps0": 5.52193,
+        "endDate0": "2027-03-31",
+        "eps1": 10.59093,
+        "revenue1": 4632655070,
+        "epsGrowth1": 0.91800004,
+        "revenueGrowth1": 0.42970002
       }
     ]
   },
@@ -51429,14 +51587,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 116970569728,
+    "quoteMarketCap": 120682569728,
     "week52High": 1145.0,
     "week52Low": 274.27,
     "financialCurrency": "USD",
     "ttmRevenue": 13799000064,
     "ttmNetIncome": 4396000256,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:24",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -52764,6 +52922,18 @@ const ESTIMATES_DATA = {
         "revenue1": 28090083750,
         "epsGrowth1": 0.5951,
         "revenueGrowth1": 0.3841
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 975.875,
+        "analystCount": 24,
+        "eps0": 40.24316,
+        "endDate0": "2027-06-30",
+        "eps1": 64.19251,
+        "revenue1": 28090083750,
+        "epsGrowth1": 0.5951,
+        "revenueGrowth1": 0.3841
       }
     ]
   },
@@ -52796,14 +52966,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 27997714432,
+    "quoteMarketCap": 27949993984,
     "week52High": 951.96,
     "week52Low": 579.48,
     "financialCurrency": "USD",
     "ttmRevenue": 19837765632,
     "ttmNetIncome": 1543714944,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:25",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -54131,6 +54301,18 @@ const ESTIMATES_DATA = {
         "revenue1": 23836893760,
         "epsGrowth1": 0.1754,
         "revenueGrowth1": 0.1399
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 865.8,
+        "analystCount": 10,
+        "eps0": 34.9351,
+        "endDate0": "2026-12-31",
+        "eps1": 41.06266,
+        "revenue1": 23836893760,
+        "epsGrowth1": 0.1754,
+        "revenueGrowth1": 0.1399
       }
     ]
   },
@@ -54163,14 +54345,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 38430965760,
+    "quoteMarketCap": 38195859456,
     "week52High": 2073.99,
     "week52Low": 878.59,
     "financialCurrency": "USD",
     "ttmRevenue": 12543356928,
     "ttmNetIncome": 1631830016,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:25",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-19",
@@ -55498,6 +55680,18 @@ const ESTIMATES_DATA = {
         "revenue1": 17414793340,
         "epsGrowth1": 0.3209,
         "revenueGrowth1": 0.268
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
+        "targetMean": 1694.75,
+        "analystCount": 12,
+        "eps0": 50.8619,
+        "endDate0": "2026-12-31",
+        "eps1": 67.18374,
+        "revenue1": 17414793340,
+        "epsGrowth1": 0.3209,
+        "revenueGrowth1": 0.268
       }
     ]
   },
@@ -55530,14 +55724,14 @@ const ESTIMATES_DATA = {
       }
     ],
     "quoteCurrency": "USD",
-    "quoteMarketCap": 52017840128,
+    "quoteMarketCap": 52227756032,
     "week52High": 351.28,
     "week52Low": 75.7,
     "financialCurrency": "USD",
     "ttmRevenue": 3829938944,
     "ttmNetIncome": 518305984,
-    "_fetched_at": 1797186252.529721,
-    "_updated_label": "2026-12-14 03:25",
+    "_fetched_at": 1797296316.8614116,
+    "_updated_label": "2026-12-15 09:59",
     "_history": [
       {
         "date": "2026-08-31",
@@ -56769,6 +56963,18 @@ const ESTIMATES_DATA = {
       {
         "date": "2026-12-14",
         "fetchedAt": 1797186252.529721,
+        "targetMean": 278.73077,
+        "analystCount": 26,
+        "eps0": 3.26858,
+        "endDate0": "2026-12-31",
+        "eps1": 5.38483,
+        "revenue1": 7231333830,
+        "epsGrowth1": 0.6475,
+        "revenueGrowth1": 0.5978
+      },
+      {
+        "date": "2026-12-15",
+        "fetchedAt": 1797296316.8614116,
         "targetMean": 278.73077,
         "analystCount": 26,
         "eps0": 3.26858,

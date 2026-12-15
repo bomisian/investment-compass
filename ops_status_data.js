@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-14T13:14:55+09:00",
+  "generatedAt": "2026-12-15T10:15:43+09:00",
   "items": [
     {
       "key": "last_success",
-      "status": "green",
+      "status": "red",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-14 12:44",
+      "detail": "2026-12-14 12:44 (21.5시간 전, 기준 3시간)",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 29분 전부터)",
+      "detail": "'buy_signal_telegram' 진행 중(18분 전 시작)",
       "kind": "system"
     },
     {
@@ -41,21 +41,21 @@ const OPS_STATUS_DATA = {
       "key": "compass_asof",
       "status": "green",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "market_expectation_asof",
-      "status": "green",
+      "status": "red",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-14 12:43 생성 → 거래일 2026-12-11 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-14 14:01 생성 → 거래일 2026-12-11 (놓친 거래일 1개: 12/14)",
       "kind": "system"
     },
     {
       "key": "eps",
       "status": "green",
       "label": "EPS 수집",
-      "detail": "가장 오래된 종목 MSFT 7일 전",
+      "detail": "가장 오래된 종목 MSFT 8일 전",
       "kind": "data"
     },
     {
@@ -104,7 +104,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "33종목: FIX(53일), BE(53일), WDC(52일), HUBB(48일·2건), STX(48일·2건), GEV(47일), VRT(47일·2건), MSFT(47일), GOOGL(47일·2건), KLAC(47일·2건), PWR(46일), EME(46일·2건), AMZN(46일·2건), INTC(46일·2건), SNDK(46일·2건), MRVL(42일·2건), LITE(42일·2건), AAPL(42일·2건), PLTR(42일·2건), ETN(41일), AMD(41일·2건), ANET(41일·2건), MOD(41일·2건), QCOM(40일), ARM(40일·2건), COHR(40일), VST(38일·2건), CEG(35일·2건), TSM(34일·3건), AMAT(32일·2건), NVDA(27일·2건), CRM(11일), AVGO(5일) — approve_evidence.py 실행 필요",
+      "detail": "33종목: FIX(54일), BE(54일), WDC(53일), HUBB(49일·2건), STX(49일·2건), GEV(48일), VRT(48일·2건), MSFT(48일), GOOGL(48일·2건), KLAC(48일·2건), PWR(47일), EME(47일·2건), AMZN(47일·2건), INTC(47일·2건), SNDK(47일·2건), MRVL(43일·2건), LITE(43일·2건), AAPL(43일·2건), PLTR(43일·2건), ETN(42일), AMD(42일·2건), ANET(42일·2건), MOD(42일·2건), QCOM(41일), ARM(41일·2건), COHR(41일), VST(39일·2건), CEG(36일·2건), TSM(35일·3건), AMAT(33일·2건), NVDA(28일·2건), CRM(12일), AVGO(6일) — approve_evidence.py 실행 필요",
       "kind": "data"
     },
     {
@@ -118,7 +118,7 @@ const OPS_STATUS_DATA = {
       "key": "quarterly_cashflow_gap",
       "status": "green",
       "label": "최신 분기 현금흐름(OCF·CAPEX·FCF)",
-      "detail": "비어 있음(아직 기다리는 중): NVDA Q4'26(2026-12-09부터 2거래일), AMAT Q4'26(2026-12-09부터 2거래일)",
+      "detail": "비어 있음(아직 기다리는 중): NVDA Q4'26(2026-12-09부터 3거래일), AMAT Q4'26(2026-12-09부터 3거래일)",
       "kind": "data"
     },
     {
@@ -144,16 +144,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "sec_ttm_autoverify",
-      "status": "green",
+      "status": "yellow",
       "label": "마지막 SEC 대조(분기 EPS)",
       "detail": "이번 시도 2026-12-12 06:34 · 새로 검증 31 · 직전 값 유지 0(가장 오래된 검증 2026-12-12) · 실패 0",
       "kind": "data"
     },
     {
       "key": "top100_outcome_pending",
-      "status": "green",
+      "status": "yellow",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준 2026-12-11 · 대기 0 · 10일 표본 22건",
+      "detail": "확정 기준일 지연: 2026-12-11 (기대 2026-12-14) · 대기 0 · 10일 표본 22건",
       "kind": "data"
     },
     {
@@ -181,14 +181,14 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/14 13:13)",
+      "detail": "정상(마지막 성공 12/15 10:15)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 242.1GB / 전체 465GB",
+      "detail": "D:\\ 여유 242.0GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -207,16 +207,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "price_map_daily_run",
-      "status": "green",
+      "status": "yellow",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-11(기대 2026-12-11, 실행 2026-12-12 06:35:07)",
+      "detail": "마지막 성공 세션 2026-12-11(기대 2026-12-14, 1거래일 뒤처짐) / 확정 봉 없음 39종목: AMAT(마지막 봉 2026-12-11), LRCX(마지막 봉 2026-12-11), KLAC(마지막 봉 2026-12-11), ASML(마지막 봉 2026-12-11), MU(마지막 봉 2026-12-11), SNDK(마지막 봉 2026-12-11), WDC(마지막 봉 2026-12-11), STX(마지막 봉 2026-12-11) 외 / 최근 실패 6회+, 마지막 2026-12-07 09:01: 이력 쓰기 전 정합성 검증: 통과 / ne 352, in loads",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-14 12:42 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-15 09:57 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
