@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-16T05:55:43+09:00",
+  "generatedAt": "2026-12-16T07:35:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-16 05:24",
+      "detail": "2026-12-16 07:06",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "'buy_signal_telegram' 진행 중(1분 전 시작)",
+      "detail": "대기 중(다음 주기, 29분 전부터)",
       "kind": "system"
     },
     {
@@ -41,21 +41,21 @@ const OPS_STATUS_DATA = {
       "key": "compass_asof",
       "status": "green",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-15 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-16 05:23 생성 → 거래일 2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-16 07:06 생성 → 거래일 2026-12-15 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "eps",
       "status": "green",
       "label": "EPS 수집",
-      "detail": "가장 오래된 종목 KLAC 9일 전",
+      "detail": "가장 오래된 종목 COHR 7일 전",
       "kind": "data"
     },
     {
@@ -116,16 +116,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "quarterly_cashflow_gap",
-      "status": "green",
+      "status": "yellow",
       "label": "최신 분기 현금흐름(OCF·CAPEX·FCF)",
-      "detail": "비어 있음(아직 기다리는 중): AMAT Q4'26(2026-12-09부터 3거래일)",
+      "detail": "3거래일 넘게 빈 종목: AMAT Q4'26(ocf·capex·fcf 없음, 2026-12-09부터 4거래일)",
       "kind": "data"
     },
     {
       "key": "ttm_eps_rule",
       "status": "yellow",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 9종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): WDC",
+      "detail": "분기 합 31종목 · 기존 값·없음 8종목 · 적정가 변화 8종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): WDC, HUBB",
       "kind": "data"
     },
     {
@@ -146,49 +146,49 @@ const OPS_STATUS_DATA = {
       "key": "sec_ttm_autoverify",
       "status": "green",
       "label": "마지막 SEC 대조(분기 EPS)",
-      "detail": "이번 시도 2026-12-15 12:27 · 새로 검증 31 · 직전 값 유지 0(가장 오래된 검증 2026-12-15) · 실패 0",
+      "detail": "이번 시도 2026-12-16 06:31 · 새로 검증 31 · 직전 값 유지 0(가장 오래된 검증 2026-12-16) · 실패 0",
       "kind": "data"
     },
     {
       "key": "top100_outcome_pending",
       "status": "green",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준 2026-12-14 · 대기 0 · 10일 표본 22건",
+      "detail": "확정 기준 2026-12-15 · 대기 0 · 10일 표본 23건",
       "kind": "data"
     },
     {
       "key": "financials_refetch_guard",
       "status": "yellow",
       "label": "재무자료 재조회 보호",
-      "detail": "재조회가 값을 비우거나 최신 분기를 되돌림 → 기존 값 유지 36종목(AMAT, AMD, AMZN, ANET, ARM, ASML, AVGO, CEG 등)",
+      "detail": "재조회가 값을 비우거나 최신 분기를 되돌림 → 기존 값 유지 37종목(AAPL, AMAT, AMD, AMZN, ANET, ARM, ASML, AVGO 등)",
       "kind": "data"
     },
     {
       "key": "price_map_data_deficit",
       "status": "green",
       "label": "가격지도 결측 상향 보류",
-      "detail": "결측 상향 보류 없음 · 세션 2026-12-14",
+      "detail": "결측 상향 보류 없음 · 세션 2026-12-15",
       "kind": "data"
     },
     {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
-      "detail": "계산 33/39종목 · 계산 불가 0종목 · 10년물 4.88%(2026-12-11, fresh) · 생성 2026-12-15T12:28",
+      "detail": "계산 33/39종목 · 계산 불가 0종목 · 10년물 4.86%(2026-12-14, fresh) · 생성 2026-12-16T06:32",
       "kind": "data"
     },
     {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/16 05:55)",
+      "detail": "정상(마지막 성공 12/16 07:35)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 240.7GB / 전체 465GB",
+      "detail": "D:\\ 여유 240.6GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -209,14 +209,14 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-14(기대 2026-12-14, 실행 2026-12-15 12:27:55)",
+      "detail": "마지막 성공 세션 2026-12-15(기대 2026-12-15, 실행 2026-12-16 06:31:48)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-16 05:54 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-16 07:05 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
