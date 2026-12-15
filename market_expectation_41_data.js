@@ -30,11 +30,11 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.4695,
+      "composite_internal_ref": 1.0,
       "support_summary": [
         "CEO Jensen Huang: 'AI가 변곡점에 도달했다... 수요가 가속화되고 있다. 작년 이맘때는 한 연구소만 구축을 주도했지만, 지금은 새로운 AI 연구소들의 황금기다' / Q3 FY2027 매출 가이던스 $108.0B±2%(QoQ +12%)",
-        "Q2 FY2027(기간종료 2026-07-26) 매출 $96.2B, 전년동기 대비 +106%; 데이터센터 매출 $89.0B, +117% YoY",
-        "Q2 FY2027 GAAP 영업이익 $63.734B, 영업이익률 66.2%(FY2026 연간 60.4%보다 오히려 개선)"
+        "[자동] Q4'26 매출 $115.84B, 전년 동기 대비 +103.2%",
+        "[자동] Q4'26 영업이익 $77.52B, 전년 동기 대비 +115.3%"
       ],
       "caution_summary": [
         "Q2 FY2027 영업현금흐름 $24.077B, CAPEX $2.677B -> FCF약 $21.4B, FCF마진 약 22.2%/영업이익률 66.2% = 전환율 약 0.34(FY2026 연간 0.741보다 낮음 -- 매출 급증 속도가 현금화 속도를 앞섬)"
@@ -46,15 +46,10 @@ const MARKET_EXPECTATION_41 = {
         "수출규제 강화가 A/B급 공식근거로 확인 → 구조위험 재평가",
         "EPS 컨센서스 수정 추세(상향/하향 비율)를 확보하면 → 가격위치-기대방향 관계를 설명하는 근거로 추가"
       ],
-      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 0건",
-      "evidence_auto_count": 0,
+      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 4건(2026-10-25 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-07",
-      "stale_financial_axes": [
-        "매출",
-        "이익",
-        "현금전환",
-        "CAPEX"
-      ],
+      "stale_financial_axes": [],
       "primary_etf": "SMH",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -9.12,
