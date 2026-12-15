@@ -885,14 +885,10 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796764367.1819215,
-    "_updated_label": "2026-12-09 06:12",
+    "_fetched_at": 1797370101.0537212,
+    "_updated_label": "2026-12-16 06:28",
     "_data_quality_version": 16,
-    "_collection_status": "ok",
-    "_special_items_version": 1,
-    "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
-    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완",
+    "_collection_status": "partial",
     "_quarterly_eps_history": [
       {
         "endDate": "2025-06-30",
@@ -915,7 +911,45 @@ const FINANCIALS_DATA = {
         "eps": 2.02
       }
     ],
-    "_restored_note": "2026-12-09 복구: 12/08 23:24 재조회가 null·과거 분기로 덮은 값을 12/08 22:52 정상본(공개 fec0985)에서 되살림"
+    "_collection_warning": [
+      "재조회 값 null → 기존 값 유지 1칸(Q 2025-09-27 eps)"
+    ],
+    "_collection_warning_stats": {
+      "before": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-26",
+        "currency": "USD"
+      },
+      "refetched": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 9,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-26",
+        "currency": "USD"
+      },
+      "kept": {
+        "q_rows": 12,
+        "a_rows": 8,
+        "q_eps": 10,
+        "q_rev": 12,
+        "a_eps": 8,
+        "a_rev": 8,
+        "q_last": "2026-09-26",
+        "currency": "USD"
+      }
+    },
+    "_special_items_version": 1,
+    "_yahoo_enrich_version": 4,
+    "_yahoo_verified_at": 1797370114.025398,
+    "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "GOOGL": {
     "annual": [
@@ -5927,16 +5961,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797368112.0901349,
-    "_updated_label": "2026-12-16 05:55"
+    "_fetched_at": 1797370101.0537212,
+    "_updated_label": "2026-12-16 06:28"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797368112.0901349,
-    "_updated_label": "2026-12-16 05:55"
+    "_fetched_at": 1797370101.0537212,
+    "_updated_label": "2026-12-16 06:28"
   },
   "ORCL": {
     "annual": [

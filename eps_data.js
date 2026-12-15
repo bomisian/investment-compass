@@ -805,16 +805,16 @@ const EPS_DATA = {
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2028-06-30",
     "analystCount": 23.0,
-    "epsNow": 7.1102,
-    "eps7d": 7.0893,
+    "epsNow": 7.0921,
+    "eps7d": 7.1102,
     "eps30d": 7.0988,
-    "eps60d": 6.7054,
-    "eps90d": 6.6895,
-    "change30dPct": 0.16,
-    "change90dPct": 6.29,
-    "revisionUp30": 16,
+    "eps60d": 6.7404,
+    "eps90d": 6.7054,
+    "change30dPct": -0.09,
+    "change90dPct": 5.77,
+    "revisionUp30": 18,
     "revisionDown30": 2,
-    "revisionUp7": 16,
+    "revisionUp7": 0,
     "revisionDown7": 0,
     "direction": "상향",
     "note": "전망치가 오르는 중",
@@ -831,54 +831,54 @@ const EPS_DATA = {
       {
         "label": "다음 회계연도",
         "date": "2028-06-30",
-        "epsAvg": 7.1102,
+        "epsAvg": 7.0921,
         "epsHigh": 7.9,
-        "epsLow": 6.62,
+        "epsLow": 6.42,
         "analystCount": 23.0,
-        "revenueAvg": 22606094730.0
+        "revenueAvg": 22560243640.0
       }
     ],
-    "updatedAt": "2026-12-07T08:04:31+09:00"
+    "updatedAt": "2026-12-16T06:30:06+09:00"
   },
   "MU": {
     "symbol": "MU",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2028-08-31",
     "analystCount": 36.0,
-    "epsNow": 203.8869,
-    "eps7d": 204.9897,
+    "epsNow": 203.5924,
+    "eps7d": 203.8869,
     "eps30d": 207.7605,
-    "eps60d": 205.8856,
+    "eps60d": 206.3324,
     "eps90d": 171.0249,
-    "change30dPct": -1.86,
-    "change90dPct": 19.21,
-    "revisionUp30": 3,
-    "revisionDown30": 1,
-    "revisionUp7": 1,
+    "change30dPct": -2.01,
+    "change90dPct": 19.04,
+    "revisionUp30": 1,
+    "revisionDown30": 3,
+    "revisionUp7": 0,
     "revisionDown7": 0,
-    "direction": "상향",
-    "note": "전망치가 오르는 중",
+    "direction": "혼조",
+    "note": "숫자 변화와 상·하향 횟수의 방향이 엇갈림",
     "fiscalYears": [
       {
         "label": "현재 회계연도",
         "date": "2027-08-31",
-        "epsAvg": 174.6229,
+        "epsAvg": 175.0381,
         "epsHigh": 208.07,
         "epsLow": 155.51,
         "analystCount": 35.0,
-        "revenueAvg": 274781505370.0
+        "revenueAvg": 276249097410.0
       },
       {
         "label": "다음 회계연도",
         "date": "2028-08-31",
-        "epsAvg": 203.8869,
+        "epsAvg": 203.5924,
         "epsHigh": 335.5,
         "epsLow": 128.49,
         "analystCount": 36.0,
-        "revenueAvg": 315292428810.0
+        "revenueAvg": 314449504930.0
       }
     ],
-    "updatedAt": "2026-12-07T08:04:44+09:00"
+    "updatedAt": "2026-12-16T06:30:20+09:00"
   },
   "SNDK": {
     "symbol": "SNDK",
@@ -886,15 +886,15 @@ const EPS_DATA = {
     "fiscalDate": "2028-06-30",
     "analystCount": 20.0,
     "epsNow": 35.4795,
-    "eps7d": 35.7925,
-    "eps30d": 35.9073,
-    "eps60d": 32.9357,
+    "eps7d": 35.4795,
+    "eps30d": 36.1317,
+    "eps60d": 33.2871,
     "eps90d": 33.0902,
-    "change30dPct": -1.19,
+    "change30dPct": -1.81,
     "change90dPct": 7.22,
-    "revisionUp30": 15,
-    "revisionDown30": 3,
-    "revisionUp7": 15,
+    "revisionUp30": 14,
+    "revisionDown30": 4,
+    "revisionUp7": 3,
     "revisionDown7": 0,
     "direction": "상향",
     "note": "전망치가 오르는 중",
@@ -918,23 +918,23 @@ const EPS_DATA = {
         "revenueAvg": 60518324370.0
       }
     ],
-    "updatedAt": "2026-12-07T08:04:57+09:00"
+    "updatedAt": "2026-12-16T06:30:34+09:00"
   },
   "WDC": {
     "symbol": "WDC",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2028-06-30",
     "analystCount": 23.0,
-    "epsNow": 39.696,
+    "epsNow": 39.6951,
     "eps7d": 39.8082,
     "eps30d": 40.4048,
-    "eps60d": 31.7495,
+    "eps60d": 31.8277,
     "eps90d": 31.7495,
-    "change30dPct": -1.75,
+    "change30dPct": -1.76,
     "change90dPct": 25.03,
-    "revisionUp30": 19,
-    "revisionDown30": 0,
-    "revisionUp7": 21,
+    "revisionUp30": 2,
+    "revisionDown30": 1,
+    "revisionUp7": 0,
     "revisionDown7": 0,
     "direction": "상향",
     "note": "전망치가 오르는 중",
@@ -942,23 +942,23 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2027-06-30",
-        "epsAvg": 24.6876,
+        "epsAvg": 24.6832,
         "epsHigh": 27.3,
         "epsLow": 19.14,
         "analystCount": 23.0,
-        "revenueAvg": 21295435750.0
+        "revenueAvg": 21287010540.0
       },
       {
         "label": "다음 회계연도",
         "date": "2028-06-30",
-        "epsAvg": 39.696,
+        "epsAvg": 39.6951,
         "epsHigh": 50.83,
         "epsLow": 27.3,
         "analystCount": 23.0,
-        "revenueAvg": 29623569350.0
+        "revenueAvg": 29593209280.0
       }
     ],
-    "updatedAt": "2026-12-07T08:05:11+09:00"
+    "updatedAt": "2026-12-16T06:30:47+09:00"
   },
   "ANET": {
     "symbol": "ANET",
@@ -967,14 +967,14 @@ const EPS_DATA = {
     "analystCount": 30.0,
     "epsNow": 6.037,
     "eps7d": 6.037,
-    "eps30d": 5.256,
-    "eps60d": 5.202,
+    "eps30d": 6.0162,
+    "eps60d": 5.2169,
     "eps90d": 5.1603,
-    "change30dPct": 14.86,
+    "change30dPct": 0.35,
     "change90dPct": 16.99,
     "revisionUp30": 28,
     "revisionDown30": 0,
-    "revisionUp7": 28,
+    "revisionUp7": 26,
     "revisionDown7": 0,
     "direction": "상향",
     "note": "전망치가 오르는 중",
@@ -998,7 +998,7 @@ const EPS_DATA = {
         "revenueAvg": 18746116570.0
       }
     ],
-    "updatedAt": "2026-12-07T08:05:25+09:00"
+    "updatedAt": "2026-12-16T06:31:01+09:00"
   },
   "COHR": {
     "symbol": "COHR",
@@ -1561,4 +1561,4 @@ const EPS_DATA = {
     "updatedAt": "2026-12-09T01:40:35+09:00"
   }
 };
-const EPS_DATA_GENERATED_AT = "2026-12-15T10:17:34";
+const EPS_DATA_GENERATED_AT = "2026-12-16T06:31:14";
