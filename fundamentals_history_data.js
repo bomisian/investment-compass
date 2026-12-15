@@ -841,6 +841,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 9.4297,
       "pb": 6.9432,
       "evEbitdaTTM": 16.7492
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 33.21,
+      "roicTTM": 26.72,
+      "psTTM": 9.4297,
+      "pb": 6.9432,
+      "evEbitdaTTM": 16.7492
     }
   ],
   "GOOGL": [
@@ -1683,6 +1691,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 7.016,
       "pb": 4.8782,
       "evEbitdaTTM": 20.2568
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 42.620000000000005,
+      "roicTTM": 36.65,
+      "psTTM": 7.0267,
+      "pb": 4.8857,
+      "evEbitdaTTM": 20.287
     }
   ],
   "AMZN": [
@@ -2520,6 +2536,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 26.71,
+      "roicTTM": 20.9,
+      "psTTM": 3.4223,
+      "pb": 4.4477,
+      "evEbitdaTTM": 15.4936
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 26.71,
       "roicTTM": 20.9,
       "psTTM": 3.4223,
@@ -3367,6 +3391,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 7.2722,
       "pb": 6.4504,
       "evEbitdaTTM": 17.514
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 30.270000000000003,
+      "roicTTM": 23.56,
+      "psTTM": 7.2666,
+      "pb": 6.4455,
+      "evEbitdaTTM": 17.5011
     }
   ],
   "AAPL": [
@@ -4209,6 +4241,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 10.2777,
       "pb": 43.9039,
       "evEbitdaTTM": 28.9536
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 127.61,
+      "roicTTM": 70.12,
+      "psTTM": 10.1172,
+      "pb": 43.2181,
+      "evEbitdaTTM": 28.5053
     }
   ],
   "TSLA": [
@@ -5046,6 +5086,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 3.7600000000000002,
+      "roicTTM": 3.4000000000000004,
+      "psTTM": 13.3261,
+      "pb": 15.4575,
+      "evEbitdaTTM": 132.179
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 3.7600000000000002,
       "roicTTM": 3.4000000000000004,
       "psTTM": 13.3261,
@@ -5893,6 +5941,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 4.2106,
       "pb": 4.5262,
       "evEbitdaTTM": 16.3352
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 42.58,
+      "roicTTM": 10.76,
+      "psTTM": 4.2106,
+      "pb": 4.5262,
+      "evEbitdaTTM": 16.3352
     }
   ],
   "CRM": [
@@ -6730,6 +6786,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 22.259999999999998,
+      "roicTTM": 12.6,
+      "psTTM": 2.8909,
+      "pb": 3.1976,
+      "evEbitdaTTM": 16.8367
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 22.259999999999998,
       "roicTTM": 12.6,
       "psTTM": 2.8909,
@@ -7577,6 +7641,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 59.4518,
       "pb": 38.5911,
       "evEbitdaTTM": 128.0606
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 39.839999999999996,
+      "roicTTM": 39.839999999999996,
+      "psTTM": 58.1492,
+      "pb": 37.7456,
+      "evEbitdaTTM": 125.2312
     }
   ],
   "NVDA": [
@@ -8414,6 +8486,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 106.67,
+      "roicTTM": 97.2,
+      "psTTM": 8.4595,
+      "pb": 11.4777,
+      "evEbitdaTTM": 12.6987
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 106.67,
       "roicTTM": 97.2,
       "psTTM": 8.4595,
@@ -9261,6 +9341,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 15.1707,
       "pb": 10.079,
       "evEbitdaTTM": 74.9044
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 11.58,
+      "roicTTM": 10.89,
+      "psTTM": 15.013,
+      "pb": 9.9743,
+      "evEbitdaTTM": 74.1257
     }
   ],
   "AVGO": [
@@ -10103,6 +10191,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 15.7193,
       "pb": 14.8868,
       "evEbitdaTTM": 30.0026
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 47.89,
+      "roicTTM": 28.99,
+      "psTTM": 15.8427,
+      "pb": 15.0037,
+      "evEbitdaTTM": 30.2343
     }
   ],
   "QCOM": [
@@ -10945,6 +11041,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 3.8624,
       "pb": 5.4783,
       "evEbitdaTTM": 17.3585
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 50.28,
+      "roicTTM": 32.28,
+      "psTTM": 3.8281,
+      "pb": 5.4297,
+      "evEbitdaTTM": 17.2137
     }
   ],
   "ARM": [
@@ -11782,6 +11886,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 11.08,
+      "roicTTM": 11.05,
+      "psTTM": 29.7892,
+      "pb": 17.9103,
+      "evEbitdaTTM": 132.3962
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 11.08,
       "roicTTM": 11.05,
       "psTTM": 29.7892,
@@ -12629,6 +12741,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 12.4137,
       "pb": 6.8569,
       "evEbitdaTTM": 58.5964
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 8.17,
+      "roicTTM": 6.4,
+      "psTTM": 12.3011,
+      "pb": 6.7948,
+      "evEbitdaTTM": 58.0692
     }
   ],
   "INTC": [
@@ -13471,6 +13591,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 4.8498,
       "pb": 2.5277,
       "evEbitdaTTM": 23.6991
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": -11.24,
+      "roicTTM": -7.76,
+      "psTTM": 4.8258,
+      "pb": 2.5152,
+      "evEbitdaTTM": 23.5924
     }
   ],
   "TSM": [
@@ -14308,6 +14436,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 41.19,
+      "roicTTM": 35.199999999999996,
+      "psTTM": 11.0656,
+      "pb": 7.8191,
+      "evEbitdaTTM": 16.8455
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 41.19,
       "roicTTM": 35.199999999999996,
       "psTTM": 11.0656,
@@ -15155,6 +15291,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 12.813,
       "pb": 17.4134,
       "evEbitdaTTM": 31.857
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 41.52,
+      "roicTTM": 35.589999999999996,
+      "psTTM": 12.813,
+      "pb": 17.4134,
+      "evEbitdaTTM": 31.857
     }
   ],
   "AMAT": [
@@ -15992,6 +16136,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 41.449999999999996,
+      "roicTTM": 32.690000000000005,
+      "psTTM": 7.1391,
+      "pb": 9.4198,
+      "evEbitdaTTM": 21.0332
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 41.449999999999996,
       "roicTTM": 32.690000000000005,
       "psTTM": 7.1391,
@@ -16839,6 +16991,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 8.7086,
       "pb": 16.3596,
       "evEbitdaTTM": 22.1259
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 71.75,
+      "roicTTM": 53.82,
+      "psTTM": 8.7086,
+      "pb": 16.3596,
+      "evEbitdaTTM": 22.1259
     }
   ],
   "KLAC": [
@@ -17681,6 +17841,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 12.7639,
       "pb": 28.3826,
       "evEbitdaTTM": 28.7769
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 87.02,
+      "roicTTM": 44.230000000000004,
+      "psTTM": 12.4361,
+      "pb": 27.6535,
+      "evEbitdaTTM": 28.0541
     }
   ],
   "MU": [
@@ -18523,6 +18691,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 7.278,
       "pb": 7.0051,
       "evEbitdaTTM": 8.601
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 91.77,
+      "roicTTM": 84.3,
+      "psTTM": 7.6098,
+      "pb": 7.3244,
+      "evEbitdaTTM": 9.007
     }
   ],
   "SNDK": [
@@ -19360,6 +19536,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 134.27,
+      "roicTTM": 132.88,
+      "psTTM": 3.363,
+      "pb": 5.3727,
+      "evEbitdaTTM": 4.3639
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 134.27,
       "roicTTM": 132.88,
       "psTTM": 3.363,
@@ -20207,6 +20391,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 6.8212,
       "pb": 10.5674,
       "evEbitdaTTM": 18.9288
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 113.77,
+      "roicTTM": 92.55,
+      "psTTM": 6.8212,
+      "pb": 10.5674,
+      "evEbitdaTTM": 18.9288
     }
   ],
   "ANET": [
@@ -21044,6 +21236,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 33.29,
+      "roicTTM": 33.29,
+      "psTTM": 20.142,
+      "pb": 14.5616,
+      "evEbitdaTTM": 44.7197
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 33.29,
       "roicTTM": 33.29,
       "psTTM": 20.142,
@@ -21891,6 +22091,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 6.3725,
       "pb": 4.4473,
       "evEbitdaTTM": 36.8521
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 9.3,
+      "roicTTM": 6.98,
+      "psTTM": 6.3725,
+      "pb": 4.4473,
+      "evEbitdaTTM": 36.8521
     }
   ],
   "LITE": [
@@ -22733,6 +22941,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 13.9288,
       "pb": 11.4011,
       "evEbitdaTTM": 161.4456
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": -201.86,
+      "roicTTM": -116.21999999999998,
+      "psTTM": 14.4375,
+      "pb": 11.8175,
+      "evEbitdaTTM": 167.3284
     }
   ],
   "GEV": [
@@ -23570,6 +23786,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 85.61,
+      "roicTTM": 72.96000000000001,
+      "psTTM": 4.1163,
+      "pb": 15.9274,
+      "evEbitdaTTM": 20.642
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 85.61,
       "roicTTM": 72.96000000000001,
       "psTTM": 4.1163,
@@ -24417,6 +24641,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 2.3194,
       "pb": 2.4284,
       "evEbitdaTTM": 13.4788
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 15.509999999999998,
+      "roicTTM": 9.09,
+      "psTTM": 2.4197,
+      "pb": 2.5334,
+      "evEbitdaTTM": 13.9317
     }
   ],
   "VST": [
@@ -25259,6 +25491,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 1.9361,
       "pb": 6.2017,
       "evEbitdaTTM": 9.0198
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 48.16,
+      "roicTTM": 10.190000000000001,
+      "psTTM": 1.9878,
+      "pb": 6.3671,
+      "evEbitdaTTM": 9.1816
     }
   ],
   "ETN": [
@@ -26101,6 +26341,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 3.8914,
       "pb": 5.9336,
       "evEbitdaTTM": 20.9333
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 19.400000000000002,
+      "roicTTM": 10.25,
+      "psTTM": 3.953,
+      "pb": 6.0275,
+      "evEbitdaTTM": 21.2195
     }
   ],
   "PWR": [
@@ -26938,6 +27186,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
     },
     {
       "date": "2026-12-15",
+      "roeTTM": 17.64,
+      "roicTTM": 10.66,
+      "psTTM": 2.4086,
+      "pb": 8.5248,
+      "evEbitdaTTM": 29.6586
+    },
+    {
+      "date": "2026-12-16",
       "roeTTM": 17.64,
       "roicTTM": 10.66,
       "psTTM": 2.4086,
@@ -27785,6 +28041,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 3.4411,
       "pb": 5.5265,
       "evEbitdaTTM": 17.0209
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 23.25,
+      "roicTTM": 11.72,
+      "psTTM": 3.4585,
+      "pb": 5.5545,
+      "evEbitdaTTM": 17.0921
     }
   ],
   "VRT": [
@@ -28627,6 +28891,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 4.4877,
       "pb": 10.6986,
       "evEbitdaTTM": 20.1506
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 45.5,
+      "roicTTM": 27.83,
+      "psTTM": 4.6003,
+      "pb": 10.9669,
+      "evEbitdaTTM": 20.6609
     }
   ],
   "MOD": [
@@ -29469,6 +29741,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 3.7102,
       "pb": 10.9361,
       "evEbitdaTTM": 42.1817
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 10.93,
+      "roicTTM": 7.359999999999999,
+      "psTTM": 3.7278,
+      "pb": 10.988,
+      "evEbitdaTTM": 42.3736
     }
   ],
   "STX": [
@@ -30311,6 +30591,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 8.4767,
       "pb": 33.8751,
       "evEbitdaTTM": 21.2536
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 245.10999999999999,
+      "roicTTM": 81.97,
+      "psTTM": 8.7457,
+      "pb": 34.9501,
+      "evEbitdaTTM": 21.9218
     }
   ],
   "EME": [
@@ -31153,6 +31441,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 1.4113,
       "pb": 6.5478,
       "evEbitdaTTM": 12.6845
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 38.85,
+      "roicTTM": 38.79,
+      "psTTM": 1.4208,
+      "pb": 6.5919,
+      "evEbitdaTTM": 12.7723
     }
   ],
   "FIX": [
@@ -31995,6 +32291,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 3.0638,
       "pb": 11.5227,
       "evEbitdaTTM": 16.7837
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 55.24,
+      "roicTTM": 53.93,
+      "psTTM": 3.0995,
+      "pb": 11.6567,
+      "evEbitdaTTM": 16.9903
     }
   ],
   "BE": [
@@ -32837,6 +33141,14 @@ const FUNDAMENTALS_HISTORY_DATA = {
       "psTTM": 13.5819,
       "pb": 26.9121,
       "evEbitdaTTM": 94.0072
+    },
+    {
+      "date": "2026-12-16",
+      "roeTTM": 39.6,
+      "roicTTM": 12.740000000000002,
+      "psTTM": 13.8698,
+      "pb": 27.4827,
+      "evEbitdaTTM": 95.9936
     }
   ]
 };
