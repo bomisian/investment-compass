@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-15T10:15:43+09:00",
+  "generatedAt": "2026-12-15T11:35:43+09:00",
   "items": [
     {
       "key": "last_success",
-      "status": "red",
+      "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-14 12:44 (21.5시간 전, 기준 3시간)",
+      "detail": "2026-12-15 11:24",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "'buy_signal_telegram' 진행 중(18분 전 시작)",
+      "detail": "대기 중(다음 주기, 11분 전부터)",
       "kind": "system"
     },
     {
@@ -46,16 +46,16 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "market_expectation_asof",
-      "status": "red",
+      "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-14 14:01 생성 → 거래일 2026-12-11 (놓친 거래일 1개: 12/14)",
+      "detail": "2026-12-15 11:23 생성 → 거래일 2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "eps",
       "status": "green",
       "label": "EPS 수집",
-      "detail": "가장 오래된 종목 MSFT 8일 전",
+      "detail": "가장 오래된 종목 KLAC 8일 전",
       "kind": "data"
     },
     {
@@ -104,7 +104,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "33종목: FIX(54일), BE(54일), WDC(53일), HUBB(49일·2건), STX(49일·2건), GEV(48일), VRT(48일·2건), MSFT(48일), GOOGL(48일·2건), KLAC(48일·2건), PWR(47일), EME(47일·2건), AMZN(47일·2건), INTC(47일·2건), SNDK(47일·2건), MRVL(43일·2건), LITE(43일·2건), AAPL(43일·2건), PLTR(43일·2건), ETN(42일), AMD(42일·2건), ANET(42일·2건), MOD(42일·2건), QCOM(41일), ARM(41일·2건), COHR(41일), VST(39일·2건), CEG(36일·2건), TSM(35일·3건), AMAT(33일·2건), NVDA(28일·2건), CRM(12일), AVGO(6일) — approve_evidence.py 실행 필요",
+      "detail": "34종목: FIX(54일), BE(54일), WDC(53일), HUBB(49일·2건), STX(49일·2건), GEV(48일), VRT(48일·2건), MSFT(48일), GOOGL(48일·2건), KLAC(48일·2건), PWR(47일), EME(47일·2건), AMZN(47일·2건), INTC(47일·2건), SNDK(47일·2건), MRVL(43일·2건), LITE(43일·2건), AAPL(43일·2건), PLTR(43일·2건), ETN(42일), AMD(42일·2건), ANET(42일·2건), MOD(42일·2건), QCOM(41일), ARM(41일·2건), COHR(41일), VST(39일·2건), CEG(36일·2건), TSM(35일·3건), AMAT(33일·2건), NVDA(28일·2건), CRM(12일), AVGO(6일), ORCL(1일) — approve_evidence.py 실행 필요",
       "kind": "data"
     },
     {
@@ -153,7 +153,7 @@ const OPS_STATUS_DATA = {
       "key": "top100_outcome_pending",
       "status": "yellow",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준일 지연: 2026-12-11 (기대 2026-12-14) · 대기 0 · 10일 표본 22건",
+      "detail": "재계산 대기 2건(MSFT 11-20, TXN 11-20) · 확정 요약 제외 0개 값 · 2사이클 넘게 대기: MSFT, TXN · 확정 기준 2026-12-11",
       "kind": "data"
     },
     {
@@ -181,14 +181,14 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/15 10:15)",
+      "detail": "정상(마지막 성공 12/15 11:35)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 242.0GB / 전체 465GB",
+      "detail": "D:\\ 여유 241.9GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -209,14 +209,14 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "yellow",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-11(기대 2026-12-14, 1거래일 뒤처짐) / 확정 봉 없음 39종목: AMAT(마지막 봉 2026-12-11), LRCX(마지막 봉 2026-12-11), KLAC(마지막 봉 2026-12-11), ASML(마지막 봉 2026-12-11), MU(마지막 봉 2026-12-11), SNDK(마지막 봉 2026-12-11), WDC(마지막 봉 2026-12-11), STX(마지막 봉 2026-12-11) 외 / 최근 실패 6회+, 마지막 2026-12-07 09:01: 이력 쓰기 전 정합성 검증: 통과 / ne 352, in loads",
+      "detail": "마지막 성공 세션 2026-12-11(기대 2026-12-14, 1거래일 뒤처짐) / 확정 봉 없음 39종목: AMAT(마지막 봉 2026-12-11), LRCX(마지막 봉 2026-12-11), KLAC(마지막 봉 2026-12-11), ASML(마지막 봉 2026-12-11), MU(마지막 봉 2026-12-11), SNDK(마지막 봉 2026-12-11), WDC(마지막 봉 2026-12-11), STX(마지막 봉 2026-12-11) 외 / 최근 실패 3회+, 마지막 2026-12-07 09:01: 이력 쓰기 전 정합성 검증: 통과 / ne 352, in loads",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-15 09:57 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-15 11:22 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
