@@ -1,8 +1,525 @@
 // 자동 생성 파일 - 중요 뉴스 이벤트 분류(민감정보 없음)
 const EVENT_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1797316541.0202174,
+  "generatedAt": 1797318892.4161274,
   "events": [
+    {
+      "id": "e48df76e102c8e5e52a9",
+      "schemaVersion": 1,
+      "eventType": "ai_investment_change",
+      "eventLabel": "AI·데이터센터 투자 변화",
+      "primaryTicker": "ORCL",
+      "relatedTickers": [
+        "META",
+        "ORCL"
+      ],
+      "relatedEntities": [
+        {
+          "name": "Oracle",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "high",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Forecast-topping revenue from Oracle unable to ease AI concerns",
+      "headlineKo": "Oracle의 예측 최고 수익은 AI 문제를 완화할 수 없음",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2b32e917ad52ef92d8a3951044056cf645acc0d18f85506170c6c1896e6c5de1",
+        "publishedAt": 1797313028,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "Oracle의 예상 최고 수익은 AI 문제를 완화할 수 없음 | Euronews 광고: Angela Barnes 게시일: 2026년 12월 15일 - 6:37 GMT+1 공유 Facebook Twitter Flipboard Reddit 보내기 Linkedin 메신저 전보 VK Bluesky 스레드",
+        "유럽 ​​시장 개장을 앞두고 최근 몇 달 동안 AI 거래를 특징지었던 불확실성이 다시 돌아오고 투자자들도 추가 금리 인상에 대비하면서 아시아 주식은 월스트리트 하락에 이어 화요일 하락했습니다.",
+        "월요일 매도가 잠시 중단된 후, 수익성에 대한 우려가 커지고 데이터 센터 및 기타 중요한 정보를 구축하는 데 필요한 자금 조달 비용이 상승하는 가운데 기술 기업이 다시 십자선에 섰습니다."
+      ],
+      "marketInterpretation": [
+        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 3%, 2% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "ORCL의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "ORCL에 대한 회사 전망 변경 · 추정치 재평가 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "회사가 앞으로 벌 돈의 예상치를 바꾼 뉴스입니다. 실제 실적이 새 전망을 달성하는지 확인해야 합니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 3%, 2% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "ORCL의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "ORCL",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "공식 매출·EPS 가이던스",
+        "컨센서스 추정치 변경",
+        "마진·FCF 전망"
+      ]
+    },
+    {
+      "id": "bc32f549f5950c99e1be",
+      "schemaVersion": 1,
+      "eventType": "ai_investment_change",
+      "eventLabel": "AI·데이터센터 투자 변화",
+      "primaryTicker": "ORCL",
+      "relatedTickers": [
+        "ORCL",
+        "QQQ",
+        "SPY"
+      ],
+      "relatedEntities": [
+        {
+          "name": "Oracle",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Oracle Just Crushed Earnings. So Why Isn't the Stock Higher?",
+      "headlineKo": "오라클은 수익을 압도했습니다. 그렇다면 왜 주식이 더 높지 않습니까?",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0a89aa29e6e30997711a31b99ca831df17ebe82526519ed8f468c83c1343183b",
+        "publishedAt": 1797312002,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1.",
+        "부분적으로 데이터 센터 용량의 조기 납품으로 인해 잉여 현금 흐름이 244억 달러로 감소했지만 투자자들은 현금 소진으로 인해 겁을 먹었습니다.",
+        "이 주식은 향후 수익의 13배로 가격이 적당해 보입니다."
+      ],
+      "marketInterpretation": [
+        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: $24.4 billion, 13 times, 1.46% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "ORCL의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "ORCL에 대한 AI 투자 변화 · 수요와 현금 부담 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "AI 투자가 늘면 공급업체에는 주문 기회지만, 투자하는 회사에는 현금 부담이 커질 수 있습니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: $24.4 billion, 13 times, 1.46% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "ORCL의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "ORCL",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "실제 CAPEX 집행",
+        "공급업체 수주·매출",
+        "투자 기업 OCF·FCF·부채"
+      ]
+    },
+    {
+      "id": "a22879eef7e4967790db",
+      "schemaVersion": 1,
+      "eventType": "ai_investment_change",
+      "eventLabel": "AI·데이터센터 투자 변화",
+      "primaryTicker": "MSFT",
+      "relatedTickers": [
+        "MSFT",
+        "QQQ",
+        "SPY"
+      ],
+      "relatedEntities": [
+        {
+          "name": "Microsoft",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+      "headlineKo": "Microsoft 주식은 1986년 이후 15번째로 사상 최고치보다 20% 하락했습니다. 역사는 다음 일을 말해줍니다.",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=51b14db0b4f34bf4a0752b497f29ae18b28c564562f7a752581e5b3b7aef1350",
+        "publishedAt": 1797311222,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "마이크로소프트 주가는 1986년 이후 15번째로 사상 최고치보다 20% 하락했다.",
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1.",
+        "마지막 3번의 하락 이후 주가는 10~12개월 후에 거의 같은 가격에 도달했습니다."
+      ],
+      "marketInterpretation": [
+        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 20%, 2.66%, $441.60 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MSFT의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "MSFT에 대한 AI 투자 변화 · 수요와 현금 부담 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "AI 투자가 늘면 공급업체에는 주문 기회지만, 투자하는 회사에는 현금 부담이 커질 수 있습니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 20%, 2.66%, $441.60 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MSFT의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MSFT",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "실제 CAPEX 집행",
+        "공급업체 수주·매출",
+        "투자 기업 OCF·FCF·부채"
+      ]
+    },
+    {
+      "id": "075d9f5e4fe6d242e428",
+      "schemaVersion": 1,
+      "eventType": "ai_investment_change",
+      "eventLabel": "AI·데이터센터 투자 변화",
+      "primaryTicker": "NVDA",
+      "relatedTickers": [
+        "NVDA",
+        "ORCL",
+        "QQQ",
+        "SPY"
+      ],
+      "relatedEntities": [
+        {
+          "name": "NVIDIA",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+      "headlineKo": "Cathie Wood의 ARK Invest는 두 번째 주 동안 NVDA 주식을 삭감하고 이 유전자 편집 회사를 두 배로 늘렸습니다.",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=67641a4962ef06691bd79023fffc29905d4525d3ed2715b4f100c8b02d4878bd",
+        "publishedAt": 1797305104,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "Cathie Wood의 ARK 투자는 이 유전자 편집 회사 AI Agent Trending News Earnings All DIA 0.78% SPY 0.87% QQQ 0.77% Trending ORCL 2.77% BTC 7.46% NVAX 1.75% KODK 19.85% HOOD 1.90% CMPS 6.39% EWY",
+        "Cathie Wood의 ARK Invest는 두 번째 주 동안 NVDA 주식을 줄여 유전자 편집 회사에서 두 배로 늘렸습니다. ARK Investment Management는 Nvidia 주식 42,518주(530만 달러 상당)를 매도했으며, Crispr Therapeutics AG 주식 333,808주(1,320만 달러 상당)를 매입했습니다.",
+        "이번 사진 일러스트에는 노트북 키보드 위에 스마트폰 위에 표시된 아크 인베스트 로고가 보입니다."
+      ],
+      "marketInterpretation": [
+        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 0.78%, 0.87%, 0.77% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "NVDA의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "NVDA에 대한 AI 투자 변화 · 수요와 현금 부담 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "AI 투자가 늘면 공급업체에는 주문 기회지만, 투자하는 회사에는 현금 부담이 커질 수 있습니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 0.78%, 0.87%, 0.77% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "NVDA의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "실제 CAPEX 집행",
+        "공급업체 수주·매출",
+        "투자 기업 OCF·FCF·부채"
+      ]
+    },
+    {
+      "id": "0c4970d677431b22cc59",
+      "schemaVersion": 1,
+      "eventType": "long_term_supply",
+      "eventLabel": "장기 공급계약",
+      "primaryTicker": "MU",
+      "relatedTickers": [
+        "MU",
+        "QQQ",
+        "SPY"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now.",
+      "headlineKo": "SK하이닉스, 오하이오주에 칩공장 설립 계획. 지금 Micron 주식에 대한 나의 의견은 다음과 같습니다.",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=efb9e32e175e6d6a72f363a247e9474be4a848e4910081091dae0aaebdd65a10",
+        "publishedAt": 1797296462,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "SK하이닉스, 오하이오주에 칩공장 설립 계획.",
+        "지금 Micron 주식에 대한 나의 의견은 다음과 같습니다.",
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1."
+      ],
+      "marketInterpretation": [
+        "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: 3.65%, 2.26%, $783, — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MU의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "MU에 대한 장기 공급계약 · 매출 가시성 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "오랫동안 공급하기로 한 계약입니다. 계약 기간 전체 금액이 한 번에 매출로 잡히는 것은 아닙니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: 3.65%, 2.26%, $783, — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MU의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MU",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "계약 기간·최소구매 조건",
+        "연도별 매출 인식",
+        "수주잔고·취소 조건"
+      ]
+    },
+    {
+      "id": "bcef5c0019049a96dc9b",
+      "schemaVersion": 1,
+      "eventType": "analyst_target_change",
+      "eventLabel": "애널리스트 목표주가 변경",
+      "primaryTicker": "SNDK",
+      "relatedTickers": [
+        "SNDK"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Susquehanna Cut Its Sandisk Target to $275. It Still Sees 221% Upside",
+      "headlineKo": "Susquehanna는 Sandisk 목표를 275달러로 줄였습니다. 여전히 221%의 상승 여력이 있습니다",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cbe90733b542ed822777c326dad05602095852a098fea771588f24b28d70968f",
+        "publishedAt": 1797293200,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "Susquehanna는 Sandisk 목표를 275달러로 줄였습니다.",
+        "여전히 221% 상승 여력 | TIKR.com Uncategorized Susquehanna는 Sandisk 목표를 275달러로 줄였습니다.",
+        "여전히 221% 상승 가능성 있음 Wiltone Asuncion • 5분 읽기 검토자: Wiltone Asuncion 최종 업데이트 2026년 12월 15일 주요 내용 Susquehanna는 12월 1일 Sandisk 목표 가격을 340달러에서 275달러로 낮췄습니다."
+      ],
+      "marketInterpretation": [
+        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: $275., 221%, $275 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "SNDK의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "SNDK에 대한 목표주가 변경 · 근거 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "증권사가 생각하는 적정 가격을 바꾼 것입니다. 회사가 실제로 그 가격을 보장하는 것은 아닙니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: $275., 221%, $275 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "SNDK의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "SNDK",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "목표주가 산식의 EPS",
+        "적용 PER 변화",
+        "회사 공식 가이던스"
+      ]
+    },
+    {
+      "id": "f3d74a0fc8114179eaff",
+      "schemaVersion": 1,
+      "eventType": "supply_chain",
+      "eventLabel": "공급망 문제",
+      "primaryTicker": "MU",
+      "relatedTickers": [
+        "MU"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "AI Is at “the Cusp of Recursive Self-Improvement,” Says Micron’s CEO. He Needs That to Keep Demand Running Hot",
+      "headlineKo": "Micron의 CEO는 AI가 \"재귀적 자기 개선의 정점\"에 있다고 말합니다. 그는 수요를 계속 뜨겁게 유지하기 위해 그것이 필요합니다",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=adf2be218d15b5f08fcea58df26ba2a6900b702261c509b36cddaa9bf9ed1f9e",
+        "publishedAt": 1797293187,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "Micron의 CEO는 AI가 \"재귀적 자기 개선의 정점\"에 있다고 말합니다.",
+        "그는 계속 뜨거운 수요를 유지하기 위해 그것이 필요하다 | TIKR.com 분류되지 않은 AI는 \"재귀적 자기 개선의 정점\"에 있다고 Micron의 CEO는 말합니다.",
+        "그는 수요를 지속적으로 유지하기 위해 그것이 필요합니다 Nikko Henson • 6분 읽기 검토자: Nikko Henson 최종 업데이트 2026년 12월 15일 주요 내용 Micron Technology(MU) CEO Sanjay Mehrotra는 AI의 재귀적 자기 개선이 또 하나의 새로운 기술이 될 수 있다고 믿습니다."
+      ],
+      "marketInterpretation": [
+        "부품 부족과 생산 지연은 출하량·재고·마진에 순차적으로 반영될 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 61%, 62%, $30.7 billion — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MU의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "MU에 대한 공급망 · 생산 차질 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "주문은 있어도 부품이나 생산 문제로 제때 팔지 못할 수 있다는 뉴스입니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "부품 부족과 생산 지연은 출하량·재고·마진에 순차적으로 반영될 수 있습니다.",
+        "이번 기사에서 확인된 구체적 수치: 61%, 62%, $30.7 billion — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MU의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MU",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "출하 지연 기간",
+        "재고와 리드타임",
+        "매출총이익률·대체 공급처"
+      ]
+    },
     {
       "id": "7e8488363749c6d6e467",
       "schemaVersion": 1,
@@ -36,7 +553,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f8df7c95f407ffa2bdc154f572e554d60b1c2b9b1e8038efbcf57e7a0ffd8e5b",
         "publishedAt": 1797290513,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -77,6 +594,75 @@ const EVENT_DATA = {
       ]
     },
     {
+      "id": "c5793f2adea98a7c94e1",
+      "schemaVersion": 1,
+      "eventType": "analyst_target_change",
+      "eventLabel": "애널리스트 목표주가 변경",
+      "primaryTicker": "MU",
+      "relatedTickers": [
+        "MU"
+      ],
+      "relatedEntities": [],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "risk",
+      "expectedHorizon": "다음 실적까지 확인",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside",
+      "headlineKo": "마이크론은 6월 이후 하락세: Rosenblatt가 여전히 157% 상승 여력을 보이는 이유",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cc4536fad8a5b53e1207d6d0b4130e1e4ffdfee980a8c11906af1cfa7077fe56",
+        "publishedAt": 1797290482,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "마이크론은 6월 이후 하락세: Rosenblatt가 여전히 157% 상승 여력을 보이는 이유 | TIKR.com 분류되지 않은 마이크론은 6월 이후 하락했습니다: Rosenblatt가 여전히 157% 상승 여력을 보이는 이유 Wiltone Asuncion • 5분 읽기 검토자: Wiltone Asuncion 마지막 업데이트 D",
+        "14일은 다른 기업들이 목표치를 하향 조정한 이후 당일 종가보다 157% 높은 수치입니다.",
+        "마이크론은 지난 3개월 동안 분석가들의 수익 추정치가 상승했음에도 불구하고 메모리 가격, 중국 수요 및 신규 공급에 대한 우려로 6월 최고치보다 39%나 낮았습니다."
+      ],
+      "marketInterpretation": [
+        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: 157%, $1,900, 39% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MU의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "aiInference": [
+        "MU에 대한 목표주가 변경 · 근거 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "증권사가 생각하는 적정 가격을 바꾼 것입니다. 회사가 실제로 그 가격을 보장하는 것은 아닙니다.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+      ],
+      "whyItMatters": [
+        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
+        "이번 기사에서 확인된 구체적 수치: 157%, $1,900, 39% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "MU의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "MU",
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
+        }
+      ],
+      "watch": [
+        "목표주가 산식의 EPS",
+        "적용 PER 변화",
+        "회사 공식 가이던스"
+      ]
+    },
+    {
       "id": "0684eddaf021b5d94782",
       "schemaVersion": 1,
       "eventType": "long_term_supply",
@@ -109,7 +695,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=bca66fea58286a6dc04a457a1ad1768f5ad451ba1f150db324f754c9d3169bfb",
         "publishedAt": 1797290414,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -198,7 +784,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=20917ed444a3510e55f6b4c7f7b5cbc122cfab9d65f6a9dcf3808e3441736cda",
         "publishedAt": 1797289738,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -272,7 +858,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=198a0eb5be879052bffe17346f79b6340272252ef67d85157bc933164bf2a428",
         "publishedAt": 1797289442,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -347,7 +933,7 @@ const EVENT_DATA = {
         "name": "ChartMill",
         "url": "https://finnhub.io/api/news?id=460ebe6a2477ddbb1870b46576cdeb4373f55a96af170b863f4717fc2afa86e5",
         "publishedAt": 1797289234,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -369,6 +955,68 @@ const EVENT_DATA = {
       "impacts": [
         {
           "ticker": "ORCL",
+          "direction": "mixed",
+          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
+          "basis": "rule"
+        }
+      ],
+      "watch": []
+    },
+    {
+      "id": "f3cbf623f4041b8bd8c3",
+      "schemaVersion": 1,
+      "eventType": "ai_investment_change",
+      "eventLabel": "AI·데이터센터 투자 변화",
+      "primaryTicker": "META",
+      "relatedTickers": [
+        "META"
+      ],
+      "relatedEntities": [
+        {
+          "name": "Meta",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "중기·장기",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says",
+      "headlineKo": "업데이트: 메타 플랫폼은 영국 조사가 진행 중인 라이벌 AI 에이전트에게 WhatsApp을 공개해야 한다고 CMA는 말합니다.",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ed51e5f756ba27e3e8187b5f5ae51f13908e5291ebf9e96037b296adf804e109",
+        "publishedAt": 1797287991,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "업데이트: 메타 플랫폼은 영국 조사가 진행 중인 라이벌 AI 에이전트에게 WhatsApp을 공개해야 한다고 CMA는 말합니다."
+      ],
+      "marketInterpretation": [],
+      "aiInference": [
+        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
+      ],
+      "whyItMatters": [
+        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "META",
           "direction": "mixed",
           "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
           "basis": "rule"
@@ -413,7 +1061,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ed51e5f756ba27e3e8187b5f5ae51f13908e5291ebf9e96037b296adf804e109",
         "publishedAt": 1797287991,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -510,7 +1158,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e5400e413ba7e9851c1c8c61350285bfc46e91a8f94443c9d51db76e4ddb8054",
         "publishedAt": 1797286463,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -576,7 +1224,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c64c8c800547a2d542fcb67393e7efa81cd1bca996392ade75c72c9c07c73102",
         "publishedAt": 1797285384,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -654,15 +1302,15 @@ const EVENT_DATA = {
           "verification": "headline_or_analysis"
         }
       ],
-      "importance": "medium",
+      "importance": "high",
       "sourceReliability": {
         "level": "medium",
         "score": 65,
         "kind": "reported",
         "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
       },
-      "direction": "neutral",
-      "expectedHorizon": "다음 실적까지 확인",
+      "direction": "positive",
+      "expectedHorizon": "중기·장기",
       "impactProbability": "보통",
       "verificationStatus": "needs_confirmation",
       "headline": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
@@ -671,45 +1319,34 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=428d36c6b06fece6e939ecf557a009580731a2d8f90cc3b50061fb63d15f54f6",
         "publishedAt": 1797283736,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
-        "제목만으로는 수치와 원인을 확정할 수 없습니다."
+        "ARK가 X-Energy, Amazon 거래를 통한 원자로 시동에서 보는 것"
       ],
-      "marketInterpretation": [
-        "계약 발표는 향후 매출 가시성을 높일 수 있지만 계약 금액·기간·매출 인식 시점이 확인돼야 합니다.",
-        "AMZN의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
+      "marketInterpretation": [],
       "aiInference": [
-        "AMZN에 대한 고객 계약 · 매출 연결 확인 뉴스입니다. 현재 확인된 기사 내용이 다음 실적의 매출·이익·현금흐름에 어떤 영향을 주는지 다음 공시와 비교합니다."
+        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
       ],
       "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다.",
-        "현재 캐시는 제목 또는 제한된 본문을 기반으로 하므로 세부 조건을 확정 사실로 저장하지 않습니다."
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
       ],
       "beginnerExplanation": [
-        "회사가 새 고객을 확보했다는 뜻입니다. 발표 당일 매출이 생긴 것은 아니며 실제 주문과 매출 인식 시점을 봐야 합니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
       ],
       "whyItMatters": [
-        "계약 발표는 향후 매출 가시성을 높일 수 있지만 계약 금액·기간·매출 인식 시점이 확인돼야 합니다.",
-        "AMZN의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
       ],
       "impacts": [
         {
           "ticker": "AMZN",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
+          "direction": "positive",
+          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
+          "basis": "rule"
         }
       ],
-      "watch": [
-        "계약 금액·기간·취소 조건",
-        "수주잔고와 매출 인식 시점",
-        "관련 사업부 매출총이익률"
-      ]
+      "watch": []
     },
     {
       "id": "617976d22d3a3a7e8e1d",
@@ -740,7 +1377,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ca06f04267516eeaa403527f6429c1ee7abdb47de77e48571a099c8130402345",
         "publishedAt": 1797283632,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -809,7 +1446,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d5377063531377f182340c15c568a3c7bbf9b87747ec1a3bd263c6e997576d2e",
         "publishedAt": 1797282678,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -885,7 +1522,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cecaf73c57a8eb044ae63a7cdf50ee3eac6e8fbc1bfcc9915c8afae6c8d415d3",
         "publishedAt": 1797282282,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -961,7 +1598,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=168def3dbe8b7344caedc54324e55e486a6620f8f9d4e68a29050b173d02762e",
         "publishedAt": 1797280140,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1038,7 +1675,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=76296ee70e5f6b040deb144c14888f550beb6f1ef07aa5a2b2b0bf236eaa2650",
         "publishedAt": 1797278542,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1115,13 +1752,13 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b81ade195acfcb3209579279bc32243ec4d119f9dcffc4fb3950131fb4f90ce1",
         "publishedAt": 1797278177,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "Broadcom은 일주일 만에 11% 상승했으며 Nomura는 맞춤형 AI 칩 출하량이 약 두 배로 증가한 것으로 보고 있습니다.",
         "AVGO 주식을 400달러로 되돌리려면 무엇이 필요합니까?",
-        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,011.00 −0.01% Dow Jones 48,630.40 −0.04% Nasdaq 100 26,061.50 −0.10% Russell 2000 2,627.97 −0.10% S&P 500 7,011.00 −0.01% 다우존스 48,630.40 −0.04% 나스닥 100 26,061.50 −0.10% 러셀 20"
+        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,046.70 +0.50% Dow Jones 48,886.40 +0.48% Nasdaq 100 26,171.00 +0.32% Russell 2000 2,636.02 +0.21% S&P 500 7,046.70 +0.50% 다우존스 48,886.40 +0.48% 나스닥 100 26,171.00 +0.32% 러셀 20"
       ],
       "marketInterpretation": [
         "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
@@ -1186,11 +1823,11 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d13487858da3f9bd9d12cdaa891b8ae8022d757f171a2adac82e724f49072aa7",
         "publishedAt": 1797277873,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $45,728.00 -4.2% -$2,009.75 개미 $123.21 +1.",
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1.",
         "Sandisk보다 더 좋아하는 10가지 주식 > Sandisk( SNDK +0.71% ) 주가는 오후 2시 10분까지 3.9% 상승했습니다.",
         "ET 월요일 투자 은행 Susquehanna가 주식 목표 가격을 340달러에서 275달러로 낮춘 후."
       ],
@@ -1262,7 +1899,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=77c42f6cebcab8371132f6d966f608cf2e4d85a85b7befd1ac03797e81090762",
         "publishedAt": 1797276310,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1331,7 +1968,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f6ce24e8a6df1e7da0f60b7e4253c01d0b1176f85c254166399ab6f0343fa924",
         "publishedAt": 1797274800,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1399,7 +2036,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a58334eb8e8d9363079db296137d172e58c2157de18073957d81d10e07c48c4d",
         "publishedAt": 1797274236,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1492,7 +2129,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=028ce14b48e9ed84d39db663e3d98e6028ad2a638ef831014fb0607a1cfd5ea2",
         "publishedAt": 1797273975,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1554,7 +2191,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=998ea9d39124978e4154d1673b0013089d1e14de7a7c6e28b6d5ba824976bdcf",
         "publishedAt": 1797273975,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1631,11 +2268,11 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0fc73c094dfd960a40f054ba40c54b7a84611ab092d98fd1f047ed106e016d58",
         "publishedAt": 1797273301,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "Marvell 주식이 상승하는 이유 | The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 ​​$45,728.00 -4.",
+        "Marvell 주식이 상승하는 이유 | The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 ​​$43,708.00 -7.",
         "이번 업그레이드는 지난 11월과 최근 12월 마벨을 중립으로 전환한 전직 회의론자로부터 나온 것입니다.",
         "2는 Lumentum 거래의 이면에 있는 약 110억 달러의 매출 시너지 효과가 공격적이라고 말했습니다."
       ],
@@ -1714,7 +2351,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=533c54e751b39d258d339d51c811df523c42d2a3684e1256321203b8b84fad85",
         "publishedAt": 1797271502,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1791,13 +2428,13 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=415344e69b77816625325064c4d8b3d2afc830430323217ba8c4e288994d4cb8",
         "publishedAt": 1797271369,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "인텔은 오늘 4%, 지난 한 달 동안 16% 하락하여 2026년 대규모 랠리의 일부를 지웠습니다.",
         "INTC 주식을 60달러로 되돌리려면 무엇이 필요합니까?",
-        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,011.00 −0.01% Dow Jones 48,630.40 −0.04% Nasdaq 100 26,061.50 −0.10% Russell 2000 2,627.97 −0.10% S&P 500 7,011.00 −0.01% 다우존스 48,630.40 −0.04% 나스닥 100 26,061.50 −0.10% 러셀 20"
+        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,046.70 +0.50% Dow Jones 48,886.40 +0.48% Nasdaq 100 26,171.00 +0.32% Russell 2000 2,636.02 +0.21% S&P 500 7,046.70 +0.50% 다우존스 48,886.40 +0.48% 나스닥 100 26,171.00 +0.32% 러셀 20"
       ],
       "marketInterpretation": [
         "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
@@ -1860,7 +2497,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=9e6d909ec0a2be916de121ec4013db97387797aa9a161e3b18923e2870da22ac",
         "publishedAt": 1797270955,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1935,7 +2572,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=44b78c25cb60070554f89a0ddd31dc9107ea2b9627fac09755da9f2319757212",
         "publishedAt": 1797269854,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -1992,7 +2629,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c529018bba02b74ef48b1e80adbb38acc9cd598784c4f29ee4b987fefe252d42",
         "publishedAt": 1797268821,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2063,7 +2700,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=2e5e305796cc555bcb04f0827db2bb3bf4e832995fe82d4ea64688bd56defdc4",
         "publishedAt": 1797268519,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2106,6 +2743,68 @@ const EVENT_DATA = {
       ]
     },
     {
+      "id": "ac3d51dadce6106acd9f",
+      "schemaVersion": 1,
+      "eventType": "earnings_result",
+      "eventLabel": "실적 발표",
+      "primaryTicker": "TSM",
+      "relatedTickers": [
+        "TSM"
+      ],
+      "relatedEntities": [
+        {
+          "name": "TSMC",
+          "role": "기사에 직접 언급",
+          "verification": "headline_or_analysis"
+        }
+      ],
+      "importance": "medium",
+      "sourceReliability": {
+        "level": "medium",
+        "score": 65,
+        "kind": "reported",
+        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
+      },
+      "direction": "mixed",
+      "expectedHorizon": "단기·중기",
+      "impactProbability": "보통",
+      "verificationStatus": "needs_confirmation",
+      "headline": "TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5%",
+      "headlineKo": "TSMC 주식은 기록적인 11월 매출이 63.5% 증가한 후 1.08% 상승했습니다.",
+      "source": {
+        "name": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ae0c1c44ea8f4acd5e1b4049b2ffa007cc3087d1f52ac47b6a4e56e9e35ca41d",
+        "publishedAt": 1797267517,
+        "collectedAt": 1797318436.330704
+      },
+      "confirmedFacts": [],
+      "reportedClaims": [
+        "TSMC 주식은 기록적인 11월 매출이 63.5% 증가한 후 1.08% 상승했습니다."
+      ],
+      "marketInterpretation": [],
+      "aiInference": [
+        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
+      ],
+      "unverified": [
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+      ],
+      "beginnerExplanation": [
+        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
+      ],
+      "whyItMatters": [
+        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
+      ],
+      "impacts": [
+        {
+          "ticker": "TSM",
+          "direction": "mixed",
+          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
+          "basis": "rule"
+        }
+      ],
+      "watch": []
+    },
+    {
       "id": "c0dd85adc4c20c97c7df",
       "schemaVersion": 1,
       "eventType": "earnings_result",
@@ -2138,7 +2837,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4d985336ab41b23c1646de5806b26d5e3bd7111bc39114305a58723b98c55474",
         "publishedAt": 1797267326,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2177,15 +2876,15 @@ const EVENT_DATA = {
         "PLTR"
       ],
       "relatedEntities": [],
-      "importance": "medium",
+      "importance": "high",
       "sourceReliability": {
         "level": "medium",
         "score": 65,
         "kind": "reported",
         "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
       },
-      "direction": "neutral",
-      "expectedHorizon": "다음 실적까지 확인",
+      "direction": "positive",
+      "expectedHorizon": "중기·장기",
       "impactProbability": "보통",
       "verificationStatus": "needs_confirmation",
       "headline": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst",
@@ -2194,45 +2893,34 @@ const EVENT_DATA = {
         "name": "SeekingAlpha",
         "url": "https://finnhub.io/api/news?id=9089198de5382fdb12c6b6ad9fc3de37d4ae5ff88488a0363f3a9ab7a6c3e1b1",
         "publishedAt": 1797267092,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst",
-        "제목만으로는 수치와 원인을 확정할 수 없습니다."
+        "Palantir: Thinking Machines Lab 거래를 통해 주요 촉매제가 열렸습니다."
       ],
-      "marketInterpretation": [
-        "계약 발표는 향후 매출 가시성을 높일 수 있지만 계약 금액·기간·매출 인식 시점이 확인돼야 합니다.",
-        "PLTR의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
+      "marketInterpretation": [],
       "aiInference": [
-        "PLTR에 대한 고객 계약 · 매출 연결 확인 뉴스입니다. 현재 확인된 기사 내용이 다음 실적의 매출·이익·현금흐름에 어떤 영향을 주는지 다음 공시와 비교합니다."
+        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
       ],
       "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다.",
-        "현재 캐시는 제목 또는 제한된 본문을 기반으로 하므로 세부 조건을 확정 사실로 저장하지 않습니다."
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
       ],
       "beginnerExplanation": [
-        "회사가 새 고객을 확보했다는 뜻입니다. 발표 당일 매출이 생긴 것은 아니며 실제 주문과 매출 인식 시점을 봐야 합니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
+        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
       ],
       "whyItMatters": [
-        "계약 발표는 향후 매출 가시성을 높일 수 있지만 계약 금액·기간·매출 인식 시점이 확인돼야 합니다.",
-        "PLTR의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
       ],
       "impacts": [
         {
           "ticker": "PLTR",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
+          "direction": "positive",
+          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
+          "basis": "rule"
         }
       ],
-      "watch": [
-        "계약 금액·기간·취소 조건",
-        "수주잔고와 매출 인식 시점",
-        "관련 사업부 매출총이익률"
-      ]
+      "watch": []
     },
     {
       "id": "adf664d1e8022d2e1a65",
@@ -2261,7 +2949,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=7ea7eb8ab8dd4a0648131e2b5d3ddd273f5b53a2c817f431df8de0ba4fe464ef",
         "publishedAt": 1797266655,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2330,7 +3018,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0bc7d4b2e0e6e1455ba5987a0d4c1f15ba675f61eab67481715fcceccd3e24f8",
         "publishedAt": 1797265996,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2399,7 +3087,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=54d202e1d07f6d4cabb71b84b703bd8d798d10bada526534bd794658a66fa8f4",
         "publishedAt": 1797265803,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2468,12 +3156,12 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c9dc289ce3d4aedcb018353a7ba137077a52059ce802e359ef4514db2b936e83",
         "publishedAt": 1797265062,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "Salesforce는 이제 동종 그룹에서 가장 저렴한 주식입니다.",
-        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,011.00 −0.01% Dow Jones 48,630.40 −0.04% Nasdaq 100 26,061.50 −0.10% Russell 2000 2,627.97 −0.10% S&P 500 7,011.00 −0.01% 다우존스 48,630.40 −0.04% 나스닥 100 26,061.50 −0.10% 러셀 20",
+        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,046.70 +0.50% Dow Jones 48,886.40 +0.48% Nasdaq 100 26,171.00 +0.32% Russell 2000 2,636.02 +0.21% S&P 500 7,046.70 +0.50% 다우존스 48,886.40 +0.48% 나스닥 100 26,171.00 +0.32% 러셀 20",
         "Vandita Jadeja 작성 2026년 12월 14일 오전 11시 17분(ET) 게시 · 3분 읽기 가격 목표 데스크."
       ],
       "marketInterpretation": [
@@ -2544,7 +3232,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=81cbcaac9ad74cf2c18659569ab7f66d7ac5068eddf274ee5d937901d04d26ae",
         "publishedAt": 1797263632,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2628,7 +3316,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=bd22115c51180cc2293982a6b78ed77aca94888f58d7f0e8207c7206fad11bb4",
         "publishedAt": 1797262920,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2730,7 +3418,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4d3d55fa5cb6e48684f1d3358363aa066c838a681eba4c715b8037ea94f8a0cc",
         "publishedAt": 1797262489,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2799,7 +3487,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=930885c2f629b45963db24f284ef12c1c03b873bc83b59c742c52357f9a2bf56",
         "publishedAt": 1797261649,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -2856,17 +3544,17 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e670929d050326d71be98c302adec676f5e3bda0ba5f459228177528061dc443",
         "publishedAt": 1797259668,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "Suze Orman은 시장이 반등하기 전에 S&P 500이 7,400을 회수해야 한다고 말합니다 - 24/7 Wall St.",
-        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,011.00 −0.01% Dow Jones 48,630.40 −0.04% Nasdaq 100 26,061.50 −0.10% Russell 2000 2,627.97 −0.10% S&P 500 7,011.00 −0.01% 다우존스 48,630.40 −0.04% 나스닥 100 26,061.50 −0.10% 러셀 20",
+        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,046.70 +0.50% Dow Jones 48,886.40 +0.48% Nasdaq 100 26,171.00 +0.32% Russell 2000 2,636.02 +0.21% S&P 500 7,046.70 +0.50% 다우존스 48,886.40 +0.48% 나스닥 100 26,171.00 +0.32% 러셀 20",
         "미국 주식 시장 지수 SP 500 - SPX의 사람들 실루엣."
       ],
       "marketInterpretation": [
         "규제와 수출 제한은 매출 시장·제품 출하·비용을 동시에 바꿀 수 있어 공식 문서의 적용 범위를 확인해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.01%, 0.04%, 0.10% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 0.50%, 0.48%, 0.32% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "SPY의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "aiInference": [
@@ -2881,7 +3569,7 @@ const EVENT_DATA = {
       ],
       "whyItMatters": [
         "규제와 수출 제한은 매출 시장·제품 출하·비용을 동시에 바꿀 수 있어 공식 문서의 적용 범위를 확인해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.01%, 0.04%, 0.10% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 0.50%, 0.48%, 0.32% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "SPY의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
@@ -2940,7 +3628,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b66ba673d7364cb3b7606e2790881474575c327058cb7ce4c22157ef2675b354",
         "publishedAt": 1797259440,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3007,7 +3695,7 @@ const EVENT_DATA = {
       "schemaVersion": 1,
       "eventType": "long_term_supply",
       "eventLabel": "장기 공급계약",
-      "primaryTicker": "SPY",
+      "primaryTicker": "QQQ",
       "relatedTickers": [
         "ORCL",
         "QQQ",
@@ -3037,21 +3725,21 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=89e75e0c99f84dee85bd1564edf7d6b7470b2547a09ec3c78b3e98ed5cd95099",
         "publishedAt": 1797257746,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "오늘의 주식 시장: 월스트리트 24시간 개장 벨에서 주목받는 다우, S&P 500, 나스닥",
-        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,011.00 −0.01% Dow Jones 48,630.40 −0.04% Nasdaq 100 26,061.50 −0.10% Russell 2000 2,627.97 −0.10% S&P 500 7,011.00 −0.01% 다우존스 48,630.40 −0.04% 나스닥 100 26,061.50 −0.10% 러셀 20",
+        "내용으로 건너뛰기 ❚❚ ● 시장 개시 종료 시 S&P 500 7,046.70 +0.50% Dow Jones 48,886.40 +0.48% Nasdaq 100 26,171.00 +0.32% Russell 2000 2,636.02 +0.21% S&P 500 7,046.70 +0.50% 다우존스 48,886.40 +0.48% 나스닥 100 26,171.00 +0.32% 러셀 20",
         "© Kena Betancur / Getty Images Oracle( NYSE:ORCL | ORCL Price Prediction )은 오늘 마감 후 2분기 회계연도 결과를 보고하며, 그 결과는 하나의 소프트웨어 회사를 넘어서 훨씬 중요합니다."
       ],
       "marketInterpretation": [
         "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.01%, 0.04%, 0.10% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "SPY의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+        "이번 기사에서 확인된 구체적 수치: 0.50%, 0.48%, 0.32% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "QQQ의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "aiInference": [
-        "SPY에 대한 장기 공급계약 · 매출 가시성 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
+        "QQQ에 대한 장기 공급계약 · 매출 가시성 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
       ],
       "unverified": [
         "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
@@ -3062,12 +3750,12 @@ const EVENT_DATA = {
       ],
       "whyItMatters": [
         "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 0.01%, 0.04%, 0.10% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "SPY의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+        "이번 기사에서 확인된 구체적 수치: 0.50%, 0.48%, 0.32% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "QQQ의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
         {
-          "ticker": "SPY",
+          "ticker": "QQQ",
           "direction": "확인 필요",
           "reason": "회사 실적과의 연결고리 확인",
           "basis": "analysis"
@@ -3133,7 +3821,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=91b780e210ea50178edb520446fae29f399a49b496f445df198a3a1ea4ca4b9f",
         "publishedAt": 1797257340,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3223,7 +3911,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f6e8daa9253a4df741b639126689fab92b3d562f381220802410ce6f60bb93c9",
         "publishedAt": 1797256860,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3290,7 +3978,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=885d29af380a6fe2a8d75686f0f037fbddc49022e64968dcd1b2babafcb13ff8",
         "publishedAt": 1797255339,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3348,12 +4036,12 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e7bbc4516af965dac106a2eeb3f07bfb7736eaea6a6b44e9bbc6a3cd1effc019",
         "publishedAt": 1797255292,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "NextEra Energy: 어떤 주식이 더 강력한 투자 사례를 갖고 있나요?",
-        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $45,728.00 -4.2% -$2,009.75 개미 $123.21 +1.",
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1.",
         "NextEra Energy는 대규모 재생 가능 에너지 자원 포트폴리오와 함께 북미 최대 규모의 전력회사를 운영하고 있습니다."
       ],
       "marketInterpretation": [
@@ -3417,7 +4105,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=922b33d96830416a28bbd47ef2343feaf7226e2b2f08a88fafad484827ab6dac",
         "publishedAt": 1797255004,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3486,17 +4174,17 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=347052b84dfeac7a248f94731549ab56dbba45bf92d3e5a1f56f8cbfba61ade7",
         "publishedAt": 1797254708,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "Lam Research 주식 투자자들은 무엇에 베팅하고 있나요?",
         "| Trefis Trefis 스토리라인 Lam Research 주식 투자자들은 무엇에 베팅하고 있나요?",
-        "2026년 12월 14일 · Trefis Team LRCX YTD +6.9% SPY YTD +4.2% QQQ YTD +4.6% LRCX 분석 → Lam Research 주식은 9월까지 12개월 동안 수익의 약 26배에 거래되며, 일회성 항목 및 무형 상각액을 제외합니다."
+        "2026년 12월 14일 · Trefis Team LRCX YTD +2.4% SPY YTD +3.1% QQQ YTD +3.2% LRCX 분석 → Lam Research 주식은 9월까지 12개월 동안 수익의 약 26배에 거래되며, 일회성 항목 및 무형 상각액을 제외합니다."
       ],
       "marketInterpretation": [
         "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 6.9%, 4.2%, 4.6% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 2.4%, 3.1%, 3.2% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "LRCX의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "aiInference": [
@@ -3511,7 +4199,7 @@ const EVENT_DATA = {
       ],
       "whyItMatters": [
         "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 6.9%, 4.2%, 4.6% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 2.4%, 3.1%, 3.2% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "LRCX의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
@@ -3562,7 +4250,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b1a0b07d82f97ba10ed7435106481f89c9015a99adfed3c35e57ba27602e9ee3",
         "publishedAt": 1797253572,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3632,17 +4320,17 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=875c2231bbd3f1ef9ba19246f4492f5989453a600b2cb7048a3e1d62f833a97f",
         "publishedAt": 1797250311,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "Vistra 주식이 가격보다 좋아 보이는 한 가지 이유 | Trefis Trefis 스토리라인 Vistra 주식이 가격보다 좋아 보이는 한 가지 이유 2026년 12월 14일 · 작성자: Trefis Team VST YTD -21.9% SPY YTD +4.2% XLU YTD 0.0% VST 분석 → Vistra가 지출했습니다.",
+        "Vistra 주식이 가격보다 좋아 보이는 한 가지 이유 | Trefis Trefis 스토리라인 Vistra 주식이 가격보다 좋아 보이는 한 가지 이유 2026년 12월 14일 · 작성자: Trefis Team VST YTD -20.6% SPY YTD +3.1% XLU YTD +0.8% VST 분석 → Vistra가 지출했습니다.",
         "여전히 텍사스 전력에 대한 베팅으로 볼 수 있으며 지난 1년간 배당금을 포함해 주가가 약 24% 하락한 반면 S&P 500은 약 4% 상승했습니다.",
         "그러나 주가가 보기보다 좋은지 여부는 Vistra가 텍사스 밖에서 벌어들이는 금액에 달려 있습니다."
       ],
       "marketInterpretation": [
         "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 21.9%, 4.2%, 0.0% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 20.6%, 3.1%, 0.8% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "VST의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "aiInference": [
@@ -3657,7 +4345,7 @@ const EVENT_DATA = {
       ],
       "whyItMatters": [
         "장기 계약은 매출 가시성을 높일 수 있지만 최소구매 의무·취소 조건·실제 인식 시점이 확인돼야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 21.9%, 4.2%, 0.0% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 20.6%, 3.1%, 0.8% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "VST의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
@@ -3707,7 +4395,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=738f3e4a726f746ba93766fdb161577523fd5784335f48e15b8b92c3e424d2a8",
         "publishedAt": 1797249780,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -3765,17 +4453,17 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fdd01fd8cf456011584ac1ada15a8b89fcbdcd7f6fc79230cded61d79d623f7d",
         "publishedAt": 1797247976,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "Arista 주식을 할인된 가격으로 소유하고 싶으십니까?",
         "| Trefis Trefis 스토리라인 Arista 주식을 할인된 가격으로 소유하고 싶으십니까?",
-        "2026년 12월 14일 · 작성자: Trefis Team ANET YTD +44.7% SPY YTD +4.2% QQQ YTD +4.6% ANET 분석 → Arista Networks를 좋아하지만 지난 1년 동안 약 43% 상승한 주식을 쫓고 싶지 않다면 이로부터 수익을 얻을 수 있는 방법이 있습니다."
+        "2026년 12월 14일 · 작성자: Trefis Team ANET YTD +44.4% SPY YTD +3.1% QQQ YTD +3.2% ANET 분석 → Arista Networks를 좋아하지만 지난 1년 동안 약 43% 상승한 주식을 쫓고 싶지 않다면 이로부터 수익을 얻을 수 있는 방법이 있습니다."
       ],
       "marketInterpretation": [
         "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 44.7%, 4.2%, 4.6% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 44.4%, 3.1%, 3.2% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "ANET의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "aiInference": [
@@ -3790,7 +4478,7 @@ const EVENT_DATA = {
       ],
       "whyItMatters": [
         "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 44.7%, 4.2%, 4.6% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 44.4%, 3.1%, 3.2% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "ANET의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
@@ -3835,17 +4523,17 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=962cc59882cc61e73c9781a1f13f91531b65c7113d9e0682c11d6bee5755c3fd",
         "publishedAt": 1797246435,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "BE 주식이 하락한 후에 매수해야 할까요?",
         "| Trefis Trefis 스토리라인 하락 후 BE 주식을 구매해야 할까요?",
-        "2026년 12월 14일 · Trefis 팀 BE YTD +102.5% SPY YTD +4.2% XLI YTD +6.3% BE 분석 → Bloom Energy 주식은 12월 11일 금요일에 약 176달러로 마감했는데, 이는 12월 1일에 설정한 지난 달 최고치보다 약 23% 낮은 수준입니다."
+        "2026년 12월 14일 · Trefis 팀 BE YTD +103.3% SPY YTD +3.1% XLI YTD +5.4% BE 분석 → Bloom Energy 주식은 12월 11일 금요일에 약 176달러로 마감했는데, 이는 12월 1일에 설정한 지난 달 최고치보다 약 23% 낮은 수준입니다."
       ],
       "marketInterpretation": [
         "매출·영업이익·현금흐름과 순이익 특이항목을 분리해야 다음 실적의 반복 가능성을 판단할 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 102.5%, 4.2%, 6.3% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 103.3%, 3.1%, 5.4% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "BE의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "aiInference": [
@@ -3860,7 +4548,7 @@ const EVENT_DATA = {
       ],
       "whyItMatters": [
         "매출·영업이익·현금흐름과 순이익 특이항목을 분리해야 다음 실적의 반복 가능성을 판단할 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 102.5%, 4.2%, 6.3% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
+        "이번 기사에서 확인된 구체적 수치: 103.3%, 3.1%, 5.4% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
         "BE의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
@@ -3913,12 +4601,12 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=aa99d127d30fd84bf6986024800c01b49782087484cd8b46af9a023d3abd579c",
         "publishedAt": 1797244681,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "Qualcomm: AI 거품에 대한 두려움이 커짐에 따라 2027년에는 어느 반도체 거대 기업이 더 현명한 선택을 하게 될까요?",
-        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $45,728.00 -4.2% -$2,009.75 개미 $123.21 +1.",
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1.",
         "Qualcomm은 2027 회계연도 데이터 센터 매출 50억 달러를 목표로 삼고 있으며 이는 잠재적으로 비즈니스에 주요한 새로운 성장 엔진을 제공할 것입니다."
       ],
       "marketInterpretation": [
@@ -3982,7 +4670,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=7e98c376dad59a2d83b9680c356284a0b0b8c2ffb9d9474fb20e335885b7f0c4",
         "publishedAt": 1797229742,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4046,7 +4734,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3c0ed60841bab1ee39a685cdd418b4db3eb83d013027ab55231e46511507560d",
         "publishedAt": 1797210422,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4127,7 +4815,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4b7ed566de173dffe7bd483a8f3827be257493c970c8feafb5a12089399e8e03",
         "publishedAt": 1797207679,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4198,7 +4886,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4e2e7af3af27cc6c3cccbdb3aeb3b379ae40688e27c4b8d4f853404b79cbe858",
         "publishedAt": 1797207122,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4274,7 +4962,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d91c05fa85b5b8bfb2bbee819c6ebd5a9f8f5deec40b9c7baedf99d535b9e9b1",
         "publishedAt": 1797206194,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4347,7 +5035,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cecc33d3b28f76ebe1763dec4e41860b1e9faa540db2b5a67a9bc47a002ba384",
         "publishedAt": 1797204465,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4423,7 +5111,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=03996e3a1414d7833dee6f050479566e017067f6699de738510124712bf2c94e",
         "publishedAt": 1797203100,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4496,7 +5184,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=03504079b97098bb5e3b7037d4dbde0087a79d782344520ecbbea9d6c61815ae",
         "publishedAt": 1797202270,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4553,7 +5241,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c4118ceae073dca027ec233a48cd7d849ac3be8ece78075f05d428c15ac7b9ca",
         "publishedAt": 1797201400,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4636,7 +5324,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b3cd0417852cd8e49567945da36b4fecbb3507ddaf883640b826ec298aac3ddc",
         "publishedAt": 1797201002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4713,7 +5401,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3b7af7645c8396f58280897d9579528664b12d5fa9fcebfb26793648c523af63",
         "publishedAt": 1797200580,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4789,7 +5477,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d23849fe6ae1be7017e689520934a62a7f8d78d5c592ccccd8892619514ec804",
         "publishedAt": 1797200402,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4877,7 +5565,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fef4068aaf54b8b91962ccc6956928da57b42d5639df231b85598c53e8fd6337",
         "publishedAt": 1797199859,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -4952,7 +5640,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fadb84485be6597299363f4db98908e15ea3b405b925f47276dcbbf60215fe23",
         "publishedAt": 1797197728,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5028,7 +5716,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cbcd2c94f1e0cc4d77b592fe0c28872a874e6882759c9c9b235de0ca23cdcda5",
         "publishedAt": 1797194220,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5088,7 +5776,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8aa1e4896ca2d96d66638fe678b78b6dc40a63d0f9e6d44d9548eaff70d91d91",
         "publishedAt": 1797193286,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5179,7 +5867,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=979e1892de57be22f3a7d7f2738fcebc8c82b759748eed50e5ef425d817fd64d",
         "publishedAt": 1797192722,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5256,7 +5944,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b41525babc384a321e77659b7d292ca76bc5d49c73899ea6cb6ffcd49baf8700",
         "publishedAt": 1797188702,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5331,7 +6019,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4afa9780e9f65cc96b06c996bda2fa3f9032d57e4b98cb8343cff975fee2c4f0",
         "publishedAt": 1797186989,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5414,7 +6102,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e9d8994fd445a870773408faa23dac8d0155883d75c4f0626c63e73ce3d21270",
         "publishedAt": 1797186002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5495,7 +6183,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=de9d9f3c1f6e628050f5050644f657340aba2081d6cf496ed02e63abcebc052a",
         "publishedAt": 1797182449,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5564,7 +6252,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=630649a8e38034cadb226a86def83a81f9162d336501e917cbabdd84d756def5",
         "publishedAt": 1797181856,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5641,7 +6329,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8d597bff7fd94fc00ec982a016d30fec7fb540e567b78226f3db2c4a59f09359",
         "publishedAt": 1797180722,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5724,7 +6412,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=9b4aa04d0988261d509cb62250847607df58994e0a395edd92ef767e04353fa6",
         "publishedAt": 1797180722,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5799,7 +6487,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ddfa21277e7c1167674798bf8a47f922c757e1b160716523c7ea412cf12ba0a4",
         "publishedAt": 1797180487,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5888,7 +6576,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a9d1370d962fe43797f41bb32d64d7888aa801ab406a8bef9c56ac0746d045eb",
         "publishedAt": 1797179621,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -5957,7 +6645,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e9506d7c15d6b068a95484baba888a0f07520c5d99b49c9db13e6576ef3495f6",
         "publishedAt": 1797178002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6035,7 +6723,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fb57d45b0f3cbcab95072ba7417ab9f93a3d5fe9e85e020356eadf2fdec0c1af",
         "publishedAt": 1797177988,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6124,7 +6812,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=6d2f4a4181792d7477e3655d83a2c8250cfc58af744fafc48dead47ef658b56c",
         "publishedAt": 1797177926,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6199,7 +6887,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e8c5fd2d16181274d4343fbba350e0165de204a82b1ab8c3047da3ad6195b0c6",
         "publishedAt": 1797177002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6280,7 +6968,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=789e00399faffc66230f9ae0b4d7cd69e878bea23e9bd86a4acac30b43c54e5f",
         "publishedAt": 1797176988,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6362,7 +7050,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d98c6d5b15e6cfcf75389bae3919dcb990e0046fc80c1dece3f2affd20192edf",
         "publishedAt": 1797176963,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6437,7 +7125,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a341024de38022e267bda4f19890c68f60c21adb2237296549bd53afef7a41bb",
         "publishedAt": 1797176881,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6506,7 +7194,7 @@ const EVENT_DATA = {
         "name": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
         "publishedAt": 1797174000.0,
-        "collectedAt": 1797296901.247816
+        "collectedAt": 1797318870.408666
       },
       "confirmedFacts": [
         "ORCL가 2026-12-14에 SEC Form 8-K을 제출했습니다.",
@@ -6547,7 +7235,7 @@ const EVENT_DATA = {
       ],
       "earningsEvidence": {
         "version": 9,
-        "analyzedAt": 1797296901.247816,
+        "analyzedAt": 1797318870.408666,
         "officialActuals": {
           "status": "available",
           "source": "SEC Company Facts",
@@ -6670,7 +7358,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=310bf105f39cbbc888efecb7dcb05b1124d5f4a3e2941c359036d97084044e6f",
         "publishedAt": 1797173702,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6747,7 +7435,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=af5495726a00c20d53bd5d2187f943b11a8aad17daacc23e58db6a8d96891441",
         "publishedAt": 1797173102,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6829,7 +7517,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c3a492b789ea1fcdf797380fac9931c2c436d3223090e86dc9bef3a711c762b8",
         "publishedAt": 1797171962,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6900,7 +7588,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=66a286ed80f3629557a88d339633b8698acb13b2087f06efd512f6b1095dace6",
         "publishedAt": 1797171962,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -6975,7 +7663,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0f34b45b59304791373afab86aac9a453782c321cc372f72ba3ac4bda7949afd",
         "publishedAt": 1797170834,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7038,7 +7726,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cc9f7adc888a45a0425a670fed872f76a84b78a12cd5810e686ef1628a7f8adf",
         "publishedAt": 1797170702,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7119,7 +7807,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=5e118b71ec1b0d1f04e6ac37a54335ac90ba7634f68a434bf27cc6bafe338987",
         "publishedAt": 1797168936,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7195,7 +7883,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0e7dce24997393f7e341086e7d5275bedd8f9f835ea4f85f3a69d326b651e3f6",
         "publishedAt": 1797168724,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7262,7 +7950,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=16f2f4920e7c53a4fb4f16591502ee3460f676267b6cc75c7db415a989a4db95",
         "publishedAt": 1797167364,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7337,7 +8025,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=1fdaf63ce3e15a524e9928ca264a88f6f1c2426cc7545199b2cee74b90010af3",
         "publishedAt": 1797166417,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7401,7 +8089,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ab74fc8248cf05f4ed06d06316329281d8e87c005af8e53a35a202efa0641378",
         "publishedAt": 1797165241,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7477,7 +8165,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8a12de28c94d8b82b29980e97218ea1497acff60194b63975c3da7d66b29e5dc",
         "publishedAt": 1797163681,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7546,7 +8234,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0695230783bff36e002400954526d894f45af5fab3368b7c822804e2215b94d6",
         "publishedAt": 1797163598,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7608,7 +8296,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d0a3764a4b708b7359cbb22c1a5f820c34423605adc4c1025eb0888727a9cb24",
         "publishedAt": 1797163200,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7681,7 +8369,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=27a2d19e168850e66cac3e3a47f230d3aa691ab010addaa305442d2a7349076d",
         "publishedAt": 1797161581,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7759,7 +8447,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=22d589a8f803dacfddc67cd3efa73a83e9cb48b361cce4408d3c977a3b143800",
         "publishedAt": 1797160879,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7854,7 +8542,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=38001c621a5ee71b1011ebf589336ef7e5e3c9df16f9207e410d16ef0b258342",
         "publishedAt": 1797160835,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7929,7 +8617,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8419b8df8b73bc9ac21a31a7a085f49f8debdb1c89a82693cad27161149a18eb",
         "publishedAt": 1797160637,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -7990,7 +8678,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=7c4433ad8a09f2352b7ca35074aed84872b69d4f97c442f5c5e09dc7d883d640",
         "publishedAt": 1797157922,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8083,7 +8771,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=68806a0f95ea1896a83904517dfdf5506e6c8347ffb42fade119f27fc910b0d1",
         "publishedAt": 1797156728,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8184,7 +8872,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c526ee1d8cd1792a6a2d73f63892c4a899de1a902a76edb8d01813adcc5b6a25",
         "publishedAt": 1797155436,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8262,7 +8950,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=45c42916a499961a82b8c93c1996d116d336fa33db98368f138dca139236176f",
         "publishedAt": 1797154738,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8343,7 +9031,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=76a33beee29efb6cd23f622d22ec52cfdef6352a8ac2eed20a963017d73ea277",
         "publishedAt": 1797154556,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8418,7 +9106,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3e3a4bd6213baea5cc2fb86c92f08e5a6755ad74b220689f9090459b39ac016c",
         "publishedAt": 1797150964,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8478,7 +9166,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f78da5c427be85fee5f3b9200b8a41420328b293e5bbe799b6773cc33a1b2831",
         "publishedAt": 1797150650,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8567,7 +9255,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0bd9d0a12acbeec985a3b014d2901482700f50e312bdfab1eabe79d14183c396",
         "publishedAt": 1797150201,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8636,7 +9324,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=157a482a5a3283fbf2114efc97873065cc6fa145a006bb45455671ec5ff7820f",
         "publishedAt": 1797149277,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8715,7 +9403,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=370a72dde22c84d76f595a769b72ee99e85e06518a8bb734c3711cab9fd17e6a",
         "publishedAt": 1797148322,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8793,7 +9481,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=6e2a1c4510866032410b6c8b8d65e11e0c49a6567bbe2708d3888fe6d170c3ab",
         "publishedAt": 1797141104,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8868,7 +9556,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=65f81ddff6287e9c3664a0893190ebbee41bd26501b3a3c0ea535e86b92102ca",
         "publishedAt": 1797133971,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -8939,13 +9627,13 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=bd2d6950882376734ed5f15a412a3d295d466bdf1dfd73e89676d2dc9f32ede0",
         "publishedAt": 1797132902,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
         "SpaceX의 4.3기가와트 블룸 에너지 계획은 140억 달러의 가치가 있을 수 있습니다. 이는 Bloom의 2026년 수익의 3배 이상입니다.",
         "내가 아직도 주식을 쫓지 않는 이유는 다음과 같습니다.",
-        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $45,728.00 -4.2% -$2,009.75 개미 $123.21 +1."
+        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 6,984.58 -1.2% -81.59 DJI 48,499.55 -1.0% -494.33 NASDAQ 23,308.75 -1.2% -279.21 비트코인 $43,708.00 -7.9% -$3,767.21 개미 $123.21 +1."
       ],
       "marketInterpretation": [
         "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
@@ -9010,7 +9698,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=22b07ccc038d49539f009f3f54f7471a7494a0f1956a168ea1ab3d5918a73618",
         "publishedAt": 1797130020,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9089,7 +9777,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cd0fd53c1aee4bf135063f139873bf06855cfe5f8d6142a4004f0852687d04b7",
         "publishedAt": 1797129005,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9186,7 +9874,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3",
         "publishedAt": 1797124802,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9261,7 +9949,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3789ec11580d08ab80720be9ad002131b35d958bf9862efb997b97542eab579d",
         "publishedAt": 1797124211,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9334,7 +10022,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d",
         "publishedAt": 1797123030,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9412,7 +10100,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b2236ddcf23eec26afecdacc8e692535b6023112dc0bc1b278bffdea1d8a99da",
         "publishedAt": 1797122130,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9507,7 +10195,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=70ccb265f79bedc0bcd11b7550f9b86d388383870e19ef275b049db8c793fade",
         "publishedAt": 1797122124,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9592,7 +10280,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=056bda16f2435a3f2d9fb9d1b80ff829a8f407f920b03dfa12b47795148c12cc",
         "publishedAt": 1797121682,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9673,7 +10361,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b",
         "publishedAt": 1797121234,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9749,7 +10437,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3c14ec06aa04dd654a75d725eee050a21772b01919b2ca51f63b2c7c70adb038",
         "publishedAt": 1797112202,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9820,7 +10508,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a352bbb6f6d66a48324e827a0b9fca6d1457de8e1c7bf9df3d2eda02536d841d",
         "publishedAt": 1797109802,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9902,7 +10590,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=6625b42ab444c960a7ea58a2dd6ad3f1dd2a0033233c157e0d8788e6505df689",
         "publishedAt": 1797108626,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -9977,7 +10665,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=41ec355e39c414ba0e2931c9120a4d0eb19f9d681f4e1d2dcd04b904396eabd7",
         "publishedAt": 1797105985,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10054,7 +10742,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=eca3721f88cddabe9c6b0991e9a52ea5d64bb86d30a6a3619cd46460fcd032db",
         "publishedAt": 1797105002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10129,7 +10817,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=21eebb64651b1b397271ee74f1e97458a14b622d1459dbc325dcb7b020e70ef6",
         "publishedAt": 1797103806,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10202,7 +10890,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a7453dd947d4e670fc4d03149382e0435d9897e3655bc83ebf4475d10f668a20",
         "publishedAt": 1797103260,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10277,7 +10965,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=9a898ec971aeea4a4e718612e4e205ea0d9b196fa0a237d3d740e1b3c0682774",
         "publishedAt": 1797103243,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10355,7 +11043,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8269d82e721cc197efd8848519c0dcf38e4ed0ed33831242e07b4a1575951fc4",
         "publishedAt": 1797101942,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10430,7 +11118,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=01e9c180cd303c18c6311a1bb6105c25980fe57993729496904f4f959ebcd044",
         "publishedAt": 1797099727,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10499,7 +11187,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=812ba8824e648e2a1e8d56c4e8adcdd92c7ced4340f19118f34e747d7b3038de",
         "publishedAt": 1797098010,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10576,7 +11264,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a0950120e9a40affb7a7e1737d82247c63d7e778625e552a1d19c9f947964cb9",
         "publishedAt": 1797096002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10651,7 +11339,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=1643e6feb62941d4231c0b4d489088fdd241a0055fb2eb650d671f059f1a3338",
         "publishedAt": 1797095953,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10726,7 +11414,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=75ca32b30111594ae85336d19bef3ef0e6b2c68d2bddac5dbe09c91041ff8d97",
         "publishedAt": 1797095181,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10795,7 +11483,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f755895db4a8dc7ddbf1cf038e96fa0119f3bc12f8688e4c6b4dad178434b89e",
         "publishedAt": 1797093347,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10864,7 +11552,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=1ab00c0dbeac319bb53f2f775a41455bcb89576599cbb0862edf48ba92f2912f",
         "publishedAt": 1797091596,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -10935,7 +11623,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=516c1d4ce24693b134804a7ac58f027a148af58fee61b9380377fa6f29def157",
         "publishedAt": 1797090601,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11010,7 +11698,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fb8237b5acb0752e8fdbfe1c89fd3cf27fe94ec6750d43768a9253ff9dcc7460",
         "publishedAt": 1797090337,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11087,7 +11775,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fcb49bbee512a5120e491a1f389d99c4aebd69db425d82a01c3f16b962184e24",
         "publishedAt": 1797090061,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11177,7 +11865,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=03d3e171a9102834a0048b7a63eee2d28ebcaf5cc7239e0e4c8ed7ae5300216a",
         "publishedAt": 1797089861,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11266,7 +11954,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=6a527dce86cb328cb1ea4c4b7825d25af781b59c0b4477fc3ef5b15dbdf4a3cf",
         "publishedAt": 1797089771,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11335,7 +12023,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d",
         "publishedAt": 1797089328,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11404,7 +12092,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=5e6feb108ef8c164801a1c9d6c823583af03d92635bb84448f2b4d745fb25139",
         "publishedAt": 1797089310,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11486,7 +12174,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=2855e3daeb39c2c644ff36e0a4c63f679ec7a9c768b66569133317a36f96accb",
         "publishedAt": 1797089214,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11561,7 +12249,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=9ba74ce686c0e57c3350dfeedacdc7c7f9a0a298881aca9c92425ad423ebdc04",
         "publishedAt": 1797088879,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11644,7 +12332,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=2ee1b4311098e643e15ecf7772148b3a71943dfecd7d30c40a8af1a53ecbc016",
         "publishedAt": 1797088802,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11724,7 +12412,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=634301d70527ede3806553f5b9da45ff229765a3dd06b2ed6ace4cbbf0e67d77",
         "publishedAt": 1797088235,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11808,7 +12496,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cecfbac86fb6e03f4802fac9dff5758cad19bdaa2fda352b4132a6198292a904",
         "publishedAt": 1797085561,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11878,7 +12566,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=7c57103668cb4ba12f74f266896d4ed0cafe4b8186df904e379fc61f68423be2",
         "publishedAt": 1797085360,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -11953,7 +12641,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ca046eebef1ecec40dd77a0846ea00b3336ba00a57ee10dfe6238271301e1400",
         "publishedAt": 1797085237,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12028,7 +12716,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b4f6d38d55d8140d56b7d59665ac6ff0aa7b35912a9dcd960cdb938b41919dbc",
         "publishedAt": 1797084602,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12084,7 +12772,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8a914ba4d1bd1451e80ebb1dbe0ed8bd2f66d30d5e756c936f716f55130b5bbf",
         "publishedAt": 1797083980,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12159,7 +12847,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=efa701f682385f6accefe1be4816363d4fea782f0bac24662cc93ba411b8d4e1",
         "publishedAt": 1797083866,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12242,7 +12930,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=6d1e3fa484dc073947a9250f153e6394bb02aa1e2b0c67d91de3c74768e0fe9d",
         "publishedAt": 1797082413,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12318,7 +13006,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=18229b74016a018139bbf5b098d2c68247a8faeda9f495d9fd55b82e95ac5d0e",
         "publishedAt": 1797079881,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12395,7 +13083,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c3ae4026e5cab7571473271bcfb5b83f7efa2ce7e1f69f9b4f92d4ae42f6fcd3",
         "publishedAt": 1797079399,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12470,7 +13158,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=bd5f76258a33a14fb850a08d6eb3a4f0298472332cc7c388c2ae3c45f87d2ae4",
         "publishedAt": 1797079116,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12547,7 +13235,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d99ca9338dfe980fd94298b76f8ab69c801367fb98b6c582f1477cba65125067",
         "publishedAt": 1797078744,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12623,7 +13311,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4e1f1ea7a6ee71364310fa541f8300a5fcc5047103e72f9ef13478c80c91a9c7",
         "publishedAt": 1797078045,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12706,7 +13394,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=2f0e0734b090bbf666d849029dd3b5491356826fcbf52869060d0d3467e93061",
         "publishedAt": 1797076562,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12781,7 +13469,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=265059db89a8f4014a61eeed95ff6e6561aadcbcdc1d57c859b1a340c054f4b5",
         "publishedAt": 1797076246,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12861,7 +13549,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ee792f0c4389f410ff15aa0e29489886c8f2b3ded8b6d4795c531cc07248f140",
         "publishedAt": 1797074561,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -12930,7 +13618,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=4b7922b5164961ac79b15ff78b7f22be10956257f628be0791147e1a772e32f2",
         "publishedAt": 1797074044,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13005,7 +13693,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ca2dc49ca557ff8699f51361bdcff2ef1465663e7d4c246b128d62ef146bf32f",
         "publishedAt": 1797073542,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13081,7 +13769,7 @@ const EVENT_DATA = {
         "name": "SeekingAlpha",
         "url": "https://finnhub.io/api/news?id=626af848281fc55110626135deebd2e0f101fe9789444956ba2846a6a612980f",
         "publishedAt": 1797073200,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13156,7 +13844,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=32eea7da6b765eed706c5cd762473d0206b070e6b1282f131b2c5b8317b17b96",
         "publishedAt": 1797068102,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13232,7 +13920,7 @@ const EVENT_DATA = {
         "name": "SeekingAlpha",
         "url": "https://finnhub.io/api/news?id=1ec8e87c78ff9cfdac308d6723a8e952e516d6ae6e08eae0ffefc54c7397bb31",
         "publishedAt": 1797067840,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13299,7 +13987,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=27def9593ea027e89a9b15a2556b44ead6efb4507e053aed2d5966574856f173",
         "publishedAt": 1797066478,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13392,7 +14080,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
         "publishedAt": 1797064569,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13467,7 +14155,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=13789e7d0e9b3be5e75b1fb2e85b47efc0161c7df4f82a0ac23663b34800a8bc",
         "publishedAt": 1797057790,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13538,7 +14226,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=467704ee841ee0f174570ce2b24b22c31399c5d81d7180f86474797f8986b150",
         "publishedAt": 1797056402,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13619,7 +14307,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=54876dc7cd594323cb3d542e02391197a14942a6c04a20ccae3e28b14f050d41",
         "publishedAt": 1797055077,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13689,7 +14377,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=aa35f38fee87208bdc59177ddd7e1bf9654f4ea39dbef8960cf52dce771c0166",
         "publishedAt": 1797053260,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13758,7 +14446,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d05298e9d0cee0d7ef82514e344eca66062b92daa64b8a8ae2785db04e53d06e",
         "publishedAt": 1797049124,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13831,7 +14519,7 @@ const EVENT_DATA = {
         "name": "SeekingAlpha",
         "url": "https://finnhub.io/api/news?id=9a6ccc93b8cce92fa75fb0ffd4f58ac80fa627e7db312f64be5f193522d05c6a",
         "publishedAt": 1797048473,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -13926,7 +14614,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e73d5522c0c9e396648ba2b9fcf6fc3504e4a98a185ed334a85c45f880dda083",
         "publishedAt": 1797047296,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14001,7 +14689,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0c6944abc41160c012027239874f6b7d3b4679c6b125d004be65c0d3efa4cf5f",
         "publishedAt": 1797045314,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14078,7 +14766,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394",
         "publishedAt": 1797034198,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14155,7 +14843,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=7ffaee81ed8c5f886a44efc138b96882e8a83cb07495d2f372f75507e99dcff0",
         "publishedAt": 1797034079,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14230,7 +14918,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d11c5dbbd87263f431f21bba4aa8216e40ea95ee3aac1ee4489bba264c461e6f",
         "publishedAt": 1797033600,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14310,7 +14998,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=510c30d0ddcba06c3f06d43ed53835d913f22fbe8c68c1facffbe32a65eb3962",
         "publishedAt": 1797033152,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14383,7 +15071,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=47085af33def78c3ec95a926ce3a0b136fbf6ac8cdb4340c52979a9322a0178a",
         "publishedAt": 1797033033,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14466,7 +15154,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=6e22bab4153f0ae1b158ea77d41e9437ffaceae2ea6202e967f932d5c901fb26",
         "publishedAt": 1797033002,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14541,7 +15229,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e5e5d90b7cb1ce68bf100214e0cde0173e047636e3024ca3032363eb4d5b3320",
         "publishedAt": 1797032174,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14617,7 +15305,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=38985ae3b6d04192ef1a80b0e78fe18dd0b9f0dceda394fa5d25ecac536b9804",
         "publishedAt": 1797029402,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14688,7 +15376,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f6d9e0f96729f9d51fc8d7b6b16176c2f6b787347ea7fa53e49dc374308a5e39",
         "publishedAt": 1797029402,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14757,7 +15445,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d0acd6d05f3dbb8a2387015a601d0900cdfbe87219093e0e1632b28c4aed7e3f",
         "publishedAt": 1797027014,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14838,7 +15526,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=512404960d5754802fa77a07c0daf50cbcadb2a722dde860a7904dcdcb4e694f",
         "publishedAt": 1797024939,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14915,7 +15603,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=e42228b7db9425ed42b3a6295f3b38e5b9b6b3972155d67a561551c54e05dbb7",
         "publishedAt": 1797024901,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -14990,7 +15678,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=1cbd1b04ec45d54301c5531bd28608cf03939f139c3f09395fbca10be5ba313e",
         "publishedAt": 1797023670,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15063,7 +15751,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=50a05c565639e02761fa8ea76db4b74d60bd11e930118d3a432ba2e4f862cd6e",
         "publishedAt": 1797023438,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15136,7 +15824,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=250152e5047a49b50d72ac12f3ea293a3c7ff0367079f9b46d2f0d2de1bf978c",
         "publishedAt": 1797021978,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15211,7 +15899,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=2495bb1f27ddb040a619d780661c6ede2e40d2294866ab0a4627f4c21cec59d2",
         "publishedAt": 1797020488,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15283,7 +15971,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d252fc3610ddddaafc3c7de848fbfae247eebd85711dfbf4528e3659689fde25",
         "publishedAt": 1797020419,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15378,7 +16066,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=ef95bd9c3b7ab19c202192a490d5344a762d546286a93f4a1648bf6e1823b128",
         "publishedAt": 1797020006,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15449,7 +16137,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0141375fcab75f09e514d6ecc816e00ac84083dae6c224f240d270d6f95fb3a0",
         "publishedAt": 1797019321,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15520,7 +16208,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=da23d83ea13447a5e4ae4565997b586acc619e49c37ab2cf19e07a0ef1cd93fd",
         "publishedAt": 1797018901,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15603,7 +16291,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3fb1fad46ea807bcb452cb940d87e7fcd44d9a81ac169e5b5804c96bad6de734",
         "publishedAt": 1797018701,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15680,7 +16368,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=84b5312c0ad2158fa9a89ce542c5adaae57cda899fe313b219adec4c86b722c0",
         "publishedAt": 1797017600,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15755,7 +16443,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8af541135217d807cc8907791814dff2bd13ae267c778e2db2638f440d8a9f2a",
         "publishedAt": 1797016980,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15829,7 +16517,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=d608a28e73adba279fa92fa2e9e5ea863533ceb9d110894ae69cdbcd72306f97",
         "publishedAt": 1797016832,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15898,7 +16586,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=614ddb25a2f5612c1e0b14d01b8b8ba5d5ef8b58be664e821cb990e7bd30679b",
         "publishedAt": 1797016827,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -15974,7 +16662,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=00a63fc42d6d1421d1f2b9c67b4bb44edbebf958e75b3baab716483588f848ea",
         "publishedAt": 1797016734,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16042,7 +16730,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=aea00fdc8649ae1f06ef71afa4bbefb099a0860245e2f78c6f157da65b29b78e",
         "publishedAt": 1797016096,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16114,7 +16802,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=cd62832f7376c4c8f2347e7d305ec4aa227f506ac18ecac54a71ec8923d7bb8d",
         "publishedAt": 1797015764,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16189,7 +16877,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=93b027030e00c4c4887e99ebf44543743538ae6ed1bdd95bd3370fdec7efbdca",
         "publishedAt": 1797015600,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16247,7 +16935,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f230bb377cf7e35c659a8769a504ee53a94b6c29ab7a7ad9db6619828fe397c3",
         "publishedAt": 1797015037,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16317,7 +17005,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=488f2eeec9a7e905f603312e9a8fb6574e9fff6cde6254ba6849ecae05832dfb",
         "publishedAt": 1797013372,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16392,7 +17080,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=46d56a7d509e78792800f7a0781eff436871e635505ed310f4110896ca2d7682",
         "publishedAt": 1797012636,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16462,7 +17150,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c7c3fb12d47fa8fa4f2b71eaab8348bbf15b9f38584b46c0ea2767f0683e6ac2",
         "publishedAt": 1797012517,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16532,7 +17220,7 @@ const EVENT_DATA = {
         "name": "CNBC",
         "url": "https://finnhub.io/api/news?id=97edffe10696e3106b55501ecec203160b539dd8af419771768c857830115731",
         "publishedAt": 1797012188,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16606,7 +17294,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=5f60ab9dcd03b28f3ecfb2582240bd46165789680d2ee107c1aa57bedc928c84",
         "publishedAt": 1797011999,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16679,7 +17367,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a119b7d67820063cc29dd0db61251c5c8cd17e7627419b3239eafc086c91d1e4",
         "publishedAt": 1797011165,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16774,7 +17462,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=aa9d0198e1ea7b39502a1a033b21f04a1b259b735101bea6807516ce5d002975",
         "publishedAt": 1797011057,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16839,8 +17527,8 @@ const EVENT_DATA = {
         "kind": "reported",
         "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
       },
-      "direction": "mixed",
-      "expectedHorizon": "단기·중기",
+      "direction": "neutral",
+      "expectedHorizon": "다음 실적까지 확인",
       "impactProbability": "보통",
       "verificationStatus": "needs_confirmation",
       "headline": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
@@ -16849,34 +17537,45 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=a349bc5e6951af1a226a62224fb5efcd7045f77948ccbb3d07c154e39621ee16",
         "publishedAt": 1797010343,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
-        "TSMC 주식은 11월 매출이 작년보다 63.5% 증가했음에도 불구하고 5.03% 하락"
+        "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
+        "제목만으로는 수치와 원인을 확정할 수 없습니다."
       ],
-      "marketInterpretation": [],
+      "marketInterpretation": [
+        "매출·영업이익·현금흐름과 순이익 특이항목을 분리해야 다음 실적의 반복 가능성을 판단할 수 있습니다.",
+        "TSM의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
+      ],
       "aiInference": [
-        "사업·실적 연결 경로는 다음 공시에서 확인합니다."
+        "TSM에 대한 실적 발표 · 본업과 특이항목 분리 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
       ],
       "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
+        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다.",
+        "현재 캐시는 제목 또는 제한된 본문을 기반으로 하므로 세부 조건을 확정 사실로 저장하지 않습니다."
       ],
       "beginnerExplanation": [
-        "이 뉴스가 실제 매출·이익에 연결되는지 다음 공시에서 확인해야 합니다."
+        "순이익이 크게 변해도 세금이나 투자평가손익 때문일 수 있습니다. 매출과 영업이익이 함께 좋아졌는지 보세요.",
+        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
       ],
       "whyItMatters": [
-        "일시적 주가 반응인지 구조적 사업 변화인지 구분해야 합니다."
+        "매출·영업이익·현금흐름과 순이익 특이항목을 분리해야 다음 실적의 반복 가능성을 판단할 수 있습니다.",
+        "TSM의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
       ],
       "impacts": [
         {
           "ticker": "TSM",
-          "direction": "mixed",
-          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
-          "basis": "rule"
+          "direction": "확인 필요",
+          "reason": "회사 실적과의 연결고리 확인",
+          "basis": "analysis"
         }
       ],
-      "watch": []
+      "watch": [
+        "매출·영업이익 성장",
+        "정상화이익과 특이항목",
+        "가이던스·OCF·FCF"
+      ]
     },
     {
       "id": "d0e3cf53be2d5b6fdd8c",
@@ -16905,7 +17604,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=b9b8ca1d35d4e13952dc6eee0749f6ac8ff3d9d91642040705bb142289186af6",
         "publishedAt": 1797009977,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -16982,7 +17681,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=f0702f5a1a00a13f5a68f52300b50e1491579a9a98eaccbe23a93d28d5dffd9f",
         "publishedAt": 1797009929,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17072,7 +17771,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=14a992dc131e126091905b4e4a1233a673faf305541f0597693fdd524c8dd6b6",
         "publishedAt": 1797009759,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17142,7 +17841,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=fd717ca3fcfab05a6c878c0fe68c4dc9e63d8a04ee7fda87862827cd71062885",
         "publishedAt": 1797009208,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17220,7 +17919,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=019172c8c5275bcab65cbaa0ea8b268d3531af19307636564899ac2cdfff0bbf",
         "publishedAt": 1797008702,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17303,7 +18002,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=9d26c62aa3f2cb5087d45e2977e08e1f6007953bd41747460c04fae7d6e70dd3",
         "publishedAt": 1797008702,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17393,7 +18092,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=3fe5a4ac3ebd9ad8b09a64ac9b0536cc8624780574bef8227ede42775db2b9a7",
         "publishedAt": 1797007676,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17464,7 +18163,7 @@ const EVENT_DATA = {
         "name": "Yahoo",
         "url": "https://finnhub.io/api/news?id=76248c4c4512fe6dccd68157b766ec86fead69b8df37e48a0682881616543882",
         "publishedAt": 1797007359,
-        "collectedAt": 1797296368.7838957
+        "collectedAt": 1797318436.330704
       },
       "confirmedFacts": [],
       "reportedClaims": [
@@ -17505,846 +18204,30 @@ const EVENT_DATA = {
         "적용 PER 변화",
         "회사 공식 가이던스"
       ]
-    },
-    {
-      "id": "a5da1b53c78395093731",
-      "schemaVersion": 1,
-      "eventType": "regulatory_legal_export",
-      "eventLabel": "규제·소송·수출 제한",
-      "primaryTicker": "AMAT",
-      "relatedTickers": [
-        "AMAT",
-        "AVGO",
-        "QQQ",
-        "SPY"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Broadcom",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Applied Materials vs. Broadcom: Which Tech Hardware Stock Is a Better Buy for 2027?",
-      "headlineKo": "Applied Materials vs. Broadcom: 2027년에는 어느 기술 하드웨어 주식이 더 나은 구매입니까?",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d6642417944d243d99b69d7af8349e0ea1e0a8a7605a358c108183629590d95d",
-        "publishedAt": 1797005102,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "Broadcom: 2027년에는 어느 기술 하드웨어 주식이 더 나은 매수인가요?",
-        "| The Motley Fool 접근성 도움말 ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool S&P 500 7,066.17 +0.3% +19.60 DJI 48,993.88 -0.3% -154.71 NASDAQ 23,587.96 +1.1% +253.62 비트코인 $47,693.00 +1.8% +$838.03 ANT $121.64 +4.7%",
-        "Broadcom은 고급 네트워킹 하드웨어와 대규모 엔터프라이즈 소프트웨어 포트폴리오를 결합하여 다각화된 거대 기업으로 변모했습니다."
-      ],
-      "marketInterpretation": [
-        "규제와 수출 제한은 매출 시장·제품 출하·비용을 동시에 바꿀 수 있어 공식 문서의 적용 범위를 확인해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 4.37%, 8.72%, $309.87 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "AMAT의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "AMAT에 대한 규제·법무 · 비선형 위험 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "정부 규칙이나 소송 때문에 팔 수 있는 제품과 지역이 달라질 수 있다는 뜻입니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "규제와 수출 제한은 매출 시장·제품 출하·비용을 동시에 바꿀 수 있어 공식 문서의 적용 범위를 확인해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 4.37%, 8.72%, $309.87 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "AMAT의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "AMAT",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "공식 규제 적용일·대상 제품",
-        "회사의 매출 영향 추정",
-        "대체 제품·지역 판매"
-      ]
-    },
-    {
-      "id": "58a9fa4784feff42ec7c",
-      "schemaVersion": 1,
-      "eventType": "analyst_target_change",
-      "eventLabel": "애널리스트 목표주가 변경",
-      "primaryTicker": "STX",
-      "relatedTickers": [
-        "SNDK",
-        "STX"
-      ],
-      "relatedEntities": [],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "NAND Pricing Is “Kind of Irrelevant” to Seagate’s Data Center Pricing, Says Its CFO. Sandisk’s Slump Won’t Spread",
-      "headlineKo": "NAND 가격은 Seagate의 데이터 센터 가격과 \"상관이 없다\"고 CFO가 밝혔습니다. 샌디스크의 부진은 확산되지 않을 것이다",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=b4ca30f926637cd98b485a2f84fec0a057b1e50616bad45cc8a33b65f2c81416",
-        "publishedAt": 1797004331,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "NAND 가격은 Seagate의 데이터 센터 가격과 \"상관이 없다\"고 CFO가 밝혔습니다.",
-        "샌디스크의 부진은 확산되지 않을 것이다 | TIKR.com 일반 투자 NAND 가격은 Seagate의 데이터 센터 가격과 \"상관이 없다\"고 CFO가 밝혔습니다.",
-        "Sandisk의 슬럼프는 확산되지 않습니다 Cate Ciplak • 5분 읽기 검토자: Michael Douglass 마지막 업데이트 2026년 12월 11일 @Miguel Guasch via Canva, @Omar_Nasif from pixabay via Canva 주요 사항 TrendForce는 NAND 플래시 계약 가격이 하락할 것으로 예상합니다."
-      ],
-      "marketInterpretation": [
-        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 20%, 25%, 12% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "STX의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "STX에 대한 목표주가 변경 · 근거 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "증권사가 생각하는 적정 가격을 바꾼 것입니다. 회사가 실제로 그 가격을 보장하는 것은 아닙니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
-        "이번 기사에서 확인된 구체적 수치: 20%, 25%, 12% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "STX의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "STX",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "목표주가 산식의 EPS",
-        "적용 PER 변화",
-        "회사 공식 가이던스"
-      ]
-    },
-    {
-      "id": "14986c4f0b63a19fd177",
-      "schemaVersion": 1,
-      "eventType": "earnings_result",
-      "eventLabel": "실적 발표",
-      "primaryTicker": "WDC",
-      "relatedTickers": [
-        "WDC"
-      ],
-      "relatedEntities": [],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Opinion: Western Digital Stock Can Retake Its $746 High at 19x Earnings. Its 5-Year Average Is 24x",
-      "headlineKo": "의견: Western Digital 주식은 19배의 수익으로 최고 $746를 회복할 수 있습니다. 5년 평균은 24배입니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=7eb97d75d289c66acd6527bc6c01964c302aa5b44dbcd46677420721e3f68b44",
-        "publishedAt": 1797004288,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "의견: Western Digital 주식은 19배의 수익으로 최고 $746를 회복할 수 있습니다.",
-        "5년 평균은 24배 | TIKR.com 일반 투자 의견: Western Digital 주식은 19배 수익으로 최고 $746를 회복할 수 있습니다.",
-        "5년 평균은 24배 David Hanson • 5분 읽기 검토자: David Hanson 최종 업데이트 2026년 12월 11일 @Miguel Guasch via Canva, @Omar_Nasif from pixabay via Canva 주요 시사점 Western Digital은 6월 최고치보다 60% 낮게 거래되지만 분석에 따르면"
-      ],
-      "marketInterpretation": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: $746, 60%, $746.23 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "WDC의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "WDC에 대한 회사 전망 변경 · 추정치 재평가 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "회사가 앞으로 벌 돈의 예상치를 바꾼 뉴스입니다. 실제 실적이 새 전망을 달성하는지 확인해야 합니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: $746, 60%, $746.23 — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "WDC의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "WDC",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "공식 매출·EPS 가이던스",
-        "컨센서스 추정치 변경",
-        "마진·FCF 전망"
-      ]
-    },
-    {
-      "id": "bb31a90c24c57c6d3971",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "VRT",
-      "relatedTickers": [
-        "AVGO",
-        "NVDA",
-        "SPY",
-        "VRT"
-      ],
-      "relatedEntities": [
-        {
-          "name": "NVIDIA",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        },
-        {
-          "name": "Broadcom",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Is The AI Build-Out Breaking After Vertiv's Drop?",
-      "headlineKo": "Vertiv의 출시 이후 AI 구축이 중단되고 있습니까?",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=801a87cc48c7da0a55d7c61a1c3bc778d0a2bfcbba25f9c4dec2db9caef41338",
-        "publishedAt": 1797004059,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "Vertiv의 출시 이후 AI 구축이 중단되고 있습니까?",
-        "| Trefis Trefis 스토리라인 Vertiv 출시 이후 AI 구축이 중단되고 있습니까?",
-        "2026년 12월 11일 · 작성자: Trefis Team VRT YTD +6.5% SPY YTD +4.2% XLI YTD +6.3% VRT 분석 → AI 데이터 센터 구축에 대한 지분으로 Vertiv, Nvidia 또는 Broadcom을 소유하고 있는 경우 목요일은 그 뒤에 있는 돈에 대한 걱정이 얼마나 빠른지 보여주었습니다."
-      ],
-      "marketInterpretation": [
-        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 6.5%, 4.2%, 6.3% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "VRT의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "VRT에 대한 AI 투자 변화 · 수요와 현금 부담 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI 투자가 늘면 공급업체에는 주문 기회지만, 투자하는 회사에는 현금 부담이 커질 수 있습니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "AI CAPEX 변화는 반도체·클라우드 수요와 투자 기업의 현금흐름을 서로 다른 방향으로 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 6.5%, 4.2%, 6.3% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "VRT의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "VRT",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 CAPEX 집행",
-        "공급업체 수주·매출",
-        "투자 기업 OCF·FCF·부채"
-      ]
-    },
-    {
-      "id": "f6fb5ed1ddc188f1b6ee",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "TSLA",
-      "relatedTickers": [
-        "AMD",
-        "MU",
-        "NVDA",
-        "ORCL",
-        "TSLA"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Tesla",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "mixed",
-      "expectedHorizon": "중기 투자 사이클",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Tesla Said Miami “Cybercab Rides Start” Dec. 10. An 18% Weekly Drop Says Investors Want More Than Cybercab Rides",
-      "headlineKo": "Tesla는 12월 10일 마이애미에서 \"Cybercab 탑승이 시작됩니다\"라고 말했습니다. 주간 18% 하락으로 투자자들은 Cybercab 탑승보다 더 많은 것을 원한다고 합니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=b129bba0cab52979c9d3f7c2dabb81a1f33de16bb435f2b85244c6380f5f271f",
-        "publishedAt": 1797003889,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "AI 데이터센터·반도체·전력·에너지저장 등으로 자금 공급 범위가 넓어지는 내용입니다.",
-        "기사에서 언급된 규모: 18%, $5, 16%, $3.26, $3.12,, $5., 10%, $1 trillion.",
-        "대출·투자은행·자본시장 조달 등 여러 방식의 자금 공급이 포함될 수 있습니다."
-      ],
-      "marketInterpretation": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "aiInference": [
-        "이 기사는 TSLA의 사업과 관련된 'Tesla Said Miami “Cybercab Rides Start” Dec. 10. An 18% Weekly Drop Says Investors Want More Than Cybercab Rides' 이슈입니다. 기사에 나온 전망은 아직 회사가 공시한 실적이 아니므로, 뉴스 → 매출·EPS·영업이익률 → 주가 반영 순서로 확인해야 합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI에 돈을 대는 주체가 많아졌다는 뜻입니다.",
-        "반도체뿐 아니라 전력·가스·배터리·핵심광물 기업도 수혜를 받을 수 있습니다.",
-        "투자금액보다 실제 매출·현금흐름으로 돌아오는지가 더 중요합니다."
-      ],
-      "whyItMatters": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "긍정",
-          "reason": "AI 컴퓨팅 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "AMD",
-          "direction": "긍정",
-          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "MU",
-          "direction": "긍정",
-          "reason": "AI 서버 메모리 수요와 가격 강세",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "ORCL",
-          "direction": "혼합",
-          "reason": "클라우드 수요와 자본 부담 동시 확대",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 수주·가동 데이터센터",
-        "관련 기업 매출·수주잔고",
-        "CAPEX 대비 영업현금흐름",
-        "금리와 프로젝트 부채 비용"
-      ]
-    },
-    {
-      "id": "6cb8aa0fc75faeb74c06",
-      "schemaVersion": 1,
-      "eventType": "analyst_target_change",
-      "eventLabel": "애널리스트 목표주가 변경",
-      "primaryTicker": "AVGO",
-      "relatedTickers": [
-        "AVGO"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Broadcom",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "neutral",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Bank of America resets Broadcom price target after earnings",
-      "headlineKo": "Bank of America는 수익 후 Broadcom 가격 목표를 재설정합니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1b74f6f34f026ea3694827ae6900358ce7fd49ce618b29f7c8ab0495dd225551",
-        "publishedAt": 1797003420,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "Bank of America resets Broadcom price target after earnings",
-        "제목만으로는 수치와 원인을 확정할 수 없습니다."
-      ],
-      "marketInterpretation": [
-        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
-        "AVGO의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "AVGO에 대한 목표주가 변경 · 근거 확인 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다.",
-        "현재 캐시는 제목 또는 제한된 본문을 기반으로 하므로 세부 조건을 확정 사실로 저장하지 않습니다."
-      ],
-      "beginnerExplanation": [
-        "증권사가 생각하는 적정 가격을 바꾼 것입니다. 회사가 실제로 그 가격을 보장하는 것은 아닙니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "목표주가 변경은 애널리스트의 EPS·PER 가정 변화이며 회사 공식 전망과는 구분해야 합니다.",
-        "AVGO의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "AVGO",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "목표주가 산식의 EPS",
-        "적용 PER 변화",
-        "회사 공식 가이던스"
-      ]
-    },
-    {
-      "id": "31891010391d326d055d",
-      "schemaVersion": 1,
-      "eventType": "guidance_change",
-      "eventLabel": "실적 전망 변경",
-      "primaryTicker": "ORCL",
-      "relatedTickers": [
-        "ORCL"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Oracle",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "mixed",
-      "expectedHorizon": "다음 실적·현금흐름 확인까지",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside",
-      "headlineKo": "Mizuho는 Oracle 목표를 $320에서 $250로 줄였습니다. 여전히 158% 상승 여력이 있음",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=38c967e74a49d24d4e610a016cf4006fb7c51e814dc606b7963aac72e42cf559",
-        "publishedAt": 1797001973,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "기사 작성자가 Oracle의 상승 여력과 위험 요인을 함께 제시한 의견 기사입니다.",
-        "제목의 상승 여력은 애널리스트·작성자의 추정치이지 Oracle의 공식 가이던스가 아닙니다.",
-        "AI 클라우드 성장과 CAPEX·부채 부담이 동시에 언급되는지 원문에서 확인해야 합니다."
-      ],
-      "marketInterpretation": [
-        "Oracle은 AI 인프라 성장 기대가 큰 동시에 대규모 투자로 FCF 부담도 커질 수 있습니다.",
-        "성장률보다 CAPEX 이후 현금이 남는지가 장기 주가를 결정할 가능성이 큽니다."
-      ],
-      "aiInference": [
-        "이 기사는 ORCL의 사업과 관련된 'Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside' 이슈입니다. 기사에 나온 전망은 아직 회사가 공시한 실적이 아니므로, 뉴스 → 매출·EPS·영업이익률 → 주가 반영 순서로 확인해야 합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "‘64% 상승 여력’은 그 가격까지 반드시 오른다는 약속이 아니라 작성자의 계산입니다.",
-        "Oracle의 실제 클라우드 매출 성장과 FCF가 좋아지는지 확인해야 합니다.",
-        "전망이 좋아도 부채·투자 부담이 더 빨리 늘면 주가가 오르지 않을 수 있습니다."
-      ],
-      "whyItMatters": [
-        "Oracle은 AI 인프라 성장 기대가 큰 동시에 대규모 투자로 FCF 부담도 커질 수 있습니다.",
-        "성장률보다 CAPEX 이후 현금이 남는지가 장기 주가를 결정할 가능성이 큽니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "ORCL",
-          "direction": "혼재",
-          "reason": "AI 클라우드 성장 기대와 CAPEX·부채 부담이 함께 존재",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "OCI 매출 성장률과 신규 계약",
-        "CAPEX 대비 영업현금흐름·FCF",
-        "부채·이자비용과 신용등급"
-      ]
-    },
-    {
-      "id": "1ac05d8ed1f7aba6a328",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "MSFT",
-      "relatedTickers": [
-        "AMD",
-        "MSFT",
-        "MU",
-        "NVDA",
-        "ORCL"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Microsoft",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        },
-        {
-          "name": "Oracle",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "positive",
-      "expectedHorizon": "중기 투자 사이클",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "AI for Customer Service Market Forecast to Grow from $14.8 Billion (2025) to $73.9 Billion by 2032, Profiling IBM, Microsoft, Oracle, NICE, Kore.ai & Other Key Players",
-      "headlineKo": "고객 서비스용 AI 시장 예측은 2025년 148억 달러에서 2032년 739억 달러로 성장할 것으로 예상되며, IBM, Microsoft, Oracle, NICE, Kore.ai 및 기타 주요 업체를 프로파일링하고 있습니다.",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=e5870bd8840a85d52c3e9e710597dad6cb85bdf2e75a06ff796f0dea3bcedc8e",
-        "publishedAt": 1797001500,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "AI 데이터센터·반도체·전력·에너지저장 등으로 자금 공급 범위가 넓어지는 내용입니다.",
-        "구체적인 투자 규모와 집행 시점은 원문 확인이 필요합니다.",
-        "대출·투자은행·자본시장 조달 등 여러 방식의 자금 공급이 포함될 수 있습니다."
-      ],
-      "marketInterpretation": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "aiInference": [
-        "이 기사는 MSFT의 사업과 관련된 'AI for Customer Service Market Forecast to Grow from $14.8 Billion (2025) to $73.9 Billion by 2032, Profiling IBM, Microsoft, Oracle, NICE, Kore.ai & Other Key Players' 이슈입니다. 기사에 나온 전망은 아직 회사가 공시한 실적이 아니므로, 뉴스 → 다음 실적의 매출·이익·현금흐름 → 주가 반영 순서로 확인해야 합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI에 돈을 대는 주체가 많아졌다는 뜻입니다.",
-        "반도체뿐 아니라 전력·가스·배터리·핵심광물 기업도 수혜를 받을 수 있습니다.",
-        "투자금액보다 실제 매출·현금흐름으로 돌아오는지가 더 중요합니다."
-      ],
-      "whyItMatters": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "긍정",
-          "reason": "AI 컴퓨팅 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "AMD",
-          "direction": "긍정",
-          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "MU",
-          "direction": "긍정",
-          "reason": "AI 서버 메모리 수요와 가격 강세",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "ORCL",
-          "direction": "혼합",
-          "reason": "클라우드 수요와 자본 부담 동시 확대",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 수주·가동 데이터센터",
-        "관련 기업 매출·수주잔고",
-        "CAPEX 대비 영업현금흐름",
-        "금리와 프로젝트 부채 비용"
-      ]
-    },
-    {
-      "id": "7cbc720683d3a19c965a",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "INTC",
-      "relatedTickers": [
-        "AMD",
-        "AMZN",
-        "INTC",
-        "MU",
-        "NVDA",
-        "ORCL"
-      ],
-      "relatedEntities": [
-        {
-          "name": "AWS",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        },
-        {
-          "name": "Intel",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "medium",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "positive",
-      "expectedHorizon": "중기 투자 사이클",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share",
-      "headlineKo": "AI 엣지 컴퓨팅, 2032년까지 1,377억 달러 규모의 글로벌 시장 기회 제시 - AWS, Cisco, Intel, IBM 및 Huawei가 점유율 경쟁",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=00ab794b71dbc64f16f950fa58702fe5615e1da0fb14876c369d95bbb2253955",
-        "publishedAt": 1797000840,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "AI 데이터센터·반도체·전력·에너지저장 등으로 자금 공급 범위가 넓어지는 내용입니다.",
-        "구체적인 투자 규모와 집행 시점은 원문 확인이 필요합니다.",
-        "대출·투자은행·자본시장 조달 등 여러 방식의 자금 공급이 포함될 수 있습니다."
-      ],
-      "marketInterpretation": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "aiInference": [
-        "이 기사는 INTC의 사업과 관련된 'AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share' 이슈입니다. 기사에 나온 전망은 아직 회사가 공시한 실적이 아니므로, 뉴스 → 다음 실적의 매출·이익·현금흐름 → 주가 반영 순서로 확인해야 합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "AI에 돈을 대는 주체가 많아졌다는 뜻입니다.",
-        "반도체뿐 아니라 전력·가스·배터리·핵심광물 기업도 수혜를 받을 수 있습니다.",
-        "투자금액보다 실제 매출·현금흐름으로 돌아오는지가 더 중요합니다."
-      ],
-      "whyItMatters": [
-        "AI 투자가 빅테크 자체 자금뿐 아니라 금융기관·채권시장까지 동원하는 단계로 확장됐다는 의미입니다.",
-        "전력·가스·저장장치·핵심광물처럼 데이터센터 주변 산업으로 수혜 범위가 넓어질 수 있습니다.",
-        "반대로 프로젝트 수익성이 낮으면 신용시장 부담과 부채 문제가 함께 커질 수 있습니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "긍정",
-          "reason": "AI 컴퓨팅 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "AMD",
-          "direction": "긍정",
-          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "MU",
-          "direction": "긍정",
-          "reason": "AI 서버 메모리 수요와 가격 강세",
-          "basis": "analysis"
-        },
-        {
-          "ticker": "ORCL",
-          "direction": "혼합",
-          "reason": "클라우드 수요와 자본 부담 동시 확대",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "실제 수주·가동 데이터센터",
-        "관련 기업 매출·수주잔고",
-        "CAPEX 대비 영업현금흐름",
-        "금리와 프로젝트 부채 비용"
-      ]
-    },
-    {
-      "id": "85cfdab50bed83470c0e",
-      "schemaVersion": 1,
-      "eventType": "ai_investment_change",
-      "eventLabel": "AI·데이터센터 투자 변화",
-      "primaryTicker": "AMZN",
-      "relatedTickers": [
-        "AMZN",
-        "MU"
-      ],
-      "relatedEntities": [
-        {
-          "name": "Amazon",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        },
-        {
-          "name": "AWS",
-          "role": "기사에 직접 언급",
-          "verification": "headline_or_analysis"
-        }
-      ],
-      "importance": "high",
-      "sourceReliability": {
-        "level": "medium",
-        "score": 65,
-        "kind": "reported",
-        "reason": "일반 매체 보도, 회사 공시와 교차확인 필요"
-      },
-      "direction": "risk",
-      "expectedHorizon": "다음 실적까지 확인",
-      "impactProbability": "보통",
-      "verificationStatus": "needs_confirmation",
-      "headline": "AI Software Rewrites Cut DRAM Use “Up to 90%” in Some Services, Says an Amazon Exec. Bad News for Micron",
-      "headlineKo": "AI 소프트웨어는 일부 서비스에서 컷 DRAM 사용을 \"최대 90%\"로 다시 작성한다고 Amazon Exec은 말합니다. 마이크론에게는 나쁜 소식",
-      "source": {
-        "name": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=16ccca6af0451746e217d25e2771dd06b8cda6ea4ce0bf45b47db551105ee8fe",
-        "publishedAt": 1797000754,
-        "collectedAt": 1797296368.7838957
-      },
-      "confirmedFacts": [],
-      "reportedClaims": [
-        "AI 소프트웨어는 일부 서비스에서 컷 DRAM 사용을 \"최대 90%\"로 다시 작성한다고 Amazon Exec은 말합니다.",
-        "마이크론에게 나쁜 소식 | TIKR.com General Investing AI 소프트웨어는 일부 서비스에서 컷 DRAM 사용을 \"최대 90%\"로 재작성했다고 Amazon 임원이 말했습니다.",
-        "Micron Cate Ciplak에 대한 나쁜 소식 • 5분 읽기 검토자: Michael Douglass 최종 업데이트 2026년 12월 11일 Canva를 통해 Getty Images에서 @9comeback, Canva를 통해 Pexels에서 @Mohit Khare 주요 내용 AWS 임원 Dave Treadwell은 AI 기반 rew가 다음과 같이 말했습니다."
-      ],
-      "marketInterpretation": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 90%, 10%, 30% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "AMZN의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "aiInference": [
-        "AMZN에 대한 회사 전망 변경 · 추정치 재평가 뉴스입니다. 현재 확인된 기사 내용이 매출·EPS·영업이익률에 어떤 영향을 주는지 다음 공시와 비교합니다."
-      ],
-      "unverified": [
-        "기사의 계약 금액·워런트 규모·목표주가·거래 수치는 회사 공시 또는 규제기관 원문으로 재확인해야 합니다."
-      ],
-      "beginnerExplanation": [
-        "회사가 앞으로 벌 돈의 예상치를 바꾼 뉴스입니다. 실제 실적이 새 전망을 달성하는지 확인해야 합니다.",
-        "뉴스의 방향과 현재 주가에 이미 반영된 기대는 별개로 봐야 합니다."
-      ],
-      "whyItMatters": [
-        "가이던스 변화는 다음 분기의 매출·EPS 컨센서스와 적정가 계산을 직접 바꿀 수 있습니다.",
-        "이번 기사에서 확인된 구체적 수치: 90%, 10%, 30% — 공식 실적·가이던스와 일치하는지 확인이 필요합니다.",
-        "AMZN의 다음 공시에서 기사 내용이 실제 숫자로 연결되는지 확인합니다."
-      ],
-      "impacts": [
-        {
-          "ticker": "AMZN",
-          "direction": "확인 필요",
-          "reason": "회사 실적과의 연결고리 확인",
-          "basis": "analysis"
-        }
-      ],
-      "watch": [
-        "공식 매출·EPS 가이던스",
-        "컨센서스 추정치 변경",
-        "마진·FCF 전망"
-      ]
     }
   ],
   "byTicker": {
+    "META": [
+      "e48df76e102c8e5e52a9",
+      "f3cbf623f4041b8bd8c3",
+      "27564aade322f59c689f",
+      "de2f0da4710c72e78d2f",
+      "0c32dc937e6e70b44e15",
+      "8f21f2a4317b4a0be99e",
+      "b2df8d5dfe5846a2d645",
+      "33af6a5a9d3af7175937",
+      "13b441fe2b4700122998",
+      "24be9a893565de24f2e2",
+      "5c50556f730f9ed4a976",
+      "c2c328018aee61ec82e2",
+      "63b34c2f2e0066cfc979",
+      "a4e8d241d61ac1f16e18",
+      "f4989e34b19f8dddbb94"
+    ],
     "ORCL": [
+      "e48df76e102c8e5e52a9",
+      "bc32f549f5950c99e1be",
+      "075d9f5e4fe6d242e428",
       "7e8488363749c6d6e467",
       "0684eddaf021b5d94782",
       "173ad8d78b0548e87db4",
@@ -18387,69 +18270,13 @@ const EVENT_DATA = {
       "513be7b678d527bbc71d",
       "78406d5c9078c215f4e5",
       "ff52b4e348038c7fb059",
-      "5a2bdfddba6bf96cd4b2",
-      "f6fb5ed1ddc188f1b6ee",
-      "31891010391d326d055d",
-      "1ac05d8ed1f7aba6a328",
-      "7cbc720683d3a19c965a"
-    ],
-    "NVDA": [
-      "173ad8d78b0548e87db4",
-      "0f2afdb45537322814e9",
-      "27564aade322f59c689f",
-      "f7bd15f45e86a8048885",
-      "97ddf3d987227fd71d79",
-      "697ab29df644db47a4d1",
-      "26aa17a49301d420dbe2",
-      "79f10bf59432924d4506",
-      "f1ee2e1985251b8ef2dd",
-      "0c32dc937e6e70b44e15",
-      "b0d3f1dc006648a3c9e8",
-      "577cbdedc02c37aed985",
-      "f61bbe5b0f8879d155b1",
-      "a47cd309e4109a8d1012",
-      "728e369ce145472eecb6",
-      "17d9f3ffd6aaa4c95c4e",
-      "cd54a99b9ea467a9efdc",
-      "e8f0c3bcd48d79564696",
-      "eba41ca991876cc86d41",
-      "adca41d2f89006f660cf",
-      "a30ef890c2060d21550a",
-      "c592e3c684e35429d261",
-      "462d6a3888a11b4ab192",
-      "4d5e496efba27fab19ec",
-      "f5c719b31753aeceb9eb",
-      "87976ff810369aa3afd0",
-      "7853c0b673ebf89e4adf",
-      "5194a57ef8b7b5c177ef",
-      "c1313e239146573e65d2",
-      "503f6dbd42931544cf74",
-      "04df2b5734bd59fd4f2a",
-      "15d8e282510a0eec3382",
-      "d9d016eee6eb519c777d",
-      "a46902683be205002793",
-      "16d249156d234cf08bef",
-      "7d08f96f822bf2559144",
-      "9458bb4d888ce0d76f23",
-      "b4f2f12512fd3af79beb",
-      "2cdb7e764cfba97a6523",
-      "24be9a893565de24f2e2",
-      "f717fd20b7f5e71bf9fa",
-      "fe2510976fc18ebc1186",
-      "368d383418f6137d2c5f",
-      "26298a5935bc25cb92ca",
-      "53d20ab33f8d9272fbc5",
-      "80d70a54ead01f6dad79",
-      "235ddfbc5e83727e1dc6",
-      "ff52b4e348038c7fb059",
-      "5a2bdfddba6bf96cd4b2",
-      "ba94ea32a2ca685c1b8a",
-      "bb31a90c24c57c6d3971",
-      "f6fb5ed1ddc188f1b6ee",
-      "1ac05d8ed1f7aba6a328",
-      "7cbc720683d3a19c965a"
+      "5a2bdfddba6bf96cd4b2"
     ],
     "QQQ": [
+      "bc32f549f5950c99e1be",
+      "a22879eef7e4967790db",
+      "075d9f5e4fe6d242e428",
+      "0c4970d677431b22cc59",
       "173ad8d78b0548e87db4",
       "617976d22d3a3a7e8e1d",
       "3ff2336a5d33b4ac37aa",
@@ -18520,10 +18347,13 @@ const EVENT_DATA = {
       "c103ba5bb7d01dbc43f2",
       "339615207625eec2c157",
       "ba94ea32a2ca685c1b8a",
-      "7bf7465e249e0da40a77",
-      "a5da1b53c78395093731"
+      "7bf7465e249e0da40a77"
     ],
     "SPY": [
+      "bc32f549f5950c99e1be",
+      "a22879eef7e4967790db",
+      "075d9f5e4fe6d242e428",
+      "0c4970d677431b22cc59",
       "173ad8d78b0548e87db4",
       "0f2afdb45537322814e9",
       "cf094d53f8624f138926",
@@ -18609,79 +18439,87 @@ const EVENT_DATA = {
       "c103ba5bb7d01dbc43f2",
       "339615207625eec2c157",
       "ba94ea32a2ca685c1b8a",
-      "7bf7465e249e0da40a77",
-      "a5da1b53c78395093731",
-      "bb31a90c24c57c6d3971"
+      "7bf7465e249e0da40a77"
     ],
-    "TSLA": [
+    "MSFT": [
+      "a22879eef7e4967790db",
+      "7f71553b254f72e842eb",
+      "de2f0da4710c72e78d2f",
+      "4aab672b6e91d6f5753a",
+      "9a37f188ada21161a872",
+      "dcccbcd5240a83623eb0",
+      "728e369ce145472eecb6",
+      "b2df8d5dfe5846a2d645",
+      "95fbd2e2d1f0efca5465",
+      "633fa6e10b7efbfd644e",
+      "d280387a2e28f09bb7d0",
+      "d9d016eee6eb519c777d",
+      "11b7ed400210b28634fd",
+      "417d020cdfb16adbca38",
+      "7d08f96f822bf2559144",
+      "0740fc59dc45f8ee907d",
+      "524007d2c80950b594a2",
+      "07b945f31af81935305d",
+      "f717fd20b7f5e71bf9fa",
+      "5a2bdfddba6bf96cd4b2"
+    ],
+    "NVDA": [
+      "075d9f5e4fe6d242e428",
       "173ad8d78b0548e87db4",
-      "3ff2336a5d33b4ac37aa",
-      "bbe524258834150079ec",
-      "4cde8ae04eb25fcf6e22",
-      "fe97ba76b4626f13e49f",
-      "00fd0c12a287b10fa2aa",
-      "5763eb83897ef05f1a8c",
-      "299e6f616613cf0ab74c",
-      "ae22b7763e13a79430d8",
-      "955a2419b0f62511c627",
-      "fec10a2f321475b4a473",
-      "cbb99fe9d737be5654cc",
-      "8a6a8e0366aab4436318",
-      "a19b41fdaba4f0660f9a",
-      "0b1f50fb8f8a776e696e",
-      "d6add4027b666853ace0",
-      "e394e737c8d8b0f0de8f",
-      "a91621a33bf0bfa5c9be",
-      "fc93e0e9e9c401f83331",
-      "f4dd8c4fe04e36aa5117",
-      "01415c0b7ebe52ce13ec",
-      "f845936a3b8cd1300b8a",
-      "f6fb5ed1ddc188f1b6ee"
-    ],
-    "AMD": [
+      "0f2afdb45537322814e9",
       "27564aade322f59c689f",
       "f7bd15f45e86a8048885",
+      "97ddf3d987227fd71d79",
       "697ab29df644db47a4d1",
       "26aa17a49301d420dbe2",
       "79f10bf59432924d4506",
+      "f1ee2e1985251b8ef2dd",
+      "0c32dc937e6e70b44e15",
+      "b0d3f1dc006648a3c9e8",
+      "577cbdedc02c37aed985",
+      "f61bbe5b0f8879d155b1",
       "a47cd309e4109a8d1012",
+      "728e369ce145472eecb6",
       "17d9f3ffd6aaa4c95c4e",
       "cd54a99b9ea467a9efdc",
+      "e8f0c3bcd48d79564696",
+      "eba41ca991876cc86d41",
       "adca41d2f89006f660cf",
       "a30ef890c2060d21550a",
       "c592e3c684e35429d261",
+      "462d6a3888a11b4ab192",
+      "4d5e496efba27fab19ec",
       "f5c719b31753aeceb9eb",
+      "87976ff810369aa3afd0",
       "7853c0b673ebf89e4adf",
+      "5194a57ef8b7b5c177ef",
       "c1313e239146573e65d2",
+      "503f6dbd42931544cf74",
+      "04df2b5734bd59fd4f2a",
+      "15d8e282510a0eec3382",
+      "d9d016eee6eb519c777d",
+      "a46902683be205002793",
+      "16d249156d234cf08bef",
       "7d08f96f822bf2559144",
-      "0740fc59dc45f8ee907d",
       "9458bb4d888ce0d76f23",
+      "b4f2f12512fd3af79beb",
+      "2cdb7e764cfba97a6523",
+      "24be9a893565de24f2e2",
+      "f717fd20b7f5e71bf9fa",
       "fe2510976fc18ebc1186",
+      "368d383418f6137d2c5f",
+      "26298a5935bc25cb92ca",
+      "53d20ab33f8d9272fbc5",
       "80d70a54ead01f6dad79",
       "235ddfbc5e83727e1dc6",
       "ff52b4e348038c7fb059",
       "5a2bdfddba6bf96cd4b2",
-      "c103ba5bb7d01dbc43f2",
-      "f6fb5ed1ddc188f1b6ee",
-      "1ac05d8ed1f7aba6a328",
-      "7cbc720683d3a19c965a"
-    ],
-    "META": [
-      "27564aade322f59c689f",
-      "de2f0da4710c72e78d2f",
-      "0c32dc937e6e70b44e15",
-      "8f21f2a4317b4a0be99e",
-      "b2df8d5dfe5846a2d645",
-      "33af6a5a9d3af7175937",
-      "13b441fe2b4700122998",
-      "24be9a893565de24f2e2",
-      "5c50556f730f9ed4a976",
-      "c2c328018aee61ec82e2",
-      "63b34c2f2e0066cfc979",
-      "a4e8d241d61ac1f16e18",
-      "f4989e34b19f8dddbb94"
+      "ba94ea32a2ca685c1b8a"
     ],
     "MU": [
+      "0c4970d677431b22cc59",
+      "f3d74a0fc8114179eaff",
+      "c5793f2adea98a7c94e1",
       "27564aade322f59c689f",
       "cf094d53f8624f138926",
       "f7bd15f45e86a8048885",
@@ -18727,11 +18565,75 @@ const EVENT_DATA = {
       "36f2f8d400f916fe47a6",
       "ff52b4e348038c7fb059",
       "5a2bdfddba6bf96cd4b2",
-      "ba94ea32a2ca685c1b8a",
-      "f6fb5ed1ddc188f1b6ee",
-      "1ac05d8ed1f7aba6a328",
-      "7cbc720683d3a19c965a",
-      "85cfdab50bed83470c0e"
+      "ba94ea32a2ca685c1b8a"
+    ],
+    "SNDK": [
+      "bcef5c0019049a96dc9b",
+      "430a37c74296d3b1ea08",
+      "778e7fbc0b908be2ed9f",
+      "e44b524cda007ce6ba24",
+      "64687d5f3faac987bba9",
+      "a47cd309e4109a8d1012",
+      "a3a804a5249001ef0b5b",
+      "702f47372448abe860d2",
+      "e599ebb250f2c27512be",
+      "64a30f68c5b7b434f96a",
+      "5f9a972daba5f956c4d8",
+      "04df2b5734bd59fd4f2a",
+      "007bd462ffa4c8a2f1d2",
+      "5e00027df86c2a8c498c",
+      "496e39ed9c5032e138f1",
+      "046233948967c9468ad0",
+      "36f2f8d400f916fe47a6"
+    ],
+    "TSLA": [
+      "173ad8d78b0548e87db4",
+      "3ff2336a5d33b4ac37aa",
+      "bbe524258834150079ec",
+      "4cde8ae04eb25fcf6e22",
+      "fe97ba76b4626f13e49f",
+      "00fd0c12a287b10fa2aa",
+      "5763eb83897ef05f1a8c",
+      "299e6f616613cf0ab74c",
+      "ae22b7763e13a79430d8",
+      "955a2419b0f62511c627",
+      "fec10a2f321475b4a473",
+      "cbb99fe9d737be5654cc",
+      "8a6a8e0366aab4436318",
+      "a19b41fdaba4f0660f9a",
+      "0b1f50fb8f8a776e696e",
+      "d6add4027b666853ace0",
+      "e394e737c8d8b0f0de8f",
+      "a91621a33bf0bfa5c9be",
+      "fc93e0e9e9c401f83331",
+      "f4dd8c4fe04e36aa5117",
+      "01415c0b7ebe52ce13ec",
+      "f845936a3b8cd1300b8a"
+    ],
+    "AMD": [
+      "27564aade322f59c689f",
+      "f7bd15f45e86a8048885",
+      "697ab29df644db47a4d1",
+      "26aa17a49301d420dbe2",
+      "79f10bf59432924d4506",
+      "a47cd309e4109a8d1012",
+      "17d9f3ffd6aaa4c95c4e",
+      "cd54a99b9ea467a9efdc",
+      "adca41d2f89006f660cf",
+      "a30ef890c2060d21550a",
+      "c592e3c684e35429d261",
+      "f5c719b31753aeceb9eb",
+      "7853c0b673ebf89e4adf",
+      "c1313e239146573e65d2",
+      "7d08f96f822bf2559144",
+      "0740fc59dc45f8ee907d",
+      "9458bb4d888ce0d76f23",
+      "fe2510976fc18ebc1186",
+      "80d70a54ead01f6dad79",
+      "235ddfbc5e83727e1dc6",
+      "ff52b4e348038c7fb059",
+      "5a2bdfddba6bf96cd4b2",
+      "c103ba5bb7d01dbc43f2"
     ],
     "GOOGL": [
       "f7bd15f45e86a8048885",
@@ -18773,28 +18675,7 @@ const EVENT_DATA = {
       "24be9a893565de24f2e2",
       "f717fd20b7f5e71bf9fa",
       "a4e8d241d61ac1f16e18",
-      "8d329f0fc5c4e76e3413",
-      "7cbc720683d3a19c965a",
-      "85cfdab50bed83470c0e"
-    ],
-    "SNDK": [
-      "430a37c74296d3b1ea08",
-      "778e7fbc0b908be2ed9f",
-      "e44b524cda007ce6ba24",
-      "64687d5f3faac987bba9",
-      "a47cd309e4109a8d1012",
-      "a3a804a5249001ef0b5b",
-      "702f47372448abe860d2",
-      "e599ebb250f2c27512be",
-      "64a30f68c5b7b434f96a",
-      "5f9a972daba5f956c4d8",
-      "04df2b5734bd59fd4f2a",
-      "007bd462ffa4c8a2f1d2",
-      "5e00027df86c2a8c498c",
-      "496e39ed9c5032e138f1",
-      "046233948967c9468ad0",
-      "36f2f8d400f916fe47a6",
-      "58a9fa4784feff42ec7c"
+      "8d329f0fc5c4e76e3413"
     ],
     "AVGO": [
       "107fcec7d9b66da17d79",
@@ -18818,10 +18699,7 @@ const EVENT_DATA = {
       "ae5b3574df9086a6dafb",
       "d33a9b2e59b2c52aa692",
       "15aa1cbd74b680a8a6e2",
-      "a14b79106d2e2836e53c",
-      "a5da1b53c78395093731",
-      "bb31a90c24c57c6d3971",
-      "6cb8aa0fc75faeb74c06"
+      "a14b79106d2e2836e53c"
     ],
     "LRCX": [
       "e44b524cda007ce6ba24",
@@ -18839,28 +18717,6 @@ const EVENT_DATA = {
       "a84ba85511a45734b899",
       "f717fd20b7f5e71bf9fa",
       "e84af65fc488dac8720d"
-    ],
-    "MSFT": [
-      "7f71553b254f72e842eb",
-      "de2f0da4710c72e78d2f",
-      "4aab672b6e91d6f5753a",
-      "9a37f188ada21161a872",
-      "dcccbcd5240a83623eb0",
-      "728e369ce145472eecb6",
-      "b2df8d5dfe5846a2d645",
-      "95fbd2e2d1f0efca5465",
-      "633fa6e10b7efbfd644e",
-      "d280387a2e28f09bb7d0",
-      "d9d016eee6eb519c777d",
-      "11b7ed400210b28634fd",
-      "417d020cdfb16adbca38",
-      "7d08f96f822bf2559144",
-      "0740fc59dc45f8ee907d",
-      "524007d2c80950b594a2",
-      "07b945f31af81935305d",
-      "f717fd20b7f5e71bf9fa",
-      "5a2bdfddba6bf96cd4b2",
-      "1ac05d8ed1f7aba6a328"
     ],
     "LITE": [
       "aafb25ab64a7ed8cd217",
@@ -18887,8 +18743,7 @@ const EVENT_DATA = {
       "2cdb7e764cfba97a6523",
       "a352c9e34ecff7fe4d22",
       "0afbae5b05f15fa68a19",
-      "339615207625eec2c157",
-      "7cbc720683d3a19c965a"
+      "339615207625eec2c157"
     ],
     "COHR": [
       "3b213822d9a69f00797e",
@@ -18908,16 +18763,20 @@ const EVENT_DATA = {
       "64687d5f3faac987bba9",
       "a93853b6aedb90fd4a8e",
       "afed130c00c9b9c73712",
-      "352456215b0db039a82e",
-      "58a9fa4784feff42ec7c"
+      "352456215b0db039a82e"
     ],
     "WDC": [
       "64687d5f3faac987bba9",
       "50878c240711e3a0f074",
       "a93853b6aedb90fd4a8e",
       "f482e2b07705cd67abbe",
-      "36f2f8d400f916fe47a6",
-      "14986c4f0b63a19fd177"
+      "36f2f8d400f916fe47a6"
+    ],
+    "TSM": [
+      "ac3d51dadce6106acd9f",
+      "78050bc32015dfb49cdb",
+      "9a481ee878354163cdca",
+      "ba94ea32a2ca685c1b8a"
     ],
     "PLTR": [
       "4c049270cfc76e3b9d29",
@@ -18932,8 +18791,7 @@ const EVENT_DATA = {
       "503e09f1904599af2f10",
       "a7927ccaa80e0c7af63c",
       "c9fc81da146b240444ca",
-      "81f6f0d087e148381a8f",
-      "bb31a90c24c57c6d3971"
+      "81f6f0d087e148381a8f"
     ],
     "CRM": [
       "212968d352bbcbdb820a",
@@ -18966,8 +18824,7 @@ const EVENT_DATA = {
     ],
     "AMAT": [
       "92970b5de3c33d2bb7a4",
-      "9458bb4d888ce0d76f23",
-      "a5da1b53c78395093731"
+      "9458bb4d888ce0d76f23"
     ],
     "VST": [
       "0e8caa02c498032a1eca"
@@ -18981,11 +18838,6 @@ const EVENT_DATA = {
     ],
     "KLAC": [
       "c592e3c684e35429d261"
-    ],
-    "TSM": [
-      "78050bc32015dfb49cdb",
-      "9a481ee878354163cdca",
-      "ba94ea32a2ca685c1b8a"
     ],
     "ARM": [
       "5e3b4a63b3db5541849a"
