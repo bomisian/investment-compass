@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-15T19:35:43+09:00",
+  "generatedAt": "2026-12-15T20:55:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-15 19:24",
+      "detail": "2026-12-15 20:26",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 11분 전부터)",
+      "detail": "대기 중(다음 주기, 29분 전부터)",
       "kind": "system"
     },
     {
@@ -48,14 +48,14 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-15 19:23 생성 → 거래일 2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-15 20:26 생성 → 거래일 2026-12-14 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "eps",
       "status": "green",
       "label": "EPS 수집",
-      "detail": "가장 오래된 종목 KLAC 8일 전",
+      "detail": "가장 오래된 종목 KLAC 9일 전",
       "kind": "data"
     },
     {
@@ -181,14 +181,14 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/15 19:35)",
+      "detail": "정상(마지막 성공 12/15 20:55)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 241.7GB / 전체 465GB",
+      "detail": "D:\\ 여유 241.6GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-15 19:23 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-15 20:25 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
