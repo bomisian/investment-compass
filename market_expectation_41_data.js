@@ -925,14 +925,14 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.6571,
+      "composite_internal_ref": 0.5714,
       "support_summary": [
-        "Q1 FY2027(2026-08-31 마감) 총매출 $19,345M, +30% YoY; Cloud(IaaS+SaaS) $11,607M +62% YoY(매출의 60%), 이중 OCI(IaaS) $7,388M +121% YoY",
-        "GAAP 영업이익 $6,728M(+57% YoY, 마진 35%); GAAP 순이익 $4,760M(+63% YoY); GAAP 희석EPS $1.56(+55%)",
-        "Q1 FY2027 OCF $23,103M(+184% YoY)"
+        "RPO(미이행 수행의무잔액) $664B(2026-08-31), 전년동기 대비 +$209B; 'Q1 중 $30B+ 추가 AI 클라우드 계약 체결'; Q4 이후 GPU 30만개 이상 고객에 인도(Q4 대비 거의 3배 용량); 데이터센터 용량 850MW 추가 가동(공식 발표)",
+        "[자동] Q4'26 매출 $22.09B, 전년 동기 대비 +37.6%",
+        "[자동] Q4'26 영업이익 $7.43B, 전년 동기 대비 +57.0%"
       ],
       "caution_summary": [
-        "Q1 FY2027 FCF(OCF-CAPEX) 약 -$5,396M(마이너스); 'Net Cash Outlay for Capital Expenditures' 기준으로도 $17,966M 순유출"
+        "[자동] Q4'26 잉여현금흐름 $-24.42B(마이너스)"
       ],
       "next_change_condition": [
         "지지 근거 중 하나라도 공식적으로 철회·악화되거나, 구조위험 조건이 나오면 결론이 바뀐다.",
@@ -941,8 +941,8 @@ const MARKET_EXPECTATION_41 = {
         "FCF가 마이너스에서 플러스로 전환되는 시점, CAPEX 피크 여부 확인",
         "OCF 중 금융구조성 선수금 비중이 다음 분기에도 유지되는지 확인"
       ],
-      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 0건",
-      "evidence_auto_count": 0,
+      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 4건(2026-11-30 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-07",
       "stale_financial_axes": [],
       "primary_etf": "XLK",

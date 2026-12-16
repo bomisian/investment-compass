@@ -4,9 +4,9 @@ const DATA_STATUS = {
     "fundamentals": {
       "label": "가치·퀄리티",
       "status": "ok",
-      "lastAttemptAt": 1797385609.1397166,
-      "lastSuccessAt": 1797385609.1397166,
-      "lastPartialSuccessAt": 1797385609.1397166,
+      "lastAttemptAt": 1797388057.1850028,
+      "lastSuccessAt": 1797388057.1850028,
+      "lastPartialSuccessAt": 1797388057.1850028,
       "lastFetchedAt": 1797372177.1498322,
       "oldestFetchedAt": 1797372177.1498322,
       "warningAfterHours": 6,
@@ -21,10 +21,10 @@ const DATA_STATUS = {
     "financials": {
       "label": "재무제표",
       "status": "partial",
-      "lastAttemptAt": 1797385624.6468415,
+      "lastAttemptAt": 1797388072.8497462,
       "lastSuccessAt": 1796816745.8989635,
-      "lastPartialSuccessAt": 1797385624.6468415,
-      "lastFetchedAt": 1797385624.6537685,
+      "lastPartialSuccessAt": 1797388072.8497462,
+      "lastFetchedAt": 1797388072.8572764,
       "oldestFetchedAt": 1796739826.0535626,
       "warningAfterHours": 6,
       "criticalAfterHours": 24,
@@ -36,14 +36,14 @@ const DATA_STATUS = {
         "TSM",
         "ASML"
       ],
-      "dataAsOfLabel": "2026-10-31"
+      "dataAsOfLabel": "2026-11-30"
     },
     "estimates": {
       "label": "실적전망",
       "status": "ok",
-      "lastAttemptAt": 1797385652.9401176,
-      "lastSuccessAt": 1797385652.9401176,
-      "lastPartialSuccessAt": 1797385652.9401176,
+      "lastAttemptAt": 1797388105.976241,
+      "lastSuccessAt": 1797388105.976241,
+      "lastPartialSuccessAt": 1797388105.976241,
       "lastFetchedAt": 1797383674.2215884,
       "oldestFetchedAt": 1797383674.2215884,
       "warningAfterHours": 6,
@@ -58,9 +58,9 @@ const DATA_STATUS = {
     "news": {
       "label": "종목뉴스",
       "status": "ok",
-      "lastAttemptAt": 1797385652.9695275,
-      "lastSuccessAt": 1797385652.9695275,
-      "lastPartialSuccessAt": 1797385652.9695275,
+      "lastAttemptAt": 1797388106.0007405,
+      "lastSuccessAt": 1797388106.0007405,
+      "lastPartialSuccessAt": 1797388106.0007405,
       "lastFetchedAt": 1797385653.0860612,
       "oldestFetchedAt": 1797385653.0860612,
       "warningAfterHours": 6,
@@ -75,9 +75,9 @@ const DATA_STATUS = {
     "secFilings": {
       "label": "SEC 공식 공시",
       "status": "ok",
-      "lastAttemptAt": 1797386128.484181,
-      "lastSuccessAt": 1797386128.484181,
-      "lastPartialSuccessAt": 1797386128.484181,
+      "lastAttemptAt": 1797388106.422993,
+      "lastSuccessAt": 1797388106.422993,
+      "lastPartialSuccessAt": 1797388106.422993,
       "lastFetchedAt": 1797386128.484181,
       "oldestFetchedAt": 1797386128.484181,
       "dataAsOfLabel": "2026-12-15",
@@ -92,10 +92,10 @@ const DATA_STATUS = {
     "events": {
       "label": "중요 이벤트",
       "status": "ok",
-      "lastAttemptAt": 1797386150.0017738,
-      "lastSuccessAt": 1797386150.0017738,
-      "lastFetchedAt": 1797386150.0017738,
-      "oldestFetchedAt": 1797386150.0017738,
+      "lastAttemptAt": 1797388123.5774634,
+      "lastSuccessAt": 1797388123.5774634,
+      "lastFetchedAt": 1797388123.5774634,
+      "oldestFetchedAt": 1797388123.5774634,
       "dataAsOfLabel": "2026-12-16",
       "expectedItems": 1,
       "availableItems": 1,
@@ -108,10 +108,10 @@ const DATA_STATUS = {
     "eventAnalysis": {
       "label": "뉴스 반영 기업분석",
       "status": "ok",
-      "lastAttemptAt": 1797386150.0337372,
-      "lastSuccessAt": 1797386150.0337372,
-      "lastFetchedAt": 1797386150.0337372,
-      "oldestFetchedAt": 1797386150.0337372,
+      "lastAttemptAt": 1797388123.6108127,
+      "lastSuccessAt": 1797388123.6108127,
+      "lastFetchedAt": 1797388123.6108127,
+      "oldestFetchedAt": 1797388123.6108127,
       "dataAsOfLabel": "2026-12-16",
       "expectedItems": 39,
       "availableItems": 39,
@@ -124,11 +124,11 @@ const DATA_STATUS = {
     "market": {
       "label": "시장환경",
       "status": "ok",
-      "lastAttemptAt": 1797386150.2920327,
-      "lastSuccessAt": 1797386150.2920327,
-      "lastPartialSuccessAt": 1797386150.2920327,
-      "lastFetchedAt": 1797383731.771006,
-      "oldestFetchedAt": 1797383731.771006,
+      "lastAttemptAt": 1797388123.8700576,
+      "lastSuccessAt": 1797388123.8700576,
+      "lastPartialSuccessAt": 1797388123.8700576,
+      "lastFetchedAt": 1797388123.8707504,
+      "oldestFetchedAt": 1797388123.8707504,
       "warningAfterHours": 6,
       "criticalAfterHours": 24,
       "lastError": null,
@@ -141,9 +141,9 @@ const DATA_STATUS = {
     "prices": {
       "label": "가격·차트",
       "status": "ok",
-      "lastAttemptAt": 1797386150.294071,
-      "lastSuccessAt": 1797386150.294071,
-      "lastPartialSuccessAt": 1797386150.294071,
+      "lastAttemptAt": 1797388158.2878983,
+      "lastSuccessAt": 1797388158.2878983,
+      "lastPartialSuccessAt": 1797388158.2878983,
       "lastFetchedAt": 1797370170.4251492,
       "oldestFetchedAt": 1797370170.4251492,
       "warningAfterHours": 6,
@@ -158,9 +158,9 @@ const DATA_STATUS = {
     "sigma": {
       "label": "시그마(옵션 IV)",
       "status": "ok",
-      "lastAttemptAt": 1797386150.3516202,
-      "lastSuccessAt": 1797386150.3516202,
-      "lastPartialSuccessAt": 1797386150.3516202,
+      "lastAttemptAt": 1797388158.3456924,
+      "lastSuccessAt": 1797388158.3456924,
+      "lastPartialSuccessAt": 1797388158.3456924,
       "lastFetchedAt": 1797011111.7492068,
       "oldestFetchedAt": 1797011111.7492068,
       "warningAfterHours": 6,
@@ -175,8 +175,8 @@ const DATA_STATUS = {
     "businessAnalysis": {
       "label": "기업분석",
       "status": "ok",
-      "lastAttemptAt": 1797386150.4237623,
-      "lastSuccessAt": 1797386150.4237623,
+      "lastAttemptAt": 1797388158.422141,
+      "lastSuccessAt": 1797388158.422141,
       "lastFetchedAt": 1797372654.5219076,
       "oldestFetchedAt": 1797372654.5219076,
       "dataAsOfLabel": "2026-12-16 07:10",
@@ -220,10 +220,10 @@ const DATA_STATUS = {
       "lastError": null
     }
   },
-  "generatedAt": 1797386150.4237623,
+  "generatedAt": 1797388158.422141,
   "timezoneGuide": {
     "collector": "Asia/Seoul",
     "market": "America/New_York"
   },
-  "buildGeneratedAt": "2026-12-16 10:55:50"
+  "buildGeneratedAt": "2026-12-16 11:29:18"
 };

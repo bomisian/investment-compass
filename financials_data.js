@@ -1341,7 +1341,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MSFT": {
@@ -1834,7 +1834,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AMZN": {
@@ -2318,7 +2318,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "TSM": {
@@ -2536,7 +2536,7 @@ const FINANCIALS_DATA = {
     "_collection_status": "partial",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_quarterly_eps_history": [
       {
         "endDate": "2025-09-30",
@@ -3480,7 +3480,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "TSLA": {
@@ -3982,7 +3982,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MU": {
@@ -4469,7 +4469,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AMD": {
@@ -4951,7 +4951,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "INTC": {
@@ -5444,7 +5444,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AMAT": {
@@ -5953,7 +5953,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "QQQ": {
@@ -5961,16 +5961,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797385624.6537685,
-    "_updated_label": "2026-12-16 10:47"
+    "_fetched_at": 1797388072.8572764,
+    "_updated_label": "2026-12-16 11:27"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797385624.6537685,
-    "_updated_label": "2026-12-16 10:47"
+    "_fetched_at": 1797388072.8572764,
+    "_updated_label": "2026-12-16 11:27"
   },
   "ORCL": {
     "annual": [
@@ -6112,18 +6112,6 @@ const FINANCIALS_DATA = {
       }
     ],
     "quarterly": [
-      {
-        "period": "Q4'23",
-        "revenue": 12941000000.0,
-        "netIncome": 2503000000.0,
-        "opIncome": 3622000000,
-        "endDate": "2023-11-30",
-        "eps": 0.89,
-        "ocf": 143000000,
-        "capex": -1080000000,
-        "fcf": -937000000,
-        "_fcfIsProxy": true
-      },
       {
         "period": "Q1'24",
         "revenue": 13280000000,
@@ -6303,6 +6291,18 @@ const FINANCIALS_DATA = {
         "otherNonOperating": 17000000.0,
         "restructuring": 94000000.0,
         "stockComp": 1127000000.0
+      },
+      {
+        "period": "Q4'26",
+        "revenue": 22089000000,
+        "netIncome": 4877000000,
+        "opIncome": 7430000000,
+        "eps": 1.58,
+        "endDate": "2026-11-30",
+        "ocf": 6407000000,
+        "capex": -30825000000,
+        "fcf": -24418000000,
+        "_fcfIsProxy": true
       }
     ],
     "_currency": "USD",
@@ -6310,10 +6310,6 @@ const FINANCIALS_DATA = {
     "_annual_verified_source": "SEC Company Facts",
     "_quarterly_verified_source": "SEC Company Facts",
     "sharesOutstanding": [
-      {
-        "date": "2020-12-04",
-        "shares": 2944034000.0
-      },
       {
         "date": "2021-03-05",
         "shares": 2883535000.0
@@ -6405,11 +6401,15 @@ const FINANCIALS_DATA = {
       {
         "date": "2026-09-07",
         "shares": 3023736000.0
+      },
+      {
+        "date": "2026-12-10",
+        "shares": 3139447000.0
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1797345863.6242518,
-    "_updated_label": "2026-12-15 23:45",
+    "_fetched_at": 1797388072.8572764,
+    "_updated_label": "2026-12-16 11:28",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -6455,7 +6455,7 @@ const FINANCIALS_DATA = {
         "q_rev": 12,
         "a_eps": 8,
         "a_rev": 8,
-        "q_last": "2026-08-31",
+        "q_last": "2026-11-30",
         "currency": "USD"
       },
       "kept": {
@@ -6465,13 +6465,13 @@ const FINANCIALS_DATA = {
         "q_rev": 12,
         "a_eps": 8,
         "a_rev": 8,
-        "q_last": "2026-08-31",
+        "q_last": "2026-11-30",
         "currency": "USD"
       }
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797345900.1502094,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CRM": {
@@ -6973,7 +6973,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "PLTR": {
@@ -7835,7 +7835,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ARM": {
@@ -8638,7 +8638,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ASML": {
@@ -8879,7 +8879,7 @@ const FINANCIALS_DATA = {
     "_collection_status": "partial",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_quarterly_eps_history": [
       {
         "endDate": "2025-09-30",
@@ -9432,7 +9432,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "KLAC": {
@@ -9931,7 +9931,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "SNDK": {
@@ -10335,7 +10335,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "WDC": {
@@ -10837,7 +10837,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ANET": {
@@ -11307,7 +11307,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "COHR": {
@@ -11809,7 +11809,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "LITE": {
@@ -12311,7 +12311,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "GEV": {
@@ -12704,7 +12704,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CEG": {
@@ -13154,7 +13154,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VST": {
@@ -13620,7 +13620,7 @@ const FINANCIALS_DATA = {
     ],
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "ETN": {
@@ -14089,7 +14089,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "PWR": {
@@ -14595,7 +14595,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "HUBB": {
@@ -15088,7 +15088,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VRT": {
@@ -15587,7 +15587,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "STX": {
@@ -16089,7 +16089,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "EME": {
@@ -16580,7 +16580,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "FIX": {
@@ -17082,7 +17082,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MOD": {
@@ -17590,7 +17590,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "BE": {
@@ -17982,7 +17982,7 @@ const FINANCIALS_DATA = {
     "_collection_status": "ok",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797296293.4562414,
+    "_yahoo_verified_at": 1797388086.0345142,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   }
 };
