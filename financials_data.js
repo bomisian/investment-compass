@@ -482,7 +482,7 @@ const FINANCIALS_DATA = {
     "_collection_note": "같은 기간 날짜 정정 채택: 2026-10-31→2026-10-25",
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797345900.1502094,
+    "_yahoo_verified_at": 1797434623.4797907,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "AAPL": {
@@ -3095,7 +3095,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797345900.1502094,
+    "_yahoo_verified_at": 1797434623.4797907,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "META": {
@@ -4888,8 +4888,8 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1796828652.8942018,
-    "_updated_label": "2026-12-10 00:04",
+    "_fetched_at": 1797434609.4386225,
+    "_updated_label": "2026-12-17 00:23",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -4951,7 +4951,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797388086.0345142,
+    "_yahoo_verified_at": 1797434623.4797907,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "INTC": {
@@ -5961,16 +5961,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797432081.710015,
-    "_updated_label": "2026-12-16 23:41"
+    "_fetched_at": 1797434609.4386225,
+    "_updated_label": "2026-12-17 00:23"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797432081.710015,
-    "_updated_label": "2026-12-16 23:41"
+    "_fetched_at": 1797434609.4386225,
+    "_updated_label": "2026-12-17 00:23"
   },
   "ORCL": {
     "annual": [
@@ -7340,7 +7340,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797345900.1502094,
+    "_yahoo_verified_at": 1797434623.4797907,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "QCOM": {
@@ -8148,7 +8148,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797345900.1502094
+    "_yahoo_verified_at": 1797434623.4797907
   },
   "MRVL": {
     "annual": [
