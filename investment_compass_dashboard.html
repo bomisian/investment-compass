@@ -20245,5 +20245,306 @@ if(!_scanCacheIsFresh) scanAll();
 })();
 </script>
 
+<!-- [P0-32 방식 A] 종합 의견 화면(AMZN·NVDA만) — 화면 코드 내장, 데이터는 price_map_data.js _meta.opinionBundle -->
+<script>
+// [P0-30 격리] 종합 의견 자동 갱신(가격만 변경) - 화면·시험 공용 순수 함수. 의견 문구·구간 값은 검토 세션 파일 그대로 쓰고 바꾸지 않는다.
+// ① priceZones.cond(경계 포함 여부 그대로)로 확정 종가의 구간·행동 선택(정확히 한 구간)
+// ② 괴리율 = 확정 종가 ÷ gapReference.value − 1 (P0-30: 숫자 필드만 사용, 문자열 파싱 없음)
+// ③ 시나리오 수익률 = 시나리오 가격 ÷ 확정 종가 − 1
+// ④ 분할: 검증된 비율 N이 있으면 경계·기준값·시나리오 가격·EPS를 N으로 나눠 '표시'만 (원본 파일은 그대로)
+// ⑤ 구간 변경 줄: 의견 작성 종가의 구간과 비교(행동이 같아도 구간 라벨이 다르면 표시)
+(function(root){
+  'use strict';
+  function parseCond(cond){
+    const s = String(cond || '').replace(/\s+/g, '');
+    const m = s.match(/^(?:(\d+(?:\.\d+)?)(<=|<))?p(?:(<=|<|>=|>)(\d+(?:\.\d+)?))?$/);
+    if(!m || (!m[1] && !m[3])) throw new Error('구간 조건 해석 불가: ' + cond);
+    const lo = m[1] != null ? {v: +m[1], incl: m[2] === '<='} : null;
+    let hi = null, lo2 = null;
+    if(m[3]){ if(m[3][0] === '<') hi = {v: +m[4], incl: m[3] === '<='}; else lo2 = {v: +m[4], incl: m[3] === '>='}; }
+    if(lo && lo2) throw new Error('구간 조건 해석 불가(하한 두 개): ' + cond);
+    return {cond, lo: lo || lo2, hi};
+  }
+  function scaled(c, n){ const f = x => x && {v: x.v / n, incl: x.incl}; return {cond: c.cond, lo: f(c.lo), hi: f(c.hi)}; }
+  function test(c, p){ const L = c.lo, H = c.hi; return (!L || (L.incl ? p >= L.v : p > L.v)) && (!H || (H.incl ? p <= H.v : p < H.v)); }
+  const money = v => '$' + v.toFixed(2);
+  function condText(cond, n){
+    const c = scaled(parseCond(cond), n || 1);
+    if(c.lo && c.hi) return `${money(c.lo.v)} ${c.lo.incl ? '이상' : '초과'} ~ ${money(c.hi.v)} ${c.hi.incl ? '이하' : '미만'}`;
+    if(c.hi) return `${money(c.hi.v)} ${c.hi.incl ? '이하' : '미만'}`;
+    return `${money(c.lo.v)} ${c.lo.incl ? '이상' : '초과'}`;
+  }
+  function condShort(cond, n){   // 변경 줄용: 원 cond 문법 유지, 분할 시 나눈 값
+    if(!n || n === 1) return cond;
+    const c = scaled(parseCond(cond), n), r = x => +x.v.toFixed(4);
+    return (c.lo && c.hi) ? `${r(c.lo)}${c.lo.incl ? '<=' : '<'}p${c.hi.incl ? '<=' : '<'}${r(c.hi)}` : (c.hi ? `p${c.hi.incl ? '<=' : '<'}${r(c.hi)}` : `p${c.lo.incl ? '>=' : '>'}${r(c.lo)}`);
+  }
+  function pickZone(zones, p, n){
+    if(!(typeof p === 'number' && isFinite(p) && p > 0)) return {ok: false, error: '확정 종가 없음·숫자 아님'};
+    const hits = (zones || []).filter(z => test(scaled(parseCond(z.cond), n || 1), p));
+    if(hits.length !== 1) return {ok: false, error: `구간 ${hits.length}개 해당(정확히 1개여야 함)`};
+    return {ok: true, zone: hits[0]};
+  }
+  const pct = x => { const v = x * 100; const d = Math.abs(v) < 0.005 ? 3 : 2; return (v >= 0 ? '+' : '-') + Math.abs(v).toFixed(d) + '%'; };
+  const zoneName = z => z.action + (z.label ? `(${z.label}${z.size ? ' · ' + z.size : ''})` : '');
+  // opts: {split: {ratio: N} | null, splitUnknown: bool}
+  function evaluate(o, p, opts){
+    opts = opts || {};
+    const n = (opts.split && opts.split.ratio > 0) ? opts.split.ratio : 1;
+    const out = {price: p, splitRatio: n, splitUnknown: !!opts.splitUnknown};
+    if(out.splitUnknown){ out.zoneOk = false; out.error = '분할 단위 확인 필요'; out.scenarios = []; return out; }
+    const pz = pickZone(o.priceZones, p, n);
+    out.zoneOk = pz.ok; out.error = pz.error || null;
+    const base = pickZone(o.priceZones, o.price, 1);       // 의견 작성 종가의 구간(분할 전 단위)
+    out.baseZone = base.ok ? base.zone : null;
+    if(pz.ok){
+      out.zone = pz.zone; out.action = pz.zone.action;
+      out.changed = !!(out.baseZone && (pz.zone.cond !== out.baseZone.cond));
+      out.actionChanged = !!(out.baseZone && pz.zone.action !== out.baseZone.action);
+      const same = !out.actionChanged, nm = (z, tgt) => z.action + ((same || tgt) && z.size ? ' ' + z.label + '(' + z.size + ')' : (same ? ' ' + z.label : ''));
+      out.changeLine = out.changed ? `가격 구간 변경: ${nm(out.baseZone)} → ${nm(pz.zone, true)}(종가 $${p.toFixed(2)}, 구간 ${condShort(pz.zone.cond, n)})` : null;
+    }
+    if(pz.ok && typeof opts.prevClose === 'number'){
+      const pv = pickZone(o.priceZones, opts.prevClose, n);
+      if(pv.ok && pv.zone.cond !== pz.zone.cond)
+        out.prevChangeLine = `전 거래일(${opts.prevDate || '-'}, $${opts.prevClose.toFixed(2)}) 대비 구간 변경: ${pv.zone.action} ${pv.zone.label}${pv.zone.size ? '(' + pv.zone.size + ')' : ''} → ${pz.zone.action} ${pz.zone.label}${pz.zone.size ? '(' + pz.zone.size + ')' : ''}`;
+    }
+    const g = o.gapReference;
+    if(g && typeof g.value === 'number' && g.value > 0){
+      out.gapRef = {value: g.value / n, label: g.label, text: g.text}; out.gap = p / (g.value / n) - 1; out.gapText = pct(out.gap);
+    } else { out.gapRef = null; out.gapText = null; }
+    out.scenarios = ((o.scenarios || {}).rows || []).map(r => ({case: r.case,
+      y1: {eps: r.y1.eps / n, price: r.y1.price / n, ret: r.y1.price / n / p - 1, retText: pct(r.y1.price / n / p - 1), fileRet: r.y1.ret},
+      y2: {eps: r.y2.eps / n, price: r.y2.price / n, ret: r.y2.price / n / p - 1, retText: pct(r.y2.price / n / p - 1), fileRet: r.y2.ret}}));
+    return out;
+  }
+  const api = {parseCond, condText, condShort, pickZone, evaluate, pct, zoneName};
+  if(typeof module !== 'undefined' && module.exports) module.exports = api; else root.OPINION_LIVE = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+// [P0-32 격리 후보 — 방식 A] AMZN·NVDA 종합 의견 화면 v6 — 상세 '① 한눈에'만 바꿈. 다른 37종목은 원래 화면 그대로.
+// 값: price_map_data.js _meta.opinionBundle(파이프라인 자동 생성, 의견 파일 v3.3 그대로). 개발이 하는 것:
+//  - 확정 정규장 종가(PRICE_MAP_DATA currentPrice + _meta.session_date)로 가격 구간·괴리율·시나리오 수익률 재계산(OPINION_LIVE).
+//  - 감시 결과로 상태 표시: 정상 / B 기업 정보 변경 / B 공시 일부 미확인(조회 실패) / A 전제 훼손 / 최신 확인 실패.
+//  - P0-32 화면 보호: 시범 종목(AMZN·NVDA)은 이 코드에 고정. 번들이 없거나 읽기 실패면 두 종목에 '종합 의견 갱신 실패'를 크게 표시
+//    (마지막 정상 분석일은 번들에서 읽을 수 있을 때만, 아니면 '확인 불가' - 날짜를 코드에 넣거나 추정하지 않음).
+//    엔진 계산은 '참고: 엔진 가격 계산' 아래로만. 이 코드의 오류는 두 종목 안에서만 처리(다른 37종목 렌더에 예외를 내보내지 않음).
+//  - 의견 파일 구간 오류(파이프라인 검증 실패 또는 화면 계산 예외) → '최신 확인 실패(의견 파일 구간 오류)'.
+(function(){
+  const PILOT = ['AMZN', 'NVDA'];
+  const PMD = () => { try { return (typeof PRICE_MAP_DATA !== 'undefined' ? PRICE_MAP_DATA : window.PRICE_MAP_DATA) || {}; } catch(e){ return {}; } };
+  // 번들 읽기: 없음 / 읽기 실패 / 정상 구분. 실패해도 예외를 밖으로 내보내지 않음.
+  const BST = (function(){
+    try {
+      const m = PMD()._meta || {};
+      let b = m.opinionBundle;
+      if(b === undefined || b === null) return {ok: false, why: '종합 의견 데이터 없음(이번 정기 실행에서 종합 의견 단계가 끝나지 않음)', b: null};
+      if(typeof b === 'string') b = JSON.parse(b);
+      const fo = b && b.finalOpinion, tk = fo && fo.tickers;
+      if(!fo || typeof fo !== 'object' || !tk || typeof tk !== 'object' || Array.isArray(tk)) return {ok: false, why: '종합 의견 데이터 읽기 실패(형식 오류)', b: (b && typeof b === 'object') ? b : null};
+      return {ok: true, why: null, b: b};
+    } catch(e){ return {ok: false, why: '종합 의견 데이터 읽기 실패(' + String(e && e.message || e).slice(0, 60) + ')', b: null}; }
+  })();
+  const BUNDLE = BST.ok ? BST.b : null;
+  // 마지막 정상 분석일: 번들에서 읽을 수 있을 때만(의견 파일 작성일). 읽을 수 없으면 '확인 불가'.
+  const LAST_OK_DATE = (function(){ try { const d = BST.b && BST.b.finalOpinion && BST.b.finalOpinion._meta && BST.b.finalOpinion._meta.opinionDate; return (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)) ? d : null; } catch(e){ return null; } })();
+  if(BUNDLE){ window.FINAL_OPINION_DATA = BUNDLE.finalOpinion; window.FINAL_OPINION_SOURCE_MD5 = BUNDLE.finalOpinionSourceMd5;
+              window.SEC_FILINGS_INDEX_DATA = BUNDLE.secFilingsIndex; window.OPINION_WATCH_DATA = BUNDLE.watch; }
+  const FD = BUNDLE ? (BUNDLE.finalOpinion || {}) : {}, META = FD._meta || {}, FO = FD.tickers || {}, LIVE = window.OPINION_LIVE;
+  const pilot = t => PILOT.indexOf(t) >= 0;
+  const CT = (c, n) => { try { return LIVE.condText(c, n); } catch(e){ return '(구간 조건 오류: ' + String(c) + ')'; } };   // 구간 문구 표시도 예외 없이
+  // 정상 표시 가능: 번들 정상 + 그 종목 의견 있음 + 계산 함수 있음. 아니면 시범 종목은 '갱신 실패' 카드.
+  const has = t => pilot(t) && !!BUNDLE && Object.prototype.hasOwnProperty.call(FO, t) && !!LIVE;
+  const failWhy = t => !BUNDLE ? BST.why : (!LIVE ? '화면 계산 함수 없음' : (!Object.prototype.hasOwnProperty.call(FO, t) ? '이 종목 종합 의견 없음(번들)' : null));
+  const E = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const COLOR = {'분할매수':'#1b7f3b','대기':'#a15c00'}, RED = '#b3261e';
+  const pmRow = t => (PMD().tickers || {})[t] || {};
+  const kdt = s => { const m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/); return m ? `${m[1]}-${m[2]}-${m[3]} ${m[4]}:${m[5]}` : '확인 불가'; };
+  const FAIL_KO = {filings: '공시 목록', eps: '컨센서스', split: '기업 이벤트', risk: '위험 사건', price: '확정 종가', watch: '감시 단계(시간 초과·오류)', zone: '의견 파일 구간'};
+  const noAcc = s => String(s || '').replace(/\s?\d{10}-\d{2}-\d{6}/g, '');
+
+  // 감시 상태: analysisDate(의견 작성일) / lastOkCheckAt(마지막 정상 감시) 구분
+  function watch(t){
+    const w = window.OPINION_WATCH_DATA;
+    if(!w || !w.tickers || !w.tickers[t]) return {status: 'failed', items: [], failures: ['감시 결과 파일 없음'], lastOkCheckAt: null, analysisDate: META.opinionDate};
+    const x = w.tickers[t], wm = w._meta || {}, inp = wm.inputs || {}, pmm = PMD()._meta || {}, stamp = pmm.opinionPipeline || null;
+    const bad = [];
+    if(window.FINAL_OPINION_SOURCE_MD5 && wm.opinionMd5 !== window.FINAL_OPINION_SOURCE_MD5) bad.push('의견 파일 불일치(감시 결과가 다른 의견 기준)');
+    if(!stamp) bad.push('실행 지문 없음(이번 정기 실행에서 종합 의견 단계가 안 돌았음)');
+    else {
+      if(wm.runId !== stamp.runId) bad.push('감시 결과가 이번 실행 것이 아님(실행 번호 불일치)');
+      if(inp.priceMapEngineMd5 !== stamp.engineMd5) bad.push('감시 입력 가격 파일 지문 불일치');
+      if(inp.sessionDate !== pmm.session_date) bad.push('감시 기준 거래일 불일치');
+    }
+    if(bad.length) return Object.assign({}, x, {status: 'failed', items: [], failures: bad, lastOkCheckAt: x.lastOkCheckAt || null, analysisDate: META.opinionDate, split: null, splitUnknown: [], priceBasis: null});
+    return x;
+  }
+  // 확정 종가(판정 기준)
+  function confirmed(t){
+    const x = pmRow(t), m = PMD()._meta || {};
+    return (typeof x.currentPrice === 'number' && m.session_date) ? {close: Math.round(x.currentPrice * 100) / 100, date: m.session_date} : null;
+  }
+  function intraday(t, cf){
+    const r = (typeof results !== 'undefined') && results[t];
+    if(!r || typeof r.price !== 'number' || !cf || Math.abs(r.price - cf.close) < 0.005) return null;
+    let tm = ''; try { if(typeof r.priceMarketTime === 'number' && typeof nyClockParts === 'function') tm = ' ET ' + nyClockParts(new Date(r.priceMarketTime * 1000)).hhmm; } catch(e){}
+    return {price: r.price, time: tm};
+  }
+  function model(t){
+    const o = FO[t], w = watch(t), cf = confirmed(t), pb = w.priceBasis || {};
+    const unitUnknown = !!(pb && pb.prevCloseRaw != null && pb.prevClose == null && w.split);   // 분할 사이 전 거래일 단위 불명
+    const vd = ((BUNDLE && BUNDLE.validation) || {})[t];
+    let ev, zoneErr = false;
+    if(vd && vd.ok === false){ zoneErr = true; ev = {zoneOk: false, error: '의견 파일 구간 오류: ' + (vd.errors || []).slice(0, 2).join(' / '), scenarios: []}; }
+    else if(!cf) ev = {zoneOk: false, error: '확정 종가 없음', scenarios: []};
+    else {
+      try { ev = LIVE.evaluate(o, cf.close, {split: w.split || null, splitUnknown: (w.splitUnknown || []).length > 0 || unitUnknown, prevClose: pb.prevClose, prevDate: pb.prevSessionDate}); }
+      catch(e){ zoneErr = true; ev = {zoneOk: false, error: '의견 파일 구간 오류: ' + String(e && e.message || e).slice(0, 80), scenarios: []}; }
+    }
+    const zAct = ev.zoneOk ? ev.action : null;
+    let big, color, sub = null;
+    if(zoneErr){ big = '최신 확인 실패(의견 파일 구간 오류)'; color = '#6b6b6b'; }
+    else if(w.status === 'A'){ big = '대기 — 신규 매수 전 위험 재확인'; color = RED; sub = zAct ? `이전 분석 기준: ${zAct}` : null; }
+    else if(w.status === 'failed'){ big = `최신 확인 실패 — 이전 분석 기준 ${zAct || '(구간 확인 불가)'}`; color = '#6b6b6b'; }
+    else if(w.status === 'B'){ big = `이전 분석 기준 — ${zAct || '(구간 확인 불가)'}`; color = '#6b3d00'; }
+    else { big = zAct || '구간 확인 불가'; color = COLOR[zAct] || '#3c4552'; }
+    return {o, w, cf, ev, big, color, sub, zoneErr, intra: intraday(t, cf)};
+  }
+  function accountingOpen(t){ return pmRow(t).sizeCapReason === 'corp_accounting_risk'; }
+
+  const origHeader = window.renderDetailHeader, origBody = window.renderTabContentV2;
+  function headerFail(ticker){
+    try {
+      const bar = document.getElementById('detailQuickBar'); if(!bar) return;
+      const v = bar.querySelector('.dh-verdict'), b = bar.querySelector('.dh-badges'), p = bar.querySelector('.dh-pricelabel');
+      if(b){ window.__FO_ENGINE_BADGES = window.__FO_ENGINE_BADGES || {}; window.__FO_ENGINE_BADGES[ticker] = b.innerHTML; b.remove(); }
+      if(p){ window.__FO_ENGINE_LABEL = window.__FO_ENGINE_LABEL || {}; window.__FO_ENGINE_LABEL[ticker] = p.textContent; p.innerHTML = ''; }   // 엔진 행동 문구는 '참고: 엔진 가격 계산' 안으로만
+      if(v){ v.textContent = '종합 의견: 갱신 실패'; v.style.color = RED; v.setAttribute('data-fo', 'fail'); }
+    } catch(e){}
+  }
+  window.renderDetailHeader = function(ticker){
+    origHeader.apply(this, arguments);
+    if(!pilot(ticker)) return;
+    try {
+      if(!has(ticker)) return headerFail(ticker);
+      const M = model(ticker), bar = document.getElementById('detailQuickBar');
+      const v = bar.querySelector('.dh-verdict'), p = bar.querySelector('.dh-pricelabel'), b = bar.querySelector('.dh-badges');
+      if(b){ window.__FO_ENGINE_BADGES = window.__FO_ENGINE_BADGES || {}; window.__FO_ENGINE_BADGES[ticker] = b.innerHTML; b.remove(); }
+      if(v){ v.textContent = '종합 의견: ' + M.big; v.style.color = M.color; v.setAttribute('data-fo', '1'); }
+      if(p){ p.innerHTML = accountingOpen(ticker) ? `<span id="fo-hdr-risk" style="font-size:10px;font-weight:700;color:${RED};border:1px solid ${RED};border-radius:8px;padding:0 5px;">공시 위험</span>` : ''; }
+    } catch(e){ headerFail(ticker); }
+  };
+
+  const TH = 'padding:4px 6px;white-space:normal;font-family:inherit;text-align:left;color:var(--sub);font-size:11px;font-weight:600;';
+  const TD = 'padding:6px;white-space:normal;font-family:inherit;vertical-align:top;';
+  const NUM = TD + 'white-space:nowrap;text-align:right;padding:5px 3px;font-size:11.5px;';
+  const TBL = 'width:100%;table-layout:fixed;border-collapse:collapse;font-size:12.5px;word-break:keep-all;overflow-wrap:anywhere;';
+  const LN = 'border-top:1px solid var(--line,#e3e3e3);';
+  const DET = (id, title, inner) => `<details id="${id}" style="${LN}padding:8px 0;"><summary style="cursor:pointer;font-weight:700;color:var(--sub);font-size:13px;">${title}</summary><div style="padding-top:6px;font-size:12.5px;">${inner}</div></details>`;
+  const row = (k, v, id) => `<div ${id ? 'id="' + id + '"' : ''} style="display:flex;gap:8px;margin:5px 0;font-size:13px;line-height:1.45;"><div style="flex:0 0 86px;color:var(--sub);">${k}</div><div style="flex:1;">${v}</div></div>`;
+  const f2 = v => (typeof v === 'number' ? (Math.round(v * 100) / 100).toString() : E(v));
+
+  function sizeHtml(s){
+    const m = String(s || '').match(/^(.*?)\s*\(판단 규칙, 미검증\)\s*$/);
+    return m ? `${E(m[1])} <span class="fo-chip" style="font-size:11px;padding:1px 6px;border-radius:8px;background:#f3e8c8;color:#7a5600;white-space:nowrap;">판단 규칙, 미검증</span>` : E(s);
+  }
+  function riskList(t){
+    const x = pmRow(t), scan = x.riskScan;
+    if(!scan || scan === '미점검') return {title: '공시 위험 미점검', body: '<div>공시 위험 미점검 — 위험 사건 데이터가 없거나 점검하지 않음(위험 없음이 아님)</div>'};
+    const rows = (x.disclosureRiskEvents || []).filter(e => e.effectiveStatus === '열림' || e.type === 'FINANCING_CONVERTIBLE');
+    const iss = (x.riskScanIssues || []).map(i => `<li style="color:${RED};">점검 문제: ${E(i.eventId || '')} ${E(i.issue)}</li>`).join('');
+    const title = rows.length ? `열린 공시 위험 ${rows.filter(e => e.effectiveStatus === '열림').length}건${scan === '부분 점검' ? ' (일부만 점검)' : ''}` : '열린 공시 위험 없음';
+    return {title, body: '<ul style="margin:0;padding-left:18px;">' + (rows.length ? rows.map(e => `<li style="margin:4px 0;"><b>${E(e.title || e.type)}</b><br><span style="color:var(--sub);font-size:11.5px;">${E(e.eventId)} · ${E(e.type)} · 최초 공시 ${E(e.firstDisclosed)} · 최근 갱신 ${E(e.lastUpdated)} · ${E(e.lastAccession)}${e.resolutionCheck ? ' · ' + E(e.resolutionCheck) : ''}</span></li>`).join('') : '<li>열린 공시 위험 없음</li>') + iss + '</ul>'};
+  }
+  function stateBand(M){
+    const w = M.w, all = w.items || [], ff = all.filter(i => i.kind === 'fetch_fail');
+    const ab = all.filter(i => (i.class === 'A' || i.class === 'B') && i.kind !== 'fetch_fail'), cs = all.filter(i => i.class === 'C');
+    const li = arr => arr.map(i => `<li>${i.class === 'A' ? '<b>[전제 훼손]</b> ' : ''}${E(noAcc(i.reason))}${i.filingDate ? ' (' + E(i.filingDate) + ' 공시)' : ''}</li>`).join('');
+    let h = '';
+    if(ff.length) h += `<div id="fo-fetch" style="font-size:12.5px;margin-top:8px;padding:6px 8px;border-radius:6px;background:#eef2f7;"><b>공시 일부 미확인(조회 실패 — 기업 정보 변경 아님)</b><ul style="margin:4px 0 0;padding-left:18px;">${ff.map(i => `<li>${E(String(i.reason).replace(/^공시 일부 미확인\(조회 실패 — 기업 정보 변경 아님\):\s*/, ''))} · 마지막 정상 수집 ${E(kdt(i.lastOkAt))}</li>`).join('')}</ul><div style="margin-top:4px;color:var(--sub);">NT·정정 공시만 해당 — 기존 공시 감시·위험 경고·비중 상한은 그대로</div></div>`;
+    if((w.status === 'A' || w.status === 'B') && ab.length) h += `<div id="fo-state" style="font-size:12.5px;margin-top:8px;padding:6px 8px;border-radius:6px;background:${w.status === 'A' ? '#fdecea' : '#fff4e5'};"><b>${w.status === 'A' ? '전제가 흔들리는 공시·위험이 생겼습니다' : '회사 정보가 바뀌어 재평가가 필요합니다'}</b><ul style="margin:4px 0 0;padding-left:18px;">${li(ab)}</ul><div style="margin-top:4px;color:var(--sub);">분석 작성일 ${E(w.analysisDate || META.opinionDate)} · 검토 세션 재검토 대기</div></div>`;
+    if(w.status === 'failed' || (w.failures || []).length) h += `<div id="fo-fail" style="font-size:12.5px;margin-top:8px;padding:6px 8px;border-radius:6px;background:#f1f1f1;"><b>최신 확인 실패</b> · 확인 못 한 항목: ${E((w.failures || []).map(f => FAIL_KO[String(f).split(':')[0]] || f).join(', '))}<div style="color:var(--sub);">분석 작성일 ${E(w.analysisDate || META.opinionDate)} · 마지막 정상 확인 ${E(kdt(w.lastOkCheckAt))}</div></div>`;
+    if(cs.length) h += `<div id="fo-ref" style="font-size:11.5px;color:var(--sub);margin-top:6px;">참고 공시(의견 상태 변화 없음): ${cs.map(i => E(noAcc(i.reason)) + (i.filingDate ? ' ' + E(i.filingDate) : '')).join(' / ')}</div>`;
+    return h;
+  }
+
+  function failCard(ticker, why, engineHtml){
+    const badges = (window.__FO_ENGINE_BADGES || {})[ticker] || '', elab = ((window.__FO_ENGINE_LABEL || {})[ticker] || '').replace(/^[\s·]+/, '');
+    return `<div id="fo-card" style="padding:4px 2px;"><section id="fo-top" data-fo-state="update-failed" style="border:2px solid ${RED};border-radius:12px;padding:14px;margin-bottom:10px;">` +
+      `<div style="font-size:12px;color:var(--sub);">종합 의견</div>` +
+      `<div id="fo-act" style="font-size:26px;font-weight:900;color:${RED};margin:2px 0;line-height:1.25;">종합 의견 갱신 실패</div>` +
+      `<div id="fo-fail-why" style="font-size:12.5px;margin-top:6px;">${E(why || '원인 확인 불가')}</div>` +
+      `<div id="fo-lastok" style="font-size:12.5px;margin-top:4px;color:var(--sub);">${LAST_OK_DATE ? '마지막 정상 분석일 ' + E(LAST_OK_DATE) : '마지막 정상 분석일 확인 불가'}</div>` +
+      `<div style="font-size:12px;margin-top:6px;color:var(--sub);">이번 화면의 매수·대기 판단은 표시하지 않습니다. 아래 엔진 계산은 참고용이며 종합 의견이 아닙니다.</div></section>` +
+      `<div id="fo-details">` + DET('fo-d-engine', '참고: 엔진 가격 계산 (종합 의견 아님)', (elab ? `<div id="fo-engine-label">엔진 가격 행동: ${E(elab)}</div>` : '') + (badges ? `<div id="fo-engine-badges">엔진 표시: ${badges}</div>` : '') + `<div id="fo-engine">${engineHtml}</div>`) + `</div></div>`;
+  }
+  window.renderTabContentV2 = function(ticker, r){
+    origBody.apply(this, arguments);
+    if(!pilot(ticker) || (activeTab !== 'A' && activeTab)) return;
+    let body = null, engineHtml = '';
+    try { body = document.getElementById('detailBody'); engineHtml = body ? body.innerHTML : ''; } catch(e){ return; }
+    if(!body) return;
+    try {
+      if(!has(ticker)){ body.innerHTML = failCard(ticker, failWhy(ticker), engineHtml); return; }
+      renderPilot(ticker, body, engineHtml);
+    } catch(e){
+      try { body.innerHTML = failCard(ticker, '화면 표시 오류(' + String(e && e.message || e).slice(0, 60) + ')', engineHtml); } catch(e2){}
+    }
+  };
+  function renderPilot(ticker, body, engineHtml){
+    const M = model(ticker), o = M.o, ev = M.ev, w = M.w, rk = riskList(ticker), n = ev.splitRatio || 1;
+    const buyZones = (o.priceZones || []).filter(z => z.action === '분할매수');
+    const badges = (window.__FO_ENGINE_BADGES || {})[ticker] || '';
+    const sc = o.scenarios || {}, showNums = ev.zoneOk && !ev.splitUnknown;
+    const top =
+      `<section id="fo-top" style="border:2px solid ${M.color};border-radius:12px;padding:14px;margin-bottom:10px;">` +
+        `<div id="fo-basis" style="font-size:12px;color:var(--sub);">종합 의견 · 기준 종가 ${M.cf ? '$' + M.cf.close.toFixed(2) + ' (' + E(M.cf.date) + ')' : '확인 불가'}${n !== 1 ? ` · <b style="color:#6b3d00;">분할 반영(1:${n})</b>` : ''}${M.intra ? ` · <span id="fo-intra">장중 참고 $${M.intra.price.toFixed(2)}${E(M.intra.time)}(판정에 안 씀)</span>` : ''}</div>` +
+        `<div id="fo-act" style="font-size:${M.big.length > 12 ? 22 : 30}px;font-weight:900;color:${M.color};margin:2px 0;line-height:1.25;">${E(M.big)}</div>` +
+        (M.sub ? `<div id="fo-prev" style="font-size:12px;color:var(--sub);">${E(M.sub)}${ev.zoneOk && ev.zone.size ? ' · ' + E(ev.zone.size) : ''}</div>` : '') +
+        (ev.zoneOk && w.status === 'ok' ? `<div id="fo-zone" style="font-size:13px;font-weight:700;">${E(ev.zone.label)}${ev.zone.size ? ' · ' + E(ev.zone.size) : ''}</div>` : '') +
+        (!ev.zoneOk ? `<div id="fo-zone-err" style="color:${RED};font-weight:700;">${E(ev.error)}</div>` : '') +
+        (ev.changeLine ? `<div id="fo-change" style="margin-top:6px;font-size:12.5px;font-weight:700;color:#8a1c14;background:#fdecea;border-radius:6px;padding:4px 8px;">${E(ev.changeLine)}</div>` : '') +
+        (ev.prevChangeLine ? `<div id="fo-change-prev" style="margin-top:4px;font-size:12px;color:#8a1c14;">${E(ev.prevChangeLine)}</div>` : '') +
+        stateBand(M) +
+        (((M.w.detail || {}).plannedEvents || []).length ? `<div id="fo-planned" style="font-size:11.5px;color:var(--sub);margin-top:6px;">예정 이벤트: ${M.w.detail.plannedEvents.map(E).join(' / ')}</div>` : '') +
+        `<div style="margin-top:8px;">` +
+        row('가격 위치', showNums && ev.gapRef ? `<b id="fo-gap">${E(ev.gapText)}</b> <span style="color:var(--sub);font-size:12px;">(${E(n === 1 ? ev.gapRef.text : ev.gapRef.label + ' $' + ev.gapRef.value.toFixed(2) + ' 대비(분할 반영)')})</span>` : `<span id="fo-gap-na" style="color:${RED};">분할 단위 확인 필요 — 표시 안 함</span>`) +
+        row('매력 가격', buyZones.map(z => `<b>${E(CT(z.cond, n))}</b> <span style="color:var(--sub);font-size:12px;">${E(z.label)}${z.size ? ' · ' + E(z.size) : ''}</span>`).join('<br>'), 'fo-buy') +
+        row('근거', `${E(o.headline)} <span style="font-size:11px;color:var(--sub);">(작성 시점 의견 ${E(META.opinionDate)} · ${E(o.finalOpinion)})</span>`, 'fo-why') +
+        row('핵심 위험', `${E(o.riskConditions[0].label)} — ${E(o.riskConditions[0].condition)}`, 'fo-risk1') +
+        row('바뀌는 조건', E(o.changeConditions[0]), 'fo-cc1') +
+        `</div></section>` +
+      `<div id="fo-size" style="font-size:12.5px;margin:0 2px 12px;">비중: ${sizeHtml(o.sizeGuide)}</div>`;
+    const scRows = (sc.rows || []).map((s, i) => { const L = ev.scenarios[i] || {y1: {}, y2: {}};
+      const v = (k, y) => showNums ? (k === 'eps' ? f2(L[y].eps) : k === 'price' ? '$' + f2(L[y].price) : E(L[y].retText)) : (k === 'ret' ? '—' : (k === 'eps' ? E(s[y].eps) : '$' + E(s[y].price)));
+      return `<tr class="fo-sc-a" style="${LN}"><td colspan="6" style="${TD}padding-bottom:2px;"><b>${E(s.case)}</b> <span style="font-size:11.5px;color:var(--sub);">${E(s.assume)}</span></td></tr>` +
+        `<tr class="fo-sc-n"><td style="${NUM}">${v('eps','y1')}</td><td style="${NUM}font-weight:700;">${v('price','y1')}</td><td style="${NUM}">${v('ret','y1')}</td>` +
+        `<td style="${NUM}border-left:1px solid var(--line,#e3e3e3);">${v('eps','y2')}</td><td style="${NUM}font-weight:700;">${v('price','y2')}</td><td style="${NUM}">${v('ret','y2')}</td></tr>`; }).join('');
+    const scen =
+      `<section id="fo-scen" style="margin-bottom:12px;"><div style="font-weight:800;margin:0 0 6px;">1·2년 시나리오 <span style="font-size:11px;color:var(--sub);font-weight:400;">(기준 종가 ${M.cf ? '$' + M.cf.close.toFixed(2) : '-'} 대비${n !== 1 ? ' · 분할 반영 1:' + n : ''})</span></div>` +
+        `<div id="fo-scen-label" style="font-size:12px;font-weight:700;color:#7a5600;background:#f3e8c8;border-radius:8px;padding:4px 8px;margin-bottom:6px;">자체 가정 — 애널리스트 전망 아님</div>` +
+        `<table id="fo-scen-t" style="${TBL}font-size:12px;"><thead><tr><th colspan="3" style="${TH}text-align:center;">1년 (${E(META.evalPoints && META.evalPoints.T1)})</th><th colspan="3" style="${TH}text-align:center;border-left:1px solid var(--line,#e3e3e3);">2년 (${E(META.evalPoints && META.evalPoints.T2)})</th></tr>` +
+        `<tr><th style="${TH}text-align:right;">EPS</th><th style="${TH}text-align:right;">가격</th><th style="${TH}text-align:right;">종가 대비</th><th style="${TH}text-align:right;border-left:1px solid var(--line,#e3e3e3);">EPS</th><th style="${TH}text-align:right;">가격</th><th style="${TH}text-align:right;">종가 대비</th></tr></thead><tbody>${scRows}</tbody></table>` +
+        `<div style="font-size:12.5px;margin-top:6px;"><b>읽는 법:</b> ${E(sc.read)}</div>` +
+        `<div style="font-size:12px;margin-top:6px;"><b>가정 이유</b><ul id="fo-why-list" style="margin:2px 0 0;padding-left:18px;">${(sc.assumptionWhy || []).map(x => '<li>' + E(x) + '</li>').join('')}</ul></div>` +
+        `<div id="fo-stress" style="font-size:12px;margin-top:6px;color:#8a1c14;">${E(sc.stress)}</div></section>`;
+    const det =
+      DET('fo-d-price', '가격 조건·근거', `<table id="fo-d-price-t" style="${TBL}"><tbody>${(o.priceConditions || []).map(g => `<tr style="${LN}"><td style="${TD}width:30%;font-weight:600;">${E(g.label)}</td><td style="${TD}width:22%;font-weight:700;">${E(g.price)}</td><td style="${TD}color:var(--sub);">${E(g.basis)}</td></tr>`).join('')}</tbody></table>` +
+        `<div style="margin-top:6px;color:var(--sub);">판정 구간: ${(o.priceZones || []).map(z => E(CT(z.cond, n)) + ' → ' + E(z.action) + '(' + E(z.label) + ')').join(' / ')}${n !== 1 ? ' (분할 반영 1:' + n + ', 원본 의견 파일 값 ÷ ' + n + ')' : ''}</div><div style="color:var(--sub);">구간 계산: ${E(o.priceZonesSource)}</div>`) +
+      DET('fo-d-risk', '위험 조건 전체', `<table style="${TBL}"><tbody>${(o.riskConditions || []).map(g => `<tr style="${LN}"><td style="${TD}width:22%;font-weight:600;">${E(g.label)}</td><td style="${TD}width:33%;">${E(g.condition)}</td><td style="${TD}color:var(--sub);">${E(g.lift)}</td></tr>`).join('')}</tbody></table>`) +
+      DET('fo-d-earn', '필요한 실적 · 하락 원인', `<div id="fo-req">${E(o.requiredEarnings)}</div><div id="fo-dec" style="margin-top:4px;">${E(o.declineCause)}</div>`) +
+      DET('fo-d-cc', '의견이 바뀌는 조건 전체', `<ul id="fo-cc-all" style="margin:0;padding-left:18px;">${(o.changeConditions || []).map(x => '<li>' + E(x) + '</li>').join('')}</ul>`) +
+      DET('fo-d-disc', E(rk.title), rk.body) +
+      DET('fo-d-scen', '시나리오 계산 기준', `<div>${E(sc.basis)}</div><div style="margin-top:4px;">${E(META.evalPoints && META.evalPoints.rule)}</div><div style="margin-top:4px;color:var(--sub);">${E(META.note)}</div>`) +
+      DET('fo-d-watch', '자동 갱신 상태', `<div>상태: ${E({ok: '정상', B: '기업 정보 변경', A: '전제 훼손', failed: '최신 확인 실패'}[w.status] || w.status)} · 분석 작성일 ${E(w.analysisDate || META.opinionDate)} · 점검 ${E(kdt(w.checkedAt))} · 마지막 정상 확인 ${E(kdt(w.lastOkCheckAt))}</div>` +
+        `${(w.items || []).length ? '<div>감지: ' + w.items.map(i => '[' + E(i.class) + '] ' + E(i.reason) + (i.accession ? ' ' + E(i.accession) : '')).join('<br>') + '</div>' : ''}${(w.failures || []).length ? `<div style="color:${RED};">` + w.failures.map(E).join('<br>') + '</div>' : ''}<div style="color:var(--sub);">기준 공시 ${E(o.latestFiling)} · 감시 기준선: 의견 파일 공시 ${E(((w.detail || {}).baselineCount) || '-')}건${o.filingsReviewedThrough ? '(' + E(o.filingsReviewedThrough) + '까지 검토)' : ''}</div>` +
+        `<div id="fo-ntmon" style="color:var(--sub);">${E(((window.OPINION_WATCH_DATA || {})._meta || {}).ntAmendMonitoring || 'NT·정정 공시 감시 상태 확인 불가')}</div>` +
+        `${(w.priceBasis && w.priceBasis.prevUnit) ? '<div style="color:var(--sub);">전 거래일 비교: ' + E(w.priceBasis.prevUnit) + '</div>' : ''}`) +
+      DET('fo-d-engine', '참고: 엔진 가격 계산 (종합 의견과 다를 수 있음)', (badges ? `<div id="fo-engine-badges">엔진 표시: ${badges}</div>` : '') + `<div style="color:var(--sub);margin:4px 0;">${E(o.engineNote)}</div><div id="fo-engine">${engineHtml}</div>`);
+    body.innerHTML = `<div id="fo-card" style="padding:4px 2px;">${top}${scen}<div id="fo-details">${det}</div></div>`;
+  }
+})();
+
+</script>
 </body>
 </html>
