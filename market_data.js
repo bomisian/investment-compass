@@ -3,21 +3,21 @@
 const MARKET_DATA = {
   "indicators": {
     "vix": {
-      "current": 23.469999313354492,
+      "current": 23.770000457763672,
       "prevClose": 25.399999618530273,
-      "changeAbs": -1.9300003051757812,
-      "changePct": -7.598426512446764,
-      "pctRank": 80.44515103338632,
+      "changeAbs": -1.6299991607666016,
+      "changePct": -6.417319626955642,
+      "pctRank": 81.4785373608903,
       "min5y": 11.859999656677246,
       "max5y": 52.33000183105469,
       "high1y": 35.88999938964844,
-      "drawdown1y": -34.60574056146732,
-      "ma20": 24.235999870300294,
-      "ma60": 20.260499970118204,
-      "chg1m": -1.989999771118164,
-      "chg3m": 8.659998893737793,
-      "chg1mPct": -7.816181628740942,
-      "chg3mPct": 58.47399492485581,
+      "drawdown1y": -33.769849924768934,
+      "ma20": 24.250999927520752,
+      "ma60": 20.265499989191692,
+      "chg1m": -1.6899986267089844,
+      "chg3m": 8.960000038146973,
+      "chg1mPct": -6.637858159781581,
+      "chg3mPct": 60.499660933695424,
       "lastDate": "2026-12-16",
       "bars": 1258,
       "symbol": "^VIX",
@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 78.87999725341797,
+      "current": 78.72000122070312,
       "prevClose": 76.08000183105469,
-      "changeAbs": 2.7999954223632812,
-      "changePct": 3.6803303824584903,
-      "pctRank": 54.335719968178196,
+      "changeAbs": 2.6399993896484375,
+      "changePct": 3.470030659976707,
+      "pctRank": 53.699284009546545,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -30.16378983209388,
-      "ma20": 82.01100044250488,
-      "ma60": 89.91650021870932,
-      "chg1m": -6.840003967285156,
-      "chg3m": -23.030006408691406,
-      "chg1mPct": -7.979472550022732,
-      "chg3mPct": -22.59837658827803,
+      "drawdown1y": -30.305441923318067,
+      "ma20": 82.00300064086915,
+      "ma60": 89.91383361816406,
+      "chg1m": -7.0,
+      "chg3m": -23.19000244140625,
+      "chg1mPct": -8.166122142225724,
+      "chg3mPct": -22.755373965341544,
       "lastDate": "2026-12-16",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 106.58499908447266,
+      "current": 106.58999633789062,
       "prevClose": 105.72000122070312,
-      "changeAbs": 0.8649978637695312,
-      "changePct": 0.8181969861726969,
+      "changeAbs": 0.8699951171875,
+      "changePct": 0.8229238622228932,
       "pctRank": 88.14638027048528,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
-      "high1y": 106.58499908447266,
+      "high1y": 106.58999633789062,
       "drawdown1y": 0.0,
-      "ma20": 104.73524971008301,
-      "ma60": 102.94241689046224,
-      "chg1m": 3.0349960327148438,
-      "chg3m": 6.364997863769531,
-      "chg1mPct": 2.9309473136353743,
-      "chg3mPct": 6.351025530076196,
+      "ma20": 104.73549957275391,
+      "ma60": 102.9425001780192,
+      "chg1m": 3.0399932861328125,
+      "chg3m": 6.3699951171875,
+      "chg1mPct": 2.935773246296594,
+      "chg3mPct": 6.356011813609524,
       "lastDate": "2026-12-16",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3676.800048828125,
+      "current": 3676.5,
       "prevClose": 3738.10009765625,
-      "changeAbs": -61.300048828125,
-      "changePct": -1.6398717858454217,
+      "changeAbs": -61.60009765625,
+      "changePct": -1.647898559347638,
       "pctRank": 75.03974562798092,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -30.866423805253785,
-      "ma20": 3691.8200073242188,
-      "ma60": 3962.993330891927,
-      "chg1m": -176.199951171875,
-      "chg3m": -722.900146484375,
-      "chg1mPct": -4.5730586860076565,
-      "chg3mPct": -16.43066832723199,
+      "drawdown1y": -30.872065517679214,
+      "ma20": 3691.8050048828127,
+      "ma60": 3962.988330078125,
+      "chg1m": -176.5,
+      "chg3m": -723.2001953125,
+      "chg1mPct": -4.580846093952764,
+      "chg3mPct": -16.437488083460945,
       "lastDate": "2026-12-16",
       "bars": 1258,
       "symbol": "GC=F",
@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": -5.659081574995639,
-        "ret3m": -10.79753013734599,
-        "ret6m": 2.7745176032412777,
-        "ret1y": -6.292079582544375,
+        "ret1m": -5.657789980989336,
+        "ret3m": -10.79630889234069,
+        "ret6m": 2.7759246591948505,
+        "ret1y": -6.290796654729225,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": -1.7595958458815786,
-        "ret3m": -26.632688778935577,
-        "ret6m": -37.92243092493241,
-        "ret1y": 65.42304375339518,
+        "ret1m": -1.7541803284823798,
+        "ret3m": -26.628644394612532,
+        "ret6m": -37.919008889382766,
+        "ret1y": 65.4321627241424,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 17.574575760850465,
-        "ret3m": -12.71958816234039,
-        "ret6m": -11.803381888749076,
-        "ret1y": 79.67108663970892,
+        "ret1m": 17.591775429684397,
+        "ret3m": -12.706820145364073,
+        "ret6m": -11.79047984241831,
+        "ret1y": 79.6973702403023,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 6.161029964736331,
-        "ret3m": -11.082467457030166,
-        "ret6m": -20.37466466187462,
-        "ret1y": 21.118144622769975,
+        "ret1m": 6.194435869852777,
+        "ret3m": -11.054487597977314,
+        "ret6m": -20.3496087972315,
+        "ret1y": 21.156257113280773,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,93 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7845156968945255,
+    "corr60": 0.7845145220770348,
     "corrPctRank": 67.16917922948073,
     "corrMin5y": 0.036257837878636255,
     "corrMedian5y": 0.6870860331148898,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "datetime": 1797456568,
+      "headlineKo": "오즈 박사는 윤리 마감일을 놓치고 연방 자금 지원 발표일에 병원 채권을 판매했습니다.",
+      "summaryKo": "오즈는 연방 의료 프로그램의 사기, 낭비, 남용에 대한 트럼프 행정부의 단속을 주도하는 인물입니다."
+    },
+    {
+      "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
+      "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "datetime": 1797455162,
+      "headlineKo": "Charles Schwab의 Thinkorswim 거래 플랫폼이 중단되었습니다.",
+      "summaryKo": "온라인 거래 플랫폼의 데스크톱 버전 사용자들은 수요일 오전에 문제를 보고했으며, 회사는 오후에 이를 인지했다고 확인했습니다."
+    },
+    {
+      "headline": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+      "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "datetime": 1797454535,
+      "headlineKo": "디즈니 ABC, '지미 키멜 라이브!' 1년 연장",
+      "summaryKo": "\"지미 킴멜 라이브!\" 정치적 수사가 강화되는 중심에 섰습니다."
+    },
+    {
+      "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "datetime": 1797453773,
+      "headlineKo": "Howard Lutnick은 목요일에 증언할 예정입니다. 그는 이미 질문에 답하기 시작했습니다",
+      "summaryKo": "Howard Lutnick의 소셜 미디어 게시물은 목요일 오전 9시(동부 표준시 기준)에 상원 은행 위원회에서 증언할 내용을 미리 보여줍니다."
+    },
+    {
+      "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
+      "summary": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+      "datetime": 1797453256,
+      "headlineKo": "이스라엘 공습으로 시리아 유엔시설에서 네팔 평화유지군 최소 4명 사망 - 로이터 통신",
+      "summaryKo": "이스라엘 공습으로 시리아 UN 시설에서 네팔 평화유지군 최소 4명 사망 - 로이터"
+    },
+    {
+      "headline": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
+      "datetime": 1797452616,
+      "headlineKo": "Salesforce 판매 요청에 동의하지 않는 이유 - 또한 시장이 여기에 머물 수 있습니까?",
+      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
+    },
+    {
+      "headline": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+      "summary": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+      "datetime": 1797452242,
+      "headlineKo": "이라크 바스라 항구 근처에서 유조선 2척이 드론에 공격을 받았고, 세 번째는 더 먼 바다를 목표로 삼았다고 소식통이 전했습니다.",
+      "summaryKo": "이라크 바스라 항구 근처에서 유조선 2척이 드론에 공격을 받았고, 세 번째는 더 먼 바다를 목표로 삼았다고 소식통이 로이터에 말했습니다."
+    },
+    {
+      "headline": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
+      "summary": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "datetime": 1797452154,
+      "headlineKo": "미국 원유 인출과 중동 유조선 공격으로 유가 3% 상승 - Reuters",
+      "summaryKo": "미국 원유 인출과 중동 유조선 공격으로 유가 3% 상승 - Reuters"
+    },
+    {
+      "headline": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran - Reuters",
+      "summary": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzJmSEc0amZ3Q0RwMlN3QnJoZmpJb2g4cnUxZGhVZTdRNGgwMGR6eGJOZ1Q4YWZ3QkY3ZkMtZjdsejIybVJuam5ZNGhYcGpHN1hJVkRFb1UxTE1uNHVuMkZzVU9DM3FlSWxQczNoMFM2YW5hYlhKZzZYcUp2SnlKaWduRExZOVR4eVJ2RUZWZVRpZkEtSDc1T1lKeFhmbzRWM1JMOFRLX0tpT1otbDJGdXVNUzdZZmxsOFNkd0doTy1KbnM?oc=5",
+      "datetime": 1797451381,
+      "headlineKo": "캐나다 정보기관, 토론토 주재 미국 영사관 총격 사건은 이란의 '특징'이라고 밝혔습니다 - 로이터"
+    },
     {
       "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
       "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
@@ -255,108 +335,24 @@ const MARKET_DATA = {
       "summaryKo": "오늘의 가장 큰 옵션 거래 중 하나는 Anthropic의 강세 롤이었습니다."
     },
     {
-      "headline": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
-      "summary": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters",
+      "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests - Reuters",
+      "summary": "Incoming House Speaker Jeffries backs mandatory AI safety tests Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-      "datetime": 1797446094,
-      "headlineKo": "엔비디아 CEO 황은 외국인과의 관계가 더 많다는 사실을 인정했다고 소식통은 전했습니다.",
-      "summaryKo": "Nvidia CEO 황은 외국인과의 관계가 더 많다는 사실을 인정했다고 소식통은 말했습니다."
-    },
-    {
-      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "datetime": 1797445716,
-      "headlineKo": "피로는 JPMorgan Chase와 Capital One이 트럼프의 은행을 탕감했다고 비난했지만 법은 위반되지 않았다고 말했습니다.",
-      "summaryKo": "미국 검사 Jeanine Pirro는 JPMorgan Chase와 Capital One이 정치적, 종교적 신념을 이유로 트럼프와 다른 고객의 은행을 탕감했다고 비난했습니다."
-    },
-    {
-      "headline": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
-      "summary": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
-      "datetime": 1797445454,
-      "headlineKo": "미국 대법원, 투표 지도 싸움에서 앨라배마주 공화당원에 대한 판결 기각 - Reuters",
-      "summaryKo": "미국 대법원, 투표 지도 싸움에서 앨라배마주 공화당원에 대한 판결 기각 - 최신"
-    },
-    {
-      "headline": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-      "summary": "Clinical psychologist Sabrina Romanoff shares phrases for handling unsolicited advice, unfair comparisons and claims on your time during the holiday season.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-      "datetime": 1797444901,
-      "headlineKo": "하버드에서 훈련받은 심리학자는 휴일 동안 가족의 '죄책감'에 대처하기 위해 싸움을 일으키지 않고 5가지 표현을 사용한다고 말합니다.",
-      "summaryKo": "임상 심리학자 사브리나 로마노프(Sabrina Romanoff)는 연휴 기간 동안 원치 않는 조언, 불공정한 비교, 시간에 대한 주장을 처리하는 방법을 공유합니다."
-    },
-    {
-      "headline": "Cuba to pardon 709 prisoners before Christmas - Reuters",
-      "summary": "Cuba to pardon 709 prisoners before Christmas Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0dRTWNJM0xZeGdZR1NlM3BWVjJ3U0hTb2FhNjRZYkJ5a3hBbEFJRHFKRkF1Y0hzN0F6a3JlZzl4SnRqV0FuYTN4aGh4LWMzUm5xUFdkWHhxVFdkNHB0UWczM0lCUXhMZnZmMHB5SEJlMU9QbzZabDdVVFpOWnJnMjlEbHAtTTkyR2c3VUhaZU5sNVVhWkJNaQ?oc=5",
-      "datetime": 1797443983,
-      "headlineKo": "쿠바, 크리스마스 전에 수감자 709명 사면 - 로이터",
-      "summaryKo": "쿠바, 크리스마스 전 수감자 709명 사면 - 중앙일보"
-    },
-    {
-      "headline": "We're buying more of this high-quality stock as its sell-off continues",
-      "summary": "In effect, we're getting that quarter's good news for free with today's purchase.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
-      "datetime": 1797443933,
-      "headlineKo": "매도가 계속됨에 따라 우리는 고품질 주식을 더 많이 구매하고 있습니다.",
-      "summaryKo": "실제로 우리는 오늘 구매를 통해 해당 분기의 좋은 소식을 무료로 접하게 되었습니다."
-    },
-    {
-      "headline": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
-      "summary": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
-      "datetime": 1797443383,
-      "headlineKo": "이스라엘의 공습으로 시리아 유엔 시설에서 네팔 평화유지군 2명이 사망했다고 유엔이 밝혔습니다.",
-      "summaryKo": "이스라엘의 공습으로 시리아 유엔 시설에서 네팔 평화유지군 2명이 사망했다고 유엔이 밝혔습니다."
-    },
-    {
-      "headline": "Dominica heads to polls as Skerrit looks to extend 22-year premiership - Reuters",
-      "summary": "Dominica heads to polls as Skerrit looks to extend 22-year premiership Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT181T2ZsZ1NydHFPVUhKYzdJMzNQTWZKVHYzZEpvU0l5LW53cFU0aEFSbHZubFJoeG9ublQxX09yTUktck4tNUNDSHdOZEhhUzVNRVRibEpQSmlqWlNvc0lXUm1kU2cxMi00YzhUeTNERERSX1hmRzVTVk94OXluV3lNMll6RkxDbnVObE95UWZOVUh5b0FiQkVDdElvQzdvSzhuaUx4Rk9nbzdqeFR0MHlB?oc=5",
-      "datetime": 1797442963,
-      "headlineKo": "Skerrit가 22년의 총리직 연장을 모색하면서 도미니카는 여론 조사로 향합니다-Reuters",
-      "summaryKo": "Skerrit가 22년의 총리직 연장을 모색하면서 도미니카는 여론 조사로 향합니다."
-    },
-    {
-      "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient - Reuters",
-      "summary": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-      "datetime": 1797442271,
-      "headlineKo": "휘발유 가격 하락으로 미국 소매 판매가 억제되었지만 소비자 지출은 여전히 ​​탄력적임 - Reuters",
-      "summaryKo": "휘발유 가격 하락으로 미국 소매 판매가 억제되었지만 소비자 지출은 여전히 ​​탄력적임 Reuters"
-    },
-    {
-      "headline": "Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
-      "summary": "Successful communicators approach conflict by putting themselves and the other person on the same side of the table against the problem, says Melody Wilding.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/phrase-tense-conversations-at-work.html",
-      "datetime": 1797440701,
-      "headlineKo": "전문가는 단 5단어로 긴장된 업무 대화를 완화한다고 말합니다: 사람들을 '덜 방어적이게' 만듭니다.",
-      "summaryKo": "성공적인 의사소통자는 문제에 대해 자신과 다른 사람을 테이블의 같은 쪽에 두는 방식으로 갈등에 접근한다고 Melody Wilding은 말합니다."
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
+      "datetime": 1797447879,
+      "headlineKo": "Jeffries 차기 하원 의장, 필수 AI 안전 테스트 지지 - Reuters"
     }
   ],
-  "_news_collection_status": "error",
-  "_news_last_success_at": 1797450881.8220634,
+  "_news_collection_status": "ok",
+  "_news_last_success_at": 1797459240.004609,
   "fgi": {
-    "score": 22.5142857142857,
+    "score": 22.5714285714286,
     "rating": "extreme fear"
   },
-  "_fetched_at": 1797455312.6273854,
-  "_updated_label": "2026-12-17 06:09",
-  "_last_attempt_at": 1797455312.6273854,
-  "_last_success_at": 1797450866.8248296,
-  "_collection_status": "partial",
-  "_collection_errors": [
-    "시장 헤드라인"
-  ]
+  "_fetched_at": 1797459223.4660718,
+  "_updated_label": "2026-12-17 07:14",
+  "_last_attempt_at": 1797459223.4660718,
+  "_last_success_at": 1797459223.4660718,
+  "_collection_status": "ok",
+  "_collection_errors": []
 };
