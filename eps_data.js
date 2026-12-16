@@ -1026,7 +1026,7 @@ const EPS_DATA = {
         "epsHigh": 11.12,
         "epsLow": 9.55,
         "analystCount": 25.0,
-        "revenueAvg": 11205038580.0
+        "revenueAvg": 11177836910.0
       },
       {
         "label": "다음 회계연도",
@@ -1038,7 +1038,7 @@ const EPS_DATA = {
         "revenueAvg": 15548830320.0
       }
     ],
-    "updatedAt": "2026-12-09T01:37:39+09:00"
+    "updatedAt": "2026-12-17T02:39:27+09:00"
   },
   "LITE": {
     "symbol": "LITE",
@@ -1075,23 +1075,23 @@ const EPS_DATA = {
         "epsHigh": 46.31,
         "epsLow": 32.03,
         "analystCount": 22.0,
-        "revenueAvg": 10525471320.0
+        "revenueAvg": 10556795560.0
       }
     ],
-    "updatedAt": "2026-12-09T01:37:53+09:00"
+    "updatedAt": "2026-12-17T02:39:41+09:00"
   },
   "GEV": {
     "symbol": "GEV",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2027-12-31",
-    "analystCount": 24.0,
-    "epsNow": 26.165,
+    "analystCount": 23.0,
+    "epsNow": 26.2471,
     "eps7d": 26.235,
     "eps30d": 25.845,
-    "eps60d": 24.5347,
-    "eps90d": 24.5603,
-    "change30dPct": 1.24,
-    "change90dPct": 6.53,
+    "eps60d": 24.5612,
+    "eps90d": 24.583,
+    "change30dPct": 1.56,
+    "change90dPct": 6.77,
     "revisionUp30": 19,
     "revisionDown30": 4,
     "revisionUp7": 19,
@@ -1102,36 +1102,36 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2026-12-31",
-        "epsAvg": 31.7831,
+        "epsAvg": 31.8044,
         "epsHigh": 32.7267,
         "epsLow": 30.03,
-        "analystCount": 21.0,
-        "revenueAvg": 47091566490.0
+        "analystCount": 20.0,
+        "revenueAvg": 47100735640.0
       },
       {
         "label": "다음 회계연도",
         "date": "2027-12-31",
-        "epsAvg": 26.165,
+        "epsAvg": 26.2471,
         "epsHigh": 31.87,
         "epsLow": 22.22,
-        "analystCount": 24.0,
-        "revenueAvg": 53668434250.0
+        "analystCount": 23.0,
+        "revenueAvg": 53816470410.0
       }
     ],
-    "updatedAt": "2026-12-09T01:38:06+09:00"
+    "updatedAt": "2026-12-17T02:39:54+09:00"
   },
   "CEG": {
     "symbol": "CEG",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2027-12-31",
     "analystCount": 22.0,
-    "epsNow": 13.4095,
-    "eps7d": 13.4009,
-    "eps30d": 13.3848,
+    "epsNow": 13.3799,
+    "eps7d": 13.4095,
+    "eps30d": 13.4226,
     "eps60d": 13.3584,
     "eps90d": 13.377,
-    "change30dPct": 0.18,
-    "change90dPct": 0.24,
+    "change30dPct": -0.32,
+    "change90dPct": 0.02,
     "revisionUp30": 13,
     "revisionDown30": 3,
     "revisionUp7": 4,
@@ -1142,76 +1142,76 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2026-12-31",
-        "epsAvg": 12.5954,
-        "epsHigh": 12.8183,
+        "epsAvg": 12.6442,
+        "epsHigh": 13.0107,
         "epsLow": 12.29,
         "analystCount": 19.0,
-        "revenueAvg": 35836358050.0
+        "revenueAvg": 36087507440.0
       },
       {
         "label": "다음 회계연도",
         "date": "2027-12-31",
-        "epsAvg": 13.4095,
-        "epsHigh": 14.7914,
+        "epsAvg": 13.3799,
+        "epsHigh": 14.294,
         "epsLow": 12.61,
         "analystCount": 22.0,
-        "revenueAvg": 36486624300.0
+        "revenueAvg": 36671543680.0
       }
     ],
-    "updatedAt": "2026-12-09T01:38:20+09:00"
+    "updatedAt": "2026-12-17T02:40:07+09:00"
   },
   "VST": {
     "symbol": "VST",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2027-12-31",
-    "analystCount": 10.0,
-    "epsNow": 10.3252,
-    "eps7d": 10.1247,
-    "eps30d": 10.7363,
+    "analystCount": 11.0,
+    "epsNow": 10.2693,
+    "eps7d": 10.3162,
+    "eps30d": 10.5579,
     "eps60d": 10.2989,
     "eps90d": 10.4157,
-    "change30dPct": -3.83,
-    "change90dPct": -0.87,
-    "revisionUp30": 1,
-    "revisionDown30": 2,
+    "change30dPct": -2.73,
+    "change90dPct": -1.41,
+    "revisionUp30": 2,
+    "revisionDown30": 1,
     "revisionUp7": 0,
     "revisionDown7": 0,
-    "direction": "보합",
-    "note": "거의 변화 없음",
+    "direction": "혼조",
+    "note": "숫자 변화와 상·하향 횟수의 방향이 엇갈림",
     "fiscalYears": [
       {
         "label": "현재 회계연도",
         "date": "2026-12-31",
-        "epsAvg": 9.2854,
+        "epsAvg": 9.0977,
         "epsHigh": 10.65,
-        "epsLow": 8.68,
-        "analystCount": 8.0,
-        "revenueAvg": 22345761300.0
+        "epsLow": 7.95,
+        "analystCount": 10.0,
+        "revenueAvg": 22506308690.0
       },
       {
         "label": "다음 회계연도",
         "date": "2027-12-31",
-        "epsAvg": 10.3252,
+        "epsAvg": 10.2693,
         "epsHigh": 12.3,
         "epsLow": 8.25,
-        "analystCount": 10.0,
-        "revenueAvg": 23972441690.0
+        "analystCount": 11.0,
+        "revenueAvg": 23969728180.0
       }
     ],
-    "updatedAt": "2026-12-09T01:38:33+09:00"
+    "updatedAt": "2026-12-17T02:40:21+09:00"
   },
   "ETN": {
     "symbol": "ETN",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2027-12-31",
     "analystCount": 20.0,
-    "epsNow": 16.4872,
+    "epsNow": 16.4665,
     "eps7d": 16.4926,
-    "eps30d": 16.4085,
-    "eps60d": 16.219,
-    "eps90d": 16.067,
-    "change30dPct": 0.48,
-    "change90dPct": 2.62,
+    "eps30d": 16.4968,
+    "eps60d": 16.2461,
+    "eps90d": 16.1327,
+    "change30dPct": -0.18,
+    "change90dPct": 2.07,
     "revisionUp30": 13,
     "revisionDown30": 3,
     "revisionUp7": 1,
@@ -1222,23 +1222,23 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2026-12-31",
-        "epsAvg": 13.7717,
+        "epsAvg": 13.7762,
         "epsHigh": 13.93,
         "epsLow": 13.25,
-        "analystCount": 27.0,
-        "revenueAvg": 33635042410.0
+        "analystCount": 28.0,
+        "revenueAvg": 33677163959.0
       },
       {
         "label": "다음 회계연도",
         "date": "2027-12-31",
-        "epsAvg": 16.4872,
+        "epsAvg": 16.4665,
         "epsHigh": 17.7815,
         "epsLow": 15.0,
         "analystCount": 20.0,
-        "revenueAvg": 37807795640.0
+        "revenueAvg": 37746187410.0
       }
     ],
-    "updatedAt": "2026-12-09T01:38:47+09:00"
+    "updatedAt": "2026-12-17T02:40:34+09:00"
   },
   "PWR": {
     "symbol": "PWR",
@@ -1278,22 +1278,22 @@ const EPS_DATA = {
         "revenueAvg": 49020417620.0
       }
     ],
-    "updatedAt": "2026-12-09T01:39:00+09:00"
+    "updatedAt": "2026-12-17T02:40:48+09:00"
   },
   "HUBB": {
     "symbol": "HUBB",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2027-12-31",
     "analystCount": 15.0,
-    "epsNow": 23.0199,
+    "epsNow": 23.0248,
     "eps7d": 23.0652,
     "eps30d": 23.0532,
-    "eps60d": 22.9536,
+    "eps60d": 22.9643,
     "eps90d": 22.9132,
-    "change30dPct": -0.14,
-    "change90dPct": 0.47,
-    "revisionUp30": 8,
-    "revisionDown30": 5,
+    "change30dPct": -0.12,
+    "change90dPct": 0.49,
+    "revisionUp30": 1,
+    "revisionDown30": 1,
     "revisionUp7": 1,
     "revisionDown7": 0,
     "direction": "보합",
@@ -1311,27 +1311,27 @@ const EPS_DATA = {
       {
         "label": "다음 회계연도",
         "date": "2027-12-31",
-        "epsAvg": 23.0199,
+        "epsAvg": 23.0248,
         "epsHigh": 23.83,
         "epsLow": 22.6967,
         "analystCount": 15.0,
-        "revenueAvg": 7683604620.0
+        "revenueAvg": 7681377090.0
       }
     ],
-    "updatedAt": "2026-12-09T01:39:14+09:00"
+    "updatedAt": "2026-12-17T02:41:02+09:00"
   },
   "VRT": {
     "symbol": "VRT",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2027-12-31",
     "analystCount": 31.0,
-    "epsNow": 9.9061,
+    "epsNow": 9.9133,
     "eps7d": 9.9061,
     "eps30d": 9.8423,
-    "eps60d": 9.1785,
+    "eps60d": 9.1845,
     "eps90d": 9.1224,
-    "change30dPct": 0.65,
-    "change90dPct": 8.59,
+    "change30dPct": 0.72,
+    "change90dPct": 8.67,
     "revisionUp30": 27,
     "revisionDown30": 1,
     "revisionUp7": 2,
@@ -1342,36 +1342,36 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2026-12-31",
-        "epsAvg": 7.1907,
+        "epsAvg": 7.1912,
         "epsHigh": 7.32,
         "epsLow": 7.13,
-        "analystCount": 29.0,
-        "revenueAvg": 14717458450.0
+        "analystCount": 30.0,
+        "revenueAvg": 14719016280.0
       },
       {
         "label": "다음 회계연도",
         "date": "2027-12-31",
-        "epsAvg": 9.9061,
+        "epsAvg": 9.9133,
         "epsHigh": 11.89,
         "epsLow": 8.729,
         "analystCount": 31.0,
-        "revenueAvg": 19589903420.0
+        "revenueAvg": 19593314160.0
       }
     ],
-    "updatedAt": "2026-12-09T01:39:27+09:00"
+    "updatedAt": "2026-12-17T02:41:15+09:00"
   },
   "MOD": {
     "symbol": "MOD",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2028-03-31",
-    "analystCount": 10.0,
-    "epsNow": 10.2638,
+    "analystCount": 9.0,
+    "epsNow": 10.5909,
     "eps7d": 10.2638,
-    "eps30d": 9.68,
+    "eps30d": 9.4158,
     "eps60d": 10.165,
     "eps90d": 11.0041,
-    "change30dPct": 6.03,
-    "change90dPct": -6.73,
+    "change30dPct": 12.48,
+    "change90dPct": -3.75,
     "revisionUp30": 3,
     "revisionDown30": 1,
     "revisionUp7": 5,
@@ -1382,33 +1382,33 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2027-03-31",
-        "epsAvg": 4.9856,
-        "epsHigh": 5.32,
-        "epsLow": 4.21,
+        "epsAvg": 5.2423,
+        "epsHigh": 5.75,
+        "epsLow": 4.8735,
         "analystCount": 6.0,
-        "revenueAvg": 3143113880.0
+        "revenueAvg": 3145980540.0
       },
       {
         "label": "다음 회계연도",
         "date": "2028-03-31",
-        "epsAvg": 10.2638,
+        "epsAvg": 10.5909,
         "epsHigh": 12.05,
-        "epsLow": 7.32,
-        "analystCount": 10.0,
-        "revenueAvg": 4559079570.0
+        "epsLow": 8.7284,
+        "analystCount": 9.0,
+        "revenueAvg": 4632655070.0
       }
     ],
-    "updatedAt": "2026-12-09T01:39:41+09:00"
+    "updatedAt": "2026-12-17T02:41:29+09:00"
   },
   "STX": {
     "symbol": "STX",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2028-06-30",
     "analystCount": 21.0,
-    "epsNow": 64.1935,
+    "epsNow": 64.1925,
     "eps7d": 64.3273,
     "eps30d": 65.3416,
-    "eps60d": 55.3714,
+    "eps60d": 55.3713,
     "eps90d": 55.3714,
     "change30dPct": -1.76,
     "change90dPct": 15.93,
@@ -1422,23 +1422,23 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2027-06-30",
-        "epsAvg": 40.2486,
+        "epsAvg": 40.2432,
         "epsHigh": 43.8431,
         "epsLow": 35.84,
         "analystCount": 22.0,
-        "revenueAvg": 20292187900.0
+        "revenueAvg": 20294144830.0
       },
       {
         "label": "다음 회계연도",
         "date": "2028-06-30",
-        "epsAvg": 64.1935,
+        "epsAvg": 64.1925,
         "epsHigh": 81.928,
         "epsLow": 46.1,
         "analystCount": 21.0,
-        "revenueAvg": 28081744290.0
+        "revenueAvg": 28090083750.0
       }
     ],
-    "updatedAt": "2026-12-09T01:39:54+09:00"
+    "updatedAt": "2026-12-17T02:41:42+09:00"
   },
   "EME": {
     "symbol": "EME",
@@ -1478,7 +1478,7 @@ const EPS_DATA = {
         "revenueAvg": 23836893760.0
       }
     ],
-    "updatedAt": "2026-12-09T01:40:08+09:00"
+    "updatedAt": "2026-12-17T02:41:56+09:00"
   },
   "FIX": {
     "symbol": "FIX",
@@ -1518,7 +1518,7 @@ const EPS_DATA = {
         "revenueAvg": 17414793340.0
       }
     ],
-    "updatedAt": "2026-12-09T01:40:22+09:00"
+    "updatedAt": "2026-12-17T02:42:09+09:00"
   },
   "BE": {
     "symbol": "BE",
@@ -1526,9 +1526,9 @@ const EPS_DATA = {
     "fiscalDate": "2027-12-31",
     "analystCount": 26.0,
     "epsNow": 5.3848,
-    "eps7d": 5.3541,
+    "eps7d": 5.3848,
     "eps30d": 5.3239,
-    "eps60d": 4.9011,
+    "eps60d": 4.8838,
     "eps90d": 4.9424,
     "change30dPct": 1.14,
     "change90dPct": 8.95,
@@ -1558,7 +1558,7 @@ const EPS_DATA = {
         "revenueAvg": 7231333830.0
       }
     ],
-    "updatedAt": "2026-12-09T01:40:35+09:00"
+    "updatedAt": "2026-12-17T02:42:23+09:00"
   }
 };
-const EPS_DATA_GENERATED_AT = "2026-12-16T06:31:14";
+const EPS_DATA_GENERATED_AT = "2026-12-17T02:42:23";
