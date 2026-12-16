@@ -256,7 +256,7 @@ const EVIDENCE_REVIEW_QUEUE_STATUS = {
     "pendingDays": 2,
     "form": "8-K",
     "filingDate": "2026-12-14",
-    "level": "ok",
+    "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   }
 };
