@@ -1,7 +1,7 @@
 // 자동 생성 파일 - verdict_scoring.py 실행 시마다 갱신됨. 직접 수정하지 마세요.
 // 판정 성적표 데이터 - 개인 매매 정보 없음, 집계 숫자만.
 const VERDICT_SCORECARD_DATA = {
-  "generatedAt": "2026-12-16T00:20:53",
+  "generatedAt": "2026-12-17T00:26:56",
   "horizons": [
     5,
     20,
@@ -37,20 +37,20 @@ const VERDICT_SCORECARD_DATA = {
       "label": "회피 계열(신규 접근 중지)",
       "byHorizon": {
         "5": {
-          "n": 261,
-          "avgExcessVsSectorPct": 0.08,
-          "medianExcessVsSectorPct": -1.68,
-          "avgExcessVsSpyPct": 0.03,
-          "avgMddPct": -8.99,
-          "hitRate": 0.5977
+          "n": 268,
+          "avgExcessVsSectorPct": 0.22,
+          "medianExcessVsSectorPct": -1.58,
+          "avgExcessVsSpyPct": 0.21,
+          "avgMddPct": -8.91,
+          "hitRate": 0.5933
         },
         "20": {
-          "n": 156,
-          "avgExcessVsSectorPct": -0.03,
-          "medianExcessVsSectorPct": -2.36,
-          "avgExcessVsSpyPct": -2.9,
-          "avgMddPct": -24.85,
-          "hitRate": 0.6026
+          "n": 163,
+          "avgExcessVsSectorPct": 0.6,
+          "medianExcessVsSectorPct": -1.9,
+          "avgExcessVsSpyPct": -2.07,
+          "avgMddPct": -24.41,
+          "hitRate": 0.589
         },
         "60": {
           "n": 0
@@ -61,18 +61,18 @@ const VERDICT_SCORECARD_DATA = {
       "label": "중립(관찰/눌림 대기/추세 반전 대기)",
       "byHorizon": {
         "5": {
-          "n": 1007,
-          "avgExcessVsSectorPct": -0.79,
+          "n": 1039,
+          "avgExcessVsSectorPct": -0.73,
           "medianExcessVsSectorPct": -0.32,
-          "avgExcessVsSpyPct": -2.03,
-          "avgMddPct": -9.87
+          "avgExcessVsSpyPct": -1.89,
+          "avgMddPct": -9.79
         },
         "20": {
-          "n": 527,
-          "avgExcessVsSectorPct": -2.09,
-          "medianExcessVsSectorPct": -2.6,
-          "avgExcessVsSpyPct": -6.97,
-          "avgMddPct": -23.11
+          "n": 559,
+          "avgExcessVsSectorPct": -1.82,
+          "medianExcessVsSectorPct": -2.25,
+          "avgExcessVsSpyPct": -6.48,
+          "avgMddPct": -22.73
         },
         "60": {
           "n": 0
@@ -117,12 +117,12 @@ const VERDICT_SCORECARD_DATA = {
           "hitRate": 0.7143
         },
         "20": {
-          "n": 20,
-          "avgExcessVsSectorPct": -6.94,
-          "medianExcessVsSectorPct": -7.24,
-          "avgExcessVsSpyPct": -9.97,
-          "avgMddPct": -23.16,
-          "hitRate": 0.8
+          "n": 21,
+          "avgExcessVsSectorPct": -6.58,
+          "medianExcessVsSectorPct": -6.99,
+          "avgExcessVsSpyPct": -9.51,
+          "avgMddPct": -22.47,
+          "hitRate": 0.7619
         },
         "60": {
           "n": 0
@@ -140,11 +140,11 @@ const VERDICT_SCORECARD_DATA = {
           "avgMddPct": -10.32
         },
         "20": {
-          "n": 100,
-          "avgExcessVsSectorPct": -3.73,
-          "medianExcessVsSectorPct": -4.43,
-          "avgExcessVsSpyPct": -8.57,
-          "avgMddPct": -25.26
+          "n": 105,
+          "avgExcessVsSectorPct": -3.48,
+          "medianExcessVsSectorPct": -4.39,
+          "avgExcessVsSpyPct": -8.05,
+          "avgMddPct": -24.74
         },
         "60": {
           "n": 0
@@ -152,16 +152,10 @@ const VERDICT_SCORECARD_DATA = {
       }
     }
   },
-  "totalRowsScored": 1287,
+  "totalRowsScored": 1326,
   "totalChangeDaysScored": 175,
   "perTickerHistory": {
     "NVDA": [
-      {
-        "date": "2026-11-16",
-        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
       {
         "date": "2026-11-17",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
@@ -272,6 +266,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -279,12 +279,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "AAPL": [
       {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "고평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
         "price_label": "고평가",
@@ -394,6 +388,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -401,12 +401,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "GOOGL": [
       {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
         "price_label": "판단 유보(모델 불신)",
@@ -516,6 +510,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "신규 접근 중지",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "신규 접근 중지",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -523,12 +523,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "MSFT": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰 — 보수가 아래(모델 밴드 하단)",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰 — 보수가 아래(모델 밴드 하단)",
         "price_label": "적정",
@@ -638,6 +632,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "눌림 대기",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "눌림 대기",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -645,12 +645,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "AMZN": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
@@ -760,6 +754,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -767,12 +767,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "TSM": [
       {
-        "date": "2026-11-16",
-        "final_tier": "추세 반전 대기",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "눌림 대기",
         "price_label": "저평가",
@@ -882,6 +876,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "눌림 대기",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "눌림 대기",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -889,12 +889,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "AVGO": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "저평가",
@@ -1007,15 +1001,15 @@ const VERDICT_SCORECARD_DATA = {
         "final_tier": "관찰",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
+        "final_tier": "관찰",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
       }
     ],
     "META": [
-      {
-        "date": "2026-11-16",
-        "final_tier": "추세 반전 대기",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
       {
         "date": "2026-11-17",
         "final_tier": "추세 반전 대기",
@@ -1129,15 +1123,15 @@ const VERDICT_SCORECARD_DATA = {
         "final_tier": "분할 축적 검토",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
+        "final_tier": "신규 접근 중지",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "고평가",
-        "excess_vs_sector_20d_pct": null
-      },
       {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
@@ -1248,6 +1242,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "신규 접근 중지",
+        "price_label": "고평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "신규 접근 중지",
         "price_label": "고평가",
         "excess_vs_sector_20d_pct": null
@@ -1255,12 +1255,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "MU": [
       {
-        "date": "2026-11-16",
-        "final_tier": "추세 반전 대기",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "눌림 대기",
         "price_label": "적정",
@@ -1370,6 +1364,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "추세 반전 대기",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "추세 반전 대기",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -1377,12 +1377,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "AMD": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "저평가",
@@ -1492,6 +1486,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "추세 반전 대기",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "추세 반전 대기",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -1499,12 +1499,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "INTC": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "고평가",
@@ -1614,6 +1608,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "고평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "고평가",
         "excess_vs_sector_20d_pct": null
@@ -1621,12 +1621,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "AMAT": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "적정",
@@ -1736,6 +1730,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -1743,12 +1743,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "ORCL": [
       {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
         "price_label": "저평가",
@@ -1858,6 +1852,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "신규 접근 중지",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "신규 접근 중지",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -1865,12 +1865,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "CRM": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "기대 대비 낮음",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "기대 대비 낮음",
@@ -1980,6 +1974,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "기대 대비 낮음",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "기대 대비 낮음",
         "excess_vs_sector_20d_pct": null
@@ -1987,12 +1987,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "PLTR": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "기대와 부합",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "기대와 부합",
@@ -2102,6 +2096,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "기대와 부합",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "기대와 부합",
         "excess_vs_sector_20d_pct": null
@@ -2109,12 +2109,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "QCOM": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "적정",
@@ -2224,6 +2218,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -2231,12 +2231,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "ARM": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "기대 선반영 큼",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "기대 선반영 큼",
@@ -2346,6 +2340,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "기대 선반영 큼",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "기대 선반영 큼",
         "excess_vs_sector_20d_pct": null
@@ -2353,12 +2353,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "MRVL": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
@@ -2468,6 +2462,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -2475,12 +2475,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "ASML": [
       {
-        "date": "2026-11-16",
-        "final_tier": "눌림 대기",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "눌림 대기",
         "price_label": "저평가",
@@ -2590,6 +2584,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -2597,12 +2597,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "LRCX": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "적정",
@@ -2712,6 +2706,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -2719,12 +2719,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "KLAC": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "적정",
@@ -2834,6 +2828,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -2841,12 +2841,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "SNDK": [
       {
-        "date": "2026-11-16",
-        "final_tier": "눌림 대기",
-        "price_label": "판단 유보 - 이익 정점 가능, 이력 부족",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "눌림 대기",
         "price_label": "판단 유보 - 이익 정점 가능, 이력 부족",
@@ -2957,18 +2951,18 @@ const VERDICT_SCORECARD_DATA = {
       {
         "date": "2026-12-14",
         "final_tier": "추세 반전 대기",
+        "price_label": "판단 유보 - 이익 정점 가능, 이력 부족",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
+        "final_tier": "눌림 대기",
         "price_label": "판단 유보 - 이익 정점 가능, 이력 부족",
         "excess_vs_sector_20d_pct": null
       }
     ],
     "WDC": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
@@ -3078,6 +3072,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -3085,12 +3085,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "ANET": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "적정",
@@ -3200,6 +3194,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -3207,12 +3207,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "COHR": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "저평가",
@@ -3322,6 +3316,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -3329,12 +3329,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "LITE": [
       {
-        "date": "2026-11-16",
-        "final_tier": "눌림 대기",
-        "price_label": "판단 유보(모델 불신)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "눌림 대기",
         "price_label": "판단 유보(모델 불신)",
@@ -3444,6 +3438,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "추세 반전 대기",
+        "price_label": "판단 유보(모델 불신)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "추세 반전 대기",
         "price_label": "판단 유보(모델 불신)",
         "excess_vs_sector_20d_pct": null
@@ -3451,12 +3451,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "GEV": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "비교 불가(컨센서스 1·2년차 방향 엇갈림)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "비교 불가(컨센서스 1·2년차 방향 엇갈림)",
@@ -3566,6 +3560,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "비교 불가(컨센서스 1·2년차 방향 엇갈림)",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "비교 불가(컨센서스 1·2년차 방향 엇갈림)",
         "excess_vs_sector_20d_pct": null
@@ -3573,12 +3573,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "CEG": [
       {
-        "date": "2026-11-16",
-        "final_tier": "추세 반전 대기",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "추세 반전 대기",
         "price_label": "적정",
@@ -3688,6 +3682,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "추세 반전 대기",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "추세 반전 대기",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -3695,12 +3695,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "VST": [
       {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
         "price_label": "적정",
@@ -3810,6 +3804,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "신규 접근 중지",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "신규 접근 중지",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -3817,12 +3817,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "ETN": [
       {
-        "date": "2026-11-16",
-        "final_tier": "눌림 대기",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "눌림 대기",
         "price_label": "적정",
@@ -3933,18 +3927,18 @@ const VERDICT_SCORECARD_DATA = {
       {
         "date": "2026-12-14",
         "final_tier": "추세 반전 대기",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
+        "final_tier": "눌림 대기",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
       }
     ],
     "PWR": [
       {
-        "date": "2026-11-16",
-        "final_tier": "추세 반전 대기",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "추세 반전 대기",
         "price_label": "적정",
@@ -4054,6 +4048,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "추세 반전 대기",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "추세 반전 대기",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -4061,12 +4061,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "HUBB": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "적정",
@@ -4176,6 +4170,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -4183,12 +4183,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "VRT": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰",
         "price_label": "저평가",
@@ -4298,6 +4292,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "기대 대비 낮음",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "기대 대비 낮음",
         "excess_vs_sector_20d_pct": null
@@ -4305,12 +4305,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "MOD": [
       {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "적정",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
         "price_label": "적정",
@@ -4420,6 +4414,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "신규 접근 중지",
+        "price_label": "적정",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "신규 접근 중지",
         "price_label": "적정",
         "excess_vs_sector_20d_pct": null
@@ -4427,12 +4427,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "STX": [
       {
-        "date": "2026-11-16",
-        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
-        "price_label": "판단 유보(밴드 넓음)",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(밴드 넓음)",
@@ -4545,15 +4539,15 @@ const VERDICT_SCORECARD_DATA = {
         "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
         "price_label": "판단 유보(밴드 넓음)",
         "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
+        "final_tier": "관찰 — 가격 판단 불가(모델 불신)",
+        "price_label": "판단 유보(밴드 넓음)",
+        "excess_vs_sector_20d_pct": null
       }
     ],
     "EME": [
-      {
-        "date": "2026-11-16",
-        "final_tier": "추세 반전 대기",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
       {
         "date": "2026-11-17",
         "final_tier": "추세 반전 대기",
@@ -4667,15 +4661,15 @@ const VERDICT_SCORECARD_DATA = {
         "final_tier": "추세 반전 대기",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
+        "final_tier": "추세 반전 대기",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
       }
     ],
     "FIX": [
-      {
-        "date": "2026-11-16",
-        "final_tier": "관찰",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
       {
         "date": "2026-11-17",
         "final_tier": "관찰",
@@ -4786,6 +4780,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "관찰",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "관찰",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
@@ -4793,12 +4793,6 @@ const VERDICT_SCORECARD_DATA = {
     ],
     "BE": [
       {
-        "date": "2026-11-16",
-        "final_tier": "신규 접근 중지",
-        "price_label": "저평가",
-        "excess_vs_sector_20d_pct": null
-      },
-      {
         "date": "2026-11-17",
         "final_tier": "신규 접근 중지",
         "price_label": "저평가",
@@ -4908,6 +4902,12 @@ const VERDICT_SCORECARD_DATA = {
       },
       {
         "date": "2026-12-14",
+        "final_tier": "신규 접근 중지",
+        "price_label": "저평가",
+        "excess_vs_sector_20d_pct": null
+      },
+      {
+        "date": "2026-12-15",
         "final_tier": "신규 접근 중지",
         "price_label": "저평가",
         "excess_vs_sector_20d_pct": null
