@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 내부자 거래 정밀 분석
 const INSIDER_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1797513615.8780987,
+  "generatedAt": 1797515592.1491644,
   "records": {
     "QQQ": {
       "ticker": "QQQ",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -23,7 +23,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "SPY": {
       "ticker": "SPY",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -41,7 +41,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 6,
       "exerciseCount": 0,
@@ -146,7 +146,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -223,7 +223,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 55,
       "exerciseCount": 0,
@@ -668,7 +668,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 86,
       "exerciseCount": 0,
@@ -1113,7 +1113,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 36,
       "exerciseCount": 0,
@@ -1561,7 +1561,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -1594,7 +1594,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 2,
       "exerciseCount": 0,
@@ -1655,17 +1655,31 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
-      "saleCount": 6,
+      "saleCount": 7,
       "exerciseCount": 0,
-      "totalSaleValue": 25377259.21,
-      "peopleCount": 1,
+      "totalSaleValue": 25439111.65,
+      "peopleCount": 2,
       "repeatedSellers": [
         "Harris Parker"
       ],
-      "simultaneous": false,
+      "simultaneous": true,
       "transactions": [
+        {
+          "name": "Niles Sabastian",
+          "share": 372,
+          "transactionPrice": 166.27,
+          "transactionDate": "2026-12-14",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001108524-26-000266",
+          "estimatedValue": 61852.44,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "Harris Parker",
           "share": 2875,
@@ -1774,7 +1788,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 98,
       "exerciseCount": 0,
@@ -2219,7 +2233,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 21,
       "exerciseCount": 0,
@@ -2536,18 +2550,32 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
-      "saleCount": 40,
+      "saleCount": 41,
       "exerciseCount": 0,
-      "totalSaleValue": 54985437.35,
-      "peopleCount": 4,
+      "totalSaleValue": 58156362.35,
+      "peopleCount": 5,
       "repeatedSellers": [
         "Su Lisa T",
         "Norrod Forrest Eugene"
       ],
       "simultaneous": true,
       "transactions": [
+        {
+          "name": "GRASBY PAUL DARREN",
+          "share": 7500,
+          "transactionPrice": 422.79,
+          "transactionDate": "2026-12-11",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0000002488-26-000225",
+          "estimatedValue": 3170925.0,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "Hahn Ava",
           "share": 34,
@@ -2953,20 +2981,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Norrod Forrest Eugene",
-          "share": 2400,
-          "transactionPrice": 503.4,
-          "transactionDate": "2026-11-16",
-          "filingDate": "2026-11-17",
-          "code": "S",
-          "filingId": "0000002488-26-000211",
-          "estimatedValue": 1208160.0,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -2978,7 +2992,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 16,
       "exerciseCount": 0,
@@ -3223,7 +3237,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 24,
       "exerciseCount": 0,
@@ -3583,7 +3597,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -3646,7 +3660,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 7,
       "exerciseCount": 0,
@@ -3766,7 +3780,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -3799,7 +3813,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4238,7 +4252,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4256,7 +4270,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -4289,7 +4303,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -4352,15 +4366,29 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
-      "saleCount": 1,
+      "saleCount": 2,
       "exerciseCount": 0,
-      "totalSaleValue": 10731526.28,
-      "peopleCount": 1,
+      "totalSaleValue": 13900451.48,
+      "peopleCount": 2,
       "repeatedSellers": [],
-      "simultaneous": false,
+      "simultaneous": true,
       "transactions": [
+        {
+          "name": "Higgins Bren D.",
+          "share": 22545,
+          "transactionPrice": 140.56,
+          "transactionDate": "2026-12-14",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001193125-26-497462",
+          "estimatedValue": 3168925.2,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "WALLACE RICHARD P",
           "share": 72014,
@@ -4385,7 +4413,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 31,
       "exerciseCount": 0,
@@ -4827,7 +4855,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 12,
       "exerciseCount": 0,
@@ -5017,7 +5045,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 23,
       "exerciseCount": 0,
@@ -5362,12 +5390,12 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
-      "totalSaleValue": 395659122.45,
-      "peopleCount": 7,
+      "totalSaleValue": 395648541.28,
+      "peopleCount": 8,
       "repeatedSellers": [
         "Ullal Jayshree",
         "BECHTOLSHEIM ANDREAS",
@@ -5377,6 +5405,20 @@ const INSIDER_ANALYSIS_DATA = {
       ],
       "simultaneous": true,
       "transactions": [
+        {
+          "name": "Nightingale Todd",
+          "share": 1000,
+          "transactionPrice": 187.33,
+          "transactionDate": "2026-12-11",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001596532-26-000330",
+          "estimatedValue": 187330.0,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "Ullal Jayshree",
           "share": 27412,
@@ -5782,20 +5824,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Ullal Jayshree",
-          "share": 48314,
-          "transactionPrice": 199.2102,
-          "transactionDate": "2026-12-03",
-          "filingDate": "2026-12-07",
-          "code": "S",
-          "filingId": "0001596532-26-000323",
-          "estimatedValue": 9624641.6,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -5807,7 +5835,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 2,
       "exerciseCount": 0,
@@ -6246,7 +6274,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 17,
       "exerciseCount": 0,
@@ -6505,7 +6533,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6513,7 +6541,50 @@ const INSIDER_ANALYSIS_DATA = {
       "peopleCount": 0,
       "repeatedSellers": [],
       "simultaneous": false,
-      "transactions": [],
+      "transactions": [
+        {
+          "name": "ANGEL STEPHEN F",
+          "share": 1008,
+          "transactionPrice": 696.25,
+          "transactionDate": "2026-12-11",
+          "filingDate": "2026-12-15",
+          "code": "P",
+          "filingId": "0001628280-26-079346",
+          "estimatedValue": 701820.0,
+          "transactionKind": "기타",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "ANGEL STEPHEN F",
+          "share": 412,
+          "transactionPrice": 694.25,
+          "transactionDate": "2026-12-11",
+          "filingDate": "2026-12-15",
+          "code": "P",
+          "filingId": "0001628280-26-079346",
+          "estimatedValue": 286031.0,
+          "transactionKind": "기타",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "ANGEL STEPHEN F",
+          "share": 80,
+          "transactionPrice": 690.56,
+          "transactionDate": "2026-12-11",
+          "filingDate": "2026-12-15",
+          "code": "P",
+          "filingId": "0001628280-26-079346",
+          "estimatedValue": 55244.8,
+          "transactionKind": "기타",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        }
+      ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
       "limitations": [
         "Finnhub 거래 응답에는 직책과 전체 보유주식이 없어 공란으로 표시합니다.",
@@ -6523,7 +6594,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6541,7 +6612,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 2,
       "exerciseCount": 0,
@@ -6588,7 +6659,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6677,7 +6748,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6695,15 +6766,30 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1797513615.8780987,
-      "level": "특이 신호 없음",
-      "saleCount": 0,
+      "updatedAt": 1797515592.1491644,
+      "level": "관찰",
+      "saleCount": 1,
       "exerciseCount": 0,
-      "totalSaleValue": 0,
-      "peopleCount": 0,
+      "totalSaleValue": 313017.85,
+      "peopleCount": 1,
       "repeatedSellers": [],
       "simultaneous": false,
-      "transactions": [],
+      "transactions": [
+        {
+          "name": "CARDOSO CARLOS M.",
+          "share": 727,
+          "transactionPrice": 430.561,
+          "transactionDate": "2026-12-14",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001628280-26-079332",
+          "estimatedValue": 313017.85,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        }
+      ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
       "limitations": [
         "Finnhub 거래 응답에는 직책과 전체 보유주식이 없어 공란으로 표시합니다.",
@@ -6713,7 +6799,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -6746,7 +6832,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6764,20 +6850,62 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
-      "totalSaleValue": 40962716.01,
+      "totalSaleValue": 42537362.73,
       "peopleCount": 4,
       "repeatedSellers": [
-        "Romano Gianluca",
         "Morris John Christopher",
+        "Romano Gianluca",
         "MOSLEY WILLIAM D",
         "Lee James CI"
       ],
       "simultaneous": true,
       "transactions": [
+        {
+          "name": "Morris John Christopher",
+          "share": 470,
+          "transactionPrice": 522.2526,
+          "transactionDate": "2026-12-14",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001137789-26-000356",
+          "estimatedValue": 245458.72,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "Romano Gianluca",
+          "share": 910,
+          "transactionPrice": 522.2526,
+          "transactionDate": "2026-12-14",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001137789-26-000353",
+          "estimatedValue": 475249.87,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "MOSLEY WILLIAM D",
+          "share": 1782,
+          "transactionPrice": 522.2526,
+          "transactionDate": "2026-12-14",
+          "filingDate": "2026-12-15",
+          "code": "S",
+          "filingId": "0001137789-26-000352",
+          "estimatedValue": 930654.13,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "Romano Gianluca",
           "share": 825,
@@ -7155,48 +7283,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "MOSLEY WILLIAM D",
-          "share": 840,
-          "transactionPrice": 568.4057,
-          "transactionDate": "2026-12-01",
-          "filingDate": "2026-12-03",
-          "code": "S",
-          "filingId": "0001137789-26-000334",
-          "estimatedValue": 477460.79,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "MOSLEY WILLIAM D",
-          "share": 847,
-          "transactionPrice": 566.9121,
-          "transactionDate": "2026-12-01",
-          "filingDate": "2026-12-03",
-          "code": "S",
-          "filingId": "0001137789-26-000334",
-          "estimatedValue": 480174.55,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "MOSLEY WILLIAM D",
-          "share": 953,
-          "transactionPrice": 565.6347,
-          "transactionDate": "2026-12-01",
-          "filingDate": "2026-12-03",
-          "code": "S",
-          "filingId": "0001137789-26-000334",
-          "estimatedValue": 539049.87,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -7208,7 +7294,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7226,7 +7312,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -7303,7 +7389,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1797513615.8780987,
+      "updatedAt": 1797515592.1491644,
       "level": "주의",
       "saleCount": 6,
       "exerciseCount": 0,
