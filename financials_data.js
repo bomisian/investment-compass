@@ -1235,11 +1235,11 @@ const FINANCIALS_DATA = {
       },
       {
         "period": "Q2'26",
-        "revenue": 119796000000,
+        "revenue": 119796000000.0,
         "netIncome": 112107000000,
-        "opIncome": 40770000000,
-        "eps": 9.11,
+        "opIncome": 40770000000.0,
         "endDate": "2026-06-30",
+        "eps": 9.11,
         "ocf": 39069000000,
         "capex": -44924000000,
         "fcf": -5855000000,
@@ -1255,11 +1255,11 @@ const FINANCIALS_DATA = {
       },
       {
         "period": "Q3'26",
-        "revenue": 127577000000,
+        "revenue": 127577000000.0,
         "netIncome": 26170000000,
-        "opIncome": 40576000000,
-        "eps": 2.12,
+        "opIncome": 40576000000.0,
         "endDate": "2026-09-30",
+        "eps": 2.12,
         "ocf": 42290000000,
         "capex": -51355000000,
         "fcf": -9065000000,
@@ -1278,8 +1278,8 @@ const FINANCIALS_DATA = {
     "_source": "Finnhub SEC financials-reported",
     "_annual_verified_source": "SEC Company Facts",
     "_quarterly_verified_source": "SEC Company Facts",
-    "_fetched_at": 1796922672.2754853,
-    "_updated_label": "2026-12-11 02:11",
+    "_fetched_at": 1797528103.594161,
+    "_updated_label": "2026-12-18 02:21",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -1341,7 +1341,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797480636.621354,
+    "_yahoo_verified_at": 1797528116.6612384,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "MSFT": {
@@ -5961,16 +5961,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797526103.6423666,
-    "_updated_label": "2026-12-18 01:48"
+    "_fetched_at": 1797528103.594161,
+    "_updated_label": "2026-12-18 02:21"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797526103.6423666,
-    "_updated_label": "2026-12-18 01:48"
+    "_fetched_at": 1797528103.594161,
+    "_updated_label": "2026-12-18 02:21"
   },
   "ORCL": {
     "annual": [
@@ -12704,7 +12704,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797438709.1691475,
+    "_yahoo_verified_at": 1797528116.6612384,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CEG": {
@@ -15088,7 +15088,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797438709.1691475,
+    "_yahoo_verified_at": 1797528116.6612384,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VRT": {
