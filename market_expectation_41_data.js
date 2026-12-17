@@ -128,11 +128,11 @@ const MARKET_EXPECTATION_41 = {
       "stale_consensus_warning": false,
       "price_as_of_mismatch": false,
       "composite_hidden": false,
-      "composite_internal_ref": 0.7789,
+      "composite_internal_ref": 1.0,
       "support_summary": [
         "Q4 FY2026 AI반도체 매출 가이던스 $21.7B, +236% YoY (공식 가이던스)",
-        "총매출 $29,591M, +86% YoY (반도체솔루션 $20,839M +127%, AI반도체 $16,700M +221%)",
-        "비GAAP 영업이익 $20,095M, +92% YoY (비GAAP 영업마진 약 68%); GAAP 영업이익 $15,955M"
+        "[자동] Q4'26 매출 $35.44B, 전년 동기 대비 +96.7%",
+        "[자동] Q4'26 영업이익 $19.44B, 전년 동기 대비 +158.9%"
       ],
       "caution_summary": [
         "반대방향 A/B급 증거 없음(RPO·고객별 매출집중도 등 구체 수치는 2차 소스에서만 확인돼 counter_evidence로만 기록 — 참고용)"
@@ -144,15 +144,10 @@ const MARKET_EXPECTATION_41 = {
         "RPO·고객별 매출집중도가 공식 1차 문서(10-Q/실적콜 원문)로 확인되는 경우",
         "AI반도체 매출 성장률이 다음 분기 가이던스 대비 둔화되는 경우"
       ],
-      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 1건(2026-08-02 분기)",
-      "evidence_auto_count": 1,
+      "source_file": "수동 근거 2026-10-07 기준 + 자동 재무 근거 4건(2026-11-01 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-07",
-      "stale_financial_axes": [
-        "매출",
-        "이익",
-        "현금전환",
-        "CAPEX"
-      ],
+      "stale_financial_axes": [],
       "primary_etf": "SMH",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -2.96,
