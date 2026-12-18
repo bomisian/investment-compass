@@ -627,9 +627,9 @@ const MARKET_EXPECTATION_41 = {
       "composite_hidden": false,
       "composite_internal_ref": 1.0,
       "support_summary": [
-        "FQ4 FY2026 총매출 $54,229M, +379% YoY(+30.8% QoQ); FY2026 연간 $133,188M, +256% YoY",
-        "FQ4 FY2026 GAAP 영업이익 $43,751M(마진 80.7%); FY2026 연간 GAAP 영업이익 $99,340M(마진 74.6%, 전년 26.1%)",
-        "FQ4 FY2026 OCF $43,973M(+73% QoQ); FY2026 연간 OCF $89,675M, +412% YoY"
+        "총부채 $5,179M에 비해 현금+투자자산 $73,480M — 순현금 약 $68.3B의 매우 강한 재무구조",
+        "CEO Sanjay Mehrotra(공식 발표문): \"AI가 Super Intelligence로 진화하고 있고, 메모리가 이 지능과 고객 플랫폼의 경쟁력을 높인다\"; FQ1 FY2027 매출 가이던스 $61.5B±$1.5B(추가 성장 시사)",
+        "[자동] Q4'26 매출 $63.61B, 전년 동기 대비 +366.3%"
       ],
       "caution_summary": [
         "반대방향 A/B급 증거 없음(증가폭이 역사적으로 이례적인 수준이라 사이클 정점·되돌림 리스크는 counter_evidence로만 기록 — 참고용)"
@@ -641,8 +641,8 @@ const MARKET_EXPECTATION_41 = {
         "HBM/DRAM/NAND 가격이 둔화·반전되는 경우",
         "분석가 목표가 분산이 좁아지며 컨센서스가 수렴하는 경우"
       ],
-      "source_file": "수동 근거 2026-10-20 기준 + 자동 재무 근거 0건",
-      "evidence_auto_count": 0,
+      "source_file": "수동 근거 2026-10-20 기준 + 자동 재무 근거 4건(2026-12-03 분기)",
+      "evidence_auto_count": 4,
       "evidence_manual_as_of": "2026-10-20",
       "stale_financial_axes": [],
       "primary_etf": "SMH",
