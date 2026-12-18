@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+      "datetime": 1797635646,
+      "headlineKo": "짐 크레이머의 투자 가이드: 모든 투자자가 배워야 할 두 가지 교훈",
+      "summaryKo": "CNBC의 Jim Cramer는 수십 년 동안 월스트리트에서 배운 두 가지 교훈을 공유했습니다."
+    },
+    {
       "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
       "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797613790,
       "headlineKo": "상원 청문회 이후 상무를 떠나는 Lutnick의 예측 시장 확률은 하락",
       "summaryKo": "국회의원들은 미국의 칩 수출 통제와 관련해 하워드 루트닉 상무장관을 심문했습니다. 도널드 트럼프 대통령은 루트닉이 자신을 잘 방어했다고 말했습니다."
-    },
-    {
-      "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
-      "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-      "datetime": 1797613155,
-      "headlineKo": "목요일의 놀라운 랠리 이후에도 여전히 과매도 상태인 시장에서 우리는 다시 매수하고 있습니다.",
-      "summaryKo": "화요일에 시장이 과매도 상태에 빠졌을 때 우리는 처음으로 돈을 투자하기 시작했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797632597.6142294,
+  "_news_last_success_at": 1797636902.9053872,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797632588.7383056,
-  "_updated_label": "2026-12-19 07:23",
-  "_last_attempt_at": 1797632588.7383056,
-  "_last_success_at": 1797632588.7383056,
+  "_fetched_at": 1797636882.40421,
+  "_updated_label": "2026-12-19 08:35",
+  "_last_attempt_at": 1797636882.40421,
+  "_last_success_at": 1797636882.40421,
   "_collection_status": "ok",
   "_collection_errors": []
 };
