@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
     },
     {
+      "headline": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
+      "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+      "datetime": 1797698316,
+      "headlineKo": "가자지구의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터 통신",
+      "summaryKo": "가자의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터"
+    },
+    {
       "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
       "summary": "Nvidia board consulted US national security officials before Huang's return Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797671863,
       "headlineKo": "미 재무부, 6개 회사와 9개 유조선에 대한 제재 해제 - Reuters",
       "summaryKo": "미 재무부, 6개 기업과 9개 유조선에 대한 제재 해제 - 최신"
-    },
-    {
-      "headline": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say - Reuters",
-      "summary": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
-      "datetime": 1797669380,
-      "headlineKo": "러시아 남부에서 드론 공격으로 3명이 부상하고 기업에서 화재가 발생했다고 당국이 밝혔습니다.",
-      "summaryKo": "러시아 남부에서 드론 공격으로 3명이 부상하고 기업에서 화재가 발생했다고 당국이 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797706681.3700528,
+  "_news_last_success_at": 1797710495.6072032,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797706669.6484735,
-  "_updated_label": "2026-12-20 03:58",
-  "_last_attempt_at": 1797706669.6484735,
-  "_last_success_at": 1797706669.6484735,
+  "_fetched_at": 1797710487.1893783,
+  "_updated_label": "2026-12-20 05:02",
+  "_last_attempt_at": 1797710487.1893783,
+  "_last_success_at": 1797710487.1893783,
   "_collection_status": "ok",
   "_collection_errors": []
 };
