@@ -7,19 +7,19 @@ const MARKET_DATA = {
       "prevClose": 20.3799991607666,
       "changeAbs": -2.989999771118164,
       "changePct": -14.671245801001762,
-      "pctRank": 46.97933227344992,
+      "pctRank": 46.93227091633466,
       "min5y": 11.859999656677246,
       "max5y": 52.33000183105469,
       "high1y": 35.88999938964844,
       "drawdown1y": -51.54639262918421,
-      "ma20": 22.9229998588562,
-      "ma60": 20.385999965667725,
-      "chg1m": -11.05000114440918,
-      "chg3m": 3.179999351501465,
-      "chg1mPct": -38.85373043919786,
-      "chg3mPct": 22.378601991306866,
+      "ma20": 23.377499866485596,
+      "ma60": 20.1871666431427,
+      "chg1m": -7.170000076293945,
+      "chg3m": 2.5199995040893555,
+      "chg1mPct": -29.193812020381603,
+      "chg3mPct": 16.946869693903892,
       "lastDate": "2026-12-18",
-      "bars": 1258,
+      "bars": 1255,
       "symbol": "^VIX",
       "label": "VIX (공포지수)",
       "unit": "",
@@ -255,15 +255,6 @@ const MARKET_DATA = {
       "summaryKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다."
     },
     {
-      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-      "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-      "datetime": 1797625420,
-      "headlineKo": "중동 유조선 공격으로 석유 주간 상승세 - Reuters",
-      "summaryKo": "중동 유조선 공격으로 석유 주간 상승 예정 Reuters"
-    },
-    {
       "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
       "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
       "source": "Reuters",
@@ -318,6 +309,15 @@ const MARKET_DATA = {
       "summaryKo": "미국, 석유 및 석유화학 제품 거래를 겨냥한 이란 관련 제재 발표 - 로이터"
     },
     {
+      "headline": "Iran investigates shooting that killed four at Friday prayers - Reuters",
+      "summary": "Iran investigates shooting that killed four at Friday prayers Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
+      "datetime": 1797615403,
+      "headlineKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터",
+      "summaryKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터"
+    },
+    {
       "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
       "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
       "source": "CNBC",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797648299.2261431,
+  "_news_last_success_at": 1797652103.6805668,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797648291.8918514,
-  "_updated_label": "2026-12-19 11:45",
-  "_last_attempt_at": 1797648291.8918514,
-  "_last_success_at": 1797648291.8918514,
+  "_fetched_at": 1797652095.3987205,
+  "_updated_label": "2026-12-19 12:48",
+  "_last_attempt_at": 1797652095.3987205,
+  "_last_success_at": 1797652095.3987205,
   "_collection_status": "ok",
   "_collection_errors": []
 };
