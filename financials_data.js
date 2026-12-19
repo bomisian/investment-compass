@@ -5571,15 +5571,15 @@ const FINANCIALS_DATA = {
       },
       {
         "period": "2026",
-        "revenue": 34446000000,
-        "netIncome": 10088000000,
-        "opIncome": 11087000000,
+        "revenue": 34446000000.0,
+        "netIncome": 10088000000.0,
+        "opIncome": 11087000000.0,
         "eps": 12.62,
         "ocf": 8868000000,
         "capex": -2672000000,
         "fcf": 6196000000,
-        "_fcfIsProxy": true,
-        "endDate": "2026-10-25"
+        "endDate": "2026-10-25",
+        "_fcfIsProxy": true
       }
     ],
     "quarterly": [
@@ -5784,7 +5784,6 @@ const FINANCIALS_DATA = {
     ],
     "_currency": "USD",
     "_source": "Finnhub SEC financials-reported",
-    "_annual_verified_source": "SEC Company Facts",
     "_quarterly_verified_source": "SEC Company Facts",
     "sharesOutstanding": [
       {
@@ -5885,8 +5884,8 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1797032957.5054991,
-    "_updated_label": "2026-12-12 08:49",
+    "_fetched_at": 1797638794.7962866,
+    "_updated_label": "2026-12-19 09:06",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -5953,7 +5952,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797594843.292211,
+    "_yahoo_verified_at": 1797638808.9066558,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "QQQ": {
@@ -5961,16 +5960,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797636353.4876926,
-    "_updated_label": "2026-12-19 08:25"
+    "_fetched_at": 1797638794.7962866,
+    "_updated_label": "2026-12-19 09:06"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797636353.4876926,
-    "_updated_label": "2026-12-19 08:25"
+    "_fetched_at": 1797638794.7962866,
+    "_updated_label": "2026-12-19 09:06"
   },
   "ORCL": {
     "annual": [
