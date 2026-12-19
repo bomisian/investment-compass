@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1797706669.3978531,
+  "generatedAt": 1797708607.765757,
   "records": {
     "AAPL": [
       {
@@ -44060,6 +44060,23 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "MU": [
       {
+        "changedAt": 1797708607.765757,
+        "dataAsOf": 1797701580,
+        "changes": [
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 3.6,
+            "after": 4.13
+          }
+        ],
+        "cause": "AI 서버 메모리 수요와 가격 강세",
+        "newsHeadline": "Meta의 새로운 AI 비디오 도구는 Meta 주식 투자자에게 신호를 보냅니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=20cf8cfc1dc52c4da3a8bb6efbce3a5162ef31007ed6813bc633df4e33fa452e",
+        "eventId": "b8b6f686f3a4264cee43",
+        "fingerprint": "{\"changes\": [{\"after\": 4.13, \"before\": 3.6, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"b8b6f686f3a4264cee43\"}"
+      },
+      {
         "changedAt": 1797706669.3978531,
         "dataAsOf": 1797701580,
         "changes": [
@@ -45475,23 +45492,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=e8ed0fc146db752869efcd6e65ad9a94066caa2bbfcafcc545b25780435fe870",
         "eventId": "62ede2cac6146f4c37f6",
         "fingerprint": "{\"changes\": [{\"after\": -0.35, \"before\": -0.87, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": -1.75, \"before\": -3.32, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}], \"eventId\": \"62ede2cac6146f4c37f6\"}"
-      },
-      {
-        "changedAt": 1795818133.9566283,
-        "dataAsOf": 1795807487,
-        "changes": [
-          {
-            "key": "businessRisk",
-            "label": "사업 리스크",
-            "before": -2.97,
-            "after": -3.32
-          }
-        ],
-        "cause": "회사 실적과의 연결고리 확인",
-        "newsHeadline": "칩 반등으로 2027년 메모리 공급 부족을 충족하면서 마이크론 주가 4.29% 상승",
-        "newsUrl": "https://finnhub.io/api/news?id=20e73f7fc5269787b22c8c103ae0cd47e5ef692512023efe37d4c3ebb43a401a",
-        "eventId": "8718657958c434af4a01",
-        "fingerprint": "{\"changes\": [{\"after\": -3.32, \"before\": -2.97, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}], \"eventId\": \"8718657958c434af4a01\"}"
       }
     ],
     "NVDA": [
