@@ -35,7 +35,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "SPY": {
     "ticker": "SPY",
@@ -69,7 +69,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -103,7 +103,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -137,7 +137,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "AMZN": {
     "ticker": "AMZN",
@@ -171,7 +171,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "META": {
     "ticker": "META",
@@ -205,7 +205,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -239,7 +239,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "TSLA": {
     "ticker": "TSLA",
@@ -273,7 +273,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "ORCL": {
     "ticker": "ORCL",
@@ -307,7 +307,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "CRM": {
     "ticker": "CRM",
@@ -341,7 +341,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "PLTR": {
     "ticker": "PLTR",
@@ -375,7 +375,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -409,7 +409,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "AMD": {
     "ticker": "AMD",
@@ -443,7 +443,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "AVGO": {
     "ticker": "AVGO",
@@ -477,7 +477,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "QCOM": {
     "ticker": "QCOM",
@@ -511,7 +511,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "ARM": {
     "ticker": "ARM",
@@ -545,7 +545,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "MRVL": {
     "ticker": "MRVL",
@@ -579,7 +579,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "INTC": {
     "ticker": "INTC",
@@ -613,7 +613,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "TSM": {
     "ticker": "TSM",
@@ -647,7 +647,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "ASML": {
     "ticker": "ASML",
@@ -681,7 +681,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "AMAT": {
     "ticker": "AMAT",
@@ -715,7 +715,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "LRCX": {
     "ticker": "LRCX",
@@ -749,7 +749,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "KLAC": {
     "ticker": "KLAC",
@@ -783,7 +783,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "MU": {
     "ticker": "MU",
@@ -817,7 +817,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "SNDK": {
     "ticker": "SNDK",
@@ -851,7 +851,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "WDC": {
     "ticker": "WDC",
@@ -885,7 +885,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "ANET": {
     "ticker": "ANET",
@@ -919,7 +919,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "COHR": {
     "ticker": "COHR",
@@ -953,7 +953,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "LITE": {
     "ticker": "LITE",
@@ -987,7 +987,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "GEV": {
     "ticker": "GEV",
@@ -1021,7 +1021,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "CEG": {
     "ticker": "CEG",
@@ -1055,7 +1055,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "VST": {
     "ticker": "VST",
@@ -1089,7 +1089,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "ETN": {
     "ticker": "ETN",
@@ -1123,7 +1123,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "PWR": {
     "ticker": "PWR",
@@ -1154,8 +1154,8 @@ const SIGMA_DATA = {
     "lower2Sigma": null,
     "upper2Sigma": null,
     "unavailableReason": "이 종목은 주간(위클리) 옵션이 상장되어 있지 않아 계산할 수 없어요(구조적 한계)",
-    "_fetched_at": 1797648327.5105605,
-    "_updated_label": "2026-12-19 11:45"
+    "_fetched_at": 1797664059.8896425,
+    "_updated_label": "2026-12-19 16:07"
   },
   "HUBB": {
     "ticker": "HUBB",
@@ -1186,8 +1186,8 @@ const SIGMA_DATA = {
     "lower2Sigma": null,
     "upper2Sigma": null,
     "unavailableReason": "이 종목은 주간(위클리) 옵션이 상장되어 있지 않아 계산할 수 없어요(구조적 한계)",
-    "_fetched_at": 1797648327.5105605,
-    "_updated_label": "2026-12-19 11:45"
+    "_fetched_at": 1797664059.8896425,
+    "_updated_label": "2026-12-19 16:07"
   },
   "VRT": {
     "ticker": "VRT",
@@ -1221,39 +1221,41 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "MOD": {
     "ticker": "MOD",
     "currentPrice": 252.0,
     "anchorPrice": 252.0,
     "anchorDate": "2026-12-18",
-    "impliedVolatility": null,
-    "sigmaMove": null,
-    "sigmaScore": null,
-    "zScore": null,
+    "impliedVolatility": 0.1938557177734375,
+    "sigmaMove": 6.263374052283738,
+    "sigmaScore": 0.0,
+    "zScore": 0.0,
     "previousSigmaScore": null,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
-    "expirationDays": null,
-    "expirationDate": null,
+    "expirationDays": 6,
+    "expirationDate": "2026-12-24",
     "bandWindowStart": "2026-12-18",
-    "bandWindowEnd": null,
-    "ivAsOf": null,
+    "bandWindowEnd": "2026-12-24",
+    "ivAsOf": "2026-12-19T05:59",
     "source": "Yahoo option chain",
-    "qualityStatus": "unavailable",
-    "qualityDetail": "유효한 ATM 주변 콜·풋 양방향 호가를 확보하지 못했습니다.",
-    "status": "unavailable",
-    "sigmaFactor": null,
-    "lower1Sigma": null,
-    "upper1Sigma": null,
-    "lower1_5Sigma": null,
-    "upper1_5Sigma": null,
-    "lower2Sigma": null,
-    "upper2Sigma": null,
-    "unavailableReason": "옵션 IV 품질 기준 미충족",
-    "_fetched_at": 1797648327.5105605,
-    "_updated_label": "2026-12-19 11:45"
+    "qualityStatus": "medium",
+    "qualityDetail": "ATM 주변 콜·풋 유효 호가 IV 중앙값 · 콜 1 / 풋 1",
+    "status": "정상",
+    "sigmaFactor": 0.0,
+    "lower1Sigma": 245.73662594771625,
+    "upper1Sigma": 258.2633740522837,
+    "lower1_5Sigma": 242.6049389215744,
+    "upper1_5Sigma": 261.3950610784256,
+    "lower2Sigma": 239.47325189543253,
+    "upper2Sigma": 264.5267481045675,
+    "bandFrozenAt": "2026-12-19T16:07",
+    "captureTiming": "after_anchor",
+    "optionSampleCount": 2,
+    "_fetched_at": 1797664059.8896425,
+    "_updated_label": "2026-12-19 16:07"
   },
   "STX": {
     "ticker": "STX",
@@ -1287,7 +1289,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "EME": {
     "ticker": "EME",
@@ -1318,8 +1320,8 @@ const SIGMA_DATA = {
     "lower2Sigma": null,
     "upper2Sigma": null,
     "unavailableReason": "이 종목은 주간(위클리) 옵션이 상장되어 있지 않아 계산할 수 없어요(구조적 한계)",
-    "_fetched_at": 1797648327.5105605,
-    "_updated_label": "2026-12-19 11:45"
+    "_fetched_at": 1797664059.8896425,
+    "_updated_label": "2026-12-19 16:07"
   },
   "FIX": {
     "ticker": "FIX",
@@ -1350,8 +1352,8 @@ const SIGMA_DATA = {
     "lower2Sigma": null,
     "upper2Sigma": null,
     "unavailableReason": "이 종목은 주간(위클리) 옵션이 상장되어 있지 않아 계산할 수 없어요(구조적 한계)",
-    "_fetched_at": 1797648327.5105605,
-    "_updated_label": "2026-12-19 11:45"
+    "_fetched_at": 1797664059.8896425,
+    "_updated_label": "2026-12-19 16:07"
   },
   "SOXX": {
     "ticker": "SOXX",
@@ -1385,7 +1387,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   },
   "BE": {
     "ticker": "BE",
@@ -1419,6 +1421,6 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-19 15:33"
+    "_updated_label": "2026-12-19 16:07"
   }
 };

@@ -255,6 +255,15 @@ const MARKET_DATA = {
       "summaryKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다."
     },
     {
+      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+      "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "datetime": 1797625420,
+      "headlineKo": "중동 유조선 공격으로 석유 주간 상승세 - Reuters",
+      "summaryKo": "중동 유조선 공격으로 석유 주간 상승 예정 Reuters"
+    },
+    {
       "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
       "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797615223,
       "headlineKo": "8개국, 베를린 회담 후 상업용 선박에 대한 공격 중단 촉구 - 로이터 통신",
       "summaryKo": "8개국, 베를린 회담 후 상업용 선박에 대한 공격 중단 촉구 Reuters"
-    },
-    {
-      "headline": "Notable deaths of 2026 - Reuters",
-      "summary": "Notable deaths of 2026 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUW5xcVV3THY0dG9xLVZwR0ZQaXBlV0U1Mm1wY2VVaHBYQktNU2xHdzhWRWpKZ0I3dXFNMHFFX3UtRDBDTmhJc1dTM1VwTFRsLU1OelFKcElpbjAzdXhJZndNSC1OZmxMc3J6SHkta29nZw?oc=5",
-      "datetime": 1797614141,
-      "headlineKo": "2026년 주목할만한 죽음 - 로이터",
-      "summaryKo": "2026년 주목할만한 죽음 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797660081.2455802,
+  "_news_last_success_at": 1797664032.1448262,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797660073.7308714,
-  "_updated_label": "2026-12-19 15:01",
-  "_last_attempt_at": 1797660073.7308714,
-  "_last_success_at": 1797660073.7308714,
+  "_fetched_at": 1797664023.9547799,
+  "_updated_label": "2026-12-19 16:07",
+  "_last_attempt_at": 1797664023.9547799,
+  "_last_success_at": 1797664023.9547799,
   "_collection_status": "ok",
   "_collection_errors": []
 };
