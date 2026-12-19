@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "datetime": 1797685201,
+      "headlineKo": "연 44,000달러를 버는 우편배달원, TikTok 스타가 되고 싶은 사람: '만족스러운 삶을 만들 기회가 있다면 최선을 다하고 싶습니다'",
+      "summaryKo": "Katrina Richardson은 USPS 우편배달부로 일하며 부업으로 콘텐츠를 제작하여 돈을 벌고 있습니다."
+    },
+    {
+      "headline": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+      "summary": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+      "datetime": 1797683426,
+      "headlineKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다.",
+      "summaryKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다."
+    },
+    {
+      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "datetime": 1797681434,
+      "headlineKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 말했습니다."
+    },
+    {
       "headline": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
       "summary": "US Treasury lifts sanctions on six companies and nine tankers Reuters",
       "source": "Reuters",
@@ -244,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1797671863,
       "headlineKo": "미 재무부, 6개 회사와 9개 유조선에 대한 제재 해제 - Reuters",
       "summaryKo": "미 재무부, 6개 기업과 9개 유조선에 대한 제재 해제 - 최신"
+    },
+    {
+      "headline": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say - Reuters",
+      "summary": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+      "datetime": 1797669380,
+      "headlineKo": "러시아 남부에서 드론 공격으로 3명이 부상하고 기업에서 화재가 발생했다고 당국이 밝혔습니다.",
+      "summaryKo": "러시아 남부에서 드론 공격으로 3명이 부상하고 기업에서 화재가 발생했다고 당국이 밝혔습니다."
     },
     {
       "headline": "India watchdog proposes social media curbs, not ban, for children - Reuters",
@@ -273,6 +309,24 @@ const MARKET_DATA = {
       "summaryKo": "FAA, 레이더 중단으로 로스앤젤레스 공항에 지상 정지 명령 - 최신"
     },
     {
+      "headline": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
+      "summary": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+      "datetime": 1797640453,
+      "headlineKo": "트럼프, 베센트와 루트닉이 중국 칩 수출 분쟁 '정리' - 로이터 통신",
+      "summaryKo": "트럼프는 Bessent와 Lutnick이 중국 칩 수출 분쟁을 '정리'했다고 말했습니다 - 최신"
+    },
+    {
+      "headline": "Russia accuses Ukraine of Black Sea escalation - Reuters",
+      "summary": "Russia accuses Ukraine of Black Sea escalation Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+      "datetime": 1797640423,
+      "headlineKo": "러시아, 우크라이나 흑해 고조 주장 - 로이터",
+      "summaryKo": "러시아, 우크라이나가 흑해 확대를 비난 - 최신"
+    },
+    {
       "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
       "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
       "source": "CNBC",
@@ -289,72 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797634486,
       "headlineKo": "트럼프는 Hassett가 보고서를 준비하는 동안 Fed의 Cook이 퇴출되기를 원한다고 말했습니다 - Reuters",
       "summaryKo": "트럼프는 Hassett가 보고서를 준비하면서 Fed의 Cook을 원한다고 말했습니다."
-    },
-    {
-      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-      "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-      "datetime": 1797629607,
-      "headlineKo": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설을 표적으로 삼았다 - 로이터 통신",
-      "summaryKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다."
-    },
-    {
-      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-      "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-      "datetime": 1797625420,
-      "headlineKo": "중동 유조선 공격으로 석유 주간 상승세 - Reuters",
-      "summaryKo": "중동 유조선 공격으로 석유 주간 상승 예정 Reuters"
-    },
-    {
-      "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-      "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-      "datetime": 1797624258,
-      "headlineKo": "이라크 민병대, 총리를 무시하고 무기 압수 거부 - 로이터 통신",
-      "summaryKo": "이라크 민병대는 무기 압수를 거부하고 총리를 무시했습니다."
-    },
-    {
-      "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
-      "summary": "UN Security Council backs phased UNIFIL exit from Lebanon Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
-      "datetime": 1797622650,
-      "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
-      "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
-    },
-    {
-      "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "datetime": 1797622291,
-      "headlineKo": "또 다른 인기 IPO가 Nasdaq 100에 빠르게 진입했습니다. 게다가 Micron은 AI 식품 사슬을 끌어올렸습니다.",
-      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next",
-      "summary": "Is the bottom in for bank stocks? One can only hope.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-      "datetime": 1797620240,
-      "headlineKo": "은행 주식은 멍든 매도 이후 삶의 징후를 보여줍니다. 무슨 일이 일어났고 다음은 어떻게 되나요?",
-      "summaryKo": "은행주가 바닥인가? 희망할 수 밖에 없습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797683279.3993866,
+  "_news_last_success_at": 1797687077.3386323,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797683268.483271,
-  "_updated_label": "2026-12-19 21:28",
-  "_last_attempt_at": 1797683268.483271,
-  "_last_success_at": 1797683268.483271,
+  "_fetched_at": 1797687064.2929015,
+  "_updated_label": "2026-12-19 22:31",
+  "_last_attempt_at": 1797687064.2929015,
+  "_last_success_at": 1797687064.2929015,
   "_collection_status": "ok",
   "_collection_errors": []
 };
