@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "datetime": 1797694201,
+      "headlineKo": "전문가는 친구의 큰 성과에 대해 이상한 느낌이 든다면 나쁜 사람이 아니라고 말합니다. 대처 방법은 다음과 같습니다.",
+      "summaryKo": "우정 전문가 Anna Goldfarb가 친구의 성공에 대한 복잡한 감정을 헤쳐나가는 방법에 대한 최선의 조언을 공유합니다."
+    },
+    {
+      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "datetime": 1797693988,
+      "headlineKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 밝혔습니다 - 로이터 통신",
+      "summaryKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 말했습니다."
+    },
+    {
+      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "datetime": 1797689855,
+      "headlineKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다.",
+      "summaryKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다."
+    },
+    {
       "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
       "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
       "source": "CNBC",
@@ -262,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1797683426,
       "headlineKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다.",
       "summaryKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다."
-    },
-    {
-      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "datetime": 1797681434,
-      "headlineKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 말했습니다."
     },
     {
       "headline": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797640453,
       "headlineKo": "트럼프, 베센트와 루트닉이 중국 칩 수출 분쟁 '정리' - 로이터 통신",
       "summaryKo": "트럼프는 Bessent와 Lutnick이 중국 칩 수출 분쟁을 '정리'했다고 말했습니다 - 최신"
-    },
-    {
-      "headline": "Russia accuses Ukraine of Black Sea escalation - Reuters",
-      "summary": "Russia accuses Ukraine of Black Sea escalation Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
-      "datetime": 1797640423,
-      "headlineKo": "러시아, 우크라이나 흑해 고조 주장 - 로이터",
-      "summaryKo": "러시아, 우크라이나가 흑해 확대를 비난 - 최신"
-    },
-    {
-      "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "datetime": 1797635646,
-      "headlineKo": "짐 크레이머의 투자 가이드: 모든 투자자가 배워야 할 두 가지 교훈",
-      "summaryKo": "CNBC의 Jim Cramer는 수십 년 동안 월스트리트에서 배운 두 가지 교훈을 공유했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797694768.9729302,
+  "_news_last_success_at": 1797698575.5905793,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797694760.8321066,
-  "_updated_label": "2026-12-20 00:39",
-  "_last_attempt_at": 1797694760.8321066,
-  "_last_success_at": 1797694760.8321066,
+  "_fetched_at": 1797698566.761799,
+  "_updated_label": "2026-12-20 01:43",
+  "_last_attempt_at": 1797698566.761799,
+  "_last_success_at": 1797698566.761799,
   "_collection_status": "ok",
   "_collection_errors": []
 };
