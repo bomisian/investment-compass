@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+      "summary": "US Treasury lifts sanctions on six companies and nine tankers Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+      "datetime": 1797671863,
+      "headlineKo": "미 재무부, 6개 회사와 9개 유조선에 대한 제재 해제 - Reuters",
+      "summaryKo": "미 재무부, 6개 기업과 9개 유조선에 대한 제재 해제 - 최신"
+    },
+    {
+      "headline": "India watchdog proposes social media curbs, not ban, for children - Reuters",
+      "summary": "India watchdog proposes social media curbs, not ban, for children Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+      "datetime": 1797668872,
+      "headlineKo": "인도 감시단체, 어린이를 위한 소셜미디어 금지가 아닌 억제 제안 - 로이터 통신",
+      "summaryKo": "인도 감시단체, 어린이를 위한 소셜미디어 금지가 아닌 억제 제안 - 최신"
+    },
+    {
       "headline": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
       "summary": "Trump administration moves to send Israel $7 billion in arms, NY Times reports Reuters",
       "source": "Reuters",
@@ -246,6 +264,15 @@ const MARKET_DATA = {
       "summaryKo": "트럼프 행정부가 이스라엘에 70억 달러의 무기를 보낼 계획이라고 뉴욕타임스가 보도했습니다."
     },
     {
+      "headline": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
+      "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+      "datetime": 1797647683,
+      "headlineKo": "FAA, 레이더 중단으로 로스앤젤레스 공항 지상 정지 명령 - 로이터",
+      "summaryKo": "FAA, 레이더 중단으로 로스앤젤레스 공항에 지상 정지 명령 - 최신"
+    },
+    {
       "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
       "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
       "source": "CNBC",
@@ -253,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797635646,
       "headlineKo": "짐 크레이머의 투자 가이드: 모든 투자자가 배워야 할 두 가지 교훈",
       "summaryKo": "CNBC의 Jim Cramer는 수십 년 동안 월스트리트에서 배운 두 가지 교훈을 공유했습니다."
+    },
+    {
+      "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
+      "summary": "Trump says he wants Fed's Cook out, as Hassett prepares report Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
+      "datetime": 1797634486,
+      "headlineKo": "트럼프는 Hassett가 보고서를 준비하는 동안 Fed의 Cook이 퇴출되기를 원한다고 말했습니다 - Reuters",
+      "summaryKo": "트럼프는 Hassett가 보고서를 준비하면서 Fed의 Cook을 원한다고 말했습니다."
     },
     {
       "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797620240,
       "headlineKo": "은행 주식은 멍든 매도 이후 삶의 징후를 보여줍니다. 무슨 일이 일어났고 다음은 어떻게 되나요?",
       "summaryKo": "은행주가 바닥인가? 희망할 수 밖에 없습니다."
-    },
-    {
-      "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-      "datetime": 1797617723,
-      "headlineKo": "은행주는 경기 침체기에 가격이 책정되어 잠재적으로 수익성 있는 거래를 시작하는 것으로 보입니다.",
-      "summaryKo": "금융은 1년 동안 아무데도 가지 않았습니다. Pollyanna는 그 잔이 반쯤 차 있는 것으로 볼 것입니다."
-    },
-    {
-      "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
-      "summary": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
-      "datetime": 1797617509,
-      "headlineKo": "미국, 석유 및 석유화학 제품 거래를 겨냥한 이란 관련 제재 발표 - 로이터",
-      "summaryKo": "미국, 석유 및 석유화학 제품 거래를 겨냥한 이란 관련 제재 발표 - 로이터"
-    },
-    {
-      "headline": "Iran investigates shooting that killed four at Friday prayers - Reuters",
-      "summary": "Iran investigates shooting that killed four at Friday prayers Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
-      "datetime": 1797615403,
-      "headlineKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터",
-      "summaryKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터"
-    },
-    {
-      "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
-      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "datetime": 1797615261,
-      "headlineKo": "'어벤져스: 둠스데이'가 혹평을 받고 있다. 주말 개장이 부담스럽지 않은 이유는 다음과 같습니다.",
-      "summaryKo": "디즈니와 마블의 '어벤져스: 둠스데이'가 비평가들의 비난을 받았지만, 이는 개봉 주말 기록적인 기록에 영향을 미치지 않을 것이라고 박스오피스 분석가들은 말합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797679081.001173,
+  "_news_last_success_at": 1797683279.3993866,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797679073.0771322,
-  "_updated_label": "2026-12-19 20:18",
-  "_last_attempt_at": 1797679073.0771322,
-  "_last_success_at": 1797679073.0771322,
+  "_fetched_at": 1797683268.483271,
+  "_updated_label": "2026-12-19 21:28",
+  "_last_attempt_at": 1797683268.483271,
+  "_last_success_at": 1797683268.483271,
   "_collection_status": "ok",
   "_collection_errors": []
 };
