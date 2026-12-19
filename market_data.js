@@ -309,15 +309,6 @@ const MARKET_DATA = {
       "summaryKo": "은행주가 바닥인가? 희망할 수 밖에 없습니다."
     },
     {
-      "headline": "Iran's economy is under siege, but resisting collapse - Reuters",
-      "summary": "Iran's economy is under siege, but resisting collapse Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-      "datetime": 1797618151,
-      "headlineKo": "이란 경제는 포위 공격을 받고 있지만 붕괴에는 저항하고 있습니다 - Reuters",
-      "summaryKo": "이란 경제는 포위 공격을 받고 있지만 붕괴에 저항하고 있습니다."
-    },
-    {
       "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
       "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
       "source": "CNBC",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1797615403,
       "headlineKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터",
       "summaryKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터"
+    },
+    {
+      "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
+      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "datetime": 1797615261,
+      "headlineKo": "'어벤져스: 둠스데이'가 혹평을 받고 있다. 주말 개장이 부담스럽지 않은 이유는 다음과 같습니다.",
+      "summaryKo": "디즈니와 마블의 '어벤져스: 둠스데이'가 비평가들의 비난을 받았지만, 이는 개봉 주말 기록적인 기록에 영향을 미치지 않을 것이라고 박스오피스 분석가들은 말합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797675318.2245767,
+  "_news_last_success_at": 1797679081.001173,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797675310.1268904,
-  "_updated_label": "2026-12-19 19:15",
-  "_last_attempt_at": 1797675310.1268904,
-  "_last_success_at": 1797675310.1268904,
+  "_fetched_at": 1797679073.0771322,
+  "_updated_label": "2026-12-19 20:18",
+  "_last_attempt_at": 1797679073.0771322,
+  "_last_success_at": 1797679073.0771322,
   "_collection_status": "ok",
   "_collection_errors": []
 };
