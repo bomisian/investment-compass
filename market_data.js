@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "datetime": 1797709652,
+      "headlineKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 로이터 통신",
+      "summaryKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 최신"
+    },
+    {
       "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
       "source": "CNBC",
@@ -244,15 +253,6 @@ const MARKET_DATA = {
       "datetime": 1797704398,
       "headlineKo": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
       "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
-    },
-    {
-      "headline": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
-      "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
-      "datetime": 1797698316,
-      "headlineKo": "가자지구의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터 통신",
-      "summaryKo": "가자의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터"
     },
     {
       "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797710495.6072032,
+  "_news_last_success_at": 1797714293.2533143,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797710487.1893783,
-  "_updated_label": "2026-12-20 05:02",
-  "_last_attempt_at": 1797710487.1893783,
-  "_last_success_at": 1797710487.1893783,
+  "_fetched_at": 1797714285.146724,
+  "_updated_label": "2026-12-20 06:05",
+  "_last_attempt_at": 1797714285.146724,
+  "_last_success_at": 1797714285.146724,
   "_collection_status": "ok",
   "_collection_errors": []
 };
