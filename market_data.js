@@ -255,6 +255,15 @@ const MARKET_DATA = {
       "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
     },
     {
+      "headline": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
+      "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+      "datetime": 1797698316,
+      "headlineKo": "가자지구의 새로운 무장 세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터",
+      "summaryKo": "가자지구의 새로운 무장 세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 이야기 로이터 통신"
+    },
+    {
       "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
       "summary": "Nvidia board consulted US national security officials before Huang's return Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797683426,
       "headlineKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다.",
       "summaryKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다."
-    },
-    {
-      "headline": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
-      "summary": "US Treasury lifts sanctions on six companies and nine tankers Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-      "datetime": 1797671863,
-      "headlineKo": "미 재무부, 6개 회사와 9개 유조선에 대한 제재 해제 - Reuters",
-      "summaryKo": "미 재무부, 6개 기업과 9개 유조선에 대한 제재 해제 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797718084.1298199,
+  "_news_last_success_at": 1797721883.2272098,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797718077.0005648,
-  "_updated_label": "2026-12-20 07:08",
-  "_last_attempt_at": 1797718077.0005648,
-  "_last_success_at": 1797718077.0005648,
+  "_fetched_at": 1797721871.72994,
+  "_updated_label": "2026-12-20 08:11",
+  "_last_attempt_at": 1797721871.72994,
+  "_last_success_at": 1797721871.72994,
   "_collection_status": "ok",
   "_collection_errors": []
 };
