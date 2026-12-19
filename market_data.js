@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "datetime": 1797704398,
+      "headlineKo": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
+      "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
+    },
+    {
+      "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+      "summary": "Nvidia board consulted US national security officials before Huang's return Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "datetime": 1797695907,
+      "headlineKo": "엔비디아 이사회는 황의 복귀 전 미국 국가안보당국과 협의했다 - 로이터",
+      "summaryKo": "엔비디아 이사회는 황의 복귀 전 미국 국가안보당국과 협의했다."
+    },
+    {
+      "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
+      "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+      "datetime": 1797695600,
+      "headlineKo": "트럼프 행정부가 이스라엘에 약 70억 달러 규모의 무기를 보낼 계획이라고 관리들이 밝혔습니다 - 로이터",
+      "summaryKo": "트럼프 행정부는 이스라엘에 약 70억 달러의 무기를 보낼 계획이라고 관리들이 밝혔습니다."
+    },
+    {
       "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
       "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
       "source": "CNBC",
@@ -262,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1797689855,
       "headlineKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다.",
       "summaryKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다."
+    },
+    {
+      "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+      "summary": "UN Security Council backs phased UNIFIL exit from Lebanon Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+      "datetime": 1797688959,
+      "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
+      "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
     },
     {
       "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797669380,
       "headlineKo": "러시아 남부에서 드론 공격으로 3명이 부상하고 기업에서 화재가 발생했다고 당국이 밝혔습니다.",
       "summaryKo": "러시아 남부에서 드론 공격으로 3명이 부상하고 기업에서 화재가 발생했다고 당국이 밝혔습니다."
-    },
-    {
-      "headline": "India watchdog proposes social media curbs, not ban, for children - Reuters",
-      "summary": "India watchdog proposes social media curbs, not ban, for children Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
-      "datetime": 1797668872,
-      "headlineKo": "인도 감시단체, 어린이를 위한 소셜미디어 금지가 아닌 억제 제안 - 로이터 통신",
-      "summaryKo": "인도 감시단체, 어린이를 위한 소셜미디어 금지가 아닌 억제 제안 - 최신"
-    },
-    {
-      "headline": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
-      "summary": "Trump administration moves to send Israel $7 billion in arms, NY Times reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-      "datetime": 1797661676,
-      "headlineKo": "트럼프 행정부가 이스라엘에 70억 달러 규모의 무기를 보낼 계획이라고 뉴욕타임스가 보도했습니다.",
-      "summaryKo": "트럼프 행정부가 이스라엘에 70억 달러의 무기를 보낼 계획이라고 뉴욕타임스가 보도했습니다."
-    },
-    {
-      "headline": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "datetime": 1797647683,
-      "headlineKo": "FAA, 레이더 중단으로 로스앤젤레스 공항 지상 정지 명령 - 로이터",
-      "summaryKo": "FAA, 레이더 중단으로 로스앤젤레스 공항에 지상 정지 명령 - 최신"
-    },
-    {
-      "headline": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-      "summary": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-      "datetime": 1797640453,
-      "headlineKo": "트럼프, 베센트와 루트닉이 중국 칩 수출 분쟁 '정리' - 로이터 통신",
-      "summaryKo": "트럼프는 Bessent와 Lutnick이 중국 칩 수출 분쟁을 '정리'했다고 말했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797702365.8409493,
+  "_news_last_success_at": 1797706681.3700528,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797702358.5661829,
-  "_updated_label": "2026-12-20 02:46",
-  "_last_attempt_at": 1797702358.5661829,
-  "_last_success_at": 1797702358.5661829,
+  "_fetched_at": 1797706669.6484735,
+  "_updated_label": "2026-12-20 03:58",
+  "_last_attempt_at": 1797706669.6484735,
+  "_last_success_at": 1797706669.6484735,
   "_collection_status": "ok",
   "_collection_errors": []
 };
