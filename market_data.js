@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "CNBC의 Jim Cramer는 수십 년 동안 월스트리트에서 배운 두 가지 교훈을 공유했습니다."
     },
     {
+      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
+      "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+      "datetime": 1797629607,
+      "headlineKo": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설을 표적으로 삼았다 - 로이터 통신",
+      "summaryKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다."
+    },
+    {
       "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
       "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797614141,
       "headlineKo": "2026년 주목할만한 죽음 - 로이터",
       "summaryKo": "2026년 주목할만한 죽음 Reuters"
-    },
-    {
-      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "datetime": 1797613790,
-      "headlineKo": "상원 청문회 이후 상무를 떠나는 Lutnick의 예측 시장 확률은 하락",
-      "summaryKo": "국회의원들은 미국의 칩 수출 통제와 관련해 하워드 루트닉 상무장관을 심문했습니다. 도널드 트럼프 대통령은 루트닉이 자신을 잘 방어했다고 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797636902.9053872,
+  "_news_last_success_at": 1797640709.9271052,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797636882.40421,
-  "_updated_label": "2026-12-19 08:35",
-  "_last_attempt_at": 1797636882.40421,
-  "_last_success_at": 1797636882.40421,
+  "_fetched_at": 1797640701.3917341,
+  "_updated_label": "2026-12-19 09:38",
+  "_last_attempt_at": 1797640701.3917341,
+  "_last_success_at": 1797640701.3917341,
   "_collection_status": "ok",
   "_collection_errors": []
 };
