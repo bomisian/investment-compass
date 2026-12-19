@@ -264,6 +264,15 @@ const MARKET_DATA = {
       "summaryKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다."
     },
     {
+      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+      "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "datetime": 1797625420,
+      "headlineKo": "중동 유조선 공격으로 석유 주간 상승세 - Reuters",
+      "summaryKo": "중동 유조선 공격으로 석유 주간 상승 예정 Reuters"
+    },
+    {
       "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
       "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797615403,
       "headlineKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터",
       "summaryKo": "이란, 금요일 기도회 중 총격 사건 조사 - 로이터"
-    },
-    {
-      "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
-      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "datetime": 1797615261,
-      "headlineKo": "'어벤져스: 둠스데이'가 혹평을 받고 있다. 주말 개장이 부담스럽지 않은 이유는 다음과 같습니다.",
-      "summaryKo": "디즈니와 마블의 '어벤져스: 둠스데이'가 비평가들의 비난을 받았지만, 이는 개봉 주말 기록적인 기록에 영향을 미치지 않을 것이라고 박스오피스 분석가들은 말합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797671556.7508373,
+  "_news_last_success_at": 1797675318.2245767,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797671547.904475,
-  "_updated_label": "2026-12-19 18:13",
-  "_last_attempt_at": 1797671547.904475,
-  "_last_success_at": 1797671547.904475,
+  "_fetched_at": 1797675310.1268904,
+  "_updated_label": "2026-12-19 19:15",
+  "_last_attempt_at": 1797675310.1268904,
+  "_last_success_at": 1797675310.1268904,
   "_collection_status": "ok",
   "_collection_errors": []
 };
