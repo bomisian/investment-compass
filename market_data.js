@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
+      "summary": "Trump administration moves to send Israel $7 billion in arms, NY Times reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+      "datetime": 1797661676,
+      "headlineKo": "트럼프 행정부가 이스라엘에 70억 달러 규모의 무기를 보낼 계획이라고 뉴욕타임스가 보도했습니다.",
+      "summaryKo": "트럼프 행정부가 이스라엘에 70억 달러의 무기를 보낼 계획이라고 뉴욕타임스가 보도했습니다."
+    },
+    {
       "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
       "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
       "source": "CNBC",
@@ -255,15 +264,6 @@ const MARKET_DATA = {
       "summaryKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다."
     },
     {
-      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-      "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-      "datetime": 1797625420,
-      "headlineKo": "중동 유조선 공격으로 석유 주간 상승세 - Reuters",
-      "summaryKo": "중동 유조선 공격으로 석유 주간 상승 예정 Reuters"
-    },
-    {
       "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
       "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
       "source": "Reuters",
@@ -271,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1797624258,
       "headlineKo": "이라크 민병대, 총리를 무시하고 무기 압수 거부 - 로이터 통신",
       "summaryKo": "이라크 민병대는 무기 압수를 거부하고 총리를 무시했습니다."
+    },
+    {
+      "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+      "summary": "UN Security Council backs phased UNIFIL exit from Lebanon Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+      "datetime": 1797622650,
+      "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
+      "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
     },
     {
       "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797615261,
       "headlineKo": "'어벤져스: 둠스데이'가 혹평을 받고 있다. 주말 개장이 부담스럽지 않은 이유는 다음과 같습니다.",
       "summaryKo": "디즈니와 마블의 '어벤져스: 둠스데이'가 비평가들의 비난을 받았지만, 이는 개봉 주말 기록적인 기록에 영향을 미치지 않을 것이라고 박스오피스 분석가들은 말합니다."
-    },
-    {
-      "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
-      "summary": "Eight nations call for end to attacks on commercial shipping after talks in Berlin Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-      "datetime": 1797615223,
-      "headlineKo": "8개국, 베를린 회담 후 상업용 선박에 대한 공격 중단 촉구 - 로이터 통신",
-      "summaryKo": "8개국, 베를린 회담 후 상업용 선박에 대한 공격 중단 촉구 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797667797.8618186,
+  "_news_last_success_at": 1797671556.7508373,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797667790.8003225,
-  "_updated_label": "2026-12-19 17:10",
-  "_last_attempt_at": 1797667790.8003225,
-  "_last_success_at": 1797667790.8003225,
+  "_fetched_at": 1797671547.904475,
+  "_updated_label": "2026-12-19 18:13",
+  "_last_attempt_at": 1797671547.904475,
+  "_last_success_at": 1797671547.904475,
   "_collection_status": "ok",
   "_collection_errors": []
 };
