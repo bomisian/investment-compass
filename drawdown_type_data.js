@@ -1,6 +1,6 @@
 // build_104_drawdown_type.py 자동 생성 -- 설명용, 예측 신호 아님
 window.DRAWDOWN_TYPE = {
-  "generated": "2026-12-19T11:14:14",
+  "generated": "2026-12-19T11:46:17",
   "consensus_as_of": "2026-12-19",
   "method": "104 -- 현재 워치리스트 '하락 유형' 분류(설명용 표시, 예측 신호 아님). [2026-10-11 재구성판 -- 원본 스크립트 소실 확인 후 method 설명+ORCL 샘플 1건 근거로 재구성, 코드 상단 docstring 참고] forward_90d: 최근 90일 가격 변화 vs NTM EPS 추정치 변화(선행 PER 변화). trailing_since_high: 52주 종가 고점 -> 지금, SEC EDGAR 분기 희석 EPS 합산 TTM 변화. 범주(허용오차 5%p): A 가격만 조정(이익 유지) / B 이익↓·가격 더↓(배수 하락) / C 이익이 가격만큼·더↓(배수 안 낮아짐) / D 적자 / X 자료부족 / N 가격 하락 없음. 네트워크: SEC EDGAR만 사용.",
   "rows": {
@@ -1101,9 +1101,9 @@ window.DRAWDOWN_TYPE = {
         "close_high": 1213.56005859375,
         "close_last": 806.3699951171875,
         "ttm_eps_at_high": 44.17,
-        "ttm_eps_now": 74.33,
+        "ttm_eps_now": 110.92,
         "P_A": -0.335534,
-        "E_A": 0.682816,
+        "E_A": 1.511207,
         "cat_A": "A",
         "P_B_126d": -0.334338,
         "cat_B": "A",
@@ -1112,7 +1112,7 @@ window.DRAWDOWN_TYPE = {
       "label_forward": "가격만 조정(추정치 유지)",
       "label_trailing": "가격만 조정(이익 유지)",
       "line_forward": "최근 90일 가격 -21%, 이익 전망 +140% → 가격만 조정(추정치 유지)(선행 PER 13→4배) [최근 30일 추정 상향·하향 집계 데이터 없음] ※ 52주 고점 이후 하락의 대부분은 90일보다 전에 일어나 이 창으로는 설명 안 될 수 있음",
-      "line_trailing": "고점(2026-06-25) 이후 가격 -34%, 공시 실적(TTM) +68% → 가격만 조정(이익 유지)(후행 PER 27→11배)"
+      "line_trailing": "고점(2026-06-25) 이후 가격 -34%, 공시 실적(TTM) +151% → 가격만 조정(이익 유지)(후행 PER 27→7배)"
     },
     "SNDK": {
       "price_date": "2026-12-18",
