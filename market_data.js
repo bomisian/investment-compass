@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
+      "datetime": 1797685802,
+      "headlineKo": "30세에 가까운 Z세대는 성장할 준비가 되었다고 느낍니다. 세상이 그들을 허락할 것인가?",
+      "summaryKo": "CNBC Make It은 30세가 되기 직전인 500명이 넘는 Z세대에게 \"성인기\"가 자신이 생각했던 것과 비슷해 보이는지 물었습니다."
+    },
+    {
       "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
       "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797635646,
       "headlineKo": "짐 크레이머의 투자 가이드: 모든 투자자가 배워야 할 두 가지 교훈",
       "summaryKo": "CNBC의 Jim Cramer는 수십 년 동안 월스트리트에서 배운 두 가지 교훈을 공유했습니다."
-    },
-    {
-      "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
-      "summary": "Trump says he wants Fed's Cook out, as Hassett prepares report Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-      "datetime": 1797634486,
-      "headlineKo": "트럼프는 Hassett가 보고서를 준비하는 동안 Fed의 Cook이 퇴출되기를 원한다고 말했습니다 - Reuters",
-      "summaryKo": "트럼프는 Hassett가 보고서를 준비하면서 Fed의 Cook을 원한다고 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797690853.4049773,
+  "_news_last_success_at": 1797694768.9729302,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797690846.359776,
-  "_updated_label": "2026-12-19 23:34",
-  "_last_attempt_at": 1797690846.359776,
-  "_last_success_at": 1797690846.359776,
+  "_fetched_at": 1797694760.8321066,
+  "_updated_label": "2026-12-20 00:39",
+  "_last_attempt_at": 1797694760.8321066,
+  "_last_success_at": 1797694760.8321066,
   "_collection_status": "ok",
   "_collection_errors": []
 };
