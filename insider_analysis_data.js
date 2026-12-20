@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 내부자 거래 정밀 분석
 const INSIDER_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1797805847.9241462,
+  "generatedAt": 1797807933.7091503,
   "records": {
     "QQQ": {
       "ticker": "QQQ",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -23,7 +23,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "SPY": {
       "ticker": "SPY",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -41,7 +41,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 6,
       "exerciseCount": 0,
@@ -146,7 +146,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -223,7 +223,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 55,
       "exerciseCount": 0,
@@ -668,18 +668,17 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
-      "saleCount": 91,
+      "saleCount": 84,
       "exerciseCount": 0,
-      "totalSaleValue": 88057543.53,
-      "peopleCount": 8,
+      "totalSaleValue": 58475858.28,
+      "peopleCount": 7,
       "repeatedSellers": [
         "Olivan Javier",
         "LI SUSAN J",
         "Andreessen Marc L",
-        "Zuckerberg Mark",
-        "Cox Christopher K"
+        "Zuckerberg Mark"
       ],
       "simultaneous": true,
       "transactions": [
@@ -1113,7 +1112,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 38,
       "exerciseCount": 0,
@@ -1561,7 +1560,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -1624,7 +1623,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 2,
       "exerciseCount": 0,
@@ -1685,7 +1684,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 7,
       "exerciseCount": 0,
@@ -1804,7 +1803,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
@@ -2250,11 +2249,11 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
-      "saleCount": 22,
+      "saleCount": 19,
       "exerciseCount": 0,
-      "totalSaleValue": 16282540.99,
+      "totalSaleValue": 9496008.39,
       "peopleCount": 3,
       "repeatedSellers": [
         "Teter Timothy S.",
@@ -2527,48 +2526,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Teter Timothy S.",
-          "share": 4499,
-          "transactionPrice": 223.7479,
-          "transactionDate": "2026-09-21",
-          "filingDate": "2026-09-23",
-          "code": "S",
-          "filingId": "0001696841-26-000014",
-          "estimatedValue": 1006641.8,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Teter Timothy S.",
-          "share": 13478,
-          "transactionPrice": 223.0489,
-          "transactionDate": "2026-09-21",
-          "filingDate": "2026-09-23",
-          "code": "S",
-          "filingId": "0001696841-26-000014",
-          "estimatedValue": 3006253.07,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Teter Timothy S.",
-          "share": 12483,
-          "transactionPrice": 222.1932,
-          "transactionDate": "2026-09-21",
-          "filingDate": "2026-09-23",
-          "code": "S",
-          "filingId": "0001696841-26-000014",
-          "estimatedValue": 2773637.72,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -2580,7 +2537,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 52,
       "exerciseCount": 0,
@@ -3022,7 +2979,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 49,
       "exerciseCount": 0,
@@ -3463,18 +3420,17 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
-      "saleCount": 30,
+      "saleCount": 29,
       "exerciseCount": 0,
-      "totalSaleValue": 9864039.76,
+      "totalSaleValue": 7914039.76,
       "peopleCount": 7,
       "repeatedSellers": [
         "CHAPLIN ANN C",
         "ROGERS ALEXANDER H",
         "Grech Patricia Y",
-        "Palkhiwala Akash J.",
-        "AMON CRISTIANO R"
+        "Palkhiwala Akash J."
       ],
       "simultaneous": true,
       "transactions": [
@@ -3883,20 +3839,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "AMON CRISTIANO R",
-          "share": 10000,
-          "transactionPrice": 195,
-          "transactionDate": "2026-09-21",
-          "filingDate": "2026-09-23",
-          "code": "S",
-          "filingId": "0000804328-26-000095",
-          "estimatedValue": 1950000.0,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -3908,15 +3850,13 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
-      "saleCount": 3,
+      "saleCount": 2,
       "exerciseCount": 0,
-      "totalSaleValue": 6132656.8,
+      "totalSaleValue": 3012656.8,
       "peopleCount": 2,
-      "repeatedSellers": [
-        "Child Jason"
-      ],
+      "repeatedSellers": [],
       "simultaneous": true,
       "transactions": [
         {
@@ -3946,20 +3886,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Child Jason",
-          "share": 10400,
-          "transactionPrice": 300,
-          "transactionDate": "2026-09-21",
-          "filingDate": "2026-09-23",
-          "code": "S",
-          "filingId": "0001973239-26-000136",
-          "estimatedValue": 3120000.0,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -3971,7 +3897,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 8,
       "exerciseCount": 0,
@@ -4105,7 +4031,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4138,7 +4064,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4577,7 +4503,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4595,7 +4521,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -4628,7 +4554,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -4691,7 +4617,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -4754,7 +4680,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 31,
       "exerciseCount": 0,
@@ -5196,7 +5122,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 12,
       "exerciseCount": 0,
@@ -5386,7 +5312,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 23,
       "exerciseCount": 0,
@@ -5731,7 +5657,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
@@ -6177,7 +6103,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -6618,11 +6544,11 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
-      "saleCount": 16,
+      "saleCount": 15,
       "exerciseCount": 0,
-      "totalSaleValue": 30960797.99,
+      "totalSaleValue": 30481162.99,
       "peopleCount": 4,
       "repeatedSellers": [
         "Wupen Yuen"
@@ -6838,20 +6764,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "Wupen Yuen",
-          "share": 500,
-          "transactionPrice": 959.27,
-          "transactionDate": "2026-09-21",
-          "filingDate": "2026-09-23",
-          "code": "S",
-          "filingId": "0001489550-26-000013",
-          "estimatedValue": 479635.0,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -6863,7 +6775,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6924,7 +6836,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6942,7 +6854,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 2,
       "exerciseCount": 0,
@@ -6989,7 +6901,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7078,7 +6990,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7096,7 +7008,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -7129,7 +7041,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -7162,7 +7074,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7180,7 +7092,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
@@ -7624,7 +7536,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7642,7 +7554,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -7719,7 +7631,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1797805847.9241462,
+      "updatedAt": 1797807933.7091503,
       "level": "주의",
       "saleCount": 10,
       "exerciseCount": 0,
