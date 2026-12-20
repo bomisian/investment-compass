@@ -237,6 +237,60 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+      "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+      "datetime": 1797775201,
+      "headlineKo": "미국 근로자의 거의 절반이 직장을 잃으면 3개월치 비용을 감당할 수 없지만, 생각보다 저축해야 할 수도 있다고 전문가는 말합니다.",
+      "summaryKo": "3~6개월치 비용이 꽤 많은 것 같지만 생각보다 많지 않을 수도 있습니다. 실제로 필요한 것에 집중하십시오."
+    },
+    {
+      "headline": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "datetime": 1797773194,
+      "headlineKo": "이란의 지원을 받는 후티 반군이 제다 가스 회사를 공격했다고 사우디 주도 연합이 밝혔습니다.",
+      "summaryKo": "연합군은 드론이 사우디아라비아 서부 항구 도시 제다에 있는 액화석유가스 회사 카진을 공격했다고 밝혔습니다."
+    },
+    {
+      "headline": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+      "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+      "datetime": 1797771842,
+      "headlineKo": "나는 커플을 연구하는 심리학자입니다. 가장 행복한 관계에 있는 사람들은 휴일 동안 가장 소홀히 하는 4가지 일을 합니다.",
+      "summaryKo": "심리학자 마크 트래버스(Mark Travers)는 \"줄을 서서 가동 중지 시간을 보호하는 커플은 새해가 되어도 여전히 서로 함께 있는 것을 즐기는 커플입니다.\"라고 말합니다."
+    },
+    {
+      "headline": "Two killed in vehicle explosion near Iran's capital - Reuters",
+      "summary": "Two killed in vehicle explosion near Iran's capital Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+      "datetime": 1797771627,
+      "headlineKo": "이란 수도 인근 차량 폭발로 2명 사망 - 로이터",
+      "summaryKo": "이란 수도 인근에서 차량 폭발로 2명 사망 - 로이터통신"
+    },
+    {
+      "headline": "Running shoes are booming. Wall Street isn't sold",
+      "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "datetime": 1797771601,
+      "headlineKo": "운동화가 인기를 끌고 있습니다. 월스트리트는 팔리지 않는다",
+      "summaryKo": "달리기는 신발 산업에서 밝은 부분을 차지해 왔지만 올해 이 분야에서 성장을 보인 일부 회사의 주가는 부진했습니다."
+    },
+    {
+      "headline": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "datetime": 1797771601,
+      "headlineKo": "이번 휴가철에 AI 장난감을 조심하세요: 성공적인 아이를 키우는 것이 더 어려워질 수 있다고 아동 발달 전문가들은 말합니다.",
+      "summaryKo": "AI 장난감이 개인 정보 보호 및 안전 문제로 금지됨에 따라 아동 발달 전문가들은 제품이 어떻게 인간 상호 작용을 대체할 수 있는지에 대한 또 다른 위험 신호를 제기합니다."
+    },
+    {
       "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
@@ -244,6 +298,15 @@ const MARKET_DATA = {
       "datetime": 1797769945,
       "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
       "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
+      "headline": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
+      "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+      "datetime": 1797766784,
+      "headlineKo": "교황, 우크라이나 크리스마스 휴전 환영하며 '정의롭고 지속적인 평화' 촉구 - 로이터",
+      "summaryKo": "교황, 우크라이나의 크리스마스 휴전 환영, '정의롭고 지속적인 평화' 촉구 - 로이터"
     },
     {
       "headline": "Jordan executes three men over deadly church attack - Reuters",
@@ -255,6 +318,15 @@ const MARKET_DATA = {
       "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
     },
     {
+      "headline": "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
+      "summary": "US Senate blocks defense policy bill; approves FISA renewal Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "datetime": 1797758237,
+      "headlineKo": "미국 상원이 국방 정책 법안을 반대합니다. FISA 갱신 승인 - Reuters",
+      "summaryKo": "미국 상원이 국방 정책 법안을 반대합니다. FISA 갱신 승인 Reuters"
+    },
+    {
       "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
       "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters",
       "source": "Reuters",
@@ -264,97 +336,24 @@ const MARKET_DATA = {
       "summaryKo": "사우디 주도 연합군, 후티 드론이 제다의 가스 회사를 공격했다고 밝혔습니다 Reuters"
     },
     {
-      "headline": "Vance calls out hecklers at key conservative event - Reuters",
-      "summary": "Vance calls out hecklers at key conservative event Reuters",
+      "headline": "Senate confirms Trump's CFPB choice Johnson and other nominees - Reuters",
+      "summary": "Senate confirms Trump's CFPB choice Johnson and other nominees Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-      "datetime": 1797750513,
-      "headlineKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. - Reuters",
-      "summaryKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. Reuters"
-    },
-    {
-      "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
-      "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
-      "datetime": 1797719288,
-      "headlineKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 로이터 통신",
-      "summaryKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 최신"
-    },
-    {
-      "headline": "Trump says he wants group probing alleged China interference to work longer - Reuters",
-      "summary": "Trump says he wants group probing alleged China interference to work longer Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
-      "datetime": 1797714786,
-      "headlineKo": "트럼프는 중국 간섭 의혹을 조사하는 단체가 더 오래 일하기를 원한다고 말했습니다 - 로이터",
-      "summaryKo": "트럼프는 중국 간섭 혐의를 조사하는 단체가 더 오래 일하기를 원한다고 말했습니다."
-    },
-    {
-      "headline": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
-      "summary": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
-      "datetime": 1797711666,
-      "headlineKo": "NYT는 미국이 러시아의 GRU 군사 정보를 세르비아 공장 폭발과 연관시켰다고 보도했다.",
-      "summaryKo": "NYT는 미국이 러시아의 GRU 군사 정보를 세르비아 공장 폭발과 연관시켰다고 보도했습니다."
-    },
-    {
-      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "datetime": 1797704398,
-      "headlineKo": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
-      "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
-    },
-    {
-      "headline": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
-      "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
-      "datetime": 1797698316,
-      "headlineKo": "가자지구의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터 통신",
-      "summaryKo": "가자의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터"
-    },
-    {
-      "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-      "datetime": 1797694201,
-      "headlineKo": "전문가는 친구의 큰 성과에 대해 이상한 느낌이 든다면 나쁜 사람이 아니라고 말합니다. 대처 방법은 다음과 같습니다.",
-      "summaryKo": "우정 전문가 Anna Goldfarb가 친구의 성공에 대한 복잡한 감정을 헤쳐나가는 방법에 대한 최선의 조언을 공유합니다."
-    },
-    {
-      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "datetime": 1797693988,
-      "headlineKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 밝혔습니다 - 로이터 통신",
-      "summaryKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 말했습니다."
-    },
-    {
-      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
-      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-      "datetime": 1797689855,
-      "headlineKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다.",
-      "summaryKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다."
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
+      "datetime": 1797753674,
+      "headlineKo": "상원, 트럼프의 CFPB 선택 존슨과 다른 후보자 확인 - 로이터 통신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797772673.754601,
+  "_news_last_success_at": 1797777005.6376793,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797772665.6611073,
-  "_updated_label": "2026-12-20 22:18",
-  "_last_attempt_at": 1797772665.6611073,
-  "_last_success_at": 1797772665.6611073,
+  "_fetched_at": 1797776990.2973838,
+  "_updated_label": "2026-12-20 23:30",
+  "_last_attempt_at": 1797776990.2973838,
+  "_last_success_at": 1797776990.2973838,
   "_collection_status": "ok",
   "_collection_errors": []
 };
