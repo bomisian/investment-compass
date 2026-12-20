@@ -241,7 +241,7 @@ const MARKET_DATA = {
       "summary": "Jordan executes three men over deadly church attack Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797749512,
+      "datetime": 1797750904,
       "headlineKo": "요르단, 교회 공격으로 3명 처형 - 로이터",
       "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
     },
@@ -280,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797714786,
       "headlineKo": "트럼프는 중국 간섭 의혹을 조사하는 단체가 더 오래 일하기를 원한다고 말했습니다 - 로이터",
       "summaryKo": "트럼프는 중국 간섭 혐의를 조사하는 단체가 더 오래 일하기를 원한다고 말했습니다."
+    },
+    {
+      "headline": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
+      "summary": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+      "datetime": 1797711666,
+      "headlineKo": "NYT는 미국이 러시아의 GRU 군사 정보를 세르비아 공장 폭발과 연관시켰다고 보도했다.",
+      "summaryKo": "NYT는 미국이 러시아의 GRU 군사 정보를 세르비아 공장 폭발과 연관시켰다고 보도했습니다."
     },
     {
       "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797688959,
       "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
       "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
-    },
-    {
-      "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
-      "datetime": 1797685802,
-      "headlineKo": "30세에 가까운 Z세대는 성장할 준비가 되었다고 느낍니다. 세상이 그들을 허락할 것인가?",
-      "summaryKo": "CNBC Make It은 30세가 되기 직전인 500명이 넘는 Z세대에게 \"성인기\"가 자신이 생각했던 것과 비슷해 보이는지 물었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797753628.056725,
+  "_news_last_success_at": 1797757443.2115388,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797753618.6496332,
-  "_updated_label": "2026-12-20 17:00",
-  "_last_attempt_at": 1797753618.6496332,
-  "_last_success_at": 1797753618.6496332,
+  "_fetched_at": 1797757435.1770282,
+  "_updated_label": "2026-12-20 18:04",
+  "_last_attempt_at": 1797757435.1770282,
+  "_last_success_at": 1797757435.1770282,
   "_collection_status": "ok",
   "_collection_errors": []
 };
