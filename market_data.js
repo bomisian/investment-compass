@@ -241,9 +241,36 @@ const MARKET_DATA = {
       "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
-      "datetime": 1797709652,
+      "datetime": 1797719288,
       "headlineKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 로이터 통신",
       "summaryKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 최신"
+    },
+    {
+      "headline": "Jordan to execute three men over deadly church attack, state media says - Reuters",
+      "summary": "Jordan to execute three men over deadly church attack, state media says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "datetime": 1797718061,
+      "headlineKo": "요르단, 교회 공격으로 남성 3명 처형",
+      "summaryKo": "요르단, 교회 공격으로 남성 3명 처형"
+    },
+    {
+      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "datetime": 1797717678,
+      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
+      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
+      "headline": "Trump says he wants group probing alleged China interference to work longer - Reuters",
+      "summary": "Trump says he wants group probing alleged China interference to work longer Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
+      "datetime": 1797714786,
+      "headlineKo": "트럼프는 중국 간섭 의혹을 조사하는 단체가 더 오래 일하기를 원한다고 말했습니다 - 로이터",
+      "summaryKo": "트럼프는 중국 간섭 혐의를 조사하는 단체가 더 오래 일하기를 원한다고 말했습니다."
     },
     {
       "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797688959,
       "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
       "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
-    },
-    {
-      "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
-      "datetime": 1797685802,
-      "headlineKo": "30세에 가까운 Z세대는 성장할 준비가 되었다고 느낍니다. 세상이 그들을 허락할 것인가?",
-      "summaryKo": "CNBC Make It은 30세가 되기 직전인 500명이 넘는 Z세대에게 \"성인기\"가 자신이 생각했던 것과 비슷해 보이는지 물었습니다."
-    },
-    {
-      "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
-      "datetime": 1797685201,
-      "headlineKo": "연 44,000달러를 버는 우편배달원, TikTok 스타가 되고 싶은 사람: '만족스러운 삶을 만들 기회가 있다면 최선을 다하고 싶습니다'",
-      "summaryKo": "Katrina Richardson은 USPS 우편배달부로 일하며 부업으로 콘텐츠를 제작하여 돈을 벌고 있습니다."
-    },
-    {
-      "headline": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
-      "summary": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
-      "datetime": 1797683426,
-      "headlineKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다.",
-      "summaryKo": "담배 밀수용 풍선이 리투아니아에 주차된 라이언에어 여객기를 공격했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797721883.2272098,
+  "_news_last_success_at": 1797725683.3749633,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797721871.72994,
-  "_updated_label": "2026-12-20 08:11",
-  "_last_attempt_at": 1797721871.72994,
-  "_last_success_at": 1797721871.72994,
+  "_fetched_at": 1797725673.5738149,
+  "_updated_label": "2026-12-20 09:15",
+  "_last_attempt_at": 1797725673.5738149,
+  "_last_success_at": 1797725673.5738149,
   "_collection_status": "ok",
   "_collection_errors": []
 };
