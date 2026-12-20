@@ -237,6 +237,42 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "datetime": 1797782804,
+      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
+      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
+      "headline": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+      "summary": "Two oil tankers struck by drone at Iraq's Basra ports, say sources Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+      "datetime": 1797778972,
+      "headlineKo": "이라크 바스라 항구에서 유조선 2척이 드론에 공격을 받았다고 소식통이 전했습니다.",
+      "summaryKo": "이라크 바스라 항구에서 유조선 2척이 드론에 공격을 받았다고 로이터통신이 전했다."
+    },
+    {
+      "headline": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters",
+      "summary": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
+      "datetime": 1797777011,
+      "headlineKo": "새로운 우크라이나 공습으로 크리미아 다리를 건너는 수송이 완전히 중단되었다고 키예프는 말했습니다 - Reuters",
+      "summaryKo": "새로운 우크라이나 공습으로 크리미아 다리를 건너는 수송이 완전히 중단되었다고 키예프는 로이터 통신에서 밝혔습니다."
+    },
+    {
+      "headline": "US Senate sends college sports overhaul to Trump - Reuters",
+      "summary": "US Senate sends college sports overhaul to Trump Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+      "datetime": 1797776338,
+      "headlineKo": "미 상원, 트럼프에 대학 스포츠 점검 요청 - 로이터",
+      "summaryKo": "미 상원, 트럼프에 대학 스포츠 점검 요청 Reuters"
+    },
+    {
       "headline": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
       "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
       "source": "CNBC",
@@ -291,13 +327,13 @@ const MARKET_DATA = {
       "summaryKo": "AI 장난감이 개인 정보 보호 및 안전 문제로 금지됨에 따라 아동 발달 전문가들은 제품이 어떻게 인간 상호 작용을 대체할 수 있는지에 대한 또 다른 위험 신호를 제기합니다."
     },
     {
-      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+      "headline": "Families prepare for worst as India coal mine rescue enters final phase - Reuters",
+      "summary": "Families prepare for worst as India coal mine rescue enters final phase Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797769945,
-      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
-      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
+      "datetime": 1797770037,
+      "headlineKo": "인도 탄광 구조가 마지막 단계에 접어들면서 가족들은 최악의 상황에 대비합니다 - 로이터",
+      "summaryKo": "인도 탄광 구조가 마지막 단계에 접어들면서 가족들은 최악의 상황에 대비합니다."
     },
     {
       "headline": "Vance calls out hecklers at key conservative event - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797769776,
       "headlineKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. - Reuters",
       "summaryKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. Reuters"
-    },
-    {
-      "headline": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
-      "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
-      "datetime": 1797766784,
-      "headlineKo": "교황, 우크라이나 크리스마스 휴전 환영하며 '정의롭고 지속적인 평화' 촉구 - 로이터",
-      "summaryKo": "교황, 우크라이나의 크리스마스 휴전 환영, '정의롭고 지속적인 평화' 촉구 - 로이터"
-    },
-    {
-      "headline": "Jordan executes three men over deadly church attack - Reuters",
-      "summary": "Jordan executes three men over deadly church attack Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797765926,
-      "headlineKo": "요르단, 교회 공격으로 3명 처형 - 로이터",
-      "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
-    },
-    {
-      "headline": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
-      "summary": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-      "datetime": 1797765603,
-      "headlineKo": "크리스마스 성탄절에 프랑스 전역에서 반정부 시위가 벌어지자 경찰이 수백 명을 체포했습니다.",
-      "summaryKo": "크리스마스 시즌이 다가오고 있는 가운데 프랑스 전역에서 반정부 시위가 벌어지자 경찰이 수백 명을 체포했습니다."
-    },
-    {
-      "headline": "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
-      "summary": "US Senate blocks defense policy bill; approves FISA renewal Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-      "datetime": 1797758237,
-      "headlineKo": "미국 상원이 국방 정책 법안을 반대합니다. FISA 갱신 승인 - Reuters",
-      "summaryKo": "미국 상원이 국방 정책 법안을 반대합니다. FISA 갱신 승인 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797781005.6544964,
+  "_news_last_success_at": 1797784807.0355039,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797780996.5350988,
-  "_updated_label": "2026-12-21 00:37",
-  "_last_attempt_at": 1797780996.5350988,
-  "_last_success_at": 1797780996.5350988,
+  "_fetched_at": 1797784796.038301,
+  "_updated_label": "2026-12-21 01:40",
+  "_last_attempt_at": 1797784796.038301,
+  "_last_success_at": 1797784796.038301,
   "_collection_status": "ok",
   "_collection_errors": []
 };
