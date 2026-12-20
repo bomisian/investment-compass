@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "datetime": 1797795740,
+      "headlineKo": "헤즈볼라가 베이루트에서 사상 최대 규모의 반정부 집회를 열어 한 명이 사망했습니다.",
+      "summaryKo": "헤즈볼라가 베이루트에서 사상 최대 규모의 반정부 집회를 열어 한 명이 사망했습니다."
+    },
+    {
+      "headline": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+      "summary": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "datetime": 1797792198,
+      "headlineKo": "미국 국방비 지출 법안이 상원에서 정체되어 민주당이 통제하는 의회에 맡김 - Reuters",
+      "summaryKo": "미국 국방비 지출 법안이 상원에서 정체되어 민주당이 통제하는 의회에 맡김 Reuters"
+    },
+    {
+      "headline": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
+      "summary": "Yemen's Houthis hit Saudi gas company with drone Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "datetime": 1797790837,
+      "headlineKo": "예멘 후티 반군, 드론으로 사우디 가스회사 공격 - 로이터 통신",
+      "summaryKo": "예멘 후티 반군, 드론으로 사우디 가스회사 공격 - 최신"
+    },
+    {
       "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
       "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
       "source": "CNBC",
@@ -262,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1797787812,
       "headlineKo": "이라크, 쿠르드 당국, 긴장 후 국제 국경 협정 체결 - 로이터",
       "summaryKo": "이라크, 쿠르드 당국, 긴장 후 국제 국경 협정 체결 - 최신"
-    },
-    {
-      "headline": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
-      "summary": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-      "datetime": 1797786434,
-      "headlineKo": "헤즈볼라, 베이루트에서 사상 최대 반정부 집회 열어 2명 사망 - 로이터 통신",
-      "summaryKo": "헤즈볼라, 베이루트에서 역대 최대 규모 반정부 집회 열어 2명 사망 - 로이터"
     },
     {
       "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797776338,
       "headlineKo": "미 상원, 트럼프에 대학 스포츠 점검 요청 - 로이터",
       "summaryKo": "미 상원, 트럼프에 대학 스포츠 점검 요청 Reuters"
-    },
-    {
-      "headline": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
-      "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
-      "datetime": 1797775201,
-      "headlineKo": "미국 근로자의 거의 절반이 직장을 잃으면 3개월치 비용을 감당할 수 없지만, 생각보다 저축해야 할 수도 있다고 전문가는 말합니다.",
-      "summaryKo": "3~6개월치 비용이 꽤 많은 것 같지만 생각보다 많지 않을 수도 있습니다. 실제로 필요한 것에 집중하십시오."
-    },
-    {
-      "headline": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-      "datetime": 1797773194,
-      "headlineKo": "이란의 지원을 받는 후티 반군이 제다 가스 회사를 공격했다고 사우디 주도 연합이 밝혔습니다.",
-      "summaryKo": "연합군은 드론이 사우디아라비아 서부 항구 도시 제다에 있는 액화석유가스 회사 카진을 공격했다고 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797792429.8409314,
+  "_news_last_success_at": 1797797659.7536442,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797792417.972682,
-  "_updated_label": "2026-12-21 03:47",
-  "_last_attempt_at": 1797792417.972682,
-  "_last_success_at": 1797792417.972682,
+  "_fetched_at": 1797797646.9399235,
+  "_updated_label": "2026-12-21 05:14",
+  "_last_attempt_at": 1797797646.9399235,
+  "_last_success_at": 1797797646.9399235,
   "_collection_status": "ok",
   "_collection_errors": []
 };
