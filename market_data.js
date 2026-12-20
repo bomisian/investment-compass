@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Jordan executes three men over deadly church attack, state media says - Reuters",
+      "summary": "Jordan executes three men over deadly church attack, state media says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "datetime": 1797739429,
+      "headlineKo": "요르단, 교회 공격으로 3명 처형했다고 국영 언론 보도 - 로이터",
+      "summaryKo": "요르단, 교회 공격으로 남성 3명 처형했다고 국영 언론 로이터 통신"
+    },
+    {
+      "headline": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - Reuters",
+      "summary": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "datetime": 1797731097,
+      "headlineKo": "Vance는 보수 행사에서 야유꾼을 부르고 불법 이민자와 미국 기업을 비난합니다 - Reuters",
+      "summaryKo": "Vance는 보수 행사에서 야유꾼을 부르고 불법 이민자와 미국 기업을 비난합니다. Reuters"
+    },
+    {
       "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
@@ -255,15 +273,6 @@ const MARKET_DATA = {
       "summaryKo": "예멘 후티 반군, 라스 이사 작전 이후 사우디 항구 위협 - 최신"
     },
     {
-      "headline": "Jordan to execute three men over deadly church attack, state media says - Reuters",
-      "summary": "Jordan to execute three men over deadly church attack, state media says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797718061,
-      "headlineKo": "요르단, 교회 공격으로 남성 3명 처형",
-      "summaryKo": "요르단, 교회 공격으로 남성 3명 처형"
-    },
-    {
       "headline": "Trump says he wants group probing alleged China interference to work longer - Reuters",
       "summary": "Trump says he wants group probing alleged China interference to work longer Reuters",
       "source": "Reuters",
@@ -280,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1797704398,
       "headlineKo": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
       "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
-    },
-    {
-      "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
-      "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-      "datetime": 1797695600,
-      "headlineKo": "트럼프 행정부가 이스라엘에 약 70억 달러 규모의 무기를 보낼 계획이라고 관리들이 밝혔습니다 - 로이터",
-      "summaryKo": "트럼프 행정부는 이스라엘에 약 70억 달러의 무기를 보낼 계획이라고 관리들이 밝혔습니다."
     },
     {
       "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797737834.9411836,
+  "_news_last_success_at": 1797741671.4441714,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797737826.7619677,
-  "_updated_label": "2026-12-20 12:37",
-  "_last_attempt_at": 1797737826.7619677,
-  "_last_success_at": 1797737826.7619677,
+  "_fetched_at": 1797741662.1519623,
+  "_updated_label": "2026-12-20 13:41",
+  "_last_attempt_at": 1797741662.1519623,
+  "_last_success_at": 1797741662.1519623,
   "_collection_status": "ok",
   "_collection_errors": []
 };
