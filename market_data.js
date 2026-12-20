@@ -237,6 +237,42 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "datetime": 1797790715,
+      "headlineKo": "연휴 기간이 단축된 거래 주간에 우리가 주목해야 할 3가지 주요 사항",
+      "summaryKo": "연준이 선호하는 인플레이션 지표가 만료될 예정입니다. 또한, 주택 및 노동 시장에 대한 최신 정보도 얻을 수 있습니다."
+    },
+    {
+      "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "datetime": 1797788394,
+      "headlineKo": "상원은 Nvidia 스캔들 속에서 칩 수출 통제 법안을 승인하고 하원에 보냅니다.",
+      "summaryKo": "이 법안에는 면밀히 관찰되는 AI 오버워치법, 칩 보안법 및 MATCH법의 문구가 포함되어 있습니다."
+    },
+    {
+      "headline": "Iraqi, Kurdish authorities strike international borders deal after tensions - Reuters",
+      "summary": "Iraqi, Kurdish authorities strike international borders deal after tensions Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
+      "datetime": 1797787812,
+      "headlineKo": "이라크, 쿠르드 당국, 긴장 후 국제 국경 협정 체결 - 로이터",
+      "summaryKo": "이라크, 쿠르드 당국, 긴장 후 국제 국경 협정 체결 - 최신"
+    },
+    {
+      "headline": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "summary": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "datetime": 1797786434,
+      "headlineKo": "헤즈볼라, 베이루트에서 사상 최대 반정부 집회 열어 2명 사망 - 로이터 통신",
+      "summaryKo": "헤즈볼라, 베이루트에서 역대 최대 규모 반정부 집회 열어 2명 사망 - 로이터"
+    },
+    {
       "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
@@ -282,15 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "새로운 우크라이나 공습으로 크리미아 다리를 건너는 수송이 완전히 중단되었다고 키예프는 로이터 통신에서 밝혔습니다."
     },
     {
-      "headline": "Iraqi, Kurdish authorities agree to coordinate international border security - Reuters",
-      "summary": "Iraqi, Kurdish authorities agree to coordinate international border security Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
-      "datetime": 1797776863,
-      "headlineKo": "이라크, 쿠르드 당국, 국제 국경 보안 조율에 합의 - 로이터",
-      "summaryKo": "이라크, 쿠르드 당국, 국제 국경 보안 조율에 합의 - 최신"
-    },
-    {
       "headline": "US Senate sends college sports overhaul to Trump - Reuters",
       "summary": "US Senate sends college sports overhaul to Trump Reuters",
       "source": "Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797773194,
       "headlineKo": "이란의 지원을 받는 후티 반군이 제다 가스 회사를 공격했다고 사우디 주도 연합이 밝혔습니다.",
       "summaryKo": "연합군은 드론이 사우디아라비아 서부 항구 도시 제다에 있는 액화석유가스 회사 카진을 공격했다고 밝혔습니다."
-    },
-    {
-      "headline": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "datetime": 1797771842,
-      "headlineKo": "나는 커플을 연구하는 심리학자입니다. 가장 행복한 관계에 있는 사람들은 휴일 동안 가장 소홀히 하는 4가지 일을 합니다.",
-      "summaryKo": "심리학자 마크 트래버스(Mark Travers)는 \"줄을 서서 가동 중지 시간을 보호하는 커플은 새해가 되어도 여전히 서로 함께 있는 것을 즐기는 커플입니다.\"라고 말합니다."
-    },
-    {
-      "headline": "Running shoes are booming. Wall Street isn't sold",
-      "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "datetime": 1797771601,
-      "headlineKo": "운동화가 인기를 끌고 있습니다. 월스트리트는 팔리지 않는다",
-      "summaryKo": "달리기는 신발 산업에서 밝은 부분을 차지해 왔지만 올해 이 분야에서 성장을 보인 일부 회사의 주가는 부진했습니다."
-    },
-    {
-      "headline": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-      "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-      "datetime": 1797771601,
-      "headlineKo": "이번 휴가철에 AI 장난감을 조심하세요: 성공적인 아이를 키우는 것이 더 어려워질 수 있다고 아동 발달 전문가들은 말합니다.",
-      "summaryKo": "AI 장난감이 개인 정보 보호 및 안전 문제로 금지됨에 따라 아동 발달 전문가들은 제품이 어떻게 인간 상호 작용을 대체할 수 있는지에 대한 또 다른 위험 신호를 제기합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797788623.333269,
+  "_news_last_success_at": 1797792429.8409314,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797788614.2635353,
-  "_updated_label": "2026-12-21 02:44",
-  "_last_attempt_at": 1797788614.2635353,
-  "_last_success_at": 1797788614.2635353,
+  "_fetched_at": 1797792417.972682,
+  "_updated_label": "2026-12-21 03:47",
+  "_last_attempt_at": 1797792417.972682,
+  "_last_success_at": 1797792417.972682,
   "_collection_status": "ok",
   "_collection_errors": []
 };
