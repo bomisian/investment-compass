@@ -1,5 +1,5 @@
 const VERDICT_CHANGE_TODAY_DATA = {
-  "generatedAt": "2026-12-20T23:15:45+09:00",
+  "generatedAt": "2026-12-20T23:55:41+09:00",
   "prevDate": "2026-12-17",
   "curDate": "2026-12-18",
   "changed": [
