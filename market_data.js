@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "datetime": 1797756074,
+      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
+      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
+      "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
+      "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "datetime": 1797754492,
+      "headlineKo": "사우디 주도 연합군, 후티 무인기가 제다의 가스 회사를 공격했다고 밝혔습니다 - 로이터 통신",
+      "summaryKo": "사우디 주도 연합군, 후티 드론이 제다의 가스 회사를 공격했다고 밝혔습니다 Reuters"
+    },
+    {
       "headline": "Jordan executes three men over deadly church attack - Reuters",
       "summary": "Jordan executes three men over deadly church attack Reuters",
       "source": "Reuters",
@@ -246,22 +264,13 @@ const MARKET_DATA = {
       "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
     },
     {
-      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797742733,
-      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
-      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
-    },
-    {
-      "headline": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - Reuters",
-      "summary": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America Reuters",
+      "headline": "Vance calls out hecklers at key conservative event - Reuters",
+      "summary": "Vance calls out hecklers at key conservative event Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-      "datetime": 1797731097,
-      "headlineKo": "Vance는 보수 행사에서 야유꾼을 부르고 불법 이민자와 미국 기업을 비난합니다 - Reuters",
-      "summaryKo": "Vance는 보수 행사에서 야유꾼을 부르고 불법 이민자와 미국 기업을 비난합니다. Reuters"
+      "datetime": 1797750513,
+      "headlineKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. - Reuters",
+      "summaryKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. Reuters"
     },
     {
       "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797689855,
       "headlineKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다.",
       "summaryKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다."
-    },
-    {
-      "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
-      "summary": "UN Security Council backs phased UNIFIL exit from Lebanon Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
-      "datetime": 1797688959,
-      "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
-      "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797757443.2115388,
+  "_news_last_success_at": 1797761252.8459303,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797757435.1770282,
-  "_updated_label": "2026-12-20 18:04",
-  "_last_attempt_at": 1797757435.1770282,
-  "_last_success_at": 1797757435.1770282,
+  "_fetched_at": 1797761243.535246,
+  "_updated_label": "2026-12-20 19:08",
+  "_last_attempt_at": 1797761243.535246,
+  "_last_success_at": 1797761243.535246,
   "_collection_status": "ok",
   "_collection_errors": []
 };
