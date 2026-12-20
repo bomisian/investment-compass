@@ -241,7 +241,7 @@ const MARKET_DATA = {
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797765486,
+      "datetime": 1797769945,
       "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
       "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
     },
@@ -318,15 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "가자의 새로운 무장세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터"
     },
     {
-      "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
-      "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-      "datetime": 1797695600,
-      "headlineKo": "트럼프 행정부가 이스라엘에 약 70억 달러 규모의 무기를 보낼 계획이라고 관리들이 밝혔습니다 - 로이터",
-      "summaryKo": "트럼프 행정부는 이스라엘에 약 70억 달러의 무기를 보낼 계획이라고 관리들이 밝혔습니다."
-    },
-    {
       "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
       "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
       "source": "CNBC",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1797693988,
       "headlineKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 밝혔습니다 - 로이터 통신",
       "summaryKo": "독점: 미 상원은 트럼프 대통령이 미국을 이란에서 전쟁에 끌어들인 방법을 조사할 것이라고 고위 의원이 말했습니다."
+    },
+    {
+      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "datetime": 1797689855,
+      "headlineKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다.",
+      "summaryKo": "예멘 후티 반군이 사우디아라비아 자잔 지역의 발전소를 공격했다고 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797768868.3554158,
+  "_news_last_success_at": 1797772673.754601,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797768861.2271464,
-  "_updated_label": "2026-12-20 21:14",
-  "_last_attempt_at": 1797768861.2271464,
-  "_last_success_at": 1797768861.2271464,
+  "_fetched_at": 1797772665.6611073,
+  "_updated_label": "2026-12-20 22:18",
+  "_last_attempt_at": 1797772665.6611073,
+  "_last_success_at": 1797772665.6611073,
   "_collection_status": "ok",
   "_collection_errors": []
 };
