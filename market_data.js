@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "datetime": 1797722411,
+      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
+      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
       "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
       "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
       "source": "Reuters",
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1797718061,
       "headlineKo": "요르단, 교회 공격으로 남성 3명 처형",
       "summaryKo": "요르단, 교회 공격으로 남성 3명 처형"
-    },
-    {
-      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797717678,
-      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
-      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
     },
     {
       "headline": "Trump says he wants group probing alleged China interference to work longer - Reuters",
@@ -289,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1797698316,
       "headlineKo": "가자지구의 새로운 무장 세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터",
       "summaryKo": "가자지구의 새로운 무장 세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 이야기 로이터 통신"
-    },
-    {
-      "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-      "summary": "Nvidia board consulted US national security officials before Huang's return Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-      "datetime": 1797695907,
-      "headlineKo": "엔비디아 이사회는 황의 복귀 전 미국 국가안보당국과 협의했다 - 로이터",
-      "summaryKo": "엔비디아 이사회는 황의 복귀 전 미국 국가안보당국과 협의했다."
     },
     {
       "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1797688959,
       "headlineKo": "유엔 안전보장이사회는 UNIFIL의 레바논에서 단계적인 탈퇴를 지지합니다 - Reuters",
       "summaryKo": "유엔 안보리는 레바논에서 UNIFIL의 단계적 탈퇴를 지지합니다."
+    },
+    {
+      "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
+      "datetime": 1797685802,
+      "headlineKo": "30세에 가까운 Z세대는 성장할 준비가 되었다고 느낍니다. 세상이 그들을 허락할 것인가?",
+      "summaryKo": "CNBC Make It은 30세가 되기 직전인 500명이 넘는 Z세대에게 \"성인기\"가 자신이 생각했던 것과 비슷해 보이는지 물었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797725683.3749633,
+  "_news_last_success_at": 1797729932.5021212,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797725673.5738149,
-  "_updated_label": "2026-12-20 09:15",
-  "_last_attempt_at": 1797725673.5738149,
-  "_last_success_at": 1797725673.5738149,
+  "_fetched_at": 1797729924.362231,
+  "_updated_label": "2026-12-20 10:25",
+  "_last_attempt_at": 1797729924.362231,
+  "_last_success_at": 1797729924.362231,
   "_collection_status": "ok",
   "_collection_errors": []
 };
