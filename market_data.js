@@ -282,15 +282,6 @@ const MARKET_DATA = {
       "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
     },
     {
-      "headline": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
-      "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
-      "datetime": 1797698316,
-      "headlineKo": "가자지구의 새로운 무장 세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 - 로이터",
-      "summaryKo": "가자지구의 새로운 무장 세력: 이스라엘을 위해 일하는 팔레스타인 민병대 내부 이야기 로이터 통신"
-    },
-    {
       "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
       "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters",
       "source": "Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1797685802,
       "headlineKo": "30세에 가까운 Z세대는 성장할 준비가 되었다고 느낍니다. 세상이 그들을 허락할 것인가?",
       "summaryKo": "CNBC Make It은 30세가 되기 직전인 500명이 넘는 Z세대에게 \"성인기\"가 자신이 생각했던 것과 비슷해 보이는지 물었습니다."
+    },
+    {
+      "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "datetime": 1797685201,
+      "headlineKo": "연 44,000달러를 버는 우편배달원, TikTok 스타가 되고 싶은 사람: '만족스러운 삶을 만들 기회가 있다면 최선을 다하고 싶습니다'",
+      "summaryKo": "Katrina Richardson은 USPS 우편배달부로 일하며 부업으로 콘텐츠를 제작하여 돈을 벌고 있습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797733820.152515,
+  "_news_last_success_at": 1797737834.9411836,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797733812.564159,
-  "_updated_label": "2026-12-20 11:30",
-  "_last_attempt_at": 1797733812.564159,
-  "_last_success_at": 1797733812.564159,
+  "_fetched_at": 1797737826.7619677,
+  "_updated_label": "2026-12-20 12:37",
+  "_last_attempt_at": 1797737826.7619677,
+  "_last_success_at": 1797737826.7619677,
   "_collection_status": "ok",
   "_collection_errors": []
 };
