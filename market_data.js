@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 81.25,
+      "current": 80.69000244140625,
       "prevClose": 81.51000213623047,
-      "changeAbs": -0.26000213623046875,
-      "changePct": -0.3189818788078526,
-      "pctRank": 61.41607000795545,
+      "changeAbs": -0.8199996948242188,
+      "changePct": -1.0060111315587075,
+      "pctRank": 59.665871121718375,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -28.065513771344573,
-      "ma20": 81.79850044250489,
-      "ma60": 89.50733350118001,
-      "chg1m": -2.0100021362304688,
-      "chg3m": -14.529998779296875,
-      "chg1mPct": -2.4141269332922812,
-      "chg3mPct": -15.170180585174089,
+      "drawdown1y": -28.561306222627557,
+      "ma20": 81.7705005645752,
+      "ma60": 89.49800020853678,
+      "chg1m": -2.5699996948242188,
+      "chg3m": -15.089996337890625,
+      "chg1mPct": -3.086715864622693,
+      "chg3mPct": -15.75485125309103,
       "lastDate": "2026-12-18",
       "bars": 1257,
       "symbol": "CL=F",
@@ -237,11 +237,20 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "datetime": 1797742733,
+      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
+      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
       "headline": "Jordan executes three men over deadly church attack, state media says - Reuters",
       "summary": "Jordan executes three men over deadly church attack, state media says Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797739429,
+      "datetime": 1797740262,
       "headlineKo": "요르단, 교회 공격으로 3명 처형했다고 국영 언론 보도 - 로이터",
       "summaryKo": "요르단, 교회 공격으로 남성 3명 처형했다고 국영 언론 로이터 통신"
     },
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1797731097,
       "headlineKo": "Vance는 보수 행사에서 야유꾼을 부르고 불법 이민자와 미국 기업을 비난합니다 - Reuters",
       "summaryKo": "Vance는 보수 행사에서 야유꾼을 부르고 불법 이민자와 미국 기업을 비난합니다. Reuters"
-    },
-    {
-      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797728613,
-      "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
-      "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
     },
     {
       "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797741671.4441714,
+  "_news_last_success_at": 1797745491.610305,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797741662.1519623,
-  "_updated_label": "2026-12-20 13:41",
-  "_last_attempt_at": 1797741662.1519623,
-  "_last_success_at": 1797741662.1519623,
+  "_fetched_at": 1797745484.4348166,
+  "_updated_label": "2026-12-20 14:45",
+  "_last_attempt_at": 1797745484.4348166,
+  "_last_success_at": 1797745484.4348166,
   "_collection_status": "ok",
   "_collection_errors": []
 };
