@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1797729924.1075985,
+  "generatedAt": 1797731917.8844,
   "records": {
     "AAPL": [
       {
@@ -44095,6 +44095,23 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "MU": [
       {
+        "changedAt": 1797731917.8844,
+        "dataAsOf": 1797721620,
+        "changes": [
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 4.65,
+            "after": 5
+          }
+        ],
+        "cause": "AI 서버 메모리 수요와 가격 강세",
+        "newsHeadline": "Cramer의 OpenAI 경고는 Oracle 주식 투자자에게 신호를 보냅니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=041801a93663b91cfae968565c88b856987ef1cac879b00d5ba87a34634ab14e",
+        "eventId": "9851190df65c33e41a1c",
+        "fingerprint": "{\"changes\": [{\"after\": 5, \"before\": 4.65, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"9851190df65c33e41a1c\"}"
+      },
+      {
         "changedAt": 1797729924.1075985,
         "dataAsOf": 1797721620,
         "changes": [
@@ -45504,29 +45521,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=b369fa1eaa971e831b6f6cafa53c2e8e4613164875464190912621a2c510d319",
         "eventId": "4f0859a3a731ca8f15ca",
         "fingerprint": "{\"changes\": [{\"after\": -2.1, \"before\": -1.4, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}], \"eventId\": \"4f0859a3a731ca8f15ca\"}"
-      },
-      {
-        "changedAt": 1795885641.0521588,
-        "dataAsOf": 1795856380,
-        "changes": [
-          {
-            "key": "valuationBurden",
-            "label": "밸류에이션 부담",
-            "before": -0.35,
-            "after": 0.0
-          },
-          {
-            "key": "businessRisk",
-            "label": "사업 리스크",
-            "before": -1.75,
-            "after": -1.4
-          }
-        ],
-        "cause": "AI 서버 메모리 수요와 가격 강세",
-        "newsHeadline": "Gene Munster는 AI 기초에 초점을 맞춘 것이 실수였다고 인정하지만 이제 NVDA 주식을 구매하는 투자자가 보상을 받을 수 있다고 믿습니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=2e08d3bf31d461d91375e5b5cf1ac179cc82528f015a568c3613d4e2f4a66e57",
-        "eventId": "e8aa67b8ba3c48918028",
-        "fingerprint": "{\"changes\": [{\"after\": 0.0, \"before\": -0.35, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": -1.4, \"before\": -1.75, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}], \"eventId\": \"e8aa67b8ba3c48918028\"}"
       }
     ],
     "NVDA": [
