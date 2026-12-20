@@ -241,9 +241,18 @@ const MARKET_DATA = {
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797760272,
+      "datetime": 1797765486,
       "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
       "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
+      "headline": "Jordan executes three men over deadly church attack - Reuters",
+      "summary": "Jordan executes three men over deadly church attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "datetime": 1797761247,
+      "headlineKo": "요르단, 교회 공격으로 3명 처형 - 로이터",
+      "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
     },
     {
       "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1797754492,
       "headlineKo": "사우디 주도 연합군, 후티 무인기가 제다의 가스 회사를 공격했다고 밝혔습니다 - 로이터 통신",
       "summaryKo": "사우디 주도 연합군, 후티 드론이 제다의 가스 회사를 공격했다고 밝혔습니다 Reuters"
-    },
-    {
-      "headline": "Jordan executes three men over deadly church attack - Reuters",
-      "summary": "Jordan executes three men over deadly church attack Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797750904,
-      "headlineKo": "요르단, 교회 공격으로 3명 처형 - 로이터",
-      "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
     },
     {
       "headline": "Vance calls out hecklers at key conservative event - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797765066.6905916,
+  "_news_last_success_at": 1797768868.3554158,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797765058.5932438,
-  "_updated_label": "2026-12-20 20:11",
-  "_last_attempt_at": 1797765058.5932438,
-  "_last_success_at": 1797765058.5932438,
+  "_fetched_at": 1797768861.2271464,
+  "_updated_label": "2026-12-20 21:14",
+  "_last_attempt_at": 1797768861.2271464,
+  "_last_success_at": 1797768861.2271464,
   "_collection_status": "ok",
   "_collection_errors": []
 };
