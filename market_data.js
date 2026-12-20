@@ -300,6 +300,15 @@ const MARKET_DATA = {
       "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
     },
     {
+      "headline": "Vance calls out hecklers at key conservative event - Reuters",
+      "summary": "Vance calls out hecklers at key conservative event Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "datetime": 1797769776,
+      "headlineKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. - Reuters",
+      "summaryKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. Reuters"
+    },
+    {
       "headline": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
       "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
       "source": "Reuters",
@@ -313,9 +322,18 @@ const MARKET_DATA = {
       "summary": "Jordan executes three men over deadly church attack Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797761247,
+      "datetime": 1797765926,
       "headlineKo": "요르단, 교회 공격으로 3명 처형 - 로이터",
       "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
+    },
+    {
+      "headline": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
+      "summary": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "datetime": 1797765603,
+      "headlineKo": "크리스마스 성탄절에 프랑스 전역에서 반정부 시위가 벌어지자 경찰이 수백 명을 체포했습니다.",
+      "summaryKo": "크리스마스 시즌이 다가오고 있는 가운데 프랑스 전역에서 반정부 시위가 벌어지자 경찰이 수백 명을 체포했습니다."
     },
     {
       "headline": "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
@@ -325,35 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797758237,
       "headlineKo": "미국 상원이 국방 정책 법안을 반대합니다. FISA 갱신 승인 - Reuters",
       "summaryKo": "미국 상원이 국방 정책 법안을 반대합니다. FISA 갱신 승인 Reuters"
-    },
-    {
-      "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
-      "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-      "datetime": 1797754492,
-      "headlineKo": "사우디 주도 연합군, 후티 무인기가 제다의 가스 회사를 공격했다고 밝혔습니다 - 로이터 통신",
-      "summaryKo": "사우디 주도 연합군, 후티 드론이 제다의 가스 회사를 공격했다고 밝혔습니다 Reuters"
-    },
-    {
-      "headline": "Senate confirms Trump's CFPB choice Johnson and other nominees - Reuters",
-      "summary": "Senate confirms Trump's CFPB choice Johnson and other nominees Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
-      "datetime": 1797753674,
-      "headlineKo": "상원, 트럼프의 CFPB 선택 존슨과 다른 후보자 확인 - 로이터 통신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797777005.6376793,
+  "_news_last_success_at": 1797781005.6544964,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797776990.2973838,
-  "_updated_label": "2026-12-20 23:30",
-  "_last_attempt_at": 1797776990.2973838,
-  "_last_success_at": 1797776990.2973838,
+  "_fetched_at": 1797780996.5350988,
+  "_updated_label": "2026-12-21 00:37",
+  "_last_attempt_at": 1797780996.5350988,
+  "_last_success_at": 1797780996.5350988,
   "_collection_status": "ok",
   "_collection_errors": []
 };
