@@ -241,9 +241,27 @@ const MARKET_DATA = {
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "datetime": 1797782804,
+      "datetime": 1797785804,
       "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
       "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
+    },
+    {
+      "headline": "Two killed in vehicle explosion near Iran's capital - Reuters",
+      "summary": "Two killed in vehicle explosion near Iran's capital Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+      "datetime": 1797782883,
+      "headlineKo": "이란 수도 인근 차량 폭발로 2명 사망 - 로이터",
+      "summaryKo": "이란 수도 인근에서 차량 폭발로 2명 사망 - 로이터통신"
+    },
+    {
+      "headline": "Pakistan says four nationals killed in Iran - Reuters",
+      "summary": "Pakistan says four nationals killed in Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+      "datetime": 1797781650,
+      "headlineKo": "파키스탄, 이란에서 자국민 4명 사망 - 로이터",
+      "summaryKo": "파키스탄, 이란에서 4명의 자국민 사망 - 로이터"
     },
     {
       "headline": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
@@ -262,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797777011,
       "headlineKo": "새로운 우크라이나 공습으로 크리미아 다리를 건너는 수송이 완전히 중단되었다고 키예프는 말했습니다 - Reuters",
       "summaryKo": "새로운 우크라이나 공습으로 크리미아 다리를 건너는 수송이 완전히 중단되었다고 키예프는 로이터 통신에서 밝혔습니다."
+    },
+    {
+      "headline": "Iraqi, Kurdish authorities agree to coordinate international border security - Reuters",
+      "summary": "Iraqi, Kurdish authorities agree to coordinate international border security Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
+      "datetime": 1797776863,
+      "headlineKo": "이라크, 쿠르드 당국, 국제 국경 보안 조율에 합의 - 로이터",
+      "summaryKo": "이라크, 쿠르드 당국, 국제 국경 보안 조율에 합의 - 최신"
     },
     {
       "headline": "US Senate sends college sports overhaul to Trump - Reuters",
@@ -300,15 +327,6 @@ const MARKET_DATA = {
       "summaryKo": "심리학자 마크 트래버스(Mark Travers)는 \"줄을 서서 가동 중지 시간을 보호하는 커플은 새해가 되어도 여전히 서로 함께 있는 것을 즐기는 커플입니다.\"라고 말합니다."
     },
     {
-      "headline": "Two killed in vehicle explosion near Iran's capital - Reuters",
-      "summary": "Two killed in vehicle explosion near Iran's capital Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
-      "datetime": 1797771627,
-      "headlineKo": "이란 수도 인근 차량 폭발로 2명 사망 - 로이터",
-      "summaryKo": "이란 수도 인근에서 차량 폭발로 2명 사망 - 로이터통신"
-    },
-    {
       "headline": "Running shoes are booming. Wall Street isn't sold",
       "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
       "source": "CNBC",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797771601,
       "headlineKo": "이번 휴가철에 AI 장난감을 조심하세요: 성공적인 아이를 키우는 것이 더 어려워질 수 있다고 아동 발달 전문가들은 말합니다.",
       "summaryKo": "AI 장난감이 개인 정보 보호 및 안전 문제로 금지됨에 따라 아동 발달 전문가들은 제품이 어떻게 인간 상호 작용을 대체할 수 있는지에 대한 또 다른 위험 신호를 제기합니다."
-    },
-    {
-      "headline": "Families prepare for worst as India coal mine rescue enters final phase - Reuters",
-      "summary": "Families prepare for worst as India coal mine rescue enters final phase Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-      "datetime": 1797770037,
-      "headlineKo": "인도 탄광 구조가 마지막 단계에 접어들면서 가족들은 최악의 상황에 대비합니다 - 로이터",
-      "summaryKo": "인도 탄광 구조가 마지막 단계에 접어들면서 가족들은 최악의 상황에 대비합니다."
-    },
-    {
-      "headline": "Vance calls out hecklers at key conservative event - Reuters",
-      "summary": "Vance calls out hecklers at key conservative event Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-      "datetime": 1797769776,
-      "headlineKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. - Reuters",
-      "summaryKo": "Vance는 주요 보수 행사에서 야유꾼을 불러냅니다. Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797784807.0355039,
+  "_news_last_success_at": 1797788623.333269,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797784796.038301,
-  "_updated_label": "2026-12-21 01:40",
-  "_last_attempt_at": 1797784796.038301,
-  "_last_success_at": 1797784796.038301,
+  "_fetched_at": 1797788614.2635353,
+  "_updated_label": "2026-12-21 02:44",
+  "_last_attempt_at": 1797788614.2635353,
+  "_last_success_at": 1797788614.2635353,
   "_collection_status": "ok",
   "_collection_errors": []
 };
