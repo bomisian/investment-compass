@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Jordan executes three men over deadly church attack - Reuters",
+      "summary": "Jordan executes three men over deadly church attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "datetime": 1797749512,
+      "headlineKo": "요르단, 교회 공격으로 3명 처형 - 로이터",
+      "summaryKo": "요르단, 교회 테러로 3명 처형 - 중앙일보"
+    },
+    {
       "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
       "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
       "source": "Reuters",
@@ -244,15 +253,6 @@ const MARKET_DATA = {
       "datetime": 1797742733,
       "headlineKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다.",
       "summaryKo": "네타냐후는 텔아비브 시위가 다시 폭력적으로 변하자 아이젠코트 정부 전복을 촉구했습니다."
-    },
-    {
-      "headline": "Jordan executes three men over deadly church attack, state media says - Reuters",
-      "summary": "Jordan executes three men over deadly church attack, state media says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "datetime": 1797740262,
-      "headlineKo": "요르단, 교회 공격으로 3명 처형했다고 국영 언론 보도 - 로이터",
-      "summaryKo": "요르단, 교회 공격으로 남성 3명 처형했다고 국영 언론 로이터 통신"
     },
     {
       "headline": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - Reuters",
@@ -289,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1797704398,
       "headlineKo": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
       "summaryKo": "지난 주의 변동성은 충분한 현금을 유지하고 다른 사람들이 매도할 때 이를 배치하는 규율을 갖는 것의 가치를 강화했습니다."
+    },
+    {
+      "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
+      "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+      "datetime": 1797695600,
+      "headlineKo": "트럼프 행정부가 이스라엘에 약 70억 달러 규모의 무기를 보낼 계획이라고 관리들이 밝혔습니다 - 로이터",
+      "summaryKo": "트럼프 행정부는 이스라엘에 약 70억 달러의 무기를 보낼 계획이라고 관리들이 밝혔습니다."
     },
     {
       "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797685802,
       "headlineKo": "30세에 가까운 Z세대는 성장할 준비가 되었다고 느낍니다. 세상이 그들을 허락할 것인가?",
       "summaryKo": "CNBC Make It은 30세가 되기 직전인 500명이 넘는 Z세대에게 \"성인기\"가 자신이 생각했던 것과 비슷해 보이는지 물었습니다."
-    },
-    {
-      "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
-      "datetime": 1797685201,
-      "headlineKo": "연 44,000달러를 버는 우편배달원, TikTok 스타가 되고 싶은 사람: '만족스러운 삶을 만들 기회가 있다면 최선을 다하고 싶습니다'",
-      "summaryKo": "Katrina Richardson은 USPS 우편배달부로 일하며 부업으로 콘텐츠를 제작하여 돈을 벌고 있습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797749322.9803655,
+  "_news_last_success_at": 1797753628.056725,
   "fgi": {
     "score": 40.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1797749315.260372,
-  "_updated_label": "2026-12-20 15:49",
-  "_last_attempt_at": 1797749315.260372,
-  "_last_success_at": 1797749315.260372,
+  "_fetched_at": 1797753618.6496332,
+  "_updated_label": "2026-12-20 17:00",
+  "_last_attempt_at": 1797753618.6496332,
+  "_last_success_at": 1797753618.6496332,
   "_collection_status": "ok",
   "_collection_errors": []
 };
