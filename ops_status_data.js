@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-22T06:15:42+09:00",
+  "generatedAt": "2026-12-22T07:35:42+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-22 05:52",
+      "detail": "2026-12-22 07:31",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 23분 전부터)",
+      "detail": "대기 중(다음 주기, 4분 전부터)",
       "kind": "system"
     },
     {
@@ -41,14 +41,14 @@ const OPS_STATUS_DATA = {
       "key": "compass_asof",
       "status": "green",
       "label": "나침반 피드 기준일",
-      "detail": "2026-12-18 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-21 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-22 05:50 생성 → 거래일 2026-12-18 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-22 07:31 생성 → 거래일 2026-12-21 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -118,21 +118,21 @@ const OPS_STATUS_DATA = {
       "key": "quarterly_cashflow_gap",
       "status": "yellow",
       "label": "최신 분기 현금흐름(OCF·CAPEX·FCF)",
-      "detail": "3거래일 넘게 빈 종목: AMAT Q4'26(ocf·capex·fcf 없음, 2026-12-09부터 7거래일)",
+      "detail": "3거래일 넘게 빈 종목: AMAT Q4'26(ocf·capex·fcf 없음, 2026-12-09부터 8거래일)",
       "kind": "data"
     },
     {
       "key": "ttm_eps_rule",
-      "status": "yellow",
+      "status": "green",
       "label": "TTM EPS 공통 규칙(분기 합/Finnhub)",
-      "detail": "분기 합 30종목 · 기존 값·없음 9종목 · 적정가 변화 9종목 / 승인 대기(SEC 검증 분기 합이 판정 바꿈): LRCX",
+      "detail": "분기 합 32종목 · 기존 값·없음 7종목 · 적정가 변화 9종목",
       "kind": "data"
     },
     {
       "key": "earnings_reflection",
-      "status": "yellow",
+      "status": "green",
       "label": "실적 반영 상태(가격지도)",
-      "detail": "EPS 컨센서스가 발표 전 추정치 1종목: MU",
+      "detail": "반영 대기 없음",
       "kind": "data"
     },
     {
@@ -146,14 +146,14 @@ const OPS_STATUS_DATA = {
       "key": "sec_ttm_autoverify",
       "status": "green",
       "label": "마지막 SEC 대조(분기 EPS)",
-      "detail": "이번 시도 2026-12-19 06:51 · 새로 검증 30 · 직전 값 유지 0(가장 오래된 검증 2026-12-19) · 실패 0",
+      "detail": "이번 시도 2026-12-22 06:26 · 새로 검증 30 · 직전 값 유지 0(가장 오래된 검증 2026-12-22) · 실패 0",
       "kind": "data"
     },
     {
       "key": "top100_outcome_pending",
       "status": "green",
       "label": "TOP100 확정 요약",
-      "detail": "확정 기준 2026-12-18 · 대기 0 · 10일 표본 23건",
+      "detail": "확정 기준 2026-12-21 · 대기 0 · 10일 표본 23건",
       "kind": "data"
     },
     {
@@ -167,21 +167,21 @@ const OPS_STATUS_DATA = {
       "key": "price_map_data_deficit",
       "status": "green",
       "label": "가격지도 결측 상향 보류",
-      "detail": "결측 상향 보류 없음 · 세션 2026-12-18",
+      "detail": "결측 상향 보류 없음 · 세션 2026-12-21",
       "kind": "data"
     },
     {
       "key": "wacc_roic",
       "status": "green",
       "label": "자본 효율(ROIC·WACC) 계산",
-      "detail": "계산 32/39종목 · 계산 불가 0종목 · 10년물 4.99%(2026-12-17, fresh) · 생성 2026-12-19T06:51",
+      "detail": "계산 32/39종목 · 계산 불가 0종목 · 10년물 4.98%(2026-12-18, fresh) · 생성 2026-12-22T06:27",
       "kind": "data"
     },
     {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/22 06:15)",
+      "detail": "정상(마지막 성공 12/22 07:35)",
       "kind": "system"
     },
     {
@@ -209,14 +209,14 @@ const OPS_STATUS_DATA = {
       "key": "price_map_daily_run",
       "status": "green",
       "label": "가격 지도 일일 실행",
-      "detail": "마지막 성공 세션 2026-12-18(기대 2026-12-18, 실행 2026-12-19 06:51:23)",
+      "detail": "마지막 성공 세션 2026-12-21(기대 2026-12-21, 실행 2026-12-22 06:26:49)",
       "kind": "system"
     },
     {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-22 05:43 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-22 07:29 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
