@@ -1,6 +1,6 @@
 // build_104_drawdown_type.py 자동 생성 -- 설명용, 예측 신호 아님
 window.DRAWDOWN_TYPE = {
-  "generated": "2026-12-21T10:45:28",
+  "generated": "2026-12-21T11:19:12",
   "consensus_as_of": "2026-12-21",
   "method": "104 -- 현재 워치리스트 '하락 유형' 분류(설명용 표시, 예측 신호 아님). [2026-10-11 재구성판 -- 원본 스크립트 소실 확인 후 method 설명+ORCL 샘플 1건 근거로 재구성, 코드 상단 docstring 참고] forward_90d: 최근 90일 가격 변화 vs NTM EPS 추정치 변화(선행 PER 변화). trailing_since_high: 52주 종가 고점 -> 지금, SEC EDGAR 분기 희석 EPS 합산 TTM 변화. 범주(허용오차 5%p): A 가격만 조정(이익 유지) / B 이익↓·가격 더↓(배수 하락) / C 이익이 가격만큼·더↓(배수 안 낮아짐) / D 적자 / X 자료부족 / N 가격 하락 없음. 네트워크: SEC EDGAR만 사용.",
   "rows": {
@@ -1587,15 +1587,15 @@ window.DRAWDOWN_TYPE = {
         "fy1_end": "2027-12-31",
         "w_fy0": 0.0274,
         "eps_fy0": 18.18406,
-        "eps_fy1": 21.75031,
-        "ntm_eps_now": 21.652604520547943,
+        "eps_fy1": 21.8041,
+        "ntm_eps_now": 21.704920821917806,
         "ntm_eps_90d_ago": 18.898169452054795,
         "ntm_eps_90d_ago_actual_lag_days": 90,
         "price_90d_ago": 642.6300048828125,
         "price_90d_ago_date": "2026-09-22",
         "price_chg_90d": 0.023932908152362264,
-        "eps_est_chg_90d": 0.1457514218761362,
-        "fpe_now": 30.389416161976495,
+        "eps_est_chg_90d": 0.14851974827423486,
+        "fpe_now": 30.316167249095013,
         "fpe_90d_ago": 34.00488108190497,
         "revisions_30d": {
           "0y_up": null,
