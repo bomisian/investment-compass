@@ -5960,16 +5960,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797894116.3016586,
-    "_updated_label": "2026-12-22 08:01"
+    "_fetched_at": 1797896000.733284,
+    "_updated_label": "2026-12-22 08:33"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1797894116.3016586,
-    "_updated_label": "2026-12-22 08:01"
+    "_fetched_at": 1797896000.733284,
+    "_updated_label": "2026-12-22 08:33"
   },
   "ORCL": {
     "annual": [
