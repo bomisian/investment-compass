@@ -1,32 +1,23 @@
 const VERDICT_CHANGE_TODAY_DATA = {
-  "generatedAt": "2026-12-23T06:15:43+09:00",
-  "prevDate": "2026-12-18",
-  "curDate": "2026-12-21",
+  "generatedAt": "2026-12-23T06:55:41+09:00",
+  "prevDate": "2026-12-21",
+  "curDate": "2026-12-22",
   "changed": [
     {
-      "ticker": "CEG",
-      "oldTier": "관찰 — 보수가 아래(모델 밴드 하단)",
-      "newTier": "관찰 — 보수가 아래(모델 밴드 하단)",
-      "oldLabel": "저평가",
-      "newLabel": "적정",
-      "changedFields": [
-        "price_label"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "oldTier": "관찰 — 보수가 아래(모델 밴드 하단)",
-      "newTier": "관찰 — 보수가 아래(모델 밴드 하단)",
-      "oldLabel": "저평가",
-      "newLabel": "적정",
-      "changedFields": [
-        "price_label"
-      ]
-    },
-    {
-      "ticker": "MU",
+      "ticker": "AAPL",
       "oldTier": "관찰",
-      "newTier": "추세 반전 대기",
+      "newTier": "신규 접근 중지",
+      "oldLabel": "적정",
+      "newLabel": "고평가",
+      "changedFields": [
+        "final_tier",
+        "price_label"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "oldTier": "눌림 대기",
+      "newTier": "관찰",
       "oldLabel": "적정",
       "newLabel": "적정",
       "changedFields": [
@@ -34,13 +25,34 @@ const VERDICT_CHANGE_TODAY_DATA = {
       ]
     },
     {
+      "ticker": "ORCL",
+      "oldTier": "신규 접근 중지",
+      "newTier": "신규 접근 중지",
+      "oldLabel": "판단 유보(모델 불신)",
+      "newLabel": "저평가",
+      "changedFields": [
+        "price_label"
+      ]
+    },
+    {
       "ticker": "PLTR",
-      "oldTier": "관찰",
-      "newTier": "눌림 대기",
+      "oldTier": "눌림 대기",
+      "newTier": "관찰",
       "oldLabel": "기대와 부합",
       "newLabel": "기대와 부합",
       "changedFields": [
         "final_tier"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "oldTier": "관찰 — 가격 판단 불가(모델 불신)",
+      "newTier": "관찰",
+      "oldLabel": "판단 유보(모델 불신)",
+      "newLabel": "기대 대비 낮음",
+      "changedFields": [
+        "final_tier",
+        "price_label"
       ]
     }
   ]
