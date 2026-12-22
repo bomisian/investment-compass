@@ -87,7 +87,7 @@ const MARKET_DATA = {
       "chg3m": -12.829994201660156,
       "chg1mPct": -1.7425753685806293,
       "chg3mPct": -13.563796065526168,
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "bars": 1257,
       "symbol": "CL=F",
       "label": "WTI 유가",
@@ -118,22 +118,22 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3644.0,
+      "current": 3638.800048828125,
       "prevClose": 3677.89990234375,
-      "changeAbs": -33.89990234375,
-      "changePct": -0.9217190038844507,
-      "pctRank": 74.56279809220986,
+      "changeAbs": -39.099853515625,
+      "changePct": -1.0631027095302004,
+      "pctRank": 74.40381558028616,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -31.483151569814517,
-      "ma20": 3695.605017089844,
-      "ma60": 3931.008329264323,
-      "chg1m": -41.5,
-      "chg3m": -732.39990234375,
-      "chg1mPct": -1.1260344593677927,
-      "chg3mPct": -16.735214301406014,
-      "lastDate": "2026-12-21",
+      "drawdown1y": -31.580924420058132,
+      "ma20": 3695.34501953125,
+      "ma60": 3930.921663411458,
+      "chg1m": -46.699951171875,
+      "chg3m": -737.599853515625,
+      "chg1mPct": -1.2671266089234838,
+      "chg3mPct": -16.854032309081457,
+      "lastDate": "2026-12-22",
       "bars": 1258,
       "symbol": "GC=F",
       "label": "금",
@@ -255,6 +255,15 @@ const MARKET_DATA = {
       "summaryKo": "이라크 총리는이란을 겨냥한 미국의 공격이보고 된 후 드론이 차량을 공격했다고 말했습니다 - 최신"
     },
     {
+      "headline": "Kuwait's army says it is responding to hostile drone and missile threats - Reuters",
+      "summary": "Kuwait's army says it is responding to hostile drone and missile threats Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+      "datetime": 1797890828,
+      "headlineKo": "쿠웨이트군, 적대적인 드론과 미사일 위협에 대응하고 있다고 밝혔다 - 로이터 통신",
+      "summaryKo": "쿠웨이트군, 적대적인 드론과 미사일 위협에 대응하고 있다고 밝혔습니다 - 최신"
+    },
+    {
       "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
       "summary": "Wall Street and oil gain as investors eye AI, inflation risks Reuters",
       "source": "Reuters",
@@ -271,6 +280,15 @@ const MARKET_DATA = {
       "datetime": 1797887590,
       "headlineKo": "의회는 테러, 죽음, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다.",
       "summaryKo": "이 법안은 미국 ​​게임 협회(American Gaming Association)의 반대 투표 요청 이후 월요일 음성 투표로 하원을 통과했습니다."
+    },
+    {
+      "headline": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case - Reuters",
+      "summary": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVcyRjJkdlVIb2RRM0xnNXZndjNOdzZWazJLUUh2bU9LbzlXd3FKek5TVXg5ZlNTOGUtcGVjMjAtLUVCWHhPLUVxTW5KaTNJeTh3c09kc05IOG12NU1zZkNIRkcwQksyVW55U19GWWZJNElDMDBrNlg0ZmE4cTVVUWhHWEZOcHctdUhXNFpyWldxbzFVOU1oQldWNWtWT29CVEtxV3dIY0xlakhWcUlRU256eV9SaDNuVU03aUtkQTlwYkVFT2tKSE5DSjg?oc=5",
+      "datetime": 1797884894,
+      "headlineKo": "미국 올림픽 선수, 리플렉팅 풀(Reflecting Pool) 사건에서 부당 기소 혐의로 330만 달러 요구 - 로이터 통신",
+      "summaryKo": "미국 올림픽 선수, 리플렉팅 풀(Reflecting Pool) 사건에서 부당 기소 혐의로 330만 달러 요구 - 로이터"
     },
     {
       "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797881983,
       "headlineKo": "Anthropic, 더욱 엄격한 보호 장치를 갖춘 Claude 5.6 모델 출시 - Reuters",
       "summaryKo": "Anthropic, 더욱 엄격한 보호 장치를 갖춘 Claude 5.6 모델 출시 - 최신"
-    },
-    {
-      "headline": "Boeing sees GE engine issue fix as key to 777X certification - Reuters",
-      "summary": "Boeing sees GE engine issue fix as key to 777X certification Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDcwUHctM0R3eW1xNjhoZE5wMWdzOVlacmR4R1B3WkNLXzAwamJDWFZyZ0xTNTc3QXI1ZFNWNzRnZTAzT1h4SXdEZ1dHOFc1ckxqY3VybnZpaWNjNDh2YWE3ZWFxeExrcDBWSWhsSlc5VVdvM3packhWbUU5QW9VSklFS0R3bDd0bVg4ZU52OGZvaG14UTBPcWoyM0NZVzRnM2FCaXlxNXFkU1N5Mzg0RjJjTzJhWXU0b1hkNA?oc=5",
-      "datetime": 1797877548,
-      "headlineKo": "보잉, GE 엔진 문제 수정을 777X 인증의 핵심으로 보고 - Reuters",
-      "summaryKo": "보잉은 GE 엔진 문제 해결을 777X 인증의 핵심으로 보고 있습니다."
-    },
-    {
-      "headline": "Mineralys wins US approval for uncontrolled high blood pressure drug - Reuters",
-      "summary": "Mineralys wins US approval for uncontrolled high blood pressure drug Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZl93ajlDcWdpNG1fcW9GRnJETW9lMVFzeXNVTTBxa2NJVUtCNENWaEs4QldKYU5YOGVHNjhNQXlDYmIydXdTaS1WQ0dWcW1OWmlydkpQdHNPeV9lM0lZZGpaVVFKRzRuOWV2a2J1UDJOUF9JSldOTWtKWEtXR2pCOHRlOHJ2Qno4blV0dC1vNVY5TG96WjUzNHBuOGdfMFZBd1J4d3A5dC10Y0tNa0FRcGR2NDZJdlc3T0E?oc=5",
-      "datetime": 1797876888,
-      "headlineKo": "Mineralys, 통제되지 않는 고혈압 약물에 대한 미국 승인 획득 - Reuters",
-      "summaryKo": "Mineralys, 통제되지 않는 고혈압 약물에 대한 미국 승인 획득 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797896049.385248,
+  "_news_last_success_at": 1797899436.2616372,
   "fgi": {
     "score": 40.1428571428571,
     "rating": "fear"
   },
-  "_fetched_at": 1797896037.581008,
-  "_updated_label": "2026-12-22 08:34",
-  "_last_attempt_at": 1797896037.581008,
-  "_last_success_at": 1797896037.581008,
+  "_fetched_at": 1797899426.716285,
+  "_updated_label": "2026-12-22 09:31",
+  "_last_attempt_at": 1797899426.716285,
+  "_last_success_at": 1797899426.716285,
   "_collection_status": "ok",
   "_collection_errors": []
 };
