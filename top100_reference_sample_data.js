@@ -6,10 +6,10 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
   "benchmarkNote": "TOP100 유니버스는 섹터 ETF가 지정돼 있지 않아 전부 SPY 대비로 계산함",
   "minSampleForRate": 20,
   "aggregate": {
-    "n": 19,
-    "label": "표본 부족(19개)",
-    "hit_rate": 57.9,
-    "avg_excess": -0.12
+    "n": 21,
+    "label": null,
+    "hit_rate": 57.1,
+    "avg_excess": -0.3
   },
   "rows": [
     {
@@ -182,23 +182,31 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
       "excess": -1.95,
       "hit": false,
       "benchmark": "SPY"
-    }
-  ],
-  "skipped": [
+    },
     {
       "t": "MSFT",
       "d": "2026-11-20",
-      "reason": "20거래일 뒤 데이터 아직 없음"
+      "ret": -5.32,
+      "benchmark_ret": 6.04,
+      "excess": -11.36,
+      "hit": false,
+      "benchmark": "SPY"
     },
     {
       "t": "TXN",
       "d": "2026-11-20",
-      "reason": "SPY 20거래일 뒤 데이터 아직 없음"
-    },
+      "ret": 13.38,
+      "benchmark_ret": 6.04,
+      "excess": 7.34,
+      "hit": true,
+      "benchmark": "SPY"
+    }
+  ],
+  "skipped": [
     {
       "t": "CRWD",
       "d": "2026-11-23",
-      "reason": "20거래일 뒤 데이터 아직 없음"
+      "reason": "SPY 20거래일 뒤 데이터 아직 없음"
     },
     {
       "t": "MSFT",
@@ -268,6 +276,11 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
     {
       "t": "LLY",
       "d": "2026-12-18",
+      "reason": "20거래일 뒤 데이터 아직 없음"
+    },
+    {
+      "t": "KO",
+      "d": "2026-12-21",
       "reason": "20거래일 뒤 데이터 아직 없음"
     }
   ]
