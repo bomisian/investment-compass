@@ -1,11 +1,11 @@
 // 자동 생성 파일 - tripod_signal_telegram.py 실행 시마다 갱신됨. 직접 수정하지 마세요.
 const TRIPOD_SIGNAL_DATA = {
-  "updated_at": "2026-12-22T14:02:13.217270+00:00",
+  "updated_at": "2026-12-22T14:35:26.161832+00:00",
   "current": {
-    "date": "2026-12-21",
-    "ndx": 27897.919921875,
-    "vix10": 22.058999824523926,
-    "drawdown": -0.10653665879169161,
+    "date": "2026-12-22",
+    "ndx": 27481.1328125,
+    "vix10": 21.630999755859374,
+    "drawdown": -0.11988475084864647,
     "state": "down",
     "target_lev": 0.0
   },
@@ -2583,6 +2583,15 @@ const TRIPOD_SIGNAL_DATA = {
       "state": "up",
       "target_lev": 1.0,
       "prev_target_lev": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "ndx": 27481.1328125,
+      "vix10": 21.630999755859374,
+      "drawdown": -0.11988475084864647,
+      "state": "down",
+      "target_lev": 0.0,
+      "prev_target_lev": 1.0
     }
   ]
 };
