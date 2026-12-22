@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 81.76000213623047,
+      "current": 81.70999908447266,
       "prevClose": 81.25,
-      "changeAbs": 0.5100021362304688,
-      "changePct": 0.6276949368990384,
-      "pctRank": 63.0071599045346,
+      "changeAbs": 0.45999908447265625,
+      "changePct": 0.5661527193509615,
+      "pctRank": 62.92760540970564,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -27.613984643402965,
-      "ma20": 81.68750038146973,
-      "ma60": 89.3298334757487,
-      "chg1m": -1.4499969482421875,
-      "chg3m": -12.829994201660156,
-      "chg1mPct": -1.7425753685806293,
-      "chg3mPct": -13.563796065526168,
+      "drawdown1y": -27.658254721409904,
+      "ma20": 81.68500022888183,
+      "ma60": 89.32900009155273,
+      "chg1m": -1.5,
+      "chg3m": -12.879997253417969,
+      "chg1mPct": -1.8026679683979308,
+      "chg3mPct": -13.616659004202255,
       "lastDate": "2026-12-22",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,22 +95,22 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 106.1449966430664,
+      "current": 106.21700286865234,
       "prevClose": 106.29000091552734,
-      "changeAbs": -0.1450042724609375,
-      "changePct": -0.13642324885873117,
-      "pctRank": 84.48687350835323,
+      "changeAbs": -0.072998046875,
+      "changePct": -0.06867818820795221,
+      "pctRank": 85.04375497215592,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 106.62000274658203,
-      "drawdown1y": -0.44551312256541076,
-      "ma20": 105.08274993896484,
-      "ma60": 103.19508361816406,
-      "chg1m": 2.2449951171875,
-      "chg3m": 5.5449981689453125,
-      "chg1mPct": 2.160726741306474,
-      "chg3mPct": 5.5119266928932795,
-      "lastDate": "2026-12-21",
+      "drawdown1y": -0.3779777410881757,
+      "ma20": 105.08635025024414,
+      "ma60": 103.19628372192383,
+      "chg1m": 2.3170013427734375,
+      "chg3m": 5.61700439453125,
+      "chg1mPct": 2.2300301335379,
+      "chg3mPct": 5.583503458974902,
+      "lastDate": "2026-12-22",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3638.800048828125,
+      "current": 3625.800048828125,
       "prevClose": 3677.89990234375,
-      "changeAbs": -39.099853515625,
-      "changePct": -1.0631027095302004,
-      "pctRank": 74.40381558028616,
+      "changeAbs": -52.099853515625,
+      "changePct": -1.4165652926667267,
+      "pctRank": 74.24483306836248,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -31.580924420058132,
-      "ma20": 3695.34501953125,
-      "ma60": 3930.921663411458,
-      "chg1m": -46.699951171875,
-      "chg3m": -737.599853515625,
-      "chg1mPct": -1.2671266089234838,
-      "chg3mPct": -16.854032309081457,
+      "drawdown1y": -31.825358840912244,
+      "ma20": 3694.69501953125,
+      "ma60": 3930.7049967447915,
+      "chg1m": -59.699951171875,
+      "chg3m": -750.599853515625,
+      "chg1mPct": -1.6198602949905032,
+      "chg3mPct": -17.151080117556134,
       "lastDate": "2026-12-22",
       "bars": 1258,
       "symbol": "GC=F",
@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 5.943264331063802,
-        "ret3m": -6.013734382226832,
-        "ret6m": 14.489323278084743,
-        "ret1y": -0.2560820078100101,
+        "ret1m": 2.0769285386959657,
+        "ret3m": -7.165292261423084,
+        "ret6m": 11.951012316173436,
+        "ret1y": 0.704652145882334,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 7.362254087955078,
-        "ret3m": -29.4564816686854,
-        "ret6m": -32.39356221920915,
-        "ret1y": 78.86466157971806,
+        "ret1m": 5.8722660736254095,
+        "ret3m": -27.03415736201824,
+        "ret6m": -37.34586023745964,
+        "ret1y": 86.19417377464183,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 28.072114967777594,
-        "ret3m": -7.5378054878561525,
-        "ret6m": -0.40560108764164937,
-        "ret1y": 100.12121440165905,
+        "ret1m": 26.882965033158968,
+        "ret3m": -8.505448738236188,
+        "ret6m": -8.24128676435133,
+        "ret1y": 107.88297940007871,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 15.757622281595363,
-        "ret3m": -7.525304059840121,
-        "ret6m": -15.361629956870093,
-        "ret1y": 35.287965059587535,
+        "ret1m": 11.594831482400014,
+        "ret3m": -8.321178868700152,
+        "ret6m": -21.27286290434841,
+        "ret1y": 37.72371407479109,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,22 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7895998433253574,
-    "corrPctRank": 68.50921273031825,
+    "corr60": 0.790461351554155,
+    "corrPctRank": 69.23721709974853,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6870860331148898,
+    "corrMedian5y": 0.6866874354255742,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
+      "summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+      "datetime": 1797896250,
+      "headlineKo": "이라크 총리는 미국이 이란을 겨냥한 공습을 보고한 후 드론이 차량에 타격을 가했다고 밝혔습니다.",
+      "summaryKo": "이라크 총리는이란을 겨냥한 미국의 공격이보고 된 후 드론이 차량을 공격했다고 말했습니다 - 최신"
+    },
     {
       "headline": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
       "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
@@ -246,13 +255,13 @@ const MARKET_DATA = {
       "summaryKo": "CNBC의 짐 크레이머(Jim Cramer)는 월스트리트의 최근 반등은 심하게 과매도된 시장 상황과 고무적인 근본적인 발전이 결합된 데 따른 것이라고 말했습니다."
     },
     {
-      "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
-      "summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians Reuters",
+      "headline": "UN Security Council recommends insider for caretaker leader after deadlock - Reuters",
+      "summary": "UN Security Council recommends insider for caretaker leader after deadlock Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-      "datetime": 1797891563,
-      "headlineKo": "이라크 총리는 미국이 이란을 겨냥한 공습을 보고한 후 드론이 차량에 타격을 가했다고 밝혔습니다.",
-      "summaryKo": "이라크 총리는이란을 겨냥한 미국의 공격이보고 된 후 드론이 차량을 공격했다고 말했습니다 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
+      "datetime": 1797891387,
+      "headlineKo": "유엔 안전보장이사회, 교착상태 이후 관리인 지도자에 내부자 추천 - Reuters",
+      "summaryKo": "유엔 안전보장이사회, 교착상태 이후 관리인 지도자에 내부자 추천 - 최신"
     },
     {
       "headline": "Kuwait's army says it is responding to hostile drone and missile threats - Reuters",
@@ -262,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1797890828,
       "headlineKo": "쿠웨이트군, 적대적인 드론과 미사일 위협에 대응하고 있다고 밝혔다 - 로이터 통신",
       "summaryKo": "쿠웨이트군, 적대적인 드론과 미사일 위협에 대응하고 있다고 밝혔습니다 - 최신"
+    },
+    {
+      "headline": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
+      "summary": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
+      "datetime": 1797890149,
+      "headlineKo": "앤드류와 트리스탄 테이트는 마이애미 특별 교도소에서 옮겨졌지만 여전히 감옥에 갇혀 있습니다. - 로이터",
+      "summaryKo": "앤드류와 트리스탄 테이트는 마이애미 특별 교도소에서 옮겨졌지만 감옥에 남아 있습니다."
     },
     {
       "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
@@ -280,6 +298,15 @@ const MARKET_DATA = {
       "datetime": 1797887590,
       "headlineKo": "의회는 테러, 죽음, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다.",
       "summaryKo": "이 법안은 미국 ​​게임 협회(American Gaming Association)의 반대 투표 요청 이후 월요일 음성 투표로 하원을 통과했습니다."
+    },
+    {
+      "headline": "Citi confirms sale of frozen Russian shares including Lukoil after US approvals - Reuters",
+      "summary": "Citi confirms sale of frozen Russian shares including Lukoil after US approvals Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWJMODBoTmd3VkJqR2g0SXBPQ2t0c0VoZDBNeUcxT25oRkpheUR4bE44SDBrT2lkalNjdHVxSDkyZ2RhRDlCeHNpV1loTFRMX2kyZy11RWNtVVFRMnV6QlF3SDBZLUNneXpGZFByVzZZa0VNcF9BczhocEFRSFJPNG5lcEY1cU9WbUg2amVpTHRqLUNkd3hiYVVRbExVWnpvSEdXQlNxSTcxWk5YQ1VKRC1YTFBYLTBFUGVWRlA5NEUwUEZEVjdfZQ?oc=5",
+      "datetime": 1797887127,
+      "headlineKo": "Citi, 미국 승인 후 Lukoil을 포함한 동결된 러시아 주식 매각 확인 - Reuters",
+      "summaryKo": "Citi, 미국 승인 후 Lukoil을 포함한 동결된 러시아 주식 매각 확인 - 최신"
     },
     {
       "headline": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797884343,
       "headlineKo": "미국 대출 기관 Capital One, 9억 9300만 달러에 자동차 금융 추진으로 Cars.com 인수 - Reuters",
       "summaryKo": "미국 대출 기관 Capital One, 9억 9300만 달러에 자동차 금융 추진으로 Cars.com 인수 - 최신"
-    },
-    {
-      "headline": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-      "datetime": 1797883425,
-      "headlineKo": "시장은 연속 4위를 기록할 것으로 예상됩니다. 게다가 Amazon은 외부 AI 에이전트를 허용합니다.",
-      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
-      "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
-      "datetime": 1797883030,
-      "headlineKo": "마크롱, UNIFIL 철수 후 레바논에 새로운 다국적 사절단 제안 - 로이터 통신",
-      "summaryKo": "마크롱, UNIFIL 탈퇴 후 레바논에 새로운 다국적 사절단 제안 - 최신"
-    },
-    {
-      "headline": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
-      "summary": "Anthropic launches Claude 5.6 models with tighter safeguards Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
-      "datetime": 1797881983,
-      "headlineKo": "Anthropic, 더욱 엄격한 보호 장치를 갖춘 Claude 5.6 모델 출시 - Reuters",
-      "summaryKo": "Anthropic, 더욱 엄격한 보호 장치를 갖춘 Claude 5.6 모델 출시 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1797899436.2616372,
+  "_news_last_success_at": 1797903265.7225869,
   "fgi": {
     "score": 40.1428571428571,
     "rating": "fear"
   },
-  "_fetched_at": 1797899426.716285,
-  "_updated_label": "2026-12-22 09:31",
-  "_last_attempt_at": 1797899426.716285,
-  "_last_success_at": 1797899426.716285,
+  "_fetched_at": 1797903255.6852276,
+  "_updated_label": "2026-12-22 10:34",
+  "_last_attempt_at": 1797903255.6852276,
+  "_last_success_at": 1797903255.6852276,
   "_collection_status": "ok",
   "_collection_errors": []
 };
