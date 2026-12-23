@@ -1,35 +1,21 @@
 const VERDICT_CHANGE_TODAY_DATA = {
-  "generatedAt": "2026-12-24T06:35:41+09:00",
-  "prevDate": "2026-12-21",
-  "curDate": "2026-12-22",
+  "generatedAt": "2026-12-24T06:55:42+09:00",
+  "prevDate": "2026-12-22",
+  "curDate": "2026-12-23",
   "changed": [
     {
-      "ticker": "AAPL",
+      "ticker": "ANET",
       "oldTier": "관찰",
-      "newTier": "신규 접근 중지",
+      "newTier": "눌림 대기",
       "oldLabel": "적정",
-      "newLabel": "고평가",
+      "newLabel": "적정",
       "changedFields": [
-        "final_tier",
-        "price_label"
+        "final_tier"
       ]
     },
     {
-      "ticker": "AMZN",
-      "oldTier": "종합 의견",
-      "newTier": "비교 실패",
-      "oldLabel": "",
-      "newLabel": "",
-      "changedFields": [
-        "final_opinion"
-      ],
-      "kind": "final_opinion",
-      "text": "AMZN 종합 의견 비교 실패(이번 기록에 종합 의견 없음)",
-      "short": "종합 의견 비교 실패"
-    },
-    {
-      "ticker": "ANET",
-      "oldTier": "눌림 대기",
+      "ticker": "META",
+      "oldTier": "분할 축적 검토",
       "newTier": "관찰",
       "oldLabel": "적정",
       "newLabel": "적정",
@@ -38,47 +24,13 @@ const VERDICT_CHANGE_TODAY_DATA = {
       ]
     },
     {
-      "ticker": "NVDA",
-      "oldTier": "종합 의견",
-      "newTier": "비교 실패",
-      "oldLabel": "",
-      "newLabel": "",
-      "changedFields": [
-        "final_opinion"
-      ],
-      "kind": "final_opinion",
-      "text": "NVDA 종합 의견 비교 실패(이번 기록에 종합 의견 없음)",
-      "short": "종합 의견 비교 실패"
-    },
-    {
-      "ticker": "ORCL",
-      "oldTier": "신규 접근 중지",
-      "newTier": "신규 접근 중지",
-      "oldLabel": "판단 유보(모델 불신)",
-      "newLabel": "저평가",
-      "changedFields": [
-        "price_label"
-      ]
-    },
-    {
       "ticker": "PLTR",
-      "oldTier": "눌림 대기",
-      "newTier": "관찰",
+      "oldTier": "관찰",
+      "newTier": "눌림 대기",
       "oldLabel": "기대와 부합",
       "newLabel": "기대와 부합",
       "changedFields": [
         "final_tier"
-      ]
-    },
-    {
-      "ticker": "VRT",
-      "oldTier": "관찰 — 가격 판단 불가(모델 불신)",
-      "newTier": "관찰",
-      "oldLabel": "판단 유보(모델 불신)",
-      "newLabel": "기대 대비 낮음",
-      "changedFields": [
-        "final_tier",
-        "price_label"
       ]
     }
   ],
@@ -90,10 +42,10 @@ const VERDICT_CHANGE_TODAY_DATA = {
       "AMZN",
       "NVDA"
     ],
-    "runId": "20261223T062827-9f5b19",
-    "sessionDate": "2026-12-22",
+    "runId": "20261224T064106-cfb499",
+    "sessionDate": "2026-12-23",
     "opinionMd5": "49cf6e792911",
-    "opinionContentSha256": null,
+    "opinionContentSha256": "02a6df4bc6209b22567ff3bb1f6b67149aa6da3fb13d13483ce29e48f947a826",
     "pendingOpinion": null
   }
 };
