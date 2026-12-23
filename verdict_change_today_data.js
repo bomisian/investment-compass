@@ -1,5 +1,5 @@
 const VERDICT_CHANGE_TODAY_DATA = {
-  "generatedAt": "2026-12-23T21:15:41+09:00",
+  "generatedAt": "2026-12-23T21:35:41+09:00",
   "prevDate": "2026-12-21",
   "curDate": "2026-12-22",
   "changed": [
@@ -15,6 +15,19 @@ const VERDICT_CHANGE_TODAY_DATA = {
       ]
     },
     {
+      "ticker": "AMZN",
+      "oldTier": "종합 의견",
+      "newTier": "비교 실패",
+      "oldLabel": "",
+      "newLabel": "",
+      "changedFields": [
+        "final_opinion"
+      ],
+      "kind": "final_opinion",
+      "text": "AMZN 종합 의견 비교 실패(이번 기록에 종합 의견 없음)",
+      "short": "종합 의견 비교 실패"
+    },
+    {
       "ticker": "ANET",
       "oldTier": "눌림 대기",
       "newTier": "관찰",
@@ -23,6 +36,19 @@ const VERDICT_CHANGE_TODAY_DATA = {
       "changedFields": [
         "final_tier"
       ]
+    },
+    {
+      "ticker": "NVDA",
+      "oldTier": "종합 의견",
+      "newTier": "비교 실패",
+      "oldLabel": "",
+      "newLabel": "",
+      "changedFields": [
+        "final_opinion"
+      ],
+      "kind": "final_opinion",
+      "text": "NVDA 종합 의견 비교 실패(이번 기록에 종합 의견 없음)",
+      "short": "종합 의견 비교 실패"
     },
     {
       "ticker": "ORCL",
@@ -55,5 +81,19 @@ const VERDICT_CHANGE_TODAY_DATA = {
         "price_label"
       ]
     }
-  ]
+  ],
+  "pilotRuntime": {
+    "status": "ok",
+    "reason": null,
+    "detail": "",
+    "targets": [
+      "AMZN",
+      "NVDA"
+    ],
+    "runId": "20261223T062827-9f5b19",
+    "sessionDate": "2026-12-22",
+    "opinionMd5": "49cf6e792911",
+    "opinionContentSha256": null,
+    "pendingOpinion": null
+  }
 };

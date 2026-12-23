@@ -5959,16 +5959,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1798027943.8698368,
-    "_updated_label": "2026-12-23 21:12"
+    "_fetched_at": 1798030097.27348,
+    "_updated_label": "2026-12-23 21:48"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1798027943.8698368,
-    "_updated_label": "2026-12-23 21:12"
+    "_fetched_at": 1798030097.27348,
+    "_updated_label": "2026-12-23 21:48"
   },
   "ORCL": {
     "annual": [
@@ -12246,8 +12246,8 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1797424475.6119452,
-    "_updated_label": "2026-12-16 21:34",
+    "_fetched_at": 1798030097.27348,
+    "_updated_label": "2026-12-23 21:48",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -12309,7 +12309,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797994421.7002623,
+    "_yahoo_verified_at": 1798030114.6752424,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "GEV": {
@@ -13089,8 +13089,8 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1797424475.6119452,
-    "_updated_label": "2026-12-16 21:34",
+    "_fetched_at": 1798030097.27348,
+    "_updated_label": "2026-12-23 21:48",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -13152,7 +13152,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1797994421.7002623,
+    "_yahoo_verified_at": 1798030114.6752424,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VST": {

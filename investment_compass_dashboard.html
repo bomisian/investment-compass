@@ -15661,9 +15661,12 @@ function renderVerdictChangeLine(){
   if(!el) return;
   if(typeof VERDICT_CHANGE_TODAY_DATA === 'undefined' || !VERDICT_CHANGE_TODAY_DATA){ el.innerHTML = ''; return; }
   const data = VERDICT_CHANGE_TODAY_DATA;
-  if(!data.curDate || !Array.isArray(data.changed)){ el.innerHTML = ''; return; }
+  const pmMeta=typeof PRICE_MAP_DATA!=='undefined'?(PRICE_MAP_DATA._meta||{}):{}, sp=pmMeta.opinionPipeline||{}, bu=pmMeta.opinionBundle||{}, rt=data.pilotRuntime||{};
+  const same=!!sp.runId&&rt.runId===sp.runId&&rt.sessionDate===pmMeta.session_date&&rt.opinionMd5===bu.finalOpinionSourceMd5&&rt.opinionContentSha256===sp.opinionContentSha256;
+  const pending=same&&rt.status==='ok'&&rt.pendingOpinion?' · AMZN·NVDA: '+esc(rt.pendingOpinion.reason||'새 의견 파일 대기'):'';
+  if(!data.curDate || !Array.isArray(data.changed)){ el.innerHTML = pending; return; }
   if(!data.changed.length){
-    el.innerHTML = `<span style="color:var(--sub);">●</span> 오늘 판정이 바뀐 종목: 없음`;
+    el.innerHTML = `<span style="color:var(--sub);">●</span> 오늘 판정이 바뀐 종목: 없음` + pending;
     return;
   }
   const shown = data.changed.slice(0, 5);
@@ -15671,13 +15674,15 @@ function renderVerdictChangeLine(){
   // [2026-12-07 A4] 판정(final_tier)은 같고 가격 라벨만 바뀐 경우 "추세 반전 대기→추세 반전 대기"처럼
   // 보이던 표시 버그 - 실제로 바뀐 항목만 보여준다(비교 로직·데이터는 그대로, 표시만).
   const parts = shown.map(c => {
+    // [P0-34b] 시범 종목 종합 의견: 행동이 같아도 비중·위험 상한·상태 변화를 보여줌(데이터 short 문구 그대로, 계산 없음)
+    if(c.kind === 'final_opinion' && c.short) return `${esc(c.ticker)}(${esc(c.short)})`;
     const seg = [];
     if((c.oldTier||'') !== (c.newTier||'')) seg.push(`${esc(c.oldTier||'-')}→${esc(c.newTier||'-')}`);
     if((c.oldLabel||'') !== (c.newLabel||'')) seg.push(`가격 ${esc(c.oldLabel||'-')}→${esc(c.newLabel||'-')}`);
     return `${esc(c.ticker)}(${seg.join(', ') || '변경 내용 확인 필요'})`;
   });
   const moreTxt = restCount > 0 ? ` 외 +${restCount}` : '';
-  el.innerHTML = `<span style="color:var(--accent);">●</span> 오늘 판정이 바뀐 종목: ${parts.join(' · ')}${moreTxt}`;
+  el.innerHTML = `<span style="color:var(--accent);">●</span> 오늘 판정이 바뀐 종목: ${parts.join(' · ')}${moreTxt}` + pending;
 }
 function renderEarningsDdayLine(){
   const el = document.getElementById('earningsDdayLine');
@@ -20193,10 +20198,21 @@ if(!_scanCacheIsFresh) scanAll();
       // [감사 12/10 2] 모델명(142 기존 모델)과 비교 거래일 2개를 제목에 두고, 가격지도 세션보다 오래된 비교면 '오늘'이라 부르지 않는다.
       const sess = ((typeof PRICE_MAP_DATA !== 'undefined' && PRICE_MAP_DATA._meta) || {}).session_date || null;
       const old = !!(D && D.curDate && sess && D.curDate < sess);
-      h = `<h2 style="margin-bottom:2px;">${old ? '최근' : '오늘'} 바뀐 판정 <span style="font-weight:400;font-size:11.5px;color:var(--sub);">142 판단 엔진(기존 모델) · ${E((D && D.prevDate) || '?')} → ${E((D && D.curDate) || '?')} 미국 장 마감 비교</span></h2>`
+      h = `<h2 style="margin-bottom:2px;">${old ? '최근' : '오늘'} 바뀐 판정 <span style="font-weight:400;font-size:11.5px;color:var(--sub);">${E((D && D.prevDate) || '?')} → ${E((D && D.curDate) || '?')} 미국 장 마감 비교</span></h2>`
         + (old ? `<div class="sub" style="font-size:11px;color:#7a5c00;">가격지도 세션(${E(sess)})보다 이전 비교예요 — 오늘 변화가 아닐 수 있어요</div>` : '');
-      if(!ch.length) h += `<div class="sub">바뀐 종목 없음</div>`;
-      h += ch.map(c=>{ const p=[];
+      // [P0-34b] 목록 분리: 종합 의견 변경(시범 종목 — 데이터 text 그대로) / 기존 판정 변경(참고 — 142 판단 엔진, 표시 방식 그대로)
+      const pmMeta=(typeof PRICE_MAP_DATA!=='undefined'&&PRICE_MAP_DATA._meta)||{}, sp=pmMeta.opinionPipeline||{}, bu=pmMeta.opinionBundle||{}, rt=(D&&D.pilotRuntime)||{};
+      const same=!!sp.runId&&rt.runId===sp.runId&&rt.sessionDate===pmMeta.session_date&&rt.opinionMd5===bu.finalOpinionSourceMd5&&rt.opinionContentSha256===sp.opinionContentSha256;
+      if(same&&rt.status==='ok'&&rt.pendingOpinion) h += '<div id="rlOpinionPending" class="sub" style="font-size:12px;color:#754c00;">AMZN·NVDA: '+E(rt.pendingOpinion.reason)+' · 현재 판단은 마지막 정기 실행 기준</div>';
+      if(same&&rt.status!=='ok') h += '<div id="rlOpinionInvalid" class="sub" style="font-size:12px;color:#b3261e;">AMZN·NVDA: '+E(rt.reason||'종합 의견 확인 실패')+'</div>';
+      const fo = ch.filter(c => c.kind === 'final_opinion'), eg = ch.filter(c => c.kind !== 'final_opinion');
+      const foTargets=Array.isArray(rt.targets)&&rt.targets.length===2&&new Set(rt.targets).size===2&&['AMZN','NVDA'].every(t=>rt.targets.includes(t));
+      const foCurrent=foTargets&&["ok","bundle_missing","approved_unreadable","source_unreadable","mismatch","opinion_unverified"].includes(rt.status)&&(same||(!Object.keys(bu).length&&typeof sp.runId==='string'&&sp.runId.length>0&&rt.runId===sp.runId&&rt.sessionDate===pmMeta.session_date));
+      if(fo.length) h += `<div id="rlChangesFo" style="font-size:12px;font-weight:700;margin-top:4px;">${foCurrent ? '종합 의견 변경' : '이전/미확인 실행 기록(참고 — 현재 판단 아님)'}</div>` + fo.map(c =>
+        `<div class="rl-row" style="cursor:pointer" onclick="openDetail('${E(c.ticker)}')">${E(c.text || ((c.oldTier || '-') + ' → ' + (c.newTier || '-')))}</div>`).join('');
+      h += `<div id="rlChangesEng" style="font-size:12px;font-weight:700;margin-top:4px;">기존 판정 변경(참고) <span style="font-weight:400;font-size:11px;color:var(--sub);">142 판단 엔진(기존 모델)</span></div>`;
+      if(!eg.length) h += `<div class="sub">바뀐 종목 없음</div>`;
+      h += eg.map(c=>{ const p=[];
         if((c.oldTier||'')!==(c.newTier||'')) p.push(`${E(c.oldTier||'-')} → <b>${E(c.newTier||'-')}</b>`);
         if((c.oldLabel||'')!==(c.newLabel||'')) p.push(`가격 ${E(c.oldLabel||'-')} → <b>${E(c.newLabel||'-')}</b>`);
         return `<div class="rl-row" style="cursor:pointer" onclick="openDetail('${E(c.ticker)}')"><b>${E(c.ticker)}</b> · ${p.join(' · ')}</div>`; }).join('');
@@ -20332,6 +20348,43 @@ if(!_scanCacheIsFresh) scanAll();
 //  - 의견 파일 구간 오류(파이프라인 검증 실패 또는 화면 계산 예외) → '최신 확인 실패(의견 파일 구간 오류)'.
 (function(){
   const PILOT = ['AMZN', 'NVDA'];
+  const PILOT_SCREEN_CONTRACT = "P0-34c-GPT-20261222-1";
+  // BEGIN GPT_PILOT_GUARD (pure function, fixture-tested in Node)
+  function pilotGuard(t, pm, live){
+    const obj=v=>v && typeof v==='object' && !Array.isArray(v)?v:{};
+    const names=v=>Array.isArray(v)&&v.length===2&&v.every(x=>typeof x==='string')&&new Set(v).size===2&&PILOT.every(x=>v.includes(x));
+    const m=obj(obj(pm)._meta), b=obj(m.opinionBundle), st=obj(m.opinionPipeline), reg=obj(b.pilotRegistry), comp=obj(b.computed), cm=obj(comp._meta), c=obj(obj(comp.tickers)[t]), hr=obj(reg.html), risk=obj(obj(cm.riskAssessment)[t]);
+    const bad=(reason,display='종합 의견 확인 실패')=>({ok:false,reason,display,c,risk});
+    const runtime=typeof VERDICT_CHANGE_TODAY_DATA!=='undefined'?obj(obj(VERDICT_CHANGE_TODAY_DATA).pilotRuntime):{};
+    // [P1-34C-01] 번들 없음: 같은 거래일 오늘 영역 판정이 승인 목록·출처 실패면 그 사유(기록·오늘·알림과 같은 문구), 아니면 번들 없음 사유
+    if(!Object.keys(b).length) return bad((typeof st.runId==='string'&&st.runId.length>0&&runtime.runId===st.runId&&runtime.sessionDate===m.session_date&&names(runtime.targets)&&['approved_unreadable','source_unreadable','mismatch','opinion_unverified'].includes(runtime.status)&&typeof runtime.reason==='string'&&runtime.reason)?runtime.reason+(runtime.detail?' — '+runtime.detail:''):'종합 의견 번들 없음(이번 실행 계산 결과 없음)','종합 의견 갱신 실패');
+    const sameRuntime=!!st.runId&&runtime.runId===st.runId&&runtime.sessionDate===m.session_date&&runtime.opinionMd5===b.finalOpinionSourceMd5&&runtime.opinionContentSha256===st.opinionContentSha256&&names(runtime.targets);
+    if(sameRuntime&&runtime.status!=='ok') return bad((runtime.reason||'종합 의견 확인 실패')+(runtime.detail?' — '+runtime.detail:''));
+    if(reg.status!=='ok'||!names(reg.targets)||!names(b.pilotTickers)||!names(Object.keys(obj(obj(b.finalOpinion).tickers)))) return bad((reg.reason||'종합 의견 확인 실패(시범 목록 불일치)')+(reg.detail?' — '+reg.detail:''));
+    if(!Object.keys(comp).length||comp._error||!Object.keys(c).length||!Object.keys(cm).length||!names(Object.keys(obj(comp.tickers)))||obj(cm.registry).status!=='ok'||!names(obj(cm.registry).targets)) return bad('종합 의견 계산 결과 없음·형식 오류');
+    if(cm.screenContract!==PILOT_SCREEN_CONTRACT||hr.ok!==true||typeof cm.htmlMd5!=='string'||cm.htmlMd5!==hr.htmlMd5||!Array.isArray(hr.approved)||!hr.approved.includes(cm.htmlMd5)) return bad('화면 코드 변경 — 대조 재검증 필요');
+    const d=m.session_date, run=st.runId, om=st.opinionMd5;
+    if(!d||!run||typeof om!=='string'||!/^[0-9a-f]{12}$/.test(om)||c.ticker!==t||d!==st.sessionDate||d!==cm.sessionDate||d!==c.sessionDate||run!==cm.runId||run!==c.runId||om!==b.finalOpinionSourceMd5||om!==cm.opinionMd5||om!==c.opinionMd5) return bad('실행·거래일·의견 지문 불일치');
+    if(!['정상','A','B','확인 실패','분할 단위 미확인','구간 오류'].includes(c.state)||typeof c.action!=='string'||(c.state==='정상'&&!['매수','분할매수','대기','비중 축소'].includes(c.action))||(c.state==='A'&&c.action!=='대기')||(!['정상','A'].includes(c.state)&&c.action!=='')) return bad('상태-행동 조합 오류');
+    if(typeof c.riskCap!=='string'||typeof risk.cap!=='string'||risk.runId!==run||risk.sessionDate!==d||c.riskCap!==risk.cap) return bad('위험 상한 확인 불가(계산 값·증빙 불일치)');
+    const lr=obj(obj(obj(cm.riskLedger).tickers)[t]), ids=Object.keys(obj(lr.open)).sort();
+    if(!['unknown','open','released','none'].includes(risk.status)||JSON.stringify(risk.openIds)!==JSON.stringify(ids)||(ids.length&&risk.effectiveCap!=='1/3')||(risk.status==='none'&&(ids.length||risk.cap||risk.effectiveCap))||(risk.status==='released'&&(ids.length||!risk.cap.startsWith('해제(')))||(risk.status==='open'&&(!ids.length||!risk.cap.startsWith('1/3(')))||(risk.status==='unknown'&&!risk.cap.startsWith('확인 불가'))) return bad('위험 상한 원장·표시 불일치');
+    const w=obj(obj(obj(b.watch).tickers)[t]), wm=obj(obj(b.watch)._meta), wi=obj(wm.inputs), ws=w.status;
+    if(!['ok','A','B','failed'].includes(ws)) return bad('감시 상태 미등록 또는 감시 자료 없음');
+    if(['정상','A','B'].includes(c.state)&&({정상:'ok',A:'A',B:'B'}[c.state]!==ws||c.watchStatus!==ws||wm.runId!==run||wm.opinionMd5!==om||wi.sessionDate!==d||wi.priceMapEngineMd5!==st.engineMd5)) return bad('감시 상태·실행 지문 불일치');
+    const cp=obj(obj(pm.tickers)[t]).currentPrice;
+    if(['정상','A','B'].includes(c.state)&&(!(typeof cp==='number'&&Number.isFinite(cp)&&cp>0&&typeof c.close==='number'&&Number.isFinite(c.close)&&c.close>0&&c.close===Math.round(cp*100)/100))) return bad('확정 종가 없음·단위 불일치');
+    if(c.state==='정상'){
+      const pb=obj(w.priceBasis), n=w.split?obj(w.split).ratio:1;
+      if(!(typeof n==='number'&&Number.isFinite(n)&&n>0)||c.splitRatio!==n||(w.splitUnknown||[]).length||(w.split&&pb.prevCloseRaw!=null&&pb.prevClose==null)) return bad('분할 단위 확인 필요');
+      try {const z=live.pickZone(obj(obj(b.finalOpinion).tickers)[t].priceZones,c.close,n);
+        if(!z.ok||c.action!==z.zone.action||c.zoneAction!==z.zone.action||c.zoneCond!==z.zone.cond||c.sizeStep!==(c.action==='분할매수'?(z.zone.size||''):'')||c.display!==c.action) return bad('가격 구간·행동·비중·표시 불일치');
+      }catch(e){return bad('가격 구간 형식 오류');}
+    }
+    if(c.state==='확인 실패'&&c.display==='종합 의견 확인 실패')return bad(c.why||'종합 의견 확인 실패');
+    return {ok:true,c,risk,reason:c.why||null,display:c.display,pending:sameRuntime&&obj(runtime.pendingOpinion).status?runtime.pendingOpinion:null};
+  }
+  // END GPT_PILOT_GUARD
   const PMD = () => { try { return (typeof PRICE_MAP_DATA !== 'undefined' ? PRICE_MAP_DATA : window.PRICE_MAP_DATA) || {}; } catch(e){ return {}; } };
   // 번들 읽기: 없음 / 읽기 실패 / 정상 구분. 실패해도 예외를 밖으로 내보내지 않음.
   const BST = (function(){
@@ -20354,8 +20407,9 @@ if(!_scanCacheIsFresh) scanAll();
   const pilot = t => PILOT.indexOf(t) >= 0;
   const CT = (c, n) => { try { return LIVE.condText(c, n); } catch(e){ return '(구간 조건 오류: ' + String(c) + ')'; } };   // 구간 문구 표시도 예외 없이
   // 정상 표시 가능: 번들 정상 + 그 종목 의견 있음 + 계산 함수 있음. 아니면 시범 종목은 '갱신 실패' 카드.
-  const has = t => pilot(t) && !!BUNDLE && Object.prototype.hasOwnProperty.call(FO, t) && !!LIVE;
-  const failWhy = t => !BUNDLE ? BST.why : (!LIVE ? '화면 계산 함수 없음' : (!Object.prototype.hasOwnProperty.call(FO, t) ? '이 종목 종합 의견 없음(번들)' : null));
+  const guard = t => pilotGuard(t, PMD(), LIVE);
+  const has = t => pilot(t) && !!BUNDLE && Object.prototype.hasOwnProperty.call(FO, t) && !!LIVE && guard(t).ok;
+  const failWhy = t => guard(t).reason || BST.why || '화면 계산·기록 대조 실패';
   const E = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const COLOR = {'분할매수':'#1b7f3b','대기':'#a15c00'}, RED = '#b3261e';
   const pmRow = t => (PMD().tickers || {})[t] || {};
@@ -20408,9 +20462,18 @@ if(!_scanCacheIsFresh) scanAll();
     else if(w.status === 'failed'){ big = `최신 확인 실패 — 이전 분석 기준 ${zAct || '(구간 확인 불가)'}`; color = '#6b6b6b'; }
     else if(w.status === 'B'){ big = `이전 분석 기준 — ${zAct || '(구간 확인 불가)'}`; color = '#6b3d00'; }
     else { big = zAct || '구간 확인 불가'; color = COLOR[zAct] || '#3c4552'; }
+    const cv=guard(t);
+    // Same computed output is authoritative. If copied display logic disagrees, fail closed.
+    if(!cv.ok || cv.display!==big) throw new Error(cv.reason||'화면·기록 판정 불일치');
     return {o, w, cf, ev, big, color, sub, zoneErr, intra: intraday(t, cf)};
   }
-  function accountingOpen(t){ return pmRow(t).sizeCapReason === 'corp_accounting_risk'; }
+  function accountingOpen(t){ const g=guard(t), r=g.risk||{}; return r.runId===((PMD()._meta||{}).opinionPipeline||{}).runId && r.sessionDate===(PMD()._meta||{}).session_date && r.effectiveCap==='1/3'; }
+  function riskNotice(t){ const r=guard(t).risk||{}, m=PMD()._meta||{}, st=m.opinionPipeline||{};
+    if(!r.runId||r.runId!==st.runId||r.sessionDate!==m.session_date||typeof r.cap!=='string') return '회계 위험 상한 확인 불가';
+    if(!guard(t).ok||r.status==='unknown')return '회계 위험 상한 확인 불가'+(r.effectiveCap==='1/3'?' · 마지막 확인 1/3 유지':'')+' · 마지막 확인 '+(r.lastConfirmedSession||'미확인');
+    if(r.effectiveCap==='1/3')return '회계 위험 상한 1/3 · 마지막 확인 '+(r.lastConfirmedSession||'미확인');
+    return r.status==='released'?'회계 위험 상한 해제(검증 기록)':'회계 위험 사건 없음(점검 완료)';
+  }
 
   const origHeader = window.renderDetailHeader, origBody = window.renderTabContentV2;
   function headerFail(ticker){
@@ -20419,7 +20482,7 @@ if(!_scanCacheIsFresh) scanAll();
       const v = bar.querySelector('.dh-verdict'), b = bar.querySelector('.dh-badges'), p = bar.querySelector('.dh-pricelabel');
       if(b){ window.__FO_ENGINE_BADGES = window.__FO_ENGINE_BADGES || {}; window.__FO_ENGINE_BADGES[ticker] = b.innerHTML; b.remove(); }
       if(p){ window.__FO_ENGINE_LABEL = window.__FO_ENGINE_LABEL || {}; window.__FO_ENGINE_LABEL[ticker] = p.textContent; p.innerHTML = ''; }   // 엔진 행동 문구는 '참고: 엔진 가격 계산' 안으로만
-      if(v){ v.textContent = '종합 의견: 갱신 실패'; v.style.color = RED; v.setAttribute('data-fo', 'fail'); }
+      if(v){ v.textContent = guard(ticker).display || '종합 의견 확인 실패'; v.style.color = RED; v.setAttribute('data-fo', 'fail'); }
     } catch(e){}
   }
   window.renderDetailHeader = function(ticker){
@@ -20449,9 +20512,10 @@ if(!_scanCacheIsFresh) scanAll();
     return m ? `${E(m[1])} <span class="fo-chip" style="font-size:11px;padding:1px 6px;border-radius:8px;background:#f3e8c8;color:#7a5600;white-space:nowrap;">판단 규칙, 미검증</span>` : E(s);
   }
   function riskList(t){
-    const x = pmRow(t), scan = x.riskScan;
+    const x = pmRow(t), scan = x.riskScan, r=guard(t).risk||{};
+    if(r.status==='unknown'||typeof r.cap!=='string') return {title:'공시 위험 확인 불가',body:'<div>'+E(riskNotice(t))+'</div><div>'+E(r.why||'위험 상한 증빙 확인 불가')+'</div>'};
     if(!scan || scan === '미점검') return {title: '공시 위험 미점검', body: '<div>공시 위험 미점검 — 위험 사건 데이터가 없거나 점검하지 않음(위험 없음이 아님)</div>'};
-    const rows = (x.disclosureRiskEvents || []).filter(e => e.effectiveStatus === '열림' || e.type === 'FINANCING_CONVERTIBLE');
+    const rows = (Array.isArray(x.disclosureRiskEvents)?x.disclosureRiskEvents:[]).filter(e => e && (e.effectiveStatus === '열림' || e.type === 'FINANCING_CONVERTIBLE'));
     const iss = (x.riskScanIssues || []).map(i => `<li style="color:${RED};">점검 문제: ${E(i.eventId || '')} ${E(i.issue)}</li>`).join('');
     const title = rows.length ? `열린 공시 위험 ${rows.filter(e => e.effectiveStatus === '열림').length}건${scan === '부분 점검' ? ' (일부만 점검)' : ''}` : '열린 공시 위험 없음';
     return {title, body: '<ul style="margin:0;padding-left:18px;">' + (rows.length ? rows.map(e => `<li style="margin:4px 0;"><b>${E(e.title || e.type)}</b><br><span style="color:var(--sub);font-size:11.5px;">${E(e.eventId)} · ${E(e.type)} · 최초 공시 ${E(e.firstDisclosed)} · 최근 갱신 ${E(e.lastUpdated)} · ${E(e.lastAccession)}${e.resolutionCheck ? ' · ' + E(e.resolutionCheck) : ''}</span></li>`).join('') : '<li>열린 공시 위험 없음</li>') + iss + '</ul>'};
@@ -20472,8 +20536,8 @@ if(!_scanCacheIsFresh) scanAll();
     const badges = (window.__FO_ENGINE_BADGES || {})[ticker] || '', elab = ((window.__FO_ENGINE_LABEL || {})[ticker] || '').replace(/^[\s·]+/, '');
     return `<div id="fo-card" style="padding:4px 2px;"><section id="fo-top" data-fo-state="update-failed" style="border:2px solid ${RED};border-radius:12px;padding:14px;margin-bottom:10px;">` +
       `<div style="font-size:12px;color:var(--sub);">종합 의견</div>` +
-      `<div id="fo-act" style="font-size:26px;font-weight:900;color:${RED};margin:2px 0;line-height:1.25;">종합 의견 갱신 실패</div>` +
-      `<div id="fo-fail-why" style="font-size:12.5px;margin-top:6px;">${E(why || '원인 확인 불가')}</div>` +
+      `<div id="fo-act" style="font-size:26px;font-weight:900;color:${RED};margin:2px 0;line-height:1.25;">${E(guard(ticker).display || '종합 의견 확인 실패')}</div>` +
+      `<div id="fo-fail-why" style="font-size:12.5px;margin-top:6px;">${E(why || '원인 확인 불가')}</div>` + `<div id="fo-risk-cap" style="font-size:12px;color:var(--sub);">${E(riskNotice(ticker))}</div>` +
       `<div id="fo-lastok" style="font-size:12.5px;margin-top:4px;color:var(--sub);">${LAST_OK_DATE ? '마지막 정상 분석일 ' + E(LAST_OK_DATE) : '마지막 정상 분석일 확인 불가'}</div>` +
       `<div style="font-size:12px;margin-top:6px;color:var(--sub);">이번 화면의 매수·대기 판단은 표시하지 않습니다. 아래 엔진 계산은 참고용이며 종합 의견이 아닙니다.</div></section>` +
       `<div id="fo-details">` + DET('fo-d-engine', '참고: 엔진 가격 계산 (종합 의견 아님)', (elab ? `<div id="fo-engine-label">엔진 가격 행동: ${E(elab)}</div>` : '') + (badges ? `<div id="fo-engine-badges">엔진 표시: ${badges}</div>` : '') + `<div id="fo-engine">${engineHtml}</div>`) + `</div></div>`;
@@ -20505,6 +20569,7 @@ if(!_scanCacheIsFresh) scanAll();
         (!ev.zoneOk ? `<div id="fo-zone-err" style="color:${RED};font-weight:700;">${E(ev.error)}</div>` : '') +
         (ev.changeLine ? `<div id="fo-change" style="margin-top:6px;font-size:12.5px;font-weight:700;color:#8a1c14;background:#fdecea;border-radius:6px;padding:4px 8px;">${E(ev.changeLine)}</div>` : '') +
         (ev.prevChangeLine ? `<div id="fo-change-prev" style="margin-top:4px;font-size:12px;color:#8a1c14;">${E(ev.prevChangeLine)}</div>` : '') +
+        (guard(ticker).pending ? '<div id="fo-pending" style="font-size:12.5px;margin-top:6px;padding:6px 8px;background:#fff3cd;color:#754c00;border-radius:6px;">'+E(guard(ticker).pending.reason)+' · 현재 판단은 마지막 정기 실행 기준</div>' : '') +
         stateBand(M) +
         (((M.w.detail || {}).plannedEvents || []).length ? `<div id="fo-planned" style="font-size:11.5px;color:var(--sub);margin-top:6px;">예정 이벤트: ${M.w.detail.plannedEvents.map(E).join(' / ')}</div>` : '') +
         `<div style="margin-top:8px;">` +
@@ -20514,7 +20579,7 @@ if(!_scanCacheIsFresh) scanAll();
         row('핵심 위험', `${E(o.riskConditions[0].label)} — ${E(o.riskConditions[0].condition)}`, 'fo-risk1') +
         row('바뀌는 조건', E(o.changeConditions[0]), 'fo-cc1') +
         `</div></section>` +
-      `<div id="fo-size" style="font-size:12.5px;margin:0 2px 12px;">비중: ${sizeHtml(o.sizeGuide)}</div>`;
+      `<div id="fo-size" style="font-size:12.5px;margin:0 2px 12px;">비중: ${sizeHtml(o.sizeGuide)}<div id="fo-risk-cap">${E(riskNotice(ticker))}</div></div>`;
     const scRows = (sc.rows || []).map((s, i) => { const L = ev.scenarios[i] || {y1: {}, y2: {}};
       const v = (k, y) => showNums ? (k === 'eps' ? f2(L[y].eps) : k === 'price' ? '$' + f2(L[y].price) : E(L[y].retText)) : (k === 'ret' ? '—' : (k === 'eps' ? E(s[y].eps) : '$' + E(s[y].price)));
       return `<tr class="fo-sc-a" style="${LN}"><td colspan="6" style="${TD}padding-bottom:2px;"><b>${E(s.case)}</b> <span style="font-size:11.5px;color:var(--sub);">${E(s.assume)}</span></td></tr>` +
