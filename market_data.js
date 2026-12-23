@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 83.76000213623047,
+      "current": 82.97000122070312,
       "prevClose": 84.33999633789062,
-      "changeAbs": -0.5799942016601562,
-      "changePct": -0.687685827417552,
-      "pctRank": 69.05330151153541,
+      "changeAbs": -1.3699951171875,
+      "changePct": -1.6243718006565946,
+      "pctRank": 66.66666666666666,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -25.843289597774522,
-      "ma20": 81.99050025939941,
-      "ma60": 89.101500193278,
-      "chg1m": 3.5900039672851562,
-      "chg3m": -10.849998474121094,
-      "chg1mPct": 4.4779893342641754,
-      "chg3mPct": -11.468130645941422,
+      "drawdown1y": -26.542714951357627,
+      "ma20": 81.95100021362305,
+      "ma60": 89.08833351135254,
+      "chg1m": 2.8000030517578125,
+      "chg3m": -11.639999389648438,
+      "chg1mPct": 3.4925821575513307,
+      "chg3mPct": -12.303138478549878,
       "lastDate": "2026-12-23",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 106.34200286865234,
+      "current": 106.31300354003906,
       "prevClose": 106.16000366210938,
-      "changeAbs": 0.18199920654296875,
-      "changePct": 0.17143858351987595,
-      "pctRank": 86.38535031847134,
+      "changeAbs": 0.1529998779296875,
+      "changePct": 0.1441219599206704,
+      "pctRank": 86.14649681528662,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 106.62000274658203,
-      "drawdown1y": -0.26073895213681864,
-      "ma20": 105.18460044860839,
-      "ma60": 103.28103383382161,
-      "chg1m": 2.5320053100585938,
-      "chg3m": 5.24200439453125,
-      "chg1mPct": 2.439076552939371,
-      "chg3mPct": 5.184969805783987,
+      "drawdown1y": -0.28793772147300833,
+      "ma20": 105.18315048217774,
+      "ma60": 103.28055051167806,
+      "chg1m": 2.5030059814453125,
+      "chg3m": 5.213005065917969,
+      "chg1mPct": 2.4111415473567797,
+      "chg3mPct": 5.156285998611918,
       "lastDate": "2026-12-23",
       "bars": 1256,
       "symbol": "DX-Y.NYB",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3606.89990234375,
+      "current": 3619.199951171875,
       "prevClose": 3607.300048828125,
-      "changeAbs": -0.400146484375,
-      "changePct": -0.011092686467958007,
-      "pctRank": 74.0858505564388,
+      "changeAbs": 11.89990234375,
+      "changePct": 0.3298839071514394,
+      "pctRank": 74.16534181240063,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -32.18073163783273,
-      "ma20": 3695.24501953125,
-      "ma60": 3911.974991861979,
-      "chg1m": -44.5,
-      "chg3m": -691.10009765625,
-      "chg1mPct": -1.218710664132857,
-      "chg3mPct": -16.07957416603653,
+      "drawdown1y": -31.949458152311184,
+      "ma20": 3695.8600219726563,
+      "ma60": 3912.1799926757812,
+      "chg1m": -32.199951171875,
+      "chg3m": -678.800048828125,
+      "chg1mPct": -0.8818522219712662,
+      "chg3mPct": -15.79339341154316,
       "lastDate": "2026-12-23",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,13 +237,58 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Stocks stumble as sweeping US chip curbs rattle sentiment - Reuters",
-      "summary": "Stocks stumble as sweeping US chip curbs rattle sentiment Reuters",
+      "headline": "Israel open to Syria dialogue, Israeli PM says after meeting Trump - Reuters",
+      "summary": "Israel open to Syria dialogue, Israeli PM says after meeting Trump Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+      "datetime": 1798009275,
+      "headlineKo": "이스라엘 총리는 트럼프를 만난 후 시리아 대화에 열려 있다고 말했습니다-로이터",
+      "summaryKo": "이스라엘은 시리아 대화에 열려 있다고 트럼프를 만난 후 이스라엘 총리가 말했습니다. Reuters"
+    },
+    {
+      "headline": "Stocks stumble as sweeping US chip curbs revive AI doubts - Reuters",
+      "summary": "Stocks stumble as sweeping US chip curbs revive AI doubts Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "datetime": 1797998013,
-      "headlineKo": "미국 칩 휩쓸고 감정이 흔들리면서 주가는 하락했다 - 로이터",
-      "summaryKo": "미국 칩의 대대적인 억제로 인해 주가가 흔들리고 있습니다. - 로이터"
+      "datetime": 1798007814,
+      "headlineKo": "미국의 칩 규제로 AI에 대한 의심이 되살아나면서 주가는 하락했다 - 로이터",
+      "summaryKo": "미국의 칩 규제로 AI에 대한 의심이 되살아나면서 주가는 하락했습니다."
+    },
+    {
+      "headline": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
+      "summary": "Oil prices fall after Trump says no immediate plan on Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "datetime": 1798006229,
+      "headlineKo": "트럼프 대통령이 이란에 대한 즉각적인 계획이 없다고 밝힌 후 유가 하락 - 로이터",
+      "summaryKo": "트럼프 대통령이 이란에 대한 즉각적인 계획이 없다고 밝힌 후 유가 하락 - 최신"
+    },
+    {
+      "headline": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
+      "summary": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+      "datetime": 1798005218,
+      "headlineKo": "러시아군, 휴전 앞두고 탄도미사일로 우크라이나 공격, 인프라 및 주택 타격 - 로이터 통신",
+      "summaryKo": "러시아군, 휴전 앞두고 탄도미사일로 우크라이나 공격, 인프라와 주택 공격 - 최신"
+    },
+    {
+      "headline": "US military says it struck vessel in Caribbean, killing two - Reuters",
+      "summary": "US military says it struck vessel in Caribbean, killing two Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5",
+      "datetime": 1798004023,
+      "headlineKo": "미군, 카리브 해에서 선박 공격해 2명 사망 - 로이터 통신",
+      "summaryKo": "미군 \"카리브 해에서 선박 공격해 2명 사망\""
+    },
+    {
+      "headline": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
+      "summary": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+      "datetime": 1797998966,
+      "headlineKo": "파키스탄, 아프가니스탄 공습으로 12명 사망, 탈레반 정부 발표 - 로이터 통신",
+      "summaryKo": "파키스탄, 아프가니스탄 공습으로 12명 사망, 탈레반 정부 발표 로이터 통신"
     },
     {
       "headline": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
@@ -264,24 +309,6 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘이 점령한 레바논 남부는 수십 년 만에 유엔군이 철수함에 따라 위기에 처해 있습니다."
     },
     {
-      "headline": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
-      "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-      "datetime": 1797992673,
-      "headlineKo": "트럼프는 하마스에 맞서 이스라엘을 지지하고, 이스라엘이 시리아에서 철수할 것으로 예상 - 로이터 통신",
-      "summaryKo": "트럼프는 하마스에 맞서 이스라엘을 지지하고, 시리아에서 이스라엘이 철수할 것으로 예상 - 로이터"
-    },
-    {
-      "headline": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters",
-      "summary": "Oil prices fall slightly after Trump says no Iran attack plan Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-      "datetime": 1797991086,
-      "headlineKo": "트럼프가 이란 공격 계획이 없다고 밝힌 후 유가는 소폭 하락 - 로이터",
-      "summaryKo": "트럼프가이란 공격 계획이 없다고 말한 후 유가는 소폭 하락 - 최신"
-    },
-    {
       "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
       "summary": "Iran says attack that killed Iranians in Iraq will not go unanswered Reuters",
       "source": "Reuters",
@@ -289,6 +316,15 @@ const MARKET_DATA = {
       "datetime": 1797987128,
       "headlineKo": "이란은 이라크에서 이란인을 살해한 공격에 대한 대응이 이루어지지 않을 것이라고 밝혔습니다 - 로이터",
       "summaryKo": "이란은 이라크에서 이란인을 살해한 공격에 대해 답을 얻지 못할 것이라고 밝혔습니다 - 로이터"
+    },
+    {
+      "headline": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+      "summary": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+      "datetime": 1797987111,
+      "headlineKo": "트럼프, AI칩 수출통제 법안 서명 여부 묻는 질문에 '보겠다' - 로이터",
+      "summaryKo": "트럼프, AI칩 수출통제법안 서명 여부 묻는 질문에 '보겠다' - 로이터"
     },
     {
       "headline": "New US chip bill threatens to widen tech war pain to suppliers, allies - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1797983145,
       "headlineKo": "독점: GTCR이 Applied Systems 인수 계약에 가까워졌다고 소식통이 전했습니다. - Reuters",
       "summaryKo": "독점: GTCR이 Applied Systems 인수 계약에 가까워졌다고 소식통은 로이터에 말했습니다."
-    },
-    {
-      "headline": "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
-      "summary": "Argentine court convicts members of Maradona's medical team in homicide trial Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5",
-      "datetime": 1797981694,
-      "headlineKo": "아르헨티나 법원, 살인 재판에서 마라도나 의료팀에 유죄 판결 - 로이터",
-      "summaryKo": "아르헨티나 법원, 살인 재판에서 마라도나 의료팀에 유죄 판결 - 최신"
-    },
-    {
-      "headline": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-      "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-      "datetime": 1797981164,
-      "headlineKo": "짐 크레이머(Jim Cramer)는 투자자들이 피해야 할 주식시장 '비행 금지 구역' 5곳을 식별합니다.",
-      "summaryKo": "CNBC의 Jim Cramer는 주식 시장의 5개 \"비행 금지 구역\"을 식별했습니다: 운동 경기, 도박, 할인 소매업체, 데이터 센터 구축업체 및 포장 식품."
-    },
-    {
-      "headline": "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters",
-      "summary": "US FDA approves Viatris' fast-acting non-opioid pill for acute pain Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
-      "datetime": 1797980220,
-      "headlineKo": "미국 FDA, 급성 통증에 대해 비아트리스의 속효성 비마약성 알약 승인 - Reuters",
-      "summaryKo": "미국 FDA, 급성 통증 치료제 비아트리스의 속효성 비마약성 알약 승인 - 최신"
-    },
-    {
-      "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
-      "summary": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-      "datetime": 1797977486,
-      "headlineKo": "러시아군, 탄도미사일로 키예프 공격, 기반 시설, 주택 타격 - 로이터 통신",
-      "summaryKo": "러시아군, 탄도미사일로 키예프 공격, 인프라 공격, 주택 공격 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798006474.1442106,
+  "_news_last_success_at": 1798012323.059486,
   "fgi": {
     "score": 44.0285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1798006461.3609462,
-  "_updated_label": "2026-12-23 15:15",
-  "_last_attempt_at": 1798006461.3609462,
-  "_last_success_at": 1798006461.3609462,
+  "_fetched_at": 1798012308.048188,
+  "_updated_label": "2026-12-23 16:52",
+  "_last_attempt_at": 1798012308.048188,
+  "_last_success_at": 1798012308.048188,
   "_collection_status": "ok",
   "_collection_errors": []
 };
