@@ -186,7 +186,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -218,18 +218,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $148.2200(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 10.133971835616439,
+          "eps": 10.137360356164383,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 14.626052215753672,
+          "per": 14.621163302197568,
           "per_price_basis_note": "현재가 $148.2200(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -245,24 +245,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "VST",
       "peerTicker": "CEG",
-      "targetEps1": 10.133971835616439,
+      "targetEps1": 10.137360356164383,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 20.934213568453643,
+      "peerForwardPe": 20.9310498298577,
       "peerPrice": 279.80999755859375,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 212.1467307034887,
+      "appliedPrice": 212.18559475810068,
       "targetCurrentPrice": 148.22000122070312,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -278,10 +278,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 10.16108
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2026-12-31",
@@ -290,10 +290,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 13.38232
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -333,9 +333,9 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeLabel": "동종기업 배수 적용 참고범위",
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": true,
-      "rangeLow": 333.6971360498434,
-      "rangeHigh": 437.0298520837256,
-      "rangeMid": 385.3634940667845,
+      "rangeLow": 333.73466411915183,
+      "rangeHigh": 437.1114933874687,
+      "rangeMid": 385.4230787533103,
       "bandStatus": "BELOW_BAND",
       "bandDisclaimer": "이 범위는 검증된 매수가·바닥가격·성공확률이 아니다 -- 동종업계가 지금 받는 배수를 그대로 적용한 참고 범위일 뿐이며, 이 범위와 별도로 산출되는 장기 DCF 내재가치(조건부 참고값)와도 다른 개념이다.",
       "comparisonPrice": 299.94500732421875,
@@ -366,9 +366,9 @@ const INDEPENDENT_VALUATION_DATA = {
           "reason": "통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)"
         }
       ],
-      "changeReasonVsPrevious": "입력값 완전 동일(변경 없음) -- 밴드(EPS·peer 배수) 근거 불변, 현재가만 바뀌었어도 밴드 자체는 재계산하지 않음",
-      "generatedAt": "2026-12-23T23:56:53.763878+09:00",
-      "asOfDate": "2026-12-23",
+      "changeReasonVsPrevious": "대상종목(공통기준) 컨센서스 EPS 변경 ($20.1678 -> $20.1826); KLAC forward P/E 변경 (21.6697x -> 21.6578x); LRCX forward P/E 변경 (16.5460x -> 16.5357x)",
+      "generatedAt": "2026-12-24T00:32:19.136171+09:00",
+      "asOfDate": "2026-12-24",
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
       "lastCheckWasBenignSkip": false,
@@ -379,7 +379,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "snapshotDateClass": "ok",
       "priceStaleAfterDays": 7,
       "snapshotStaleAfterDays": 3,
-      "builtAt": "2026-12-23",
+      "builtAt": "2026-12-24",
       "isStaleReference": false,
       "staleReferenceNote": null,
       "conditionsForChange": [
@@ -449,13 +449,13 @@ const INDEPENDENT_VALUATION_DATA = {
             "per_price_basis_note": "현재가 $299.9450(2026-12-22) / 해당 기간 EPS"
           },
           "ntm": {
-            "eps": 20.167791643835617,
+            "eps": 20.182623561643837,
             "period_end": null,
             "period_label": "NTM(향후 365일 일수보간)",
-            "window_start": "2026-12-23",
-            "window_end": "2027-12-23",
+            "window_start": "2026-12-24",
+            "window_end": "2027-12-24",
             "eps_basis_note": "0y 2027-10-31(가중85%) / +1y 2028-10-31(가중15%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-            "per": 14.872476502200398,
+            "per": 14.861546934574486,
             "per_price_basis_note": "현재가 $299.9450(2026-12-22) / 해당 기간 EPS"
           }
         },
@@ -487,7 +487,7 @@ const INDEPENDENT_VALUATION_DATA = {
               "vs_same_period_eps_pct": 9.293203771280488
             },
             "ntm": {
-              "required_eps_if_multiple_unchanged": 22.042025617464546,
+              "required_eps_if_multiple_unchanged": 22.05823589561787,
               "vs_same_period_eps_pct": 9.293203771280512
             }
           }
@@ -835,7 +835,7 @@ const INDEPENDENT_VALUATION_DATA = {
           "text": "반도체장비 업종은 설비투자 사이클에 강하게 연동돼, 실적과 배수가 함께 오르내리는 경향이 이 종목 자신의 8년 EPS 이력(역성장~63% 성장)과 8년 트레일링 PER 이력(10.1배~26.3배)에서도 확인된다. 지금은 AI 데이터센터발 설비투자 확대로 사이클의 상승 구간(FY2026~FY2027 급성장, 패키징 CY2026 +70%대) 한가운데에 있다. 다만 회사 매출의 73.3%를 차지하는 반도체장비 (Semiconductor Systems) 부문은 이 사이클성이 가장 강하고, 22.5%를 차지하는 서비스(AGS) 부문은 회사가 스스로 '지속가능한 장기 중간 10%대 성장'이라고 밝힌 만큼 상대적으로 안정적인 성장 기반이다 -- 다만 AGS의 실제 3년 실현 매출 CAGR(약 4.8%, segment_revenue_history)은 이 가이던스보다 낮아, 가이던스를 우선한 이상 그 괴리를 인식한 채로 쓴다는 것을 의미한다. 이 둘을 매출 비중으로 가중해 전사 장기 성장 경로를 추정하는 것이, FY2028 이후에도 현재 급성장률(연 35~44%)이 그대로 이어진다고 가정하는 것이나, 반대로 부문별 실제 3년 실현 CAGR(반도체장비 3.4%·서비스 4.8%)로만 되돌아간다고 가정하는 것보다 사업 구성과 회사 가이던스를 함께 반영한 접근이라고 본다."
         }
       },
-      "as_of_execution": "2026-12-23",
+      "as_of_execution": "2026-12-24",
       "growth_rate_assumption": 0.08821212121212119,
       "exit_per_assumption": 22.0,
       "is_primary_recommended_assumption": true,
@@ -848,7 +848,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "base_fiscal_year": 2027,
       "target_fiscal_year": 2031,
       "estimates_fetched_at": "2026-12-23",
-      "estimates_age_days": 0,
+      "estimates_age_days": 1,
       "base_eps_fact": 19.3817,
       "base_eps_end_date": "2027-10-31",
       "base_eps_analysts": 36,
@@ -1825,9 +1825,9 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeLabel": "동종기업 배수 적용 참고범위",
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": true,
-      "rangeLow": 161.86563093575097,
-      "rangeHigh": 235.8436080545433,
-      "rangeMid": 198.85461949514712,
+      "rangeLow": 161.84742933648812,
+      "rangeHigh": 235.86114057809448,
+      "rangeMid": 198.8542849572913,
       "bandStatus": "WITHIN_BAND",
       "bandDisclaimer": "이 범위는 검증된 매수가·바닥가격·성공확률이 아니다 -- 동종업계가 지금 받는 배수를 그대로 적용한 참고 범위일 뿐이며, 이 범위와 별도로 산출되는 장기 DCF 내재가치(조건부 참고값)와도 다른 개념이다.",
       "comparisonPrice": 180.0800018310547,
@@ -1858,9 +1858,9 @@ const INDEPENDENT_VALUATION_DATA = {
           "reason": "통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)"
         }
       ],
-      "changeReasonVsPrevious": "입력값 완전 동일(변경 없음) -- 밴드(EPS·peer 배수) 근거 불변, 현재가만 바뀌었어도 밴드 자체는 재계산하지 않음",
-      "generatedAt": "2026-12-23T23:56:54.165918+09:00",
-      "asOfDate": "2026-12-23",
+      "changeReasonVsPrevious": "AMAT forward P/E 변경 (14.8725x -> 14.8615x); KLAC forward P/E 변경 (21.6697x -> 21.6578x)",
+      "generatedAt": "2026-12-24T00:32:19.541492+09:00",
+      "asOfDate": "2026-12-24",
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
       "lastCheckWasBenignSkip": false,
@@ -1871,7 +1871,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "snapshotDateClass": "ok",
       "priceStaleAfterDays": 7,
       "snapshotStaleAfterDays": 3,
-      "builtAt": "2026-12-23",
+      "builtAt": "2026-12-24",
       "isStaleReference": false,
       "staleReferenceNote": null,
       "conditionsForChange": [
@@ -1933,13 +1933,13 @@ const INDEPENDENT_VALUATION_DATA = {
             "per_price_basis_note": "현재가 $180.0800(2026-12-22) / 해당 기간 EPS"
           },
           "ntm": {
-            "eps": 10.883569452054793,
+            "eps": 10.890348767123287,
             "period_end": null,
             "period_label": "NTM(향후 365일 일수보간)",
-            "window_start": "2026-12-23",
-            "window_end": "2027-12-23",
+            "window_start": "2026-12-24",
+            "window_end": "2027-12-24",
             "eps_basis_note": "0y 2027-06-30(가중52%) / +1y 2028-06-30(가중48%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-            "per": 16.546042419663706,
+            "per": 16.53574239740563,
             "per_price_basis_note": "현재가 $180.0800(2026-12-22) / 해당 기간 EPS"
           }
         },
@@ -1961,7 +1961,7 @@ const INDEPENDENT_VALUATION_DATA = {
               "vs_same_period_eps_pct": 10.000000000000009
             },
             "ntm": {
-              "required_eps_if_multiple_unchanged": 11.971926397260273,
+              "required_eps_if_multiple_unchanged": 11.979383643835616,
               "vs_same_period_eps_pct": 10.000000000000009
             }
           }
@@ -2082,7 +2082,7 @@ const INDEPENDENT_VALUATION_DATA = {
           "note": "base_eps로 쓰는 FY2028 컨센서스는 그 자체로 이미 AI 슈퍼사이클 지속을 상당 부분 반영한 값이다 -- 이 사실을 감추지 않고, 그 이후(FY2029~FY2032) 성장은 이 컨센서스를 연장하지 않는다."
         }
       },
-      "as_of_execution": "2026-12-23",
+      "as_of_execution": "2026-12-24",
       "growth_rate_assumption": 0.14512326995765146,
       "exit_per_assumption": 21.0,
       "is_primary_recommended_assumption": true,
@@ -2095,7 +2095,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "annualized_dividend_per_share": 1.32,
       "dividend_source_note": "연배당 $1.32/주(분기 $0.33 x4, 2026-09-22 확인) -- model_assumption(확정 아님, 다음 확정 지급 이후 동일 금액 유지 가정).",
       "estimates_fetched_at": "2026-12-23",
-      "estimates_age_days": 0,
+      "estimates_age_days": 1,
       "base_eps_fact": 12.16486,
       "base_eps_end_date": "2028-06-30",
       "base_eps_analysts": 27,
@@ -2283,9 +2283,9 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeLabel": "동종기업 배수 적용 참고범위",
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": true,
-      "rangeLow": 94.98410777254178,
-      "rangeHigh": 105.67245314967309,
-      "rangeMid": 100.32828046110743,
+      "rangeLow": 94.96636715828033,
+      "rangeHigh": 105.66459808389575,
+      "rangeMid": 100.31548262108805,
       "bandStatus": "ABOVE_BAND",
       "bandDisclaimer": "이 범위는 검증된 매수가·바닥가격·성공확률이 아니다 -- 동종업계가 지금 받는 배수를 그대로 적용한 참고 범위일 뿐이며, 이 범위와 별도로 산출되는 장기 DCF 내재가치(조건부 참고값)와도 다른 개념이다.",
       "comparisonPrice": 138.39500427246094,
@@ -2316,9 +2316,9 @@ const INDEPENDENT_VALUATION_DATA = {
           "reason": "통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)"
         }
       ],
-      "changeReasonVsPrevious": "입력값 완전 동일(변경 없음) -- 밴드(EPS·peer 배수) 근거 불변, 현재가만 바뀌었어도 밴드 자체는 재계산하지 않음",
-      "generatedAt": "2026-12-23T23:56:54.545967+09:00",
-      "asOfDate": "2026-12-23",
+      "changeReasonVsPrevious": "AMAT forward P/E 변경 (14.8725x -> 14.8615x); LRCX forward P/E 변경 (16.5460x -> 16.5357x)",
+      "generatedAt": "2026-12-24T00:32:19.930824+09:00",
+      "asOfDate": "2026-12-24",
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
       "lastCheckWasBenignSkip": false,
@@ -2329,7 +2329,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "snapshotDateClass": "ok",
       "priceStaleAfterDays": 7,
       "snapshotStaleAfterDays": 3,
-      "builtAt": "2026-12-23",
+      "builtAt": "2026-12-24",
       "isStaleReference": false,
       "staleReferenceNote": null,
       "conditionsForChange": [
@@ -2393,13 +2393,13 @@ const INDEPENDENT_VALUATION_DATA = {
             "per_price_basis_note": "현재가 $138.3950(2026-12-22) / 해당 기간 EPS"
           },
           "ntm": {
-            "eps": 6.386569698630137,
+            "eps": 6.3900728219178085,
             "period_end": null,
             "period_label": "NTM(향후 365일 일수보간)",
-            "window_start": "2026-12-23",
-            "window_end": "2027-12-23",
+            "window_start": "2026-12-24",
+            "window_end": "2027-12-24",
             "eps_basis_note": "0y 2027-06-30(가중52%) / +1y 2028-06-30(가중48%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-            "per": 21.669692934243788,
+            "per": 21.657813319085996,
             "per_price_basis_note": "현재가 $138.3950(2026-12-22) / 해당 기간 EPS"
           }
         },
@@ -2421,7 +2421,7 @@ const INDEPENDENT_VALUATION_DATA = {
               "vs_same_period_eps_pct": 10.000000000000009
             },
             "ntm": {
-              "required_eps_if_multiple_unchanged": 7.02522666849315,
+              "required_eps_if_multiple_unchanged": 7.029080104109589,
               "vs_same_period_eps_pct": 9.999999999999986
             }
           }
@@ -2580,7 +2580,7 @@ const INDEPENDENT_VALUATION_DATA = {
         "used_in_calculation": false,
         "reason": "target_eps는 회사가 발표한 2030 목표값을 그대로 쓴다 -- 그 목표 안에 회사 자신의 자사주매입 계획이 이미 내재돼 있다고 보고, 이 모듈이 추가로 주식수 감소를 적용하면 이중 반영이 된다. 이 관측값은 '회사의 실현 속도가 합리적 범위인지' 참고용으로만 남긴다(계산에 연결되지 않음)."
       },
-      "as_of_execution": "2026-12-23",
+      "as_of_execution": "2026-12-24",
       "growth_rate_assumption": 0.19524787250137576,
       "exit_per_assumption": 23.0,
       "is_primary_recommended_assumption": true,
@@ -2761,7 +2761,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "대상종목 비교가격 자료상태 문제: 통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
-      "withheldCheckedAt": "2026-12-23T23:56:54.911315+09:00",
+      "withheldCheckedAt": "2026-12-24T00:32:20.312802+09:00",
       "neverSucceeded": true
     },
     "longTermScenario": {
@@ -2913,7 +2913,7 @@ const INDEPENDENT_VALUATION_DATA = {
           "relationship_to_this_module": "이 장기투자 시나리오 모듈은 그 검사 함수를 호출하지 않고 (상대가치 밴드와 완전히 별개 계산 경로), 독자적인 환전 설계(currency_and_fx_methodology)로 이 문제를 우회한다 -- 상대가치 모듈 자체는 이 작업으로 고쳐지지 않으며 여전히 JUDGMENT_WITHHELD 상태로 남는다."
         }
       },
-      "as_of_execution": "2026-12-23",
+      "as_of_execution": "2026-12-24",
       "currency_note": "재무 기준통화 EUR, 시세·매입가상한·목표가 표시통화 USD(환율은 currency_and_fx_methodology 참조) -- LRCX/KLAC/AMAT(모두 USD 단일통화)과 달리 이 필드가 반드시 필요한 첫 종목이다.",
       "gross_margin_assumption_pct": 58.0,
       "revenue_assumption_eur_m": 52000.0,
@@ -3095,7 +3095,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "가격 자료상태 문제: 통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": false,
       "reason": "가격 자료상태 문제: 통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
       "diagnosticKind": null,
@@ -3110,8 +3110,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "quoteCurrency": null,
       "estimatesFetchedAt": null,
       "multiples": null,
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -3133,8 +3133,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
-      "withheldReason": "band_high(572.9248834320874)<=band_low(572.9248834320874) -- 밴드 폭이 0 이하",
-      "withheldCheckedAt": "2026-12-23T23:56:55.032298+09:00",
+      "withheldReason": "band_high(572.9242914607605)<=band_low(572.9242914607605) -- 밴드 폭이 0 이하",
+      "withheldCheckedAt": "2026-12-24T00:32:20.430793+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3151,24 +3151,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "STX",
       "peerTicker": "WDC",
-      "targetEps1": 52.03076380821918,
+      "targetEps1": 52.09774706849315,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 11.01127182264397,
+      "peerForwardPe": 10.997103016902713,
       "peerPrice": 351.5,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 572.9248834320874,
+      "appliedPrice": 572.9242914607605,
       "targetCurrentPrice": 588.9500122070312,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3184,10 +3184,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 64.6906
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2027-06-30",
@@ -3196,10 +3196,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 39.69512
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -3240,8 +3240,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
-      "withheldReason": "band_high(361.3317125460661)<=band_low(361.3317125460661) -- 밴드 폭이 0 이하",
-      "withheldCheckedAt": "2026-12-23T23:56:55.092146+09:00",
+      "withheldReason": "band_high(361.3320858903571)<=band_low(361.3320858903571) -- 밴드 폭이 0 이하",
+      "withheldCheckedAt": "2026-12-24T00:32:20.494478+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3258,24 +3258,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "WDC",
       "peerTicker": "STX",
-      "targetEps1": 31.92183479452055,
+      "targetEps1": 31.962963287671236,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 11.319265163545344,
+      "peerForwardPe": 11.304711726454043,
       "peerPrice": 588.9500122070312,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 361.3317125460661,
+      "appliedPrice": 361.3320858903571,
       "targetCurrentPrice": 351.5,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3291,10 +3291,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 39.69512
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2027-06-30",
@@ -3303,10 +3303,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 64.6906
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -3348,7 +3348,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "선정 기준을 통과한 동종업계 배수가 하나도 없음 -- 밴드 산출 보류(0으로 채우지 않음)",
-      "withheldCheckedAt": "2026-12-23T23:56:55.153989+09:00",
+      "withheldCheckedAt": "2026-12-24T00:32:20.554294+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3365,7 +3365,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -3397,18 +3397,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $86.3400(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 31.66786517808219,
+          "eps": 31.68717515068493,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2027-06-30(가중52%) / +1y 2028-06-30(가중48%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 2.726423011224888,
+          "per": 2.724761545556211,
           "per_price_basis_note": "현재가 $86.3400(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3429,7 +3429,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "선정 기준을 통과한 동종업계 배수가 하나도 없음 -- 밴드 산출 보류(0으로 채우지 않음)",
-      "withheldCheckedAt": "2026-12-23T23:56:55.185736+09:00",
+      "withheldCheckedAt": "2026-12-24T00:32:20.588278+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3446,7 +3446,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -3478,18 +3478,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $657.2500(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 21.724756657534243,
+          "eps": 21.734674575342463,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 30.25350342748547,
+          "per": 30.23969821685927,
           "per_price_basis_note": "현재가 $657.2500(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3505,31 +3505,31 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "PWR",
       "peerTicker": "MTZ",
-      "targetEps1": 21.724756657534243,
+      "targetEps1": 21.734674575342463,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 15.523771667555202,
+      "peerForwardPe": 15.51245576302765,
       "peerPrice": 191.11000061035156,
       "peerPriceAsOf": "2026-12-21",
-      "appliedPrice": 337.2501618847613,
+      "appliedPrice": 337.1581778738017,
       "targetCurrentPrice": 662.6400146484375,
       "targetCurrentPriceAsOf": "2026-12-21",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
       "isStaleReference": true,
       "staleReasons": [
         "대상(2026-12-22)과 비교기업(2026-12-21)이 각자 개별적으로 확보 가능했던 최신 확정 종가의 관측일은 서로 다름(둘 다 개별적으로 노후 기준은 통과) -- 계산에 실제로 적용된 날짜는 아래 공통일자 정렬 결과를 참고",
-        "target(PWR)·peer(MTZ) 공통 확정 거래일(2026-12-21)로 가격을 맞췄습니다 -- target 자체 최신 확정 종가(2026-12-22)나 peer 자체 최신 확정 종가(2026-12-21)보다 과거일 수 있습니다(그중 더 오래된 쪽에 맞춰짐). EPS는 그대로 현재(2026-12-23) 기준입니다 -- 가격만 과거 공통일자를 씁니다.",
+        "target(PWR)·peer(MTZ) 공통 확정 거래일(2026-12-21)로 가격을 맞췄습니다 -- target 자체 최신 확정 종가(2026-12-22)나 peer 자체 최신 확정 종가(2026-12-21)보다 과거일 수 있습니다(그중 더 오래된 쪽에 맞춰짐). EPS는 그대로 현재(2026-12-24) 기준입니다 -- 가격만 과거 공통일자를 씁니다.",
         "비교기업(MTZ) 가격이 실제 실행시각 기준으로 2026-12-22에 아직 반영되지 않았을 수 있음(평일 기준 후보 -- 휴장일 여부는 거래소 일정으로 확인되지 않음)"
       ],
       "disclaimer": "이 값은 비교기업이 정확히 1개일 때 그 기업의 forward P/E를 대상종목 자신의 NTM EPS에 그대로 곱한 '단일 비교기업 참고가격'일 뿐이다 -- 검증된 매수가·매도가·성공확률·신뢰구간이 아니며, low/high 범위 개념 자체가 없다(peer 1개라 범위를 구성하지 않음, 산술 실패 아님). 여러 peer로 만드는 상대가치 밴드(relativeValueBand)와는 다른 개념이며 서로 바꿔 쓰면 안 된다. EPS 정의(GAAP/조정 등)의 기업 간 비교가능성은 미확인이므로(eps_definition_confirmation_level 참고) 이 적용가격도 잠정으로 취급해야 한다.",
@@ -3542,10 +3542,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 21.8041
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2026-12-31",
@@ -3554,10 +3554,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 12.38264
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -3579,11 +3579,11 @@ const INDEPENDENT_VALUATION_DATA = {
       "priceDateAlignmentApplied": true,
       "priceDateAlignmentCommonDate": "2026-12-21",
       "priceDateAlignmentIsPastReference": true,
-      "priceDateAlignmentNote": "target(PWR)·peer(MTZ) 공통 확정 거래일(2026-12-21)로 가격을 맞췄습니다 -- target 자체 최신 확정 종가(2026-12-22)나 peer 자체 최신 확정 종가(2026-12-21)보다 과거일 수 있습니다(그중 더 오래된 쪽에 맞춰짐). EPS는 그대로 현재(2026-12-23) 기준입니다 -- 가격만 과거 공통일자를 씁니다.",
+      "priceDateAlignmentNote": "target(PWR)·peer(MTZ) 공통 확정 거래일(2026-12-21)로 가격을 맞췄습니다 -- target 자체 최신 확정 종가(2026-12-22)나 peer 자체 최신 확정 종가(2026-12-21)보다 과거일 수 있습니다(그중 더 오래된 쪽에 맞춰짐). EPS는 그대로 현재(2026-12-24) 기준입니다 -- 가격만 과거 공통일자를 씁니다.",
       "peerPriceUsedInCalculation": 191.11000061035156,
       "peerPriceUsedInCalculationAsOf": "2026-12-21",
       "peerLastCollectionStatus": {
-        "checkedAt": "2026-12-23T23:56:55.510067+09:00",
+        "checkedAt": "2026-12-24T00:32:20.914369+09:00",
         "pricesLastAttempt": {
           "outcome": "cache_fresh",
           "errorDetail": null,
@@ -3615,8 +3615,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
-      "withheldReason": "band_high(717.1194103579114)<=band_low(717.1194103579114) -- 밴드 폭이 0 이하",
-      "withheldCheckedAt": "2026-12-23T23:56:55.218220+09:00",
+      "withheldReason": "band_high(716.9322535730098)<=band_low(716.9322535730098) -- 밴드 폭이 0 이하",
+      "withheldCheckedAt": "2026-12-24T00:32:20.622477+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3633,24 +3633,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "EME",
       "peerTicker": "FIX",
-      "targetEps1": 40.928357315068496,
+      "targetEps1": 40.94514515068493,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 17.521333798898674,
+      "peerForwardPe": 17.509578997328745,
       "peerPrice": 1173.1099853515625,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 717.1194103579114,
+      "appliedPrice": 716.9322535730098,
       "targetCurrentPrice": 677.47998046875,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3666,10 +3666,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 41.06266
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2026-12-31",
@@ -3678,10 +3678,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 67.31282
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -3722,8 +3722,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "rangeKind": "peer_multiple_reference_range_not_a_buy_zone",
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
-      "withheldReason": "band_high(1108.2652602681767)<=band_low(1108.2652602681767) -- 밴드 폭이 0 이하",
-      "withheldCheckedAt": "2026-12-23T23:56:55.279313+09:00",
+      "withheldReason": "band_high(1108.554575418801)<=band_low(1108.554575418801) -- 밴드 폭이 0 이하",
+      "withheldCheckedAt": "2026-12-24T00:32:20.684005+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3740,24 +3740,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "FIX",
       "peerTicker": "EME",
-      "targetEps1": 66.95323534246576,
+      "targetEps1": 66.99818342465754,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 16.55282608225578,
+      "peerForwardPe": 16.546039291728267,
       "peerPrice": 677.47998046875,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 1108.2652602681767,
+      "appliedPrice": 1108.554575418801,
       "targetCurrentPrice": 1173.1099853515625,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3773,10 +3773,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 67.31282
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2026-12-31",
@@ -3785,10 +3785,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 41.06266
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -3827,24 +3827,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "COHR",
       "peerTicker": "LITE",
-      "targetEps1": 12.975406109589041,
+      "targetEps1": 12.990288246575343,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 19.565605492663927,
+      "peerForwardPe": 19.540623804320933,
       "peerPrice": 632.8699951171875,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 253.87167704732042,
+      "appliedPrice": 253.83833573602058,
       "targetCurrentPrice": 248.6300048828125,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3860,10 +3860,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 15.78813
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2027-06-30",
@@ -3872,10 +3872,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 40.16172
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -3914,24 +3914,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "LITE",
       "peerTicker": "COHR",
-      "targetEps1": 32.34604701369863,
+      "targetEps1": 32.38739978082192,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 19.16163569624775,
+      "peerForwardPe": 19.139683443772647,
       "peerPrice": 248.6300048828125,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 619.8031690901956,
+      "appliedPrice": 619.8845793718432,
       "targetCurrentPrice": 632.8699951171875,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3947,10 +3947,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 40.16172
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2027-06-30",
@@ -3959,10 +3959,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 15.78813
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.5178082191780822,
-        "weight_1y": 0.4821917808219178,
-        "days_in_0y": 189,
-        "days_in_1y": 176
+        "weight_0y": 0.5150684931506849,
+        "weight_1y": 0.4849315068493151,
+        "days_in_0y": 188,
+        "days_in_1y": 177
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -4001,7 +4001,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4033,18 +4033,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $341.5400(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 9.701971342465752,
+          "eps": 9.705162191780822,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2027-09-30(가중77%) / +1y 2028-09-30(가중23%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 35.20315578030966,
+          "per": 35.19158173720865,
           "per_price_basis_note": "현재가 $341.5400(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4062,7 +4062,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4094,18 +4094,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $475.6400(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 17.443373808219174,
+          "eps": 17.46956208219178,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 27.267661627724785,
+          "per": 27.22678521708899,
           "per_price_basis_note": "현재가 $475.6400(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4123,7 +4123,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4155,18 +4155,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $272.8300(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 10.742241534246576,
+          "eps": 10.736481342465755,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 25.397863723551158,
+          "per": 25.411489841941748,
           "per_price_basis_note": "현재가 $272.8300(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4184,7 +4184,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4216,18 +4216,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $226.3000(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 6.028702931506849,
+          "eps": 6.033331315068493,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 37.53709639084755,
+          "per": 37.508300345874304,
           "per_price_basis_note": "현재가 $226.3000(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4245,7 +4245,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4277,18 +4277,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $187.1300(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 2.8703119726027397,
+          "eps": 2.8725850136986297,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2027-03-31(가중27%) / +1y 2028-03-31(가중73%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 65.1950055147235,
+          "per": 65.1434175108611,
           "per_price_basis_note": "현재가 $187.1300(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4306,7 +4306,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4339,11 +4339,11 @@ const INDEPENDENT_VALUATION_DATA = {
         },
         "ntm": {
           "ok": false,
-          "error_message": "창 끝(2027-12-23)이 +1y 마감일(2027-10-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)"
+          "error_message": "창 끝(2027-12-24)이 +1y 마감일(2027-10-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4361,7 +4361,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4393,18 +4393,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $207.0100(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 5.338446438356165,
+          "eps": 5.3442443835616436,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 38.77719799144023,
+          "per": 38.73512879455472,
           "per_price_basis_note": "현재가 $207.0100(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4422,7 +4422,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4454,18 +4454,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $279.8100(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 13.366157589041096,
+          "eps": 13.368177890410958,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 20.934213568453643,
+          "per": 20.9310498298577,
           "per_price_basis_note": "현재가 $279.8100(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4481,24 +4481,24 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:58.298071+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:23.706841+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
       "peerCount": 1,
       "targetTicker": "CEG",
       "peerTicker": "VST",
-      "targetEps1": 13.366157589041096,
+      "targetEps1": 13.368177890410958,
       "targetEps1Basis": "NTM 컨센서스 EPS(blend_ntm_eps_from_annual_estimates, peer와 동일 함수로 산출)",
-      "peerForwardPe": 14.626052215753672,
+      "peerForwardPe": 14.621163302197568,
       "peerPrice": 148.22000122070312,
       "peerPriceAsOf": "2026-12-22",
-      "appliedPrice": 195.4941188213073,
+      "appliedPrice": 195.4583119885256,
       "targetCurrentPrice": 279.80999755859375,
       "targetCurrentPriceAsOf": "2026-12-22",
       "targetCurrentPriceType": "confirmed_close",
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:58.298071+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:23.706841+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4514,10 +4514,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 13.38232
       },
       "targetEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "peerEpsPeriodDetail": {
         "0y_end": "2026-12-31",
@@ -4526,10 +4526,10 @@ const INDEPENDENT_VALUATION_DATA = {
         "1y_eps": 10.16108
       },
       "peerEpsNtmWeight": {
-        "weight_0y": 0.021917808219178082,
-        "weight_1y": 0.9780821917808219,
-        "days_in_0y": 8,
-        "days_in_1y": 357
+        "weight_0y": 0.019178082191780823,
+        "weight_1y": 0.9808219178082191,
+        "days_in_0y": 7,
+        "days_in_1y": 358
       },
       "epsDefinitionConfirmationLevel": "source_traced_comparability_unconfirmed",
       "epsDefinitionConfirmationLabel": "출처는 추적됨(Yahoo→S&P Global Market Intelligence) · 기업 간 이익기준 비교가능성은 미확인",
@@ -4568,7 +4568,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4600,18 +4600,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $154.6900(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 16.230205616438358,
+          "eps": 16.226951369863016,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
-          "eps_basis_note": "0y 2027-01-31(가중11%) / +1y 2028-01-31(가중89%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 9.53099462182613,
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
+          "eps_basis_note": "0y 2027-01-31(가중10%) / +1y 2028-01-31(가중90%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
+          "per": 9.53290602255081,
           "per_price_basis_note": "현재가 $154.6900(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4629,7 +4629,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4661,18 +4661,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $329.4400(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 16.303593643835615,
+          "eps": 16.310664438356167,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 20.206588169349242,
+          "per": 20.197828462873343,
           "per_price_basis_note": "현재가 $329.4400(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4690,7 +4690,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4722,18 +4722,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $799.2000(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 26.36893230136986,
+          "eps": 26.353707013698628,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 30.308394859260684,
+          "per": 30.325904882816218,
           "per_price_basis_note": "현재가 $799.2000(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4751,7 +4751,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4783,18 +4783,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $289.9200(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 15.016716438356164,
+          "eps": 15.004064383561644,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 19.306485183885584,
+          "per": 19.32276521989394,
           "per_price_basis_note": "현재가 $289.9200(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4812,7 +4812,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4844,18 +4844,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $432.3100(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 23.007717315068493,
+          "eps": 23.01451515068493,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 18.78978221257352,
+          "per": 18.78423224335134,
           "per_price_basis_note": "현재가 $432.3100(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4873,7 +4873,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4905,18 +4905,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $56.8700(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 1.7872529589041095,
+          "eps": 1.788097589041096,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 31.819781664681514,
+          "per": 31.804751195029837,
           "per_price_basis_note": "현재가 $56.8700(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4934,7 +4934,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4966,18 +4966,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $732.0400(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 33.58341246575342,
+          "eps": 33.596254657534246,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 21.79766510546953,
+          "per": 21.789332932776112,
           "per_price_basis_note": "현재가 $732.0400(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4995,7 +4995,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5027,18 +5027,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $253.3400(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 9.229938219178083,
+          "eps": 9.243825890410958,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2027-03-31(가중27%) / +1y 2028-03-31(가중73%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 27.44763727795031,
+          "per": 27.40640069829655,
           "per_price_basis_note": "현재가 $253.3400(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5056,7 +5056,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5088,18 +5088,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $161.5300(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 8.204075506849314,
+          "eps": 8.215916904109589,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
-          "eps_basis_note": "0y 2027-01-31(가중11%) / +1y 2028-01-31(가중89%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 19.68899465204102,
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
+          "eps_basis_note": "0y 2027-01-31(가중10%) / +1y 2028-01-31(가중90%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
+          "per": 19.660617392381344,
           "per_price_basis_note": "현재가 $161.5300(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5117,7 +5117,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5149,18 +5149,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $458.9100(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 22.104450328767122,
+          "eps": 22.115938739726026,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2027-06-30(가중52%) / +1y 2028-06-30(가중48%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 20.760977850006782,
+          "per": 20.750193291039764,
           "per_price_basis_note": "현재가 $458.9100(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5178,7 +5178,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5210,18 +5210,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $773.9150(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 188.5091535890411,
+          "eps": 188.58008616438354,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
-          "eps_basis_note": "0y 2027-08-31(가중69%) / +1y 2028-08-31(가중31%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 4.105450389504773,
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
+          "eps_basis_note": "0y 2027-08-31(가중68%) / +1y 2028-08-31(가중32%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
+          "per": 4.103906164051326,
           "per_price_basis_note": "현재가 $773.9150(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5239,7 +5239,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5271,18 +5271,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $134.9300(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 15.877347287671235,
+          "eps": 15.89645197260274,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
-          "eps_basis_note": "0y 2027-01-31(가중11%) / +1y 2028-01-31(가중89%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 8.498270537960357,
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
+          "eps_basis_note": "0y 2027-01-31(가중10%) / +1y 2028-01-31(가중90%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
+          "per": 8.488057140570158,
           "per_price_basis_note": "현재가 $134.9300(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5300,7 +5300,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5332,18 +5332,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $118.0600(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 9.70688797260274,
+          "eps": 9.714193205479452,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
-          "eps_basis_note": "0y 2027-05-31(가중44%) / +1y 2028-05-31(가중56%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 12.16249717641873,
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
+          "eps_basis_note": "0y 2027-05-31(가중43%) / +1y 2028-05-31(가중57%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
+          "per": 12.153350778734774,
           "per_price_basis_note": "현재가 $118.0600(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5361,7 +5361,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5393,18 +5393,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $205.7500(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 2.5485355616438357,
+          "eps": 2.550893616438356,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 80.73263842050876,
+          "per": 80.65800889308551,
           "per_price_basis_note": "현재가 $205.7500(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5422,7 +5422,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5454,18 +5454,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $161.7900(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 10.249965589041096,
+          "eps": 10.256921369863013,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2027-09-30(가중77%) / +1y 2028-09-30(가중23%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 15.784442579896366,
+          "per": 15.773738283838828,
           "per_price_basis_note": "현재가 $161.7900(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5483,7 +5483,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5515,18 +5515,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $392.1600(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 2.1508248493150686,
+          "eps": 2.1520104931506845,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 182.33005062545794,
+          "per": 182.2295964216984,
           "per_price_basis_note": "현재가 $392.1600(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5544,7 +5544,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "가격 자료상태 문제: 통화 불일치: financial_currency='TWD', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": false,
       "reason": "가격 자료상태 문제: 통화 불일치: financial_currency='TWD', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
       "diagnosticKind": null,
@@ -5559,8 +5559,8 @@ const INDEPENDENT_VALUATION_DATA = {
       "quoteCurrency": null,
       "estimatesFetchedAt": null,
       "multiples": null,
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -5580,7 +5580,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2026-12-23T23:56:59.324962+09:00",
+      "lastCheckCheckedAt": "2026-12-24T00:32:24.751198+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5612,18 +5612,18 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $181.7100(2026-12-22) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 9.86853298630137,
+          "eps": 9.8760338630137,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
-          "window_start": "2026-12-23",
-          "window_end": "2027-12-23",
+          "window_start": "2026-12-24",
+          "window_end": "2027-12-24",
           "eps_basis_note": "0y 2026-12-31(가중2%) / +1y 2027-12-31(가중98%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 18.41307182801142,
+          "per": 18.399087045902238,
           "per_price_basis_note": "현재가 $181.7100(2026-12-22) / 해당 기간 EPS"
         }
       },
-      "asOfDate": "2026-12-23",
-      "generatedAt": "2026-12-23T23:56:59.324962+09:00",
+      "asOfDate": "2026-12-24",
+      "generatedAt": "2026-12-24T00:32:24.751198+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
