@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-24T07:35:42+09:00",
+  "generatedAt": "2026-12-24T08:55:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-24 07:14",
+      "detail": "2026-12-24 08:24",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 21분 전부터)",
+      "detail": "'buy_signal_telegram' 진행 중(1분 전 시작)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-24 07:13 생성 → 거래일 2026-12-23 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-24 08:23 생성 → 거래일 2026-12-23 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -74,9 +74,9 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "deploy_whitelist_watch",
-      "status": "green",
+      "status": "yellow",
       "label": "배포 목록 의도적 제외 감시",
-      "detail": "연속 3사이클 넘게 제외된 파일 없음",
+      "detail": "smart_money_data.js(4사이클 연속, Smart Money 세트 확인 실패(이번 사이클 제외): 상태 building / 세대 불일치), smart_money_state.js(4사이클 연속, Smart Money 세트 확인 실패(이번 사이클 제외): 상태 building / 세대 불일치)",
       "kind": "data"
     },
     {
@@ -153,7 +153,7 @@ const OPS_STATUS_DATA = {
       "key": "top100_outcome_pending",
       "status": "yellow",
       "label": "TOP100 확정 요약",
-      "detail": "재계산 대기 6건(BRK-B 12-15, COST 12-15, HD 12-15, MRK 12-15, MSFT 12-01, WMT 12-15) · 확정 요약 제외 6개 값(신호 6건: BRK-B 12-15, COST 12-15, HD 12-15, MRK 12-15, MSFT 12-01, WMT 12-15) · 확정 기준 2026-12-23",
+      "detail": "재계산 대기 6건(BRK-B 12-15, COST 12-15, HD 12-15, MRK 12-15, MSFT 12-01, WMT 12-15) · 확정 요약 제외 6개 값(신호 6건: BRK-B 12-15, COST 12-15, HD 12-15, MRK 12-15, MSFT 12-01, WMT 12-15) · 2사이클 넘게 대기: BRK-B, COST, HD, MRK, MSFT, WMT · 확정 기준 2026-12-23",
       "kind": "data"
     },
     {
@@ -181,14 +181,14 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/24 07:35)",
+      "detail": "정상(마지막 성공 12/24 08:55)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 163.6GB / 전체 465GB",
+      "detail": "D:\\ 여유 163.1GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-24 07:12 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-24 08:54 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
