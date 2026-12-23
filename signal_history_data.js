@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798031999.4547086,
+  "generatedAt": 1798033927.0414124,
   "records": {
     "AAPL": [
       {
