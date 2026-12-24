@@ -399,7 +399,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "SMH",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -1.57,
-      "stock_vs_primary_etf_relative_strength_pct": -5.41,
+      "stock_vs_primary_etf_relative_strength_pct": -5.44,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -943,7 +943,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLK",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -0.03,
-      "stock_vs_primary_etf_relative_strength_pct": 2.9,
+      "stock_vs_primary_etf_relative_strength_pct": 2.96,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1139,7 +1139,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "IGV",
       "etf_environment": "중립/관찰",
       "etf_relative_strength_21d_pct": 3.32,
-      "stock_vs_primary_etf_relative_strength_pct": -28.96,
+      "stock_vs_primary_etf_relative_strength_pct": -28.95,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1288,7 +1288,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLK",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -0.03,
-      "stock_vs_primary_etf_relative_strength_pct": 32.49,
+      "stock_vs_primary_etf_relative_strength_pct": 32.48,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1487,7 +1487,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLU",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -5.98,
-      "stock_vs_primary_etf_relative_strength_pct": 22.58,
+      "stock_vs_primary_etf_relative_strength_pct": 22.5,
       "sector_leader": true,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1538,7 +1538,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLI",
       "etf_environment": "돌파 대기",
       "etf_relative_strength_21d_pct": -1.7,
-      "stock_vs_primary_etf_relative_strength_pct": -0.0,
+      "stock_vs_primary_etf_relative_strength_pct": 0.02,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1588,7 +1588,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLI",
       "etf_environment": "돌파 대기",
       "etf_relative_strength_21d_pct": -1.7,
-      "stock_vs_primary_etf_relative_strength_pct": 8.41,
+      "stock_vs_primary_etf_relative_strength_pct": 8.27,
       "sector_leader": true,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1688,7 +1688,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLI",
       "etf_environment": "돌파 대기",
       "etf_relative_strength_21d_pct": -1.7,
-      "stock_vs_primary_etf_relative_strength_pct": 1.8,
+      "stock_vs_primary_etf_relative_strength_pct": 1.75,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1739,7 +1739,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLI",
       "etf_environment": "돌파 대기",
       "etf_relative_strength_21d_pct": -1.7,
-      "stock_vs_primary_etf_relative_strength_pct": 87.99,
+      "stock_vs_primary_etf_relative_strength_pct": 87.55,
       "sector_leader": true,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1790,7 +1790,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLI",
       "etf_environment": "돌파 대기",
       "etf_relative_strength_21d_pct": -1.7,
-      "stock_vs_primary_etf_relative_strength_pct": 4.25,
+      "stock_vs_primary_etf_relative_strength_pct": 4.2,
       "sector_leader": true,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1840,7 +1840,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "XLI",
       "etf_environment": "돌파 대기",
       "etf_relative_strength_21d_pct": -1.7,
-      "stock_vs_primary_etf_relative_strength_pct": 3.68,
+      "stock_vs_primary_etf_relative_strength_pct": 3.65,
       "sector_leader": true,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1890,7 +1890,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "ICLN",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -0.37,
-      "stock_vs_primary_etf_relative_strength_pct": 6.69,
+      "stock_vs_primary_etf_relative_strength_pct": 6.59,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"
@@ -1942,7 +1942,7 @@ const MARKET_EXPECTATION_41 = {
       "primary_etf": "ICLN",
       "etf_environment": "약세/실패",
       "etf_relative_strength_21d_pct": -0.37,
-      "stock_vs_primary_etf_relative_strength_pct": 29.51,
+      "stock_vs_primary_etf_relative_strength_pct": 29.48,
       "sector_leader": false,
       "original_signal_connected": false,
       "sector_filter_interpretation": "원신호 미연결 — 섹터 환경 참고용"

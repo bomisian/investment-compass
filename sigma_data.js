@@ -35,7 +35,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "SPY": {
     "ticker": "SPY",
@@ -69,7 +69,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -103,7 +103,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -137,7 +137,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "AMZN": {
     "ticker": "AMZN",
@@ -171,7 +171,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "META": {
     "ticker": "META",
@@ -205,7 +205,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -239,7 +239,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "TSLA": {
     "ticker": "TSLA",
@@ -273,17 +273,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "ORCL": {
     "ticker": "ORCL",
-    "currentPrice": 119.97000122070312,
+    "currentPrice": 120.04000091552734,
     "anchorPrice": 120.45999908447266,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.49451189086914066,
     "sigmaMove": 7.637457164276508,
-    "sigmaScore": -0.06415719960583877,
-    "zScore": -0.06415719960583877,
+    "sigmaScore": -0.05499188537643323,
+    "zScore": -0.05499188537643323,
     "previousSigmaScore": -0.06415719960583877,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
@@ -307,17 +307,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "CRM": {
     "ticker": "CRM",
-    "currentPrice": 156.64999389648438,
+    "currentPrice": 156.6699981689453,
     "anchorPrice": 157.66000366210938,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.33887379882812496,
     "sigmaMove": 6.849970741327613,
-    "sigmaScore": -0.14744731091059332,
-    "zScore": -0.14744731091059332,
+    "sigmaScore": -0.1445269666906908,
+    "zScore": -0.1445269666906908,
     "previousSigmaScore": -0.14744731091059332,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
@@ -341,7 +341,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "PLTR": {
     "ticker": "PLTR",
@@ -375,7 +375,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -409,7 +409,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "AMD": {
     "ticker": "AMD",
@@ -443,7 +443,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "AVGO": {
     "ticker": "AVGO",
@@ -477,7 +477,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "QCOM": {
     "ticker": "QCOM",
@@ -511,7 +511,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "ARM": {
     "ticker": "ARM",
@@ -545,7 +545,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "MRVL": {
     "ticker": "MRVL",
@@ -579,7 +579,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "INTC": {
     "ticker": "INTC",
@@ -613,17 +613,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "TSM": {
     "ticker": "TSM",
-    "currentPrice": 348.2200012207031,
+    "currentPrice": 348.1099853515625,
     "anchorPrice": 355.05999755859375,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.37201555725097657,
     "sigmaMove": 16.935266710388174,
-    "sigmaScore": -0.4038906770623777,
-    "zScore": -0.4038906770623777,
+    "sigmaScore": -0.41038693549290717,
+    "zScore": -0.41038693549290717,
     "previousSigmaScore": -0.4038906770623777,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
@@ -647,7 +647,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "ASML": {
     "ticker": "ASML",
@@ -681,7 +681,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "AMAT": {
     "ticker": "AMAT",
@@ -715,7 +715,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "LRCX": {
     "ticker": "LRCX",
@@ -749,7 +749,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "KLAC": {
     "ticker": "KLAC",
@@ -783,7 +783,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "MU": {
     "ticker": "MU",
@@ -817,7 +817,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "SNDK": {
     "ticker": "SNDK",
@@ -851,7 +851,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "WDC": {
     "ticker": "WDC",
@@ -885,17 +885,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "ANET": {
     "ticker": "ANET",
-    "currentPrice": 234.55999755859375,
+    "currentPrice": 234.5399932861328,
     "anchorPrice": 226.1999969482422,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.47711704528808596,
     "sigmaMove": 13.837152264493925,
-    "sigmaScore": 0.6041706017648797,
-    "zScore": 0.6041706017648797,
+    "sigmaScore": 0.6027249088882993,
+    "zScore": 0.6027249088882993,
     "previousSigmaScore": 0.6041706017648797,
     "sector": "AI 네트워킹·광통신",
     "benchmarkTicker": "QQQ",
@@ -919,17 +919,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "COHR": {
     "ticker": "COHR",
-    "currentPrice": 257.385009765625,
+    "currentPrice": 257.3999938964844,
     "anchorPrice": 293.3399963378906,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.6659579302978517,
     "sigmaMove": 25.04651291871728,
-    "sigmaScore": -1.4355286378167411,
-    "zScore": -1.4355286378167411,
+    "sigmaScore": -1.4349303856405597,
+    "zScore": -1.4349303856405597,
     "previousSigmaScore": -1.4355286378167411,
     "sector": "AI 네트워킹·광통신",
     "benchmarkTicker": "QQQ",
@@ -953,7 +953,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "LITE": {
     "ticker": "LITE",
@@ -987,17 +987,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "GEV": {
     "ticker": "GEV",
-    "currentPrice": 814.4550170898438,
+    "currentPrice": 813.739990234375,
     "anchorPrice": 817.6599731445312,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.42020233123779294,
     "sigmaMove": 44.05146830829573,
-    "sigmaScore": -0.0727548065425993,
-    "zScore": -0.0727548065425993,
+    "sigmaScore": -0.0889864302075498,
+    "zScore": -0.0889864302075498,
     "previousSigmaScore": -0.0727548065425993,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
@@ -1021,7 +1021,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "CEG": {
     "ticker": "CEG",
@@ -1055,17 +1055,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "VST": {
     "ticker": "VST",
-    "currentPrice": 148.83999633789062,
+    "currentPrice": 148.74000549316406,
     "anchorPrice": 139.86000061035156,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.41296973754882815,
     "sigmaMove": 7.4052708305112525,
-    "sigmaScore": 1.212649197182582,
-    "zScore": 1.212649197182582,
+    "sigmaScore": 1.1991465384662283,
+    "zScore": 1.1991465384662283,
     "previousSigmaScore": 1.212649197182582,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
@@ -1089,17 +1089,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "ETN": {
     "ticker": "ETN",
-    "currentPrice": 335.2049865722656,
+    "currentPrice": 335.2799987792969,
     "anchorPrice": 335.3399963378906,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.37229021270751955,
     "sigmaMove": 16.006492196750028,
-    "sigmaScore": -0.008434687873237617,
-    "zScore": -0.008434687873237617,
+    "sigmaScore": -0.0037483264825463733,
+    "zScore": -0.0037483264825463733,
     "previousSigmaScore": -0.008434687873237617,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
@@ -1123,7 +1123,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "PWR": {
     "ticker": "PWR",
@@ -1191,13 +1191,13 @@ const SIGMA_DATA = {
   },
   "VRT": {
     "ticker": "VRT",
-    "currentPrice": 185.63499450683594,
+    "currentPrice": 185.5500030517578,
     "anchorPrice": 191.80999755859375,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.5498091894531251,
     "sigmaMove": 13.521112525411787,
-    "sigmaScore": -0.4566934148467751,
-    "zScore": -0.4566934148467751,
+    "sigmaScore": -0.4629792478297039,
+    "zScore": -0.4629792478297039,
     "previousSigmaScore": -0.4566934148467751,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
@@ -1221,17 +1221,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "MOD": {
     "ticker": "MOD",
-    "currentPrice": 253.05999755859375,
+    "currentPrice": 252.47999572753906,
     "anchorPrice": 252.0,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.1938557177734375,
     "sigmaMove": 6.263374052283738,
-    "sigmaScore": 0.16923746685817942,
-    "zScore": 0.16923746685817942,
+    "sigmaScore": 0.07663532842399018,
+    "zScore": 0.07663532842399018,
     "previousSigmaScore": 0.16923746685817942,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
@@ -1255,7 +1255,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 2,
     "_fetched_at": 1797664059.8896425,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "STX": {
     "ticker": "STX",
@@ -1289,7 +1289,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "EME": {
     "ticker": "EME",
@@ -1387,17 +1387,17 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   },
   "BE": {
     "ticker": "BE",
-    "currentPrice": 212.47000122070312,
+    "currentPrice": 212.4199981689453,
     "anchorPrice": 212.8699951171875,
     "anchorDate": "2026-12-18",
     "impliedVolatility": 0.6541782629394532,
     "sigmaMove": 17.854173568644292,
-    "sigmaScore": -0.022403383441216732,
-    "zScore": -0.022403383441216732,
+    "sigmaScore": -0.025204020029942882,
+    "zScore": -0.025204020029942882,
     "previousSigmaScore": -0.022403383441216732,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
@@ -1421,6 +1421,6 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1797616916.31487,
-    "_updated_label": "2026-12-25 06:20"
+    "_updated_label": "2026-12-25 06:52"
   }
 };

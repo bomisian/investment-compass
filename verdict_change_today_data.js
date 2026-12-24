@@ -1,36 +1,47 @@
 const VERDICT_CHANGE_TODAY_DATA = {
-  "generatedAt": "2026-12-25T06:15:43+09:00",
-  "prevDate": "2026-12-22",
-  "curDate": "2026-12-23",
+  "generatedAt": "2026-12-25T06:35:42+09:00",
+  "prevDate": "2026-12-23",
+  "curDate": "2026-12-24",
   "changed": [
     {
-      "ticker": "ANET",
-      "oldTier": "관찰",
-      "newTier": "눌림 대기",
+      "ticker": "MOD",
+      "oldTier": "신규 접근 중지",
+      "newTier": "신규 접근 중지",
       "oldLabel": "적정",
-      "newLabel": "적정",
+      "newLabel": "판단 유보(모델 불신)",
+      "changedFields": [
+        "price_label"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "oldTier": "신규 접근 중지",
+      "newTier": "신규 접근 중지",
+      "oldLabel": "저평가",
+      "newLabel": "판단 유보(모델 불신)",
+      "changedFields": [
+        "price_label"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "oldTier": "관찰 — 가격 판단 불가(모델 불신)",
+      "newTier": "신규 접근 중지",
+      "oldLabel": "판단 유보(밴드 넓음)",
+      "newLabel": "판단 유보(밴드 넓음)",
       "changedFields": [
         "final_tier"
       ]
     },
     {
-      "ticker": "META",
-      "oldTier": "분할 축적 검토",
-      "newTier": "관찰",
+      "ticker": "WDC",
+      "oldTier": "추세 반전 대기",
+      "newTier": "신규 접근 중지",
       "oldLabel": "적정",
-      "newLabel": "적정",
+      "newLabel": "판단 유보(모델 불신)",
       "changedFields": [
-        "final_tier"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "oldTier": "관찰",
-      "newTier": "눌림 대기",
-      "oldLabel": "기대와 부합",
-      "newLabel": "기대와 부합",
-      "changedFields": [
-        "final_tier"
+        "final_tier",
+        "price_label"
       ]
     }
   ],
@@ -42,8 +53,8 @@ const VERDICT_CHANGE_TODAY_DATA = {
       "AMZN",
       "NVDA"
     ],
-    "runId": "20261224T064106-cfb499",
-    "sessionDate": "2026-12-23",
+    "runId": "20261225T062120-023e46",
+    "sessionDate": "2026-12-24",
     "opinionMd5": "49cf6e792911",
     "opinionContentSha256": "02a6df4bc6209b22567ff3bb1f6b67149aa6da3fb13d13483ce29e48f947a826",
     "pendingOpinion": null
