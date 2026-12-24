@@ -95,44 +95,44 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 106.3290023803711,
-      "prevClose": 106.11000061035156,
-      "changeAbs": 0.21900177001953125,
-      "changePct": 0.2063912626140976,
-      "pctRank": 86.15751789976133,
+      "current": 106.17500305175781,
+      "prevClose": 106.37000274658203,
+      "changeAbs": -0.19499969482421875,
+      "changePct": -0.18332207369477072,
+      "pctRank": 84.81717011128775,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 106.62000274658203,
-      "drawdown1y": -0.2729322441517801,
-      "ma20": 105.29895057678223,
-      "ma60": 103.35981712341308,
-      "chg1m": 2.009002685546875,
-      "chg3m": 5.03900146484375,
-      "chg1mPct": 1.9258077946932266,
-      "chg3mPct": 4.9748261618105,
+      "drawdown1y": -0.41736980243932686,
+      "ma20": 105.4262508392334,
+      "ma60": 103.43925056457519,
+      "chg1m": 2.3650054931640625,
+      "chg3m": 5.2050018310546875,
+      "chg1mPct": 2.278205903847726,
+      "chg3mPct": 5.15499828476524,
       "lastDate": "2026-12-24",
-      "bars": 1257,
+      "bars": 1258,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
       "unit": "",
       "digits": 1
     },
     "gold": {
-      "current": 3627.699951171875,
+      "current": 3638.300048828125,
       "prevClose": 3618.60009765625,
-      "changeAbs": 9.099853515625,
-      "changePct": 0.2514744174554942,
-      "pctRank": 74.18586179507545,
+      "changeAbs": 19.699951171875,
+      "changePct": 0.5444080760577706,
+      "pctRank": 74.42414614773631,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -31.789635646368097,
-      "ma20": 3700.4250244140626,
-      "ma60": 3902.8533243815104,
-      "chg1m": 65.800048828125,
-      "chg3m": -693.500244140625,
-      "chg1mPct": 1.8473300943922708,
-      "chg3mPct": -16.04878766998372,
+      "drawdown1y": -31.590325743937132,
+      "ma20": 3700.955029296875,
+      "ma60": 3903.029992675781,
+      "chg1m": 76.400146484375,
+      "chg3m": -682.900146484375,
+      "chg1mPct": 2.1449268249818947,
+      "chg3mPct": -15.803483190275777,
       "lastDate": "2026-12-24",
       "bars": 1259,
       "symbol": "GC=F",
@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 10.959794010108691,
-        "ret3m": -5.847092934182118,
-        "ret6m": 16.04726445721152,
-        "ret1y": -1.7861323548179375,
+        "ret1m": 4.333287986351997,
+        "ret3m": -5.992132511279569,
+        "ret6m": 19.57531329262654,
+        "ret1y": -2.576185850420354,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 15.597894637594866,
-        "ret3m": -32.10539681109241,
-        "ret6m": -34.76504635088043,
-        "ret1y": 65.82879107540953,
+        "ret1m": 3.0722108024782813,
+        "ret3m": -30.175931627932997,
+        "ret6m": -36.75300973717444,
+        "ret1y": 68.29126786252888,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 35.805487622612596,
-        "ret3m": -13.091020179124047,
-        "ret6m": -9.261958877605803,
-        "ret1y": 72.83915611420773,
+        "ret1m": 26.196526195221193,
+        "ret3m": -7.563838008383261,
+        "ret6m": -7.0704395595813985,
+        "ret1y": 77.54208167926895,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 22.064395294794494,
-        "ret3m": -8.518535302670161,
-        "ret6m": -17.32547302944689,
-        "ret1y": 30.448981777055863,
+        "ret1m": 13.619873105337344,
+        "ret3m": -7.037584594542601,
+        "ret6m": -17.426577433480894,
+        "ret1y": 30.73949217285643,
         "winRate": null,
         "count": 12
       }
@@ -229,10 +229,10 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7879613976859797,
-    "corrPctRank": 68.3151718357083,
+    "corr60": 0.7871633629630209,
+    "corrPctRank": 68.17420435510888,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6866874354255742,
+    "corrMedian5y": 0.6870860331148898,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
@@ -244,6 +244,15 @@ const MARKET_DATA = {
       "datetime": 1798070917,
       "headlineKo": "이스라엘, 시리아 대화에 동의했다고 아이젠코트가 트럼프 회담 후 밝혔다 - 로이터",
       "summaryKo": "이스라엘은 시리아 대화에 동의했다고 Eisenkot는 Trump를 만난 후 말했습니다. Reuters"
+    },
+    {
+      "headline": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
+      "summary": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
+      "datetime": 1798069400,
+      "headlineKo": "미국 운전자들은 Y2K 이후 크리스마스 전 연료비가 가장 높은 것으로 나타났습니다 - Reuters",
+      "summaryKo": "미국 운전자들은 Y2K 이후 가장 높은 크리스마스 전 연료 가격에 직면해 있다고 데이터에 따르면 Reuters"
     },
     {
       "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
@@ -280,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1798056292,
       "headlineKo": "골든스테이트 워리어스 모회사 지분 약 110억 달러 가치로 매각",
       "summaryKo": "NBA 워리어스와 WNBA 발키리즈를 소유한 골든스테이트그룹의 유한책임 파트너 지분 7%가 약 7억 달러에 매각됐다."
+    },
+    {
+      "headline": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+      "summary": "Dollar gains as inflation, growth data back Fed hike bets Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "datetime": 1798055016,
+      "headlineKo": "인플레이션으로 달러 상승, 성장 데이터 뒷받침 연준 인상 베팅 - Reuters",
+      "summaryKo": "인플레이션으로 달러 상승, 성장 데이터 뒷받침 연준 인상 베팅 Reuters"
     },
     {
       "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798048023,
       "headlineKo": "영국 주식은 은행이 랠리를 펼치면서 상승합니다. 임페리얼 브랜드 급증 - Reuters",
       "summaryKo": "영국 주식은 은행이 랠리를 펼치면서 상승합니다. 임페리얼 브랜드 급증 Reuters"
-    },
-    {
-      "headline": "We're scooping up more of this consumer staples stock",
-      "summary": "The risk/reward profile is highly favorable at current levels.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
-      "datetime": 1798047638,
-      "headlineKo": "우리는 필수 소비재 재고를 더 많이 확보하고 있습니다.",
-      "summaryKo": "위험/보상 프로필은 현재 수준에서 매우 유리합니다."
-    },
-    {
-      "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-      "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-      "datetime": 1798043404,
-      "headlineKo": "새해에는 'cash-maxx'를 찾고 계시나요? 재무 설계사가 더 높은 금리가 은행을 바꿀 가치가 있다고 말하는 경우는 다음과 같습니다.",
-      "summaryKo": "수익률이 높은 저축 계좌를 선택하면 더 많은 이자를 얻을 수 있지만 때로는 은행을 바꾸거나 새 계좌를 개설하는 것이 번거로운 일이 아닐 수도 있습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798075897.3062112,
+  "_news_last_success_at": 1798079703.2971642,
   "fgi": {
     "score": 48.7428571428571,
     "rating": "neutral"
   },
-  "_fetched_at": 1798075888.853667,
-  "_updated_label": "2026-12-24 10:32",
-  "_last_attempt_at": 1798075888.853667,
-  "_last_success_at": 1798075888.853667,
+  "_fetched_at": 1798079692.2343278,
+  "_updated_label": "2026-12-24 11:35",
+  "_last_attempt_at": 1798079692.2343278,
+  "_last_success_at": 1798079692.2343278,
   "_collection_status": "ok",
   "_collection_errors": []
 };
