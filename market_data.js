@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "datetime": 1798147417,
+      "headlineKo": "UAE '스파이 셰이크', 트럼프 가족이 제안한 암호화폐 은행 지분 49% 포기",
+      "summaryKo": "이번 매각은 민주당이 트럼프의 월드 리버티 파이낸셜(World Liberty Financial)에 대한 UAE의 투자와 그에 따른 미국의 정책 결정에 대한 조사를 준비하는 가운데 이루어졌습니다."
+    },
+    {
       "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
       "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798106983,
       "headlineKo": "터키와 이라크가 운송 프로젝트에 관한 합의에 서명했다고 국방부가 밝혔습니다 - Reuters",
       "summaryKo": "터키와 이라크가 운송 프로젝트에 관한 합의에 서명했다고 국방부가 밝혔습니다."
-    },
-    {
-      "headline": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
-      "summary": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
-      "datetime": 1798101936,
-      "headlineKo": "헤즈볼라, 크리스마스 연휴로 레바논 시위 중단 - 로이터 통신",
-      "summaryKo": "헤즈볼라, 크리스마스 연휴를 맞아 레바논 시위 중단 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798147189.8971827,
+  "_news_last_success_at": 1798151058.3373039,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798147179.74425,
-  "_updated_label": "2026-12-25 06:20",
-  "_last_attempt_at": 1798147179.74425,
-  "_last_success_at": 1798147179.74425,
+  "_fetched_at": 1798151050.0947042,
+  "_updated_label": "2026-12-25 07:24",
+  "_last_attempt_at": 1798151050.0947042,
+  "_last_success_at": 1798151050.0947042,
   "_collection_status": "ok",
   "_collection_errors": []
 };
