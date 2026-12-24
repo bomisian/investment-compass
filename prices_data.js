@@ -80513,7 +80513,7 @@ const PRICES_DATA = {
       16.850000381469727,
       17.079999923706055,
       15.680000305175781,
-      14.880000114440918
+      14.6899995803833
     ],
     "closes": [
       14.270000457763672,
@@ -81020,7 +81020,7 @@ const PRICES_DATA = {
       17.0,
       17.350000381469727,
       15.680000305175781,
-      15.020000457763672
+      14.819999694824219
     ],
     "volumes": [
       0,
@@ -81530,11 +81530,11 @@ const PRICES_DATA = {
       0
     ],
     "lastBarSessionDate": "2026-12-24",
-    "lastBarComplete": false,
-    "lastBarRetrievedAt": "2026-12-24T18:01:53Z",
+    "lastBarComplete": true,
+    "lastBarRetrievedAt": "2026-12-24T21:20:17Z",
     "regularSessionEndTs": 1798146900,
-    "_fetched_at": 1798135285.696884,
-    "_updated_label": "2026-12-25 03:01"
+    "_fetched_at": 1798147217.4707556,
+    "_updated_label": "2026-12-25 06:20"
   },
   "DIA": {
     "dates": [

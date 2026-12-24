@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "datetime": 1798142513,
+      "headlineKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 - Reuters",
+      "summaryKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 Reuters"
+    },
+    {
+      "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
+      "summary": "US Energy Department proposes rule to restrict foreign equipment on power grid Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
+      "datetime": 1798140476,
+      "headlineKo": "미국 에너지부, 전력망에서 외국 장비를 제한하는 법안 제안 - Reuters",
+      "summaryKo": "미국 에너지부, 전력망에서 외국 장비를 제한하는 규칙 제안 - 최신"
+    },
+    {
+      "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
+      "summary": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
+      "datetime": 1798140455,
+      "headlineKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 압력 - Reuters",
+      "summaryKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 요구 Reuters"
+    },
+    {
       "headline": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
       "summary": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' Reuters",
       "source": "Reuters",
@@ -253,15 +280,6 @@ const MARKET_DATA = {
       "datetime": 1798130644,
       "headlineKo": "크리스마스 이브 랠리로 주가 상승 - Meta의 안경 좌절에 땀을 흘리지 않는 이유",
       "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-      "summary": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "datetime": 1798130265,
-      "headlineKo": "트럼프가 이란의 우려를 완화하면서 유가 하락, 연간 큰 이익 예상 - 로이터",
-      "summaryKo": "트럼프가 이란에 대한 우려를 완화하면서 유가 하락, 연간 큰 이익 예상 - 로이터"
     },
     {
       "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798101936,
       "headlineKo": "헤즈볼라, 크리스마스 연휴로 레바논 시위 중단 - 로이터 통신",
       "summaryKo": "헤즈볼라, 크리스마스 연휴를 맞아 레바논 시위 중단 - 최신"
-    },
-    {
-      "headline": "South African rand inches up in thin holiday trade - Reuters",
-      "summary": "South African rand inches up in thin holiday trade Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUlJSmJXX0I0X1NJQVotQUdiT0Z3SlBjUXozd2dic2RpQlpWZlJBTG83SlZ5QjAzU0dqLTFseEZNOEVTajV4RTE5a3lFc2t3QnJ0SVowMzVydnBJbGVLbXhmYlh1SFRCUmdZblJlSWN3d1pOQnN0MWUxb0VXWHdKWmdaOExRXzUxbm1LZ3Z4ZHo2Sll3RTBOdGlxa3U?oc=5",
-      "datetime": 1798096593,
-      "headlineKo": "남아프리카 공화국 랜드화는 연휴 거래에서 소폭 상승했습니다 - Reuters",
-      "summaryKo": "남아프리카 공화국 랜드화는 연휴 무역에서 소폭 상승했습니다."
-    },
-    {
-      "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
-      "summary": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
-      "datetime": 1798096478,
-      "headlineKo": "사우디 주도 연합군, 왕국 공격 주장 후티 미사일 요격 - 로이터 통신",
-      "summaryKo": "사우디 주도 연합군, 왕국에 대한 공격 주장에 후티 미사일 요격 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798143263.774392,
+  "_news_last_success_at": 1798147189.8971827,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798143256.507836,
-  "_updated_label": "2026-12-25 05:14",
-  "_last_attempt_at": 1798143256.507836,
-  "_last_success_at": 1798143256.507836,
+  "_fetched_at": 1798147179.74425,
+  "_updated_label": "2026-12-25 06:20",
+  "_last_attempt_at": 1798147179.74425,
+  "_last_success_at": 1798147179.74425,
   "_collection_status": "ok",
   "_collection_errors": []
 };
