@@ -255,13 +255,13 @@ const MARKET_DATA = {
       "summaryKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 Reuters"
     },
     {
-      "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
-      "summary": "US Energy Department proposes rule to restrict foreign equipment on power grid Reuters",
+      "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+      "summary": "Libyan authorities reopen Tripoli International Airport after 12 years of closure Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
-      "datetime": 1798140476,
-      "headlineKo": "미국 에너지부, 전력망에서 외국 장비를 제한하는 법안 제안 - Reuters",
-      "summaryKo": "미국 에너지부, 전력망에서 외국 장비를 제한하는 규칙 제안 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
+      "datetime": 1798141503,
+      "headlineKo": "리비아 당국, 12년 만에 폐쇄된 트리폴리 국제공항 재개장 - 로이터",
+      "summaryKo": "리비아 당국, 12년 만에 폐쇄된 트리폴리 국제공항 재개장 - 중앙일보"
     },
     {
       "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
@@ -271,6 +271,24 @@ const MARKET_DATA = {
       "datetime": 1798140455,
       "headlineKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 압력 - Reuters",
       "summaryKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 요구 Reuters"
+    },
+    {
+      "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
+      "summary": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+      "datetime": 1798137745,
+      "headlineKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터 통신",
+      "summaryKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터"
+    },
+    {
+      "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+      "summary": "India presents bill to hike FDI limit in state-run banks to 49% Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
+      "datetime": 1798131993,
+      "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
+      "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
     },
     {
       "headline": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
@@ -289,6 +307,15 @@ const MARKET_DATA = {
       "datetime": 1798130644,
       "headlineKo": "크리스마스 이브 랠리로 주가 상승 - Meta의 안경 좌절에 땀을 흘리지 않는 이유",
       "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
+    },
+    {
+      "headline": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion - Reuters",
+      "summary": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
+      "datetime": 1798129676,
+      "headlineKo": "2026/27년 첫 7개월 동안 캐나다 예산 적자 C$109억 7천만 - Reuters",
+      "summaryKo": "2026/27년 첫 7개월 동안 캐나다 예산 적자 C$109억 7천만 Reuters"
     },
     {
       "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798117202,
       "headlineKo": "일년 내내 크리스마스 타운에서 사업이 번창하고 있습니다",
       "summaryKo": "사업주들은 미시간주 프랑켄머스의 관광을 촉진하기 위해 크리스마스에 관심을 기울였습니다. 이제 이 마을은 연중 내내 관광지가 되기를 원합니다."
-    },
-    {
-      "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-      "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-      "datetime": 1798114622,
-      "headlineKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다.",
-      "summaryKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다."
-    },
-    {
-      "headline": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "datetime": 1798110734,
-      "headlineKo": "12명의 익명의 임원들이 예측하는 2027년 스포츠와 미디어를 뒤흔들 사건들",
-      "summaryKo": "12명의 익명의 미디어 및 스포츠 임원들이 각자 새해에 대한 대담한 업계 예측을 내립니다."
-    },
-    {
-      "headline": "Turkey and Iraq sign agreement on transport project, ministry says - Reuters",
-      "summary": "Turkey and Iraq sign agreement on transport project, ministry says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnVzSmIwYjZWdGVqVDZVS1M4S185Qk9wR1czaFZudTR1TDlLbFZMNDJSdGtKbG1qTXhVRkFDcndZdHE5M2ppMDd2ZmEwNnlsMTZ5Um5pMjkwOWdXazBkUzZnWlZ4dkFmVmdLZDhJUTJIc0JVa2NaTmU4RXpheGk3al9DSzQyZ0RoamZ0ZmZ3ZDVteHJhZExhVkNzRmJMeEx1eVRDaWFLei1wYllXTjNud0ZB?oc=5",
-      "datetime": 1798106983,
-      "headlineKo": "터키와 이라크가 운송 프로젝트에 관한 합의에 서명했다고 국방부가 밝혔습니다 - Reuters",
-      "summaryKo": "터키와 이라크가 운송 프로젝트에 관한 합의에 서명했다고 국방부가 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798151058.3373039,
+  "_news_last_success_at": 1798154835.8181589,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798151050.0947042,
-  "_updated_label": "2026-12-25 07:24",
-  "_last_attempt_at": 1798151050.0947042,
-  "_last_success_at": 1798151050.0947042,
+  "_fetched_at": 1798154821.7409468,
+  "_updated_label": "2026-12-25 08:27",
+  "_last_attempt_at": 1798154821.7409468,
+  "_last_success_at": 1798154821.7409468,
   "_collection_status": "ok",
   "_collection_errors": []
 };
