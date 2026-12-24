@@ -1,9 +1,32 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798113321.6177773,
+  "generatedAt": 1798115294.8617773,
   "records": {
     "AAPL": [
+      {
+        "changedAt": 1798115294.8617773,
+        "dataAsOf": 1798089767,
+        "changes": [
+          {
+            "key": "growth",
+            "label": "성장성",
+            "before": -0.52,
+            "after": -0.87
+          },
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": -1.92,
+            "after": -2.27
+          }
+        ],
+        "cause": "가격 전가 시 마진 방어, 판매량·교체주기 둔화 위험",
+        "newsHeadline": "AAPL 주식, 4년 연속 상승세: Yorkville Ives는 Apple을 'AI 고속도로'의 '요금 징수원'으로 부르고 17% 상승 여력을 확인함",
+        "newsUrl": "https://finnhub.io/api/news?id=7d2b96da4248aba715a584d1e843b7d87596f8db47c02ef311885c76cb339c50",
+        "eventId": "19915d1edd664857546d",
+        "fingerprint": "{\"changes\": [{\"after\": -0.87, \"before\": -0.52, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -2.27, \"before\": -1.92, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"19915d1edd664857546d\"}"
+      },
       {
         "changedAt": 1798113321.6177773,
         "dataAsOf": 1798089767,
@@ -2002,29 +2025,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=00983a0210516b0dde0604424292d239b8a0832ba88e46e0a090f4c2a7383f23",
         "eventId": "b493ec122f6d5eddad75",
         "fingerprint": "{\"changes\": [{\"after\": -0.52, \"before\": -0.17, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -2.8, \"before\": -2.45, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": -2.8, \"before\": -2.45, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -2.62, \"before\": -2.27, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"b493ec122f6d5eddad75\"}"
-      },
-      {
-        "changedAt": 1796411392.9835606,
-        "dataAsOf": 1796405597,
-        "changes": [
-          {
-            "key": "growth",
-            "label": "성장성",
-            "before": -0.52,
-            "after": -0.17
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": -2.62,
-            "after": -2.27
-          }
-        ],
-        "cause": "사업·실적 연결 경로 확인 필요",
-        "newsHeadline": "이 Fidelity Value ETF는 Nvidia, Apple 및 Microsoft를 약 17배의 수익으로 상위 3대 보유 및 거래로 간주합니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=b1c3693fd7a500d24d5dd5e7cdf436ecd4466d1f6404b187c02b9e651885d4f6",
-        "eventId": "22c05ca2b5dd70a59bc9",
-        "fingerprint": "{\"changes\": [{\"after\": -0.17, \"before\": -0.52, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -2.27, \"before\": -2.62, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"22c05ca2b5dd70a59bc9\"}"
       }
     ],
     "AMAT": [
@@ -43993,6 +43993,23 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "MU": [
       {
+        "changedAt": 1798115294.8617773,
+        "dataAsOf": 1798089767,
+        "changes": [
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 4.55,
+            "after": 4.72
+          }
+        ],
+        "cause": "메모리 ASP와 이익률 개선 가능성",
+        "newsHeadline": "AAPL 주식, 4년 연속 상승세: Yorkville Ives는 Apple을 'AI 고속도로'의 '요금 징수원'으로 부르고 17% 상승 여력을 확인함",
+        "newsUrl": "https://finnhub.io/api/news?id=7d2b96da4248aba715a584d1e843b7d87596f8db47c02ef311885c76cb339c50",
+        "eventId": "19915d1edd664857546d",
+        "fingerprint": "{\"changes\": [{\"after\": 4.72, \"before\": 4.55, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"19915d1edd664857546d\"}"
+      },
+      {
         "changedAt": 1798113321.6177773,
         "dataAsOf": 1798089767,
         "changes": [
@@ -45306,32 +45323,26 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=213237c654503aec3234869ffbf53bc2fc5752b1db9caddae27eb2ba940c7a1d",
         "eventId": "78c2f3b043889eb57bbb",
         "fingerprint": "{\"changes\": [{\"after\": 1.57, \"before\": 1.92, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}], \"eventId\": \"78c2f3b043889eb57bbb\"}"
-      },
-      {
-        "changedAt": 1796668075.9648795,
-        "dataAsOf": 1796665770,
-        "changes": [
-          {
-            "key": "longTermCompetitiveness",
-            "label": "장기 사업 경쟁력",
-            "before": 2.45,
-            "after": 1.92
-          },
-          {
-            "key": "valuationBurden",
-            "label": "밸류에이션 부담",
-            "before": -1.75,
-            "after": -2.45
-          }
-        ],
-        "cause": "AI 서버 메모리 수요와 가격 강세",
-        "newsHeadline": "Broadcom 주식은 217억 달러 규모의 AI 테스트 이틀 전에 3.75% 하락했습니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=6fa7996466d90b62cb036ea90db935a0054d30bb0638f64195882b3a5edda249",
-        "eventId": "3de72e930347badb1680",
-        "fingerprint": "{\"changes\": [{\"after\": 1.92, \"before\": 2.45, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": -2.45, \"before\": -1.75, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}], \"eventId\": \"3de72e930347badb1680\"}"
       }
     ],
     "NVDA": [
+      {
+        "changedAt": 1798115294.8617773,
+        "dataAsOf": 1798104361,
+        "changes": [
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 1.75,
+            "after": 1.93
+          }
+        ],
+        "cause": "회사 실적과의 연결고리 확인",
+        "newsHeadline": "Nvidia의 차세대 촉매제가 도착하여 지금 당장 주식을 구매할 필요가 없습니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=bf9f6a5a3d7921bbd486d541e53228343bbca1035bd1eca91713364e1756515d",
+        "eventId": "d5bdb45708f48e0c7d44",
+        "fingerprint": "{\"changes\": [{\"after\": 1.93, \"before\": 1.75, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"d5bdb45708f48e0c7d44\"}"
+      },
       {
         "changedAt": 1798113321.6177773,
         "dataAsOf": 1798104361,
@@ -46850,29 +46861,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=504f354d6cc2eadf525a88fb998800443f5f4eb05766284dc106f444c358bcae",
         "eventId": "bc7fa075db316e024607",
         "fingerprint": "{\"changes\": [{\"after\": 2.8, \"before\": 2.27, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": 2.27, \"before\": 4.37, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"bc7fa075db316e024607\"}"
-      },
-      {
-        "changedAt": 1796801589.8798318,
-        "dataAsOf": 1796790068,
-        "changes": [
-          {
-            "key": "longTermCompetitiveness",
-            "label": "장기 사업 경쟁력",
-            "before": 1.92,
-            "after": 2.27
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": 4.9,
-            "after": 4.37
-          }
-        ],
-        "cause": "회사 실적과의 연결고리 확인",
-        "newsHeadline": "밤새 INTC 주식 슬라이드: 인텔은 Nvidia가 AI 서버 CPU 점유율을 차지할 것으로 보고 있지만 AI 에이전트가 기회를 두 배로 늘릴 수 있다고 확신합니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=43de6704c5f5168dd53436c43f24e6549e88239836e4f88ed52559b5dc8941f1",
-        "eventId": "61594981529c8dd0e88d",
-        "fingerprint": "{\"changes\": [{\"after\": 2.27, \"before\": 1.92, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": 4.37, \"before\": 4.9, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"61594981529c8dd0e88d\"}"
       }
     ],
     "ORCL": [
@@ -57621,6 +57609,29 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "TSLA": [
       {
+        "changedAt": 1798115294.8617773,
+        "dataAsOf": 1798082847,
+        "changes": [
+          {
+            "key": "growth",
+            "label": "성장성",
+            "before": 0.52,
+            "after": 1.05
+          },
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 0.0,
+            "after": 0.52
+          }
+        ],
+        "cause": "사업·실적 연결 경로 확인 필요",
+        "newsHeadline": "SpaceX는 Jim Chanos에 따르면 Tesla의 평생 자본을 \"3개월마다\" 늘릴 예정입니다. 2,500억 달러 규모의 엔비디아 법안이 보고된 이유",
+        "newsUrl": "https://finnhub.io/api/news?id=9386f029dac8215a44195bb2ede6aeae35dfaefb7dd80e920144540ac2c9fa54",
+        "eventId": "87cdcb90356482aa94b5",
+        "fingerprint": "{\"changes\": [{\"after\": 1.05, \"before\": 0.52, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": 0.52, \"before\": 0.0, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"87cdcb90356482aa94b5\"}"
+      },
+      {
         "changedAt": 1798113321.6177773,
         "dataAsOf": 1798067820,
         "changes": [
@@ -59420,35 +59431,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=58c9d1858bd6ccdd2f66ec026e7557284a18b258759f963d32c1fa6fde423a02",
         "eventId": "d26ac7ccd40883eea068",
         "fingerprint": "{\"changes\": [{\"after\": -1.92, \"before\": -1.57, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -1.22, \"before\": -0.35, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": -1.92, \"before\": -2.1, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -2.27, \"before\": -1.57, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"d26ac7ccd40883eea068\"}"
-      },
-      {
-        "changedAt": 1796411392.9835606,
-        "dataAsOf": 1796403358,
-        "changes": [
-          {
-            "key": "growth",
-            "label": "성장성",
-            "before": -0.87,
-            "after": -1.57
-          },
-          {
-            "key": "valuationBurden",
-            "label": "밸류에이션 부담",
-            "before": -2.1,
-            "after": -0.35
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": -2.97,
-            "after": -1.57
-          }
-        ],
-        "cause": "사업·실적 연결 경로 확인 필요",
-        "newsHeadline": "Elon Musk의 Terafab은 이번 주에 Tesla AI 칩 제조에 대해 인텔과 이야기했습니다. 오늘 Intel은 OpenAI의 수익 보고서가 칩 주식에 영향을 미치면서 7% 하락했습니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=48875c266aeb182dc2fa268bd6b3b353477a3849d92cee8b49e314c08088b62d",
-        "eventId": "93ac7da3552ce4877ec0",
-        "fingerprint": "{\"changes\": [{\"after\": -1.57, \"before\": -0.87, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -0.35, \"before\": -2.1, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": -1.57, \"before\": -2.97, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"93ac7da3552ce4877ec0\"}"
       }
     ],
     "TSM": [

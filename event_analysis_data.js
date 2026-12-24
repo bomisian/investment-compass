@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798113321.6177773,
+  "generatedAt": 1798115294.8617773,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798103870,
       "signal": "주의 강화",
       "netScore": -3.29,
@@ -183,7 +183,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798084904,
       "signal": "중립·확인 대기",
       "netScore": -0.14,
@@ -403,7 +403,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798075202,
       "signal": "우호적 변화",
       "netScore": 10,
@@ -617,7 +617,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798057206,
       "signal": "주의 강화",
       "netScore": -3.92,
@@ -768,10 +768,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798089767,
       "signal": "주의 강화",
-      "netScore": -5.87,
+      "netScore": -6.57,
       "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -781,7 +781,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": -0.52,
+          "score": -0.87,
           "level": "중립"
         },
         "valuationBurden": {
@@ -806,7 +806,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -1.92,
+          "score": -2.27,
           "level": "주의"
         },
         "insiderSignal": {
@@ -885,31 +885,18 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
-          "eventId": "48c90717a3ed3d3be4e3",
-          "headline": "마이클 버리 대. Steve Eisman — '빅쇼트' 투자자들은 AI 주식에서 어려움을 겪었지만 2026년에는 매우 다른 NVDA, MU 및 AAPL 베팅을 했습니다",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1797920106,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=bb5625bc99120e43cbee3f0bb4aca6d8cffb415391190623d884a68820131906",
-          "factorChanges": {
-            "growth": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 6,
+      "unverifiedEvidenceCount": 5,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1798113321.6177773,
-      "dataAsOf": 1798067820,
+      "updatedAt": 1798115294.8617773,
+      "dataAsOf": 1798082847,
       "signal": "중립·확인 대기",
-      "netScore": -0.36,
+      "netScore": 0.69,
       "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -919,8 +906,8 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": 0.52,
-          "level": "중립"
+          "score": 1.05,
+          "level": "우호적"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
@@ -944,7 +931,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 0.0,
+          "score": 0.52,
           "level": "중립"
         },
         "insiderSignal": {
@@ -954,6 +941,19 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "87cdcb90356482aa94b5",
+          "headline": "SpaceX는 Jim Chanos에 따르면 Tesla의 평생 자본을 \"3개월마다\" 늘릴 예정입니다. 2,500억 달러 규모의 엔비디아 법안이 보고된 이유",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798082847,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=9386f029dac8215a44195bb2ede6aeae35dfaefb7dd80e920144540ac2c9fa54",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
         {
           "eventId": "c4f2ab9612417bd1c554",
           "headline": "Tesla 구매자는 연말 거래에서 놀라운 변화에 직면합니다",
@@ -1011,12 +1011,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 4,
+      "unverifiedEvidenceCount": 5,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798048314,
       "signal": "주의 강화",
       "netScore": -3.01,
@@ -1142,7 +1142,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798044660,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -1210,7 +1210,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1797946413,
       "signal": "중립·확인 대기",
       "netScore": -1.13,
@@ -1306,10 +1306,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798104361,
       "signal": "중립·확인 대기",
-      "netScore": 1.56,
+      "netScore": 1.74,
       "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -1344,7 +1344,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 1.75,
+          "score": 1.93,
           "level": "우호적"
         },
         "insiderSignal": {
@@ -1396,6 +1396,19 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인"
+        },
+        {
+          "eventId": "87cdcb90356482aa94b5",
+          "headline": "SpaceX는 Jim Chanos에 따르면 Tesla의 평생 자본을 \"3개월마다\" 늘릴 예정입니다. 2,500억 달러 규모의 엔비디아 법안이 보고된 이유",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798082847,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=9386f029dac8215a44195bb2ede6aeae35dfaefb7dd80e920144540ac2c9fa54",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "AI 컴퓨팅 수요 확대 가능성"
         },
         {
           "eventId": "acb654eaf11e72211648",
@@ -1504,19 +1517,6 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "ab7bd63e83e4d7019da4",
-          "headline": "AI 도입 가속화로 2031년까지 세계 인지 미디어 시장 454억 8천만 달러에 달할 것 | IBM, Google, AWS, Microsoft 및 Salesforce가 지배합니다.",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1798044660,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=ab7be5f8db3592bd5be5d3ddae265d64244abaedd6d03862d98d4aafd27e6f93",
-          "factorChanges": {
-            "growth": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "AI 컴퓨팅 수요 확대 가능성"
         }
       ],
       "confirmedEvidenceCount": 0,
@@ -1525,7 +1525,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798099913,
       "signal": "우호적 변화",
       "netScore": 4.96,
@@ -1586,6 +1586,19 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "회사 실적과의 연결고리 확인"
+        },
+        {
+          "eventId": "87cdcb90356482aa94b5",
+          "headline": "SpaceX는 Jim Chanos에 따르면 Tesla의 평생 자본을 \"3개월마다\" 늘릴 예정입니다. 2,500억 달러 규모의 엔비디아 법안이 보고된 이유",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798082847,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=9386f029dac8215a44195bb2ede6aeae35dfaefb7dd80e920144540ac2c9fa54",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성"
         },
         {
           "eventId": "4ce4f08b863b07aeda24",
@@ -1718,20 +1731,6 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -2
           },
           "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
-          "eventId": "88bf32121ff3bc44538a",
-          "headline": "Panmnesia, CXL 기반 AI 데이터 센터 발전을 위해 AMD와 협력",
-          "eventLabel": "주요 고객 계약",
-          "publishedAt": 1798034400,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=97a0ae128526ff6b5e1445f7a6451d65d19aa37dfb0905efcdec7485f2c505ee",
-          "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
@@ -1740,7 +1739,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798103870,
       "signal": "주의 강화",
       "netScore": -6.93,
@@ -1934,7 +1933,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798089767,
       "signal": "중립·확인 대기",
       "netScore": -1.68,
@@ -2031,7 +2030,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1797951600.0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -2096,7 +2095,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798035026,
       "signal": "중립·확인 대기",
       "netScore": -0.28,
@@ -2145,20 +2144,6 @@ const EVENT_ANALYSIS_DATA = {
       },
       "evidence": [
         {
-          "eventId": "d12f406fdf4719d8ff7e",
-          "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
-          "eventLabel": "규제·소송·수출 제한",
-          "publishedAt": 1798035026,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=fb4f314d617a945a19528932313773feb85b11b99d90339ec205edee4ee3de86",
-          "factorChanges": {
-            "businessRisk": -2,
-            "growth": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
           "eventId": "48adb451a836bf04b9e2",
           "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
           "eventLabel": "주요 고객 계약",
@@ -2169,6 +2154,20 @@ const EVENT_ANALYSIS_DATA = {
             "growth": 2,
             "longTermCompetitiveness": 1,
             "shortTermMomentum": 1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
+        },
+        {
+          "eventId": "d12f406fdf4719d8ff7e",
+          "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
+          "eventLabel": "규제·소송·수출 제한",
+          "publishedAt": 1798035026,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=fb4f314d617a945a19528932313773feb85b11b99d90339ec205edee4ee3de86",
+          "factorChanges": {
+            "businessRisk": -2,
+            "growth": -1,
+            "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
         },
@@ -2207,7 +2206,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798088042,
       "signal": "주의 강화",
       "netScore": -9.39,
@@ -2426,7 +2425,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1797951600.0,
       "signal": "중립·확인 대기",
       "netScore": 1.04,
@@ -2504,7 +2503,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798068721,
       "signal": "주의 강화",
       "netScore": -2.86,
@@ -2644,7 +2643,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1797954331,
       "signal": "중립·확인 대기",
       "netScore": -0.91,
@@ -2727,7 +2726,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1797963129,
       "signal": "우호적 변화",
       "netScore": 3.49,
@@ -2810,7 +2809,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798052752,
       "signal": "주의 강화",
       "netScore": -3.14,
@@ -2893,10 +2892,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798089767,
       "signal": "우호적 변화",
-      "netScore": 5.55,
+      "netScore": 5.72,
       "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -2931,7 +2930,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 4.55,
+          "score": 4.72,
           "level": "우호적"
         },
         "insiderSignal": {
@@ -2967,6 +2966,19 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
+        },
+        {
+          "eventId": "87cdcb90356482aa94b5",
+          "headline": "SpaceX는 Jim Chanos에 따르면 Tesla의 평생 자본을 \"3개월마다\" 늘릴 예정입니다. 2,500억 달러 규모의 엔비디아 법안이 보고된 이유",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798082847,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=9386f029dac8215a44195bb2ede6aeae35dfaefb7dd80e920144540ac2c9fa54",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "AI 서버 메모리 수요와 가격 강세"
         },
         {
           "eventId": "8904a8459442589a364b",
@@ -3085,20 +3097,6 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "AI 서버 메모리 수요와 가격 강세"
-        },
-        {
-          "eventId": "8ab06367d858c5b12233",
-          "headline": "Jim Cramer는 '나는 여전히 Micron을 소유하고 싶습니다'라고 말합니다. MU 주식은 올해 168% 급등했으며 AI 메모리는 이미 2027년에 매진되었습니다.",
-          "eventLabel": "장기 공급계약",
-          "publishedAt": 1798035173,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=68ab2766e628ed22ff8d77224cefb6159a3e26c3370df984f550e3872c90730d",
-          "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
@@ -3107,7 +3105,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798084203,
       "signal": "우호적 변화",
       "netScore": 3.49,
@@ -3259,7 +3257,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798089767,
       "signal": "중립·확인 대기",
       "netScore": -0.48,
@@ -3342,7 +3340,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798067401,
       "signal": "우호적 변화",
       "netScore": 2.24,
@@ -3452,7 +3450,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798047604,
       "signal": "주의 강화",
       "netScore": -4.69,
@@ -3515,20 +3513,6 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "회사 실적과의 연결고리 확인"
         },
         {
-          "eventId": "d12f406fdf4719d8ff7e",
-          "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
-          "eventLabel": "규제·소송·수출 제한",
-          "publishedAt": 1798035026,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=fb4f314d617a945a19528932313773feb85b11b99d90339ec205edee4ee3de86",
-          "factorChanges": {
-            "businessRisk": -2,
-            "growth": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
           "eventId": "48adb451a836bf04b9e2",
           "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
           "eventLabel": "주요 고객 계약",
@@ -3540,7 +3524,21 @@ const EVENT_ANALYSIS_DATA = {
             "longTermCompetitiveness": 1,
             "shortTermMomentum": 1
           },
-          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인"
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
+        {
+          "eventId": "d12f406fdf4719d8ff7e",
+          "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
+          "eventLabel": "규제·소송·수출 제한",
+          "publishedAt": 1798035026,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=fb4f314d617a945a19528932313773feb85b11b99d90339ec205edee4ee3de86",
+          "factorChanges": {
+            "businessRisk": -2,
+            "growth": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
         },
         {
           "eventId": "24a1880a3895cb69cfd7",
@@ -3642,7 +3640,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798035026,
       "signal": "중립·확인 대기",
       "netScore": -1.54,
@@ -3691,20 +3689,6 @@ const EVENT_ANALYSIS_DATA = {
       },
       "evidence": [
         {
-          "eventId": "d12f406fdf4719d8ff7e",
-          "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
-          "eventLabel": "규제·소송·수출 제한",
-          "publishedAt": 1798035026,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=fb4f314d617a945a19528932313773feb85b11b99d90339ec205edee4ee3de86",
-          "factorChanges": {
-            "businessRisk": -2,
-            "growth": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
           "eventId": "48adb451a836bf04b9e2",
           "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
           "eventLabel": "주요 고객 계약",
@@ -3715,6 +3699,20 @@ const EVENT_ANALYSIS_DATA = {
             "growth": 2,
             "longTermCompetitiveness": 1,
             "shortTermMomentum": 1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
+        {
+          "eventId": "d12f406fdf4719d8ff7e",
+          "headline": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다.",
+          "eventLabel": "규제·소송·수출 제한",
+          "publishedAt": 1798035026,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=fb4f314d617a945a19528932313773feb85b11b99d90339ec205edee4ee3de86",
+          "factorChanges": {
+            "businessRisk": -2,
+            "growth": -1,
+            "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
         },
@@ -3767,7 +3765,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798080082,
       "signal": "중립·확인 대기",
       "netScore": 0.83,
@@ -3850,7 +3848,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3904,7 +3902,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798048200,
       "signal": "우호적 변화",
       "netScore": 8.05,
@@ -4041,7 +4039,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798050033,
       "signal": "주의 강화",
       "netScore": -2.66,
@@ -4122,7 +4120,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798047585,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -4190,7 +4188,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4244,7 +4242,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4298,7 +4296,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4352,7 +4350,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798049215,
       "signal": "중립·확인 대기",
       "netScore": 0.9,
@@ -4473,7 +4471,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4527,7 +4525,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798049818,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -4595,7 +4593,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1798113321.6177773,
+      "updatedAt": 1798115294.8617773,
       "dataAsOf": 1798068841,
       "signal": "우호적 변화",
       "netScore": 2.8,
