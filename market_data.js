@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
+      "summary": "Ousted Bangladeshi PM Hasina to return on December 28, party says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+      "datetime": 1798204244,
+      "headlineKo": "축출된 방글라데시 총리 하시나, 12월 28일 복귀할 것이라고 당 측 발표 - 로이터 통신",
+      "summaryKo": "하시나 방글라데시 총리가 12월 28일 복귀할 것이라고 당이 밝혔습니다."
+    },
+    {
       "headline": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
       "summary": "King Charles leads royal family to Christmas church service without flu-hit Camilla Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798145558,
       "headlineKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 전했습니다. - Reuters",
       "summaryKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 로이터에 말했습니다."
-    },
-    {
-      "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "datetime": 1798142513,
-      "headlineKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 - Reuters",
-      "summaryKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798205904.2475562,
+  "_news_last_success_at": 1798209698.6853669,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798205890.9440622,
-  "_updated_label": "2026-12-25 22:38",
-  "_last_attempt_at": 1798205890.9440622,
-  "_last_success_at": 1798205890.9440622,
+  "_fetched_at": 1798209690.0636375,
+  "_updated_label": "2026-12-25 23:42",
+  "_last_attempt_at": 1798209690.0636375,
+  "_last_success_at": 1798209690.0636375,
   "_collection_status": "ok",
   "_collection_errors": []
 };
