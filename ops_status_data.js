@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-25T23:35:43+09:00",
+  "generatedAt": "2026-12-26T00:55:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-25 23:10",
+      "detail": "2026-12-26 00:51",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 25분 전부터)",
+      "detail": "대기 중(다음 주기, 4분 전부터)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-25 23:10 생성 → 거래일 2026-12-24 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-26 00:49 생성 → 거래일 2026-12-24 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -104,7 +104,7 @@ const OPS_STATUS_DATA = {
       "key": "evidence_review_backlog",
       "status": "yellow",
       "label": "근거 승인 대기",
-      "detail": "35종목: FIX(64일), BE(64일), WDC(63일), HUBB(59일·2건), STX(59일·2건), GEV(58일), VRT(58일·2건), MSFT(58일), GOOGL(58일·2건), KLAC(58일·2건), PWR(57일), EME(57일·2건), AMZN(57일·2건), INTC(57일·2건), SNDK(57일·2건), MRVL(53일·2건), LITE(53일·2건), AAPL(53일·2건), PLTR(53일·2건), ETN(52일), AMD(52일·2건), ANET(52일·2건), MOD(52일·2건), QCOM(51일), ARM(51일·3건), COHR(51일), VST(49일·2건), CEG(46일·2건), TSM(45일·5건), AMAT(43일·2건), NVDA(38일·2건), CRM(22일), AVGO(16일·2건), ORCL(11일·2건), MU(7일) — approve_evidence.py 실행 필요",
+      "detail": "35종목: FIX(65일), BE(65일), WDC(64일), HUBB(60일·2건), STX(60일·2건), GEV(59일), VRT(59일·2건), MSFT(59일), GOOGL(59일·2건), KLAC(59일·2건), PWR(58일), EME(58일·2건), AMZN(58일·2건), INTC(58일·2건), SNDK(58일·2건), MRVL(54일·2건), LITE(54일·2건), AAPL(54일·2건), PLTR(54일·2건), ETN(53일), AMD(53일·2건), ANET(53일·2건), MOD(53일·2건), QCOM(52일), ARM(52일·3건), COHR(52일), VST(50일·2건), CEG(47일·2건), TSM(46일·5건), AMAT(44일·2건), NVDA(39일·2건), CRM(23일), AVGO(17일·2건), ORCL(12일·2건), MU(8일) — approve_evidence.py 실행 필요",
       "kind": "data"
     },
     {
@@ -181,7 +181,7 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/25 23:35)",
+      "detail": "정상(마지막 성공 12/26 00:55)",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-25 23:09 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-26 00:48 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
