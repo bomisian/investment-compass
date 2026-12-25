@@ -9,7 +9,7 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
     "n": 22,
     "label": null,
     "hit_rate": 59.1,
-    "avg_excess": 0.6
+    "avg_excess": 0.64
   },
   "rows": [
     {
@@ -205,8 +205,8 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
       "t": "CRWD",
       "d": "2026-11-23",
       "ret": 21.29,
-      "benchmark_ret": 1.68,
-      "excess": 19.61,
+      "benchmark_ret": 0.89,
+      "excess": 20.4,
       "hit": true,
       "benchmark": "SPY"
     }
