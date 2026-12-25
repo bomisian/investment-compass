@@ -282,6 +282,15 @@ const MARKET_DATA = {
       "summaryKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 로이터에 말했습니다."
     },
     {
+      "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "datetime": 1798142513,
+      "headlineKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 - Reuters",
+      "summaryKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 Reuters"
+    },
+    {
       "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
       "summary": "Libyan authorities reopen Tripoli International Airport after 12 years of closure Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798134276,
       "headlineKo": "인도 나스콤, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터 통신",
       "summaryKo": "인도 나스컴, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터"
-    },
-    {
-      "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
-      "summary": "India presents bill to hike FDI limit in state-run banks to 49% Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
-      "datetime": 1798131993,
-      "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
-      "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798190281.6414623,
+  "_news_last_success_at": 1798194075.810912,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798190273.5450284,
-  "_updated_label": "2026-12-25 18:18",
-  "_last_attempt_at": 1798190273.5450284,
-  "_last_success_at": 1798190273.5450284,
+  "_fetched_at": 1798194067.7440908,
+  "_updated_label": "2026-12-25 19:21",
+  "_last_attempt_at": 1798194067.7440908,
+  "_last_success_at": 1798194067.7440908,
   "_collection_status": "ok",
   "_collection_errors": []
 };
