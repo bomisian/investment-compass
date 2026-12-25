@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 5.4074384040663,
-        "ret3m": -4.581670928848558,
-        "ret6m": 18.154842723952292,
-        "ret1y": -1.784334304556423,
+        "ret1m": 4.41443625640614,
+        "ret3m": -5.919015139389727,
+        "ret6m": 19.66831649421399,
+        "ret1y": -2.50041162598158,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 9.552195362496608,
-        "ret3m": -31.5599119257162,
-        "ret6m": -33.7580129813342,
-        "ret1y": 65.18663822362582,
+        "ret1m": 2.928559211612103,
+        "ret3m": -30.27324533086324,
+        "ret6m": -36.84115697587259,
+        "ret1y": 68.05672056632636,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 33.90052790874345,
-        "ret3m": -11.168069834106376,
-        "ret6m": -4.366624761939097,
-        "ret1y": 72.4847932191169,
+        "ret1m": 23.664249386219517,
+        "ret3m": -9.418674717298614,
+        "ret6m": -8.935176869465467,
+        "ret1y": 73.97949790923076,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 18.464222155160925,
-        "ret3m": -8.421062818777191,
-        "ret6m": -12.230368928403855,
-        "ret1y": 30.114008312792162,
+        "ret1m": 13.915495212261831,
+        "ret3m": -6.795710137584954,
+        "ret6m": -17.211733599493783,
+        "ret1y": 31.079656996826486,
         "winRate": null,
         "count": 12
       }
@@ -229,8 +229,8 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7849799663852106,
-    "corrPctRank": 67.28033472803348,
+    "corr60": 0.7875990965033464,
+    "corrPctRank": 68.17420435510888,
     "corrMin5y": 0.036257837878636255,
     "corrMedian5y": 0.6870860331148898,
     "corrMax5y": 0.9306761077384692
@@ -244,6 +244,15 @@ const MARKET_DATA = {
       "datetime": 1798155896,
       "headlineKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다.",
       "summaryKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다."
+    },
+    {
+      "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
+      "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+      "datetime": 1798149223,
+      "headlineKo": "레오 교황, 성탄절 전날 '복잡한' 세상에서 단합을 호소 - 로이터 통신",
+      "summaryKo": "레오 교황, 성탄절 전날 '복잡한' 세상 속 단합을 호소 Reuters"
     },
     {
       "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -282,6 +291,15 @@ const MARKET_DATA = {
       "summaryKo": "리비아 당국, 12년 만에 폐쇄된 트리폴리 국제공항 재개장 - 중앙일보"
     },
     {
+      "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
+      "summary": "US Energy Department proposes rule to restrict foreign equipment on power grid Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
+      "datetime": 1798140476,
+      "headlineKo": "미국 에너지부, 전력망에 대한 외국산 장비 사용 제한 규정 제안 - 로이터 통신",
+      "summaryKo": "미국 에너지부, 전력망에 대한 외국산 장비 사용 제한 규정 제안 - 로이터 통신"
+    },
+    {
       "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
       "summary": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers Reuters",
       "source": "Reuters",
@@ -289,6 +307,15 @@ const MARKET_DATA = {
       "datetime": 1798140455,
       "headlineKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 압력 - Reuters",
       "summaryKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 요구 Reuters"
+    },
+    {
+      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "datetime": 1798138585,
+      "headlineKo": "연준 금리 전망, 위안화 강세에 힘입어 달러, 2022년 이후 최고의 한 해를 맞이할 전망 - 로이터",
+      "summaryKo": "연준 금리 전망에 힘입어 달러, 2022년 이후 최고의 한 해를 맞이할 전망, 위안화는 상승세 Reuters"
     },
     {
       "headline": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798134276,
       "headlineKo": "인도 나스콤, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터 통신",
       "summaryKo": "인도 나스컴, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터"
-    },
-    {
-      "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
-      "summary": "India presents bill to hike FDI limit in state-run banks to 49% Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
-      "datetime": 1798131993,
-      "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
-      "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
-    },
-    {
-      "headline": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-      "summary": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5",
-      "datetime": 1798131301,
-      "headlineKo": "하원 민주당, 트럼프의 '권력 남용' 대응을 위해 새로운 최고 변호사 고용 - 로이터",
-      "summaryKo": "하원 민주당, 트럼프의 '권력 남용'을 다루기 위해 새로운 최고 변호사 고용 - 최신"
-    },
-    {
-      "headline": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-      "datetime": 1798130644,
-      "headlineKo": "크리스마스 이브 랠리로 주가 상승 - Meta의 안경 좌절에 땀을 흘리지 않는 이유",
-      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798159130.647763,
+  "_news_last_success_at": 1798162945.1091285,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798159119.6238065,
-  "_updated_label": "2026-12-25 09:39",
-  "_last_attempt_at": 1798159119.6238065,
-  "_last_success_at": 1798159119.6238065,
+  "_fetched_at": 1798162924.2028103,
+  "_updated_label": "2026-12-25 10:42",
+  "_last_attempt_at": 1798162924.2028103,
+  "_last_success_at": 1798162924.2028103,
   "_collection_status": "ok",
   "_collection_errors": []
 };
