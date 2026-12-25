@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
+      "summary": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+      "datetime": 1798233794,
+      "headlineKo": "나이지리아에서 크리스마스 음식 배급 거짓 보도로 군중 압살로 19명 사망 - 로이터 통신",
+      "summaryKo": "나이지리아에서 크리스마스 음식 배포 허위 보도로 군중 압살로 19명 사망 - 최신"
+    },
+    {
+      "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+      "summary": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+      "datetime": 1798231769,
+      "headlineKo": "우크라이나 휴전으로 6세 다비드(Davyd)가 그의 첫 번째 큰 크리스마스 트리에 감탄하게 됐다 - 로이터 통신",
+      "summaryKo": "우크라이나 휴전으로 6세의 Davyd는 그의 첫 번째 큰 크리스마스 트리에 놀랐습니다."
+    },
+    {
       "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
       "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
       "source": "Reuters",
@@ -250,9 +268,27 @@ const MARKET_DATA = {
       "summary": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-      "datetime": 1798226391,
+      "datetime": 1798229931,
       "headlineKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터 통신이 전했다.",
       "summaryKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터통신이 전했다."
+    },
+    {
+      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+      "summary": "US military says no major long-range attacks reported during Ukraine ceasefire Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+      "datetime": 1798218902,
+      "headlineKo": "미군 \"우크라이나 휴전 기간 중 대규모 장거리 공격은 보고되지 않았다\" - 로이터 통신",
+      "summaryKo": "미군 \"우크라이나 휴전 기간 중 대규모 장거리 공격은 보고되지 않았다\" - 로이터"
+    },
+    {
+      "headline": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
+      "summary": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+      "datetime": 1798215843,
+      "headlineKo": "인도 메갈라야에서 탄광 폭발로 최소 5명의 노동자가 사망했다고 현지 언론이 보도했습니다. - 로이터 통신",
+      "summaryKo": "인도 메갈라야에서 탄광 폭발로 최소 5명의 노동자가 사망했다고 현지 언론이 로이터 통신을 통해 보도했습니다."
     },
     {
       "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798196780,
       "headlineKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터 통신",
       "summaryKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터"
-    },
-    {
-      "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
-      "summary": "Japan agrees record $10 bln in US troop hosting payment Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
-      "datetime": 1798192859,
-      "headlineKo": "일본, 미군 주둔비 사상 최대 규모 100억 달러 합의 - 로이터",
-      "summaryKo": "일본, 미군 주둔 비용 100억 달러에 합의 - 최신"
-    },
-    {
-      "headline": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
-      "summary": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
-      "datetime": 1798188047,
-      "headlineKo": "키르기스스탄, 연료 '위기' 해결을 위해 경제 활동과 전력 사용 억제 - 로이터 통신",
-      "summaryKo": "키르기스스탄, 연료 '위기'를 해결하기 위해 경제 활동과 전력 사용 억제 - 최신"
-    },
-    {
-      "headline": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
-      "summary": "Limited traffic resumes on Crimea bridge, Russia says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5",
-      "datetime": 1798186783,
-      "headlineKo": "러시아, 크리미아 다리 교통 제한 재개 - 로이터 통신",
-      "summaryKo": "러시아, 크리미아 다리 교통 제한 재개"
-    },
-    {
-      "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
-      "summary": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
-      "datetime": 1798184136,
-      "headlineKo": "팟캐스트: 무역 휴전 연장, 희토류 및 러시아-우크라이나 크리스마스 휴전-로이터",
-      "summaryKo": "팟캐스트: 무역 휴전 연장, 희토류 및 러시아-우크라이나 크리스마스 휴전 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798233916.241964,
+  "_news_last_success_at": 1798237741.7475514,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798233899.731407,
-  "_updated_label": "2026-12-26 06:25",
-  "_last_attempt_at": 1798233899.731407,
-  "_last_success_at": 1798233899.731407,
+  "_fetched_at": 1798237730.0680592,
+  "_updated_label": "2026-12-26 07:29",
+  "_last_attempt_at": 1798237730.0680592,
+  "_last_success_at": 1798237730.0680592,
   "_collection_status": "ok",
   "_collection_errors": []
 };
