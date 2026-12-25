@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+      "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+      "datetime": 1798155896,
+      "headlineKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다.",
+      "summaryKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다."
+    },
+    {
       "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
       "source": "CNBC",
@@ -244,6 +253,15 @@ const MARKET_DATA = {
       "datetime": 1798147417,
       "headlineKo": "UAE '스파이 셰이크', 트럼프 가족이 제안한 암호화폐 은행 지분 49% 포기",
       "summaryKo": "이번 매각은 민주당이 트럼프의 월드 리버티 파이낸셜(World Liberty Financial)에 대한 UAE의 투자와 그에 따른 미국의 정책 결정에 대한 조사를 준비하는 가운데 이루어졌습니다."
+    },
+    {
+      "headline": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+      "summary": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+      "datetime": 1798145558,
+      "headlineKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 전했습니다. - Reuters",
+      "summaryKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 로이터에 말했습니다."
     },
     {
       "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
@@ -273,6 +291,15 @@ const MARKET_DATA = {
       "summaryKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 요구 Reuters"
     },
     {
+      "headline": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters",
+      "summary": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
+      "datetime": 1798138325,
+      "headlineKo": "리비아의 칼리파 하프타르(Khalifa Haftar)가 공식적으로 아들에게 명령권을 넘겨 가족의 권력 장악력을 강화했습니다.",
+      "summaryKo": "리비아의 칼리파 하프타르(Khalifa Haftar)가 공식적으로 아들에게 명령을 넘겨 가족의 권력 장악을 강화했습니다."
+    },
+    {
       "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
       "summary": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs Reuters",
       "source": "Reuters",
@@ -280,6 +307,15 @@ const MARKET_DATA = {
       "datetime": 1798137745,
       "headlineKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터 통신",
       "summaryKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터"
+    },
+    {
+      "headline": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations - Reuters",
+      "summary": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5",
+      "datetime": 1798134276,
+      "headlineKo": "인도 나스콤, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터 통신",
+      "summaryKo": "인도 나스컴, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터"
     },
     {
       "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798130644,
       "headlineKo": "크리스마스 이브 랠리로 주가 상승 - Meta의 안경 좌절에 땀을 흘리지 않는 이유",
       "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion - Reuters",
-      "summary": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
-      "datetime": 1798129676,
-      "headlineKo": "2026/27년 첫 7개월 동안 캐나다 예산 적자 C$109억 7천만 - Reuters",
-      "summaryKo": "2026/27년 첫 7개월 동안 캐나다 예산 적자 C$109억 7천만 Reuters"
-    },
-    {
-      "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-      "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "datetime": 1798126286,
-      "headlineKo": "미중 무역 휴전으로 크리스마스 주가 상승세, 달러 기업 - 로이터 통신",
-      "summaryKo": "미중 무역 휴전으로 크리스마스 주가 상승, 달러 기업 로이터"
-    },
-    {
-      "headline": "Our top 10 things to watch in the stock market Thursday",
-      "summary": "Wall Street looks to keep its December rebound going.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-      "datetime": 1798122426,
-      "headlineKo": "목요일 주식시장에서 주목해야 할 10가지",
-      "summaryKo": "월스트리트는 12월 반등이 지속될 것으로 예상하고 있습니다."
-    },
-    {
-      "headline": "Business is booming in the year-round Christmas town",
-      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "datetime": 1798117202,
-      "headlineKo": "일년 내내 크리스마스 타운에서 사업이 번창하고 있습니다",
-      "summaryKo": "사업주들은 미시간주 프랑켄머스의 관광을 촉진하기 위해 크리스마스에 관심을 기울였습니다. 이제 이 마을은 연중 내내 관광지가 되기를 원합니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798154835.8181589,
+  "_news_last_success_at": 1798159130.647763,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798154821.7409468,
-  "_updated_label": "2026-12-25 08:27",
-  "_last_attempt_at": 1798154821.7409468,
-  "_last_success_at": 1798154821.7409468,
+  "_fetched_at": 1798159119.6238065,
+  "_updated_label": "2026-12-25 09:39",
+  "_last_attempt_at": 1798159119.6238065,
+  "_last_success_at": 1798159119.6238065,
   "_collection_status": "ok",
   "_collection_errors": []
 };
