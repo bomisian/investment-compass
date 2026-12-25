@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "datetime": 1798230744,
+      "headlineKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다.",
+      "summaryKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다."
+    },
+    {
       "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
       "summary": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters",
       "source": "Reuters",
@@ -244,6 +253,42 @@ const MARKET_DATA = {
       "datetime": 1798226391,
       "headlineKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터 통신이 전했다.",
       "summaryKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터통신이 전했다."
+    },
+    {
+      "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
+      "summary": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+      "datetime": 1798214106,
+      "headlineKo": "축출된 방글라데시 총리 셰이크 하시나, 위험에도 불구하고 월요일 복귀 계획 - 로이터",
+      "summaryKo": "축출된 방글라데시 총리 셰이크 하시나, 위험에도 불구하고 월요일 복귀 계획 - 최신"
+    },
+    {
+      "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
+      "summary": "King Charles warns AI must not eclipse humanity in Christmas message Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "datetime": 1798213369,
+      "headlineKo": "찰스 왕세자, 크리스마스 메시지에서 AI가 인류를 압도해서는 안 된다고 경고 - 로이터 통신",
+      "summaryKo": "찰스 왕세자는 크리스마스 메시지에서 AI가 인류를 압도해서는 안 된다고 경고했습니다."
+    },
+    {
+      "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
+      "summary": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+      "datetime": 1798209909,
+      "headlineKo": "방글라데시 축출된 셰이크 하시나 총리, 사형 선고에도 불구하고 귀국 계획 - 로이터",
+      "summaryKo": "축출된 방글라데시 총리 셰이크 하시나, 사형 선고에도 불구하고 귀국할 계획 - 최신"
+    },
+    {
+      "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
+      "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+      "datetime": 1798209096,
+      "headlineKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? - 로이터",
+      "summaryKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? 로이터"
     },
     {
       "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
@@ -255,24 +300,6 @@ const MARKET_DATA = {
       "summaryKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - 최신"
     },
     {
-      "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
-      "summary": "Ousted Bangladeshi PM Hasina to return on December 28, party says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-      "datetime": 1798204244,
-      "headlineKo": "축출된 방글라데시 총리 하시나, 12월 28일 복귀할 것이라고 당 측 발표 - 로이터 통신",
-      "summaryKo": "하시나 방글라데시 총리가 12월 28일 복귀할 것이라고 당이 밝혔습니다."
-    },
-    {
-      "headline": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
-      "summary": "King Charles leads royal family to Christmas church service without flu-hit Camilla Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-      "datetime": 1798198663,
-      "headlineKo": "찰스 왕세자, 독감에 걸린 카밀라 없이 왕실 가족을 크리스마스 교회 예배에 인도 - 로이터 통신",
-      "summaryKo": "찰스 국왕은 독감에 걸리지 않고 왕실 가족을 크리스마스 교회 예배에 인도합니다. 카밀라 로이터"
-    },
-    {
       "headline": "China's central bank vows to maintain financial market stability - Reuters",
       "summary": "China's central bank vows to maintain financial market stability Reuters",
       "source": "Reuters",
@@ -282,13 +309,13 @@ const MARKET_DATA = {
       "summaryKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터"
     },
     {
-      "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
-      "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters",
+      "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
+      "summary": "Japan agrees record $10 bln in US troop hosting payment Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
-      "datetime": 1798190871,
-      "headlineKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? - 로이터",
-      "summaryKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? 로이터"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+      "datetime": 1798192859,
+      "headlineKo": "일본, 미군 주둔비 사상 최대 규모 100억 달러 합의 - 로이터",
+      "summaryKo": "일본, 미군 주둔 비용 100억 달러에 합의 - 최신"
     },
     {
       "headline": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
@@ -298,15 +325,6 @@ const MARKET_DATA = {
       "datetime": 1798188047,
       "headlineKo": "키르기스스탄, 연료 '위기' 해결을 위해 경제 활동과 전력 사용 억제 - 로이터 통신",
       "summaryKo": "키르기스스탄, 연료 '위기'를 해결하기 위해 경제 활동과 전력 사용 억제 - 최신"
-    },
-    {
-      "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "datetime": 1798187983,
-      "headlineKo": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대해 무역 비난을 받았습니다 - 로이터",
-      "summaryKo": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대해 무역 비난을 받고 있습니다."
     },
     {
       "headline": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798184136,
       "headlineKo": "팟캐스트: 무역 휴전 연장, 희토류 및 러시아-우크라이나 크리스마스 휴전-로이터",
       "summaryKo": "팟캐스트: 무역 휴전 연장, 희토류 및 러시아-우크라이나 크리스마스 휴전 Reuters"
-    },
-    {
-      "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
-      "summary": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
-      "datetime": 1798182727,
-      "headlineKo": "일본 에네오스, 네기시 원유증류시설 폐쇄 - Reuters",
-      "summaryKo": "일본 에네오스, 네기시 원유증류시설 폐쇄"
-    },
-    {
-      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-      "datetime": 1798180633,
-      "headlineKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 유출 - 로이터 통신",
-      "summaryKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 노출 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798229988.5225172,
+  "_news_last_success_at": 1798233916.241964,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798229979.4799762,
-  "_updated_label": "2026-12-26 05:20",
-  "_last_attempt_at": 1798229979.4799762,
-  "_last_success_at": 1798229979.4799762,
+  "_fetched_at": 1798233899.731407,
+  "_updated_label": "2026-12-26 06:25",
+  "_last_attempt_at": 1798233899.731407,
+  "_last_success_at": 1798233899.731407,
   "_collection_status": "ok",
   "_collection_errors": []
 };
