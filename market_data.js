@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+      "summary": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+      "datetime": 1798226391,
+      "headlineKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터 통신이 전했다.",
+      "summaryKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터통신이 전했다."
+    },
+    {
       "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
       "summary": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
       "source": "Reuters",
@@ -244,15 +253,6 @@ const MARKET_DATA = {
       "datetime": 1798206103,
       "headlineKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - Reuters",
       "summaryKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - 최신"
-    },
-    {
-      "headline": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
-      "summary": "Vessel struck at Yemen's Ras Isa port, military sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-      "datetime": 1798204512,
-      "headlineKo": "예멘 라스 이사(Ras Isa) 항구에서 선박이 충돌했다고 군 소식통이 전했습니다.",
-      "summaryKo": "예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 군 소식통이 로이터통신에 전했다."
     },
     {
       "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798226046.6501925,
+  "_news_last_success_at": 1798229988.5225172,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798226038.5906017,
-  "_updated_label": "2026-12-26 04:14",
-  "_last_attempt_at": 1798226038.5906017,
-  "_last_success_at": 1798226038.5906017,
+  "_fetched_at": 1798229979.4799762,
+  "_updated_label": "2026-12-26 05:20",
+  "_last_attempt_at": 1798229979.4799762,
+  "_last_success_at": 1798229979.4799762,
   "_collection_status": "ok",
   "_collection_errors": []
 };
