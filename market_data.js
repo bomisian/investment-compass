@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
+      "summary": "King Charles leads royal family to Christmas church service without flu-hit Camilla Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "datetime": 1798198663,
+      "headlineKo": "찰스 왕세자, 독감에 걸린 카밀라 없이 왕실 가족을 크리스마스 교회 예배에 인도 - 로이터 통신",
+      "summaryKo": "찰스 국왕은 독감에 걸리지 않고 왕실 가족을 크리스마스 교회 예배에 인도합니다. 카밀라 로이터"
+    },
+    {
+      "headline": "China's central bank vows to maintain financial market stability - Reuters",
+      "summary": "China's central bank vows to maintain financial market stability Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "datetime": 1798196780,
+      "headlineKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터 통신",
+      "summaryKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터"
+    },
+    {
+      "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
+      "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+      "datetime": 1798190871,
+      "headlineKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? - 로이터",
+      "summaryKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? 로이터"
+    },
+    {
       "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
       "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
       "source": "Reuters",
@@ -246,6 +273,15 @@ const MARKET_DATA = {
       "summaryKo": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대해 무역 비난을 받고 있습니다."
     },
     {
+      "headline": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
+      "summary": "Limited traffic resumes on Crimea bridge, Russia says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5",
+      "datetime": 1798186783,
+      "headlineKo": "러시아, 크리미아 다리 교통 제한 재개 - 로이터 통신",
+      "summaryKo": "러시아, 크리미아 다리 교통 제한 재개"
+    },
+    {
       "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
       "summary": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit Reuters",
       "source": "Reuters",
@@ -253,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1798182727,
       "headlineKo": "일본 에네오스, 네기시 원유증류시설 폐쇄 - Reuters",
       "summaryKo": "일본 에네오스, 네기시 원유증류시설 폐쇄"
+    },
+    {
+      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "datetime": 1798180633,
+      "headlineKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 유출 - 로이터 통신",
+      "summaryKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 노출 - 로이터"
     },
     {
       "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
@@ -298,63 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798142513,
       "headlineKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 - Reuters",
       "summaryKo": "이란이 완화를 두려워함에 따라 석유는 안정적입니다. 연간 이익 40%로 설정된 원유 Reuters"
-    },
-    {
-      "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
-      "summary": "Libyan authorities reopen Tripoli International Airport after 12 years of closure Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
-      "datetime": 1798141503,
-      "headlineKo": "리비아 당국, 12년 만에 폐쇄된 트리폴리 국제공항 재개장 - 로이터",
-      "summaryKo": "리비아 당국, 12년 만에 폐쇄된 트리폴리 국제공항 재개장 - 중앙일보"
-    },
-    {
-      "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
-      "summary": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
-      "datetime": 1798140455,
-      "headlineKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 압력 - Reuters",
-      "summaryKo": "미국 상원의원, EPA에 정유소 면제로 인해 손실된 바이오연료 양을 재분배하라고 요구 Reuters"
-    },
-    {
-      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-      "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "datetime": 1798138585,
-      "headlineKo": "연준 금리 전망, 위안화 강세에 힘입어 달러, 2022년 이후 최고의 한 해를 맞이할 전망 - 로이터",
-      "summaryKo": "연준 금리 전망에 힘입어 달러, 2022년 이후 최고의 한 해를 맞이할 전망, 위안화는 상승세 Reuters"
-    },
-    {
-      "headline": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters",
-      "summary": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
-      "datetime": 1798138325,
-      "headlineKo": "리비아의 칼리파 하프타르(Khalifa Haftar)가 공식적으로 아들에게 명령권을 넘겨 가족의 권력 장악력을 강화했습니다.",
-      "summaryKo": "리비아의 칼리파 하프타르(Khalifa Haftar)가 공식적으로 아들에게 명령을 넘겨 가족의 권력 장악을 강화했습니다."
-    },
-    {
-      "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
-      "summary": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
-      "datetime": 1798137745,
-      "headlineKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터 통신",
-      "summaryKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798202013.1401303,
+  "_news_last_success_at": 1798205904.2475562,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798202004.6804926,
-  "_updated_label": "2026-12-25 21:34",
-  "_last_attempt_at": 1798202004.6804926,
-  "_last_success_at": 1798202004.6804926,
+  "_fetched_at": 1798205890.9440622,
+  "_updated_label": "2026-12-25 22:38",
+  "_last_attempt_at": 1798205890.9440622,
+  "_last_success_at": 1798205890.9440622,
   "_collection_status": "ok",
   "_collection_errors": []
 };
