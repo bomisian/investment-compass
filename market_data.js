@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
+      "summary": "Vessel struck at Yemen's Ras Isa port, military sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+      "datetime": 1798204512,
+      "headlineKo": "예멘 라스 이사(Ras Isa) 항구에서 선박이 충돌했다고 군 소식통이 전했습니다.",
+      "summaryKo": "예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 군 소식통이 로이터통신에 전했다."
+    },
+    {
       "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
       "summary": "Ousted Bangladeshi PM Hasina to return on December 28, party says Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798147417,
       "headlineKo": "UAE '스파이 셰이크', 트럼프 가족이 제안한 암호화폐 은행 지분 49% 포기",
       "summaryKo": "이번 매각은 민주당이 트럼프의 월드 리버티 파이낸셜(World Liberty Financial)에 대한 UAE의 투자와 그에 따른 미국의 정책 결정에 대한 조사를 준비하는 가운데 이루어졌습니다."
-    },
-    {
-      "headline": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
-      "summary": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
-      "datetime": 1798145558,
-      "headlineKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 전했습니다. - Reuters",
-      "summaryKo": "독점: 터키는 앞으로 몇 시간 안에 러시아 S-400을 인도네시아로 이전하기 시작할 것이라고 소식통은 로이터에 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798209698.6853669,
+  "_news_last_success_at": 1798213749.3749924,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798209690.0636375,
-  "_updated_label": "2026-12-25 23:42",
-  "_last_attempt_at": 1798209690.0636375,
-  "_last_success_at": 1798209690.0636375,
+  "_fetched_at": 1798213741.0960145,
+  "_updated_label": "2026-12-26 00:49",
+  "_last_attempt_at": 1798213741.0960145,
+  "_last_success_at": 1798213741.0960145,
   "_collection_status": "ok",
   "_collection_errors": []
 };
