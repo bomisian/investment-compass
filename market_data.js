@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대해 무역 비난을 받고 있습니다."
     },
     {
+      "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
+      "summary": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+      "datetime": 1798182727,
+      "headlineKo": "일본 에네오스, 네기시 원유증류시설 폐쇄 - Reuters",
+      "summaryKo": "일본 에네오스, 네기시 원유증류시설 폐쇄"
+    },
+    {
       "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
       "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798137745,
       "headlineKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터 통신",
       "summaryKo": "트럼프, 화이트칼라 일자리 해외 이전 방지 방안 모색 메모에 서명 - 로이터"
-    },
-    {
-      "headline": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations - Reuters",
-      "summary": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5",
-      "datetime": 1798134276,
-      "headlineKo": "인도 나스콤, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터 통신",
-      "summaryKo": "인도 나스컴, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798197870.3873732,
+  "_news_last_success_at": 1798202013.1401303,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798197863.0355678,
-  "_updated_label": "2026-12-25 20:24",
-  "_last_attempt_at": 1798197863.0355678,
-  "_last_success_at": 1798197863.0355678,
+  "_fetched_at": 1798202004.6804926,
+  "_updated_label": "2026-12-25 21:34",
+  "_last_attempt_at": 1798202004.6804926,
+  "_last_success_at": 1798202004.6804926,
   "_collection_status": "ok",
   "_collection_errors": []
 };
