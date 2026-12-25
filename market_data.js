@@ -282,6 +282,15 @@ const MARKET_DATA = {
       "summaryKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? 로이터"
     },
     {
+      "headline": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
+      "summary": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
+      "datetime": 1798188047,
+      "headlineKo": "키르기스스탄, 연료 '위기' 해결을 위해 경제 활동과 전력 사용 억제 - 로이터 통신",
+      "summaryKo": "키르기스스탄, 연료 '위기'를 해결하기 위해 경제 활동과 전력 사용 억제 - 최신"
+    },
+    {
       "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
       "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
       "source": "Reuters",
@@ -298,6 +307,15 @@ const MARKET_DATA = {
       "datetime": 1798186783,
       "headlineKo": "러시아, 크리미아 다리 교통 제한 재개 - 로이터 통신",
       "summaryKo": "러시아, 크리미아 다리 교통 제한 재개"
+    },
+    {
+      "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
+      "summary": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
+      "datetime": 1798184136,
+      "headlineKo": "팟캐스트: 무역 휴전 연장, 희토류 및 러시아-우크라이나 크리스마스 휴전-로이터",
+      "summaryKo": "팟캐스트: 무역 휴전 연장, 희토류 및 러시아-우크라이나 크리스마스 휴전 Reuters"
     },
     {
       "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798167781,
       "headlineKo": "레오 교황, 성탄절 전날 '복잡한' 세상에서 단합을 호소 - 로이터 통신",
       "summaryKo": "레오 교황, 성탄절 전날 '복잡한' 세상 속 단합을 호소 Reuters"
-    },
-    {
-      "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
-      "summary": "Five killed in Iraq militia incident, cause disputed Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
-      "datetime": 1798155741,
-      "headlineKo": "이라크 민병대 사건으로 5명 사망, 원인 논란 - 로이터",
-      "summaryKo": "이라크 민병대 사건으로 5명 사망, 원인 논란 로이터"
-    },
-    {
-      "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "datetime": 1798147417,
-      "headlineKo": "UAE '스파이 셰이크', 트럼프 가족이 제안한 암호화폐 은행 지분 49% 포기",
-      "summaryKo": "이번 매각은 민주당이 트럼프의 월드 리버티 파이낸셜(World Liberty Financial)에 대한 UAE의 투자와 그에 따른 미국의 정책 결정에 대한 조사를 준비하는 가운데 이루어졌습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798213749.3749924,
+  "_news_last_success_at": 1798217677.4022703,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798213741.0960145,
-  "_updated_label": "2026-12-26 00:49",
-  "_last_attempt_at": 1798213741.0960145,
-  "_last_success_at": 1798213741.0960145,
+  "_fetched_at": 1798217668.2560287,
+  "_updated_label": "2026-12-26 01:55",
+  "_last_attempt_at": 1798217668.2560287,
+  "_last_success_at": 1798217668.2560287,
   "_collection_status": "ok",
   "_collection_errors": []
 };
