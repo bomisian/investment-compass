@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 4.41443625640614,
-        "ret3m": -5.919015139389727,
-        "ret6m": 19.66831649421399,
-        "ret1y": -2.50041162598158,
+        "ret1m": 5.4074384040663,
+        "ret3m": -4.581670928848558,
+        "ret6m": 18.154842723952292,
+        "ret1y": -1.784334304556423,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 2.928559211612103,
-        "ret3m": -30.27324533086324,
-        "ret6m": -36.84115697587259,
-        "ret1y": 68.05672056632636,
+        "ret1m": 9.552195362496608,
+        "ret3m": -31.5599119257162,
+        "ret6m": -33.7580129813342,
+        "ret1y": 65.18663822362582,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 23.664249386219517,
-        "ret3m": -9.418674717298614,
-        "ret6m": -8.935176869465467,
-        "ret1y": 73.97949790923076,
+        "ret1m": 33.90052790874345,
+        "ret3m": -11.168069834106376,
+        "ret6m": -4.366624761939097,
+        "ret1y": 72.4847932191169,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 13.915495212261831,
-        "ret3m": -6.795710137584954,
-        "ret6m": -17.211733599493783,
-        "ret1y": 31.079656996826486,
+        "ret1m": 18.464222155160925,
+        "ret3m": -8.421062818777191,
+        "ret6m": -12.230368928403855,
+        "ret1y": 30.114008312792162,
         "winRate": null,
         "count": 12
       }
@@ -229,8 +229,8 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7875990965033464,
-    "corrPctRank": 68.17420435510888,
+    "corr60": 0.7849799663852106,
+    "corrPctRank": 67.28033472803348,
     "corrMin5y": 0.036257837878636255,
     "corrMedian5y": 0.6870860331148898,
     "corrMax5y": 0.9306761077384692
@@ -291,15 +291,6 @@ const MARKET_DATA = {
       "summaryKo": "리비아 당국, 12년 만에 폐쇄된 트리폴리 국제공항 재개장 - 중앙일보"
     },
     {
-      "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
-      "summary": "US Energy Department proposes rule to restrict foreign equipment on power grid Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
-      "datetime": 1798140476,
-      "headlineKo": "미국 에너지부, 전력망에 대한 외국산 장비 사용 제한 규정 제안 - 로이터 통신",
-      "summaryKo": "미국 에너지부, 전력망에 대한 외국산 장비 사용 제한 규정 제안 - 로이터 통신"
-    },
-    {
       "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
       "summary": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers Reuters",
       "source": "Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1798134276,
       "headlineKo": "인도 나스콤, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터 통신",
       "summaryKo": "인도 나스컴, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터"
+    },
+    {
+      "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+      "summary": "India presents bill to hike FDI limit in state-run banks to 49% Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
+      "datetime": 1798131993,
+      "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
+      "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798162945.1091285,
+  "_news_last_success_at": 1798166723.2269015,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798162924.2028103,
-  "_updated_label": "2026-12-25 10:42",
-  "_last_attempt_at": 1798162924.2028103,
-  "_last_success_at": 1798162924.2028103,
+  "_fetched_at": 1798166715.270322,
+  "_updated_label": "2026-12-25 11:45",
+  "_last_attempt_at": 1798166715.270322,
+  "_last_success_at": 1798166715.270322,
   "_collection_status": "ok",
   "_collection_errors": []
 };
