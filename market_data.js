@@ -164,21 +164,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "dow": {
-      "current": 50539.1484375,
+      "current": 50539.1015625,
       "prevClose": 50106.4609375,
-      "changeAbs": 432.6875,
-      "changePct": 0.8635363422288199,
+      "changeAbs": 432.640625,
+      "changePct": 0.8634427914189583,
       "pctRank": 89.5617529880478,
       "min5y": 28725.509765625,
       "max5y": 54349.12109375,
       "high1y": 54349.12109375,
-      "drawdown1y": -7.010182647991591,
-      "ma20": 49932.530078125,
-      "ma60": 51032.595703125,
-      "chg1m": 520.44921875,
-      "chg3m": -1289.47265625,
-      "chg1mPct": 1.0405093032785317,
-      "chg3mPct": -2.487954780655928,
+      "drawdown1y": -7.010268895936466,
+      "ma20": 49932.527734375,
+      "ma60": 51032.594921875,
+      "chg1m": 520.40234375,
+      "chg3m": -1289.51953125,
+      "chg1mPct": 1.0404155883264594,
+      "chg3mPct": -2.488045222961764,
       "lastDate": "2026-12-24",
       "bars": 1255,
       "symbol": "^DJI",
@@ -215,10 +215,10 @@ const MARKET_DATA = {
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 18.464222155160925,
-        "ret3m": -8.421062818777191,
-        "ret6m": -12.230368928403855,
-        "ret1y": 30.114008312792162,
+        "ret1m": 18.43283269117744,
+        "ret3m": -8.445328489019222,
+        "ret6m": -12.253625246836918,
+        "ret1y": 30.07953200506499,
         "winRate": null,
         "count": 12
       }
@@ -241,9 +241,18 @@ const MARKET_DATA = {
       "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-      "datetime": 1798149223,
+      "datetime": 1798167781,
       "headlineKo": "레오 교황, 성탄절 전날 '복잡한' 세상에서 단합을 호소 - 로이터 통신",
       "summaryKo": "레오 교황, 성탄절 전날 '복잡한' 세상 속 단합을 호소 Reuters"
+    },
+    {
+      "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
+      "summary": "Five killed in Iraq militia incident, cause disputed Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
+      "datetime": 1798155741,
+      "headlineKo": "이라크 민병대 사건으로 5명 사망, 원인 논란 - 로이터",
+      "summaryKo": "이라크 민병대 사건으로 5명 사망, 원인 논란 로이터"
     },
     {
       "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798131993,
       "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
       "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
-    },
-    {
-      "headline": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-      "datetime": 1798130644,
-      "headlineKo": "크리스마스 이브 랠리로 주가 상승 - Meta의 안경 좌절에 땀을 흘리지 않는 이유",
-      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798170568.4970987,
+  "_news_last_success_at": 1798174471.0156944,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798170560.262624,
-  "_updated_label": "2026-12-25 12:49",
-  "_last_attempt_at": 1798170560.262624,
-  "_last_success_at": 1798170560.262624,
+  "_fetched_at": 1798174462.0140085,
+  "_updated_label": "2026-12-25 13:54",
+  "_last_attempt_at": 1798174462.0140085,
+  "_last_success_at": 1798174462.0140085,
   "_collection_status": "ok",
   "_collection_errors": []
 };

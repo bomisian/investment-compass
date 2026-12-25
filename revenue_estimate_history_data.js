@@ -679,6 +679,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 18881991720.0,
       "analystCount": 26.0,
       "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 18881991720.0,
+      "analystCount": 26.0,
+      "fiscalDate": "2027-06-30"
     }
   ],
   "MU": [
@@ -1356,6 +1362,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 277635297630.0,
+      "analystCount": 29.0,
+      "fiscalDate": "2027-08-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 277635297630.0,
       "analystCount": 29.0,
       "fiscalDate": "2027-08-31"
@@ -2039,6 +2051,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 49099042220.0,
       "analystCount": 21.0,
       "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 49099042220.0,
+      "analystCount": 21.0,
+      "fiscalDate": "2027-06-30"
     }
   ],
   "WDC": [
@@ -2716,6 +2734,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 21287010540.0,
+      "analystCount": 23.0,
+      "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 21287010540.0,
       "analystCount": 23.0,
       "fiscalDate": "2027-06-30"
@@ -3399,6 +3423,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 13381935280.0,
       "analystCount": 29.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 13381935280.0,
+      "analystCount": 29.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "COHR": [
@@ -4046,6 +4076,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 11167957120.0,
+      "analystCount": 26.0,
+      "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 11167957120.0,
       "analystCount": 26.0,
       "fiscalDate": "2027-06-30"
@@ -4699,6 +4735,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 6660031240.0,
       "analystCount": 21.0,
       "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 6660031240.0,
+      "analystCount": 21.0,
+      "fiscalDate": "2027-06-30"
     }
   ],
   "GEV": [
@@ -5346,6 +5388,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 47100735640.0,
+      "analystCount": 20.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 47100735640.0,
       "analystCount": 20.0,
       "fiscalDate": "2026-12-31"
@@ -5999,6 +6047,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 36314180590.0,
       "analystCount": 21.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 36314180590.0,
+      "analystCount": 21.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "VST": [
@@ -6646,6 +6700,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 22121290550.0,
+      "analystCount": 11.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 22121290550.0,
       "analystCount": 11.0,
       "fiscalDate": "2026-12-31"
@@ -7299,6 +7359,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 33688363270.0,
       "analystCount": 28.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 33688363270.0,
+      "analystCount": 28.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "PWR": [
@@ -7946,6 +8012,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 41518817560.0,
+      "analystCount": 28.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 41518817560.0,
       "analystCount": 28.0,
       "fiscalDate": "2026-12-31"
@@ -8599,6 +8671,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 6921053660.0,
       "analystCount": 15.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 6921053660.0,
+      "analystCount": 15.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "VRT": [
@@ -9246,6 +9324,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 14718307440.0,
+      "analystCount": 30.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 14718307440.0,
       "analystCount": 30.0,
       "fiscalDate": "2026-12-31"
@@ -9899,6 +9983,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 3240230540.0,
       "analystCount": 7.0,
       "fiscalDate": "2027-03-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 3240230540.0,
+      "analystCount": 7.0,
+      "fiscalDate": "2027-03-31"
     }
   ],
   "STX": [
@@ -10546,6 +10636,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 20292960520.0,
+      "analystCount": 23.0,
+      "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 20292960520.0,
       "analystCount": 23.0,
       "fiscalDate": "2027-06-30"
@@ -11199,6 +11295,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 20911488750.0,
       "analystCount": 11.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 20911488750.0,
+      "analystCount": 11.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "FIX": [
@@ -11849,6 +11951,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 13734426250.0,
       "analystCount": 14.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 13734426250.0,
+      "analystCount": 14.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "BE": [
@@ -12496,6 +12604,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 4525938780.0,
+      "analystCount": 22.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 4525938780.0,
       "analystCount": 22.0,
       "fiscalDate": "2026-12-31"
@@ -13179,6 +13293,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 5589903689440.0,
       "analystCount": 11.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 5589903689440.0,
+      "analystCount": 11.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "ASML": [
@@ -13856,6 +13976,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 44457787610.0,
+      "analystCount": 25.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 44457787610.0,
       "analystCount": 25.0,
       "fiscalDate": "2026-12-31"
@@ -14539,6 +14665,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 48169594650.0,
       "analystCount": 36.0,
       "fiscalDate": "2027-10-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 48169594650.0,
+      "analystCount": 36.0,
+      "fiscalDate": "2027-10-31"
     }
   ],
   "LRCX": [
@@ -15219,6 +15351,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 35388416810.0,
       "analystCount": 31.0,
       "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 35388416810.0,
+      "analystCount": 31.0,
+      "fiscalDate": "2027-06-30"
     }
   ],
   "MSFT": [
@@ -15890,6 +16028,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 396087415520.0,
+      "analystCount": 33.0,
+      "fiscalDate": "2027-06-30"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 396087415520.0,
       "analystCount": 33.0,
       "fiscalDate": "2027-06-30"
@@ -16567,6 +16711,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 499616509770.0,
       "analystCount": 51.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 499616509770.0,
+      "analystCount": 51.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "AMZN": [
@@ -17238,6 +17388,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 829254212850.0,
+      "analystCount": 54.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 829254212850.0,
       "analystCount": 54.0,
       "fiscalDate": "2026-12-31"
@@ -17915,6 +18071,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 256903515280.0,
       "analystCount": 56.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 256903515280.0,
+      "analystCount": 56.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "AAPL": [
@@ -18586,6 +18748,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 528662792630.0,
+      "analystCount": 40.0,
+      "fiscalDate": "2027-09-30"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 528662792630.0,
       "analystCount": 40.0,
       "fiscalDate": "2027-09-30"
@@ -19263,6 +19431,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 107194726490.0,
       "analystCount": 34.0,
       "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 107194726490.0,
+      "analystCount": 34.0,
+      "fiscalDate": "2026-12-31"
     }
   ],
   "ORCL": [
@@ -19934,6 +20108,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 91094414060.0,
+      "analystCount": 38.0,
+      "fiscalDate": "2027-05-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 91094414060.0,
       "analystCount": 38.0,
       "fiscalDate": "2027-05-31"
@@ -20611,6 +20791,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 46342463770.0,
       "analystCount": 50.0,
       "fiscalDate": "2027-01-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 46342463770.0,
+      "analystCount": 50.0,
+      "fiscalDate": "2027-01-31"
     }
   ],
   "PLTR": [
@@ -21282,6 +21468,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 8552321800.0,
+      "analystCount": 33.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 8552321800.0,
       "analystCount": 33.0,
       "fiscalDate": "2026-12-31"
@@ -21959,6 +22151,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 423218221840.0,
       "analystCount": 53.0,
       "fiscalDate": "2027-01-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 423218221840.0,
+      "analystCount": 53.0,
+      "fiscalDate": "2027-01-31"
     }
   ],
   "AMD": [
@@ -22630,6 +22828,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 52249199690.0,
+      "analystCount": 46.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 52249199690.0,
       "analystCount": 46.0,
       "fiscalDate": "2026-12-31"
@@ -23307,6 +23511,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 179145591020.0,
       "analystCount": 49.0,
       "fiscalDate": "2027-10-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 179145591020.0,
+      "analystCount": 49.0,
+      "fiscalDate": "2027-10-31"
     }
   ],
   "QCOM": [
@@ -23978,6 +24188,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 45380269310.0,
+      "analystCount": 31.0,
+      "fiscalDate": "2027-09-30"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 45380269310.0,
       "analystCount": 31.0,
       "fiscalDate": "2027-09-30"
@@ -24655,6 +24871,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 6115300720.0,
       "analystCount": 40.0,
       "fiscalDate": "2027-03-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 6115300720.0,
+      "analystCount": 40.0,
+      "fiscalDate": "2027-03-31"
     }
   ],
   "MRVL": [
@@ -25329,6 +25551,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
       "revenueAvg": 12203452520.0,
       "analystCount": 33.0,
       "fiscalDate": "2027-01-31"
+    },
+    {
+      "date": "2026-12-25",
+      "revenueAvg": 12203452520.0,
+      "analystCount": 33.0,
+      "fiscalDate": "2027-01-31"
     }
   ],
   "INTC": [
@@ -26000,6 +26228,12 @@ const REVENUE_ESTIMATE_HISTORY_DATA = {
     },
     {
       "date": "2026-12-24",
+      "revenueAvg": 61785075580.0,
+      "analystCount": 40.0,
+      "fiscalDate": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
       "revenueAvg": 61785075580.0,
       "analystCount": 40.0,
       "fiscalDate": "2026-12-31"
