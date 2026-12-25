@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "레오 교황, 성탄절 전날 '복잡한' 세상 속 단합을 호소 Reuters"
     },
     {
+      "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "datetime": 1798156638,
+      "headlineKo": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대해 무역 비난을 받았습니다 - 로이터",
+      "summaryKo": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대해 무역 비난을 받고 있습니다."
+    },
+    {
       "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
       "summary": "Five killed in Iraq militia incident, cause disputed Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798134276,
       "headlineKo": "인도 나스콤, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터 통신",
       "summaryKo": "인도 나스컴, 트럼프의 해외 아웃소싱 검토에 글로벌 기술 운영의 더 넓은 혜택 포함 촉구 - 로이터"
-    },
-    {
-      "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
-      "summary": "India presents bill to hike FDI limit in state-run banks to 49% Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
-      "datetime": 1798131993,
-      "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
-      "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798182658.85846,
+  "_news_last_success_at": 1798186482.5537543,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798182651.7638881,
-  "_updated_label": "2026-12-25 16:11",
-  "_last_attempt_at": 1798182651.7638881,
-  "_last_success_at": 1798182651.7638881,
+  "_fetched_at": 1798186474.2361147,
+  "_updated_label": "2026-12-25 17:15",
+  "_last_attempt_at": 1798186474.2361147,
+  "_last_success_at": 1798186474.2361147,
   "_collection_status": "ok",
   "_collection_errors": []
 };
