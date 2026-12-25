@@ -237,15 +237,6 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-      "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-      "datetime": 1798155896,
-      "headlineKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다.",
-      "summaryKo": "재배자들이 높은 비용으로 어려움을 겪으면서 트럼프는 2018년 이후 처음으로 미국 농업 법안에 서명했습니다."
-    },
-    {
       "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
       "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
       "source": "Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1798131993,
       "headlineKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - Reuters",
       "summaryKo": "인도, 국영은행의 FDI 한도를 49%로 인상하는 법안 제출 - 최신"
+    },
+    {
+      "headline": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "datetime": 1798130644,
+      "headlineKo": "크리스마스 이브 랠리로 주가 상승 - Meta의 안경 좌절에 땀을 흘리지 않는 이유",
+      "summaryKo": "평일마다 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798166723.2269015,
+  "_news_last_success_at": 1798170568.4970987,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798166715.270322,
-  "_updated_label": "2026-12-25 11:45",
-  "_last_attempt_at": 1798166715.270322,
-  "_last_success_at": 1798166715.270322,
+  "_fetched_at": 1798170560.262624,
+  "_updated_label": "2026-12-25 12:49",
+  "_last_attempt_at": 1798170560.262624,
+  "_last_success_at": 1798170560.262624,
   "_collection_status": "ok",
   "_collection_errors": []
 };
