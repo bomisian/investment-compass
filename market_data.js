@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+      "summary": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+      "datetime": 1798206103,
+      "headlineKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - Reuters",
+      "summaryKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - 최신"
+    },
+    {
       "headline": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
       "summary": "Vessel struck at Yemen's Ras Isa port, military sources say Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798180633,
       "headlineKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 유출 - 로이터 통신",
       "summaryKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 노출 - 로이터"
-    },
-    {
-      "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
-      "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-      "datetime": 1798167781,
-      "headlineKo": "레오 교황, 성탄절 전날 '복잡한' 세상에서 단합을 호소 - 로이터 통신",
-      "summaryKo": "레오 교황, 성탄절 전날 '복잡한' 세상 속 단합을 호소 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798221636.753383,
+  "_news_last_success_at": 1798226046.6501925,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798221629.518831,
-  "_updated_label": "2026-12-26 03:01",
-  "_last_attempt_at": 1798221629.518831,
-  "_last_success_at": 1798221629.518831,
+  "_fetched_at": 1798226038.5906017,
+  "_updated_label": "2026-12-26 04:14",
+  "_last_attempt_at": 1798226038.5906017,
+  "_last_success_at": 1798226038.5906017,
   "_collection_status": "ok",
   "_collection_errors": []
 };
