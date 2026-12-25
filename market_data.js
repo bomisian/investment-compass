@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "나이지리아에서 크리스마스 음식 배포 허위 보도로 군중 압살로 19명 사망 - 최신"
     },
     {
+      "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
+      "summary": "Sudan's military and rival RSF battle near Ethiopian border Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+      "datetime": 1798233609,
+      "headlineKo": "에티오피아 국경 근처에서 수단군과 라이벌 RSF 전투 - 로이터",
+      "summaryKo": "에티오피아 국경 근처에서 수단군과 라이벌 RSF 전투 - 최신"
+    },
+    {
       "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
       "summary": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798206103,
       "headlineKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - Reuters",
       "summaryKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - 최신"
-    },
-    {
-      "headline": "China's central bank vows to maintain financial market stability - Reuters",
-      "summary": "China's central bank vows to maintain financial market stability Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
-      "datetime": 1798196780,
-      "headlineKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터 통신",
-      "summaryKo": "중국 중앙은행, 금융시장 안정 유지 약속 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798237741.7475514,
+  "_news_last_success_at": 1798241511.4972494,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798237730.0680592,
-  "_updated_label": "2026-12-26 07:29",
-  "_last_attempt_at": 1798237730.0680592,
-  "_last_success_at": 1798237730.0680592,
+  "_fetched_at": 1798241503.001074,
+  "_updated_label": "2026-12-26 08:32",
+  "_last_attempt_at": 1798241503.001074,
+  "_last_success_at": 1798241503.001074,
   "_collection_status": "ok",
   "_collection_errors": []
 };
