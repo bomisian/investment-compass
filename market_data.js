@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+      "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+      "datetime": 1798294419,
+      "headlineKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상 - 로이터 통신",
+      "summaryKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상"
+    },
+    {
+      "headline": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
+      "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
+      "datetime": 1798293969,
+      "headlineKo": "이라크, 카타이브 헤즈볼라 위협 이후 보안군에 전국 최고 경보 발령 - 로이터 통신",
+      "summaryKo": "이라크, 카타이브 헤즈볼라의 위협 이후 보안군에 전국 최고 경보 발령 - 로이터"
+    },
+    {
       "headline": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad - Reuters",
       "summary": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798229931,
       "headlineKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터 통신이 전했다.",
       "summaryKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터통신이 전했다."
-    },
-    {
-      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
-      "summary": "US military says no major long-range attacks reported during Ukraine ceasefire Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-      "datetime": 1798218902,
-      "headlineKo": "미군 \"우크라이나 휴전 기간 중 대규모 장거리 공격은 보고되지 않았다\" - 로이터 통신",
-      "summaryKo": "미군 \"우크라이나 휴전 기간 중 대규모 장거리 공격은 보고되지 않았다\" - 로이터"
-    },
-    {
-      "headline": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
-      "summary": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
-      "datetime": 1798215843,
-      "headlineKo": "인도 메갈라야에서 탄광 폭발로 최소 5명의 노동자가 사망했다고 현지 언론이 보도했습니다. - 로이터 통신",
-      "summaryKo": "인도 메갈라야에서 탄광 폭발로 최소 5명의 노동자가 사망했다고 현지 언론이 로이터 통신을 통해 보도했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798296406.5560212,
+  "_news_last_success_at": 1798300384.9501224,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798296399.4157772,
-  "_updated_label": "2026-12-26 23:47",
-  "_last_attempt_at": 1798296399.4157772,
-  "_last_success_at": 1798296399.4157772,
+  "_fetched_at": 1798300375.6029785,
+  "_updated_label": "2026-12-27 00:53",
+  "_last_attempt_at": 1798300375.6029785,
+  "_last_success_at": 1798300375.6029785,
   "_collection_status": "ok",
   "_collection_errors": []
 };
