@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "datetime": 1798245262,
+      "headlineKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다.",
+      "summaryKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다."
+    },
+    {
       "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
       "summary": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout Reuters",
       "source": "Reuters",
@@ -262,15 +271,6 @@ const MARKET_DATA = {
       "datetime": 1798231769,
       "headlineKo": "우크라이나 휴전으로 6세 다비드(Davyd)가 그의 첫 번째 큰 크리스마스 트리에 감탄하게 됐다 - 로이터 통신",
       "summaryKo": "우크라이나 휴전으로 6세의 Davyd는 그의 첫 번째 큰 크리스마스 트리에 놀랐습니다."
-    },
-    {
-      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-      "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-      "datetime": 1798230744,
-      "headlineKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다.",
-      "summaryKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다."
     },
     {
       "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798245696.1872058,
+  "_news_last_success_at": 1798249743.6301906,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798245688.9816828,
-  "_updated_label": "2026-12-26 09:42",
-  "_last_attempt_at": 1798245688.9816828,
-  "_last_success_at": 1798245688.9816828,
+  "_fetched_at": 1798249736.1738174,
+  "_updated_label": "2026-12-26 10:49",
+  "_last_attempt_at": 1798249736.1738174,
+  "_last_success_at": 1798249736.1738174,
   "_collection_status": "ok",
   "_collection_errors": []
 };
