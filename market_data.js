@@ -259,7 +259,7 @@ const MARKET_DATA = {
       "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
-      "datetime": 1798294419,
+      "datetime": 1798298196,
       "headlineKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상 - 로이터 통신",
       "summaryKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상"
     },
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798304201.9856362,
+  "_news_last_success_at": 1798308038.3966644,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798304190.9878354,
-  "_updated_label": "2026-12-27 01:57",
-  "_last_attempt_at": 1798304190.9878354,
-  "_last_success_at": 1798304190.9878354,
+  "_fetched_at": 1798308031.345104,
+  "_updated_label": "2026-12-27 03:01",
+  "_last_attempt_at": 1798308031.345104,
+  "_last_success_at": 1798308031.345104,
   "_collection_status": "ok",
   "_collection_errors": []
 };
