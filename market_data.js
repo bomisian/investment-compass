@@ -237,11 +237,20 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+      "datetime": 1798322684,
+      "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
+      "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
+    },
+    {
       "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
       "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-      "datetime": 1798319145,
+      "datetime": 1798321651,
       "headlineKo": "헤즈볼라, 베이루트 공항 밖에서 가장 긴 연좌농성을 벌여 항공편 취소 - Reuters",
       "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 항공편을 취소했습니다."
     },
@@ -250,7 +259,7 @@ const MARKET_DATA = {
       "summary": "Israeli military says it struck Hezbollah's chief of staff Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "datetime": 1798318791,
+      "datetime": 1798320375,
       "headlineKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 로이터 통신",
       "summaryKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 최신"
     },
@@ -262,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1798314100,
       "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
       "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
+    },
+    {
+      "headline": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed - Reuters",
+      "summary": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
+      "datetime": 1798308603,
+      "headlineKo": "캐나다 로저스, 사이버 사고로 일부 인터넷, TV 고객 피해 입었다고 밝혀. 데이터 유출 발생 - 로이터 통신",
+      "summaryKo": "캐나다 로저스, 사이버 사고로 일부 인터넷, TV 고객 피해 입었다고 밝혀 - 로이터 통신"
     },
     {
       "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798250698,
       "headlineKo": "군부 지원을 받는 미얀마 지도자, 평화 회담에 앞서 중국 방문 - 로이터",
       "summaryKo": "군부 지원을 받는 미얀마 지도자, 평화 회담에 앞서 중국 방문 - 최신"
-    },
-    {
-      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-      "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-      "datetime": 1798245262,
-      "headlineKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다.",
-      "summaryKo": "이란이 지원하는 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 밝혔습니다."
-    },
-    {
-      "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
-      "summary": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-      "datetime": 1798233794,
-      "headlineKo": "나이지리아에서 크리스마스 음식 배급 거짓 보도로 군중 압살로 19명 사망 - 로이터 통신",
-      "summaryKo": "나이지리아에서 크리스마스 음식 배포 허위 보도로 군중 압살로 19명 사망 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798324082.8580554,
+  "_news_last_success_at": 1798327915.204889,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798324072.6049817,
-  "_updated_label": "2026-12-27 07:28",
-  "_last_attempt_at": 1798324072.6049817,
-  "_last_success_at": 1798324072.6049817,
+  "_fetched_at": 1798327898.6046062,
+  "_updated_label": "2026-12-27 08:32",
+  "_last_attempt_at": 1798327898.6046062,
+  "_last_success_at": 1798327898.6046062,
   "_collection_status": "ok",
   "_collection_errors": []
 };
