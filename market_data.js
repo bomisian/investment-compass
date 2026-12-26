@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad - Reuters",
+      "summary": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "datetime": 1798289884,
+      "headlineKo": "이라크 민병대, 미국 대사관 근처 주민들에게 떠나라고 경고, 바그다드 보안 강화 - 로이터 통신",
+      "summaryKo": "이라크 민병대, 미국 대사관 근처 주민들에게 떠나라고 경고, 바그다드 보안 강화 Reuters"
+    },
+    {
       "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
       "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers Reuters",
       "source": "Reuters",
@@ -253,6 +262,24 @@ const MARKET_DATA = {
       "datetime": 1798275892,
       "headlineKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 발표 - 로이터 통신",
       "summaryKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 로이터 통신"
+    },
+    {
+      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "datetime": 1798261313,
+      "headlineKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 유출 - 로이터 통신",
+      "summaryKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 노출 - 로이터"
+    },
+    {
+      "headline": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
+      "summary": "Myanmar's military-backed leader to visit China ahead of peace conference Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+      "datetime": 1798250698,
+      "headlineKo": "군부 지원을 받는 미얀마 지도자, 평화 회담에 앞서 중국 방문 - 로이터",
+      "summaryKo": "군부 지원을 받는 미얀마 지도자, 평화 회담에 앞서 중국 방문 - 최신"
     },
     {
       "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798215843,
       "headlineKo": "인도 메갈라야에서 탄광 폭발로 최소 5명의 노동자가 사망했다고 현지 언론이 보도했습니다. - 로이터 통신",
       "summaryKo": "인도 메갈라야에서 탄광 폭발로 최소 5명의 노동자가 사망했다고 현지 언론이 로이터 통신을 통해 보도했습니다."
-    },
-    {
-      "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
-      "summary": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-      "datetime": 1798214106,
-      "headlineKo": "축출된 방글라데시 총리 셰이크 하시나, 위험에도 불구하고 월요일 복귀 계획 - 로이터",
-      "summaryKo": "축출된 방글라데시 총리 셰이크 하시나, 위험에도 불구하고 월요일 복귀 계획 - 최신"
-    },
-    {
-      "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
-      "summary": "King Charles warns AI must not eclipse humanity in Christmas message Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-      "datetime": 1798213369,
-      "headlineKo": "찰스 왕세자, 크리스마스 메시지에서 AI가 인류를 압도해서는 안 된다고 경고 - 로이터 통신",
-      "summaryKo": "찰스 왕세자는 크리스마스 메시지에서 AI가 인류를 압도해서는 안 된다고 경고했습니다."
-    },
-    {
-      "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
-      "summary": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
-      "datetime": 1798209909,
-      "headlineKo": "방글라데시 축출된 셰이크 하시나 총리, 사형 선고에도 불구하고 귀국 계획 - 로이터",
-      "summaryKo": "축출된 방글라데시 총리 셰이크 하시나, 사형 선고에도 불구하고 귀국할 계획 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798288325.156543,
+  "_news_last_success_at": 1798292593.5646799,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798288315.680475,
-  "_updated_label": "2026-12-26 21:32",
-  "_last_attempt_at": 1798288315.680475,
-  "_last_success_at": 1798288315.680475,
+  "_fetched_at": 1798292582.9206533,
+  "_updated_label": "2026-12-26 22:43",
+  "_last_attempt_at": 1798292582.9206533,
+  "_last_success_at": 1798292582.9206533,
   "_collection_status": "ok",
   "_collection_errors": []
 };
