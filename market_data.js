@@ -237,22 +237,31 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
+      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+      "datetime": 1798305405,
+      "headlineKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 여행자의 접근을 방해했습니다. - Reuters",
+      "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 여행자의 접근을 방해했습니다."
+    },
+    {
       "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
       "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "datetime": 1798299659,
+      "datetime": 1798305081,
       "headlineKo": "리야드에서 요격된 후티 미사일의 파편으로 여성 2명 사망 - 로이터 통신",
       "summaryKo": "리야드에서 요격된 후티 미사일의 파편으로 여성 2명 사망 - 최신"
     },
     {
-      "headline": "Iraq puts nationwide security forces on highest alert after militia threat - Reuters",
-      "summary": "Iraq puts nationwide security forces on highest alert after militia threat Reuters",
+      "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
+      "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "datetime": 1798298476,
-      "headlineKo": "이라크, 민병대 위협 이후 전국 보안군에 최고 경보 발령 - 로이터 통신",
-      "summaryKo": "이라크, 민병대 위협 이후 전국 보안군에 최고 경보 발령 - 최신"
+      "datetime": 1798305063,
+      "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
+      "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
     },
     {
       "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798233609,
       "headlineKo": "에티오피아 국경 근처에서 수단군과 라이벌 RSF 전투 - 로이터",
       "summaryKo": "에티오피아 국경 근처에서 수단군과 라이벌 RSF 전투 - 최신"
-    },
-    {
-      "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-      "summary": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-      "datetime": 1798231769,
-      "headlineKo": "우크라이나 휴전으로 6세 다비드(Davyd)가 그의 첫 번째 큰 크리스마스 트리에 감탄하게 됐다 - 로이터 통신",
-      "summaryKo": "우크라이나 휴전으로 6세의 Davyd는 그의 첫 번째 큰 크리스마스 트리에 놀랐습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798308038.3966644,
+  "_news_last_success_at": 1798311858.2976928,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798308031.345104,
-  "_updated_label": "2026-12-27 03:01",
-  "_last_attempt_at": 1798308031.345104,
-  "_last_success_at": 1798308031.345104,
+  "_fetched_at": 1798311848.1432261,
+  "_updated_label": "2026-12-27 04:04",
+  "_last_attempt_at": 1798311848.1432261,
+  "_last_success_at": 1798311848.1432261,
   "_collection_status": "ok",
   "_collection_errors": []
 };
