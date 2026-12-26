@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+      "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+      "datetime": 1798299659,
+      "headlineKo": "리야드에서 요격된 후티 미사일의 파편으로 여성 2명 사망 - 로이터 통신",
+      "summaryKo": "리야드에서 요격된 후티 미사일의 파편으로 여성 2명 사망 - 최신"
+    },
+    {
+      "headline": "Iraq puts nationwide security forces on highest alert after militia threat - Reuters",
+      "summary": "Iraq puts nationwide security forces on highest alert after militia threat Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "datetime": 1798298476,
+      "headlineKo": "이라크, 민병대 위협 이후 전국 보안군에 최고 경보 발령 - 로이터 통신",
+      "summaryKo": "이라크, 민병대 위협 이후 전국 보안군에 최고 경보 발령 - 최신"
+    },
+    {
       "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
       "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
       "source": "Reuters",
@@ -253,15 +271,6 @@ const MARKET_DATA = {
       "datetime": 1798293969,
       "headlineKo": "이라크, 카타이브 헤즈볼라 위협 이후 보안군에 전국 최고 경보 발령 - 로이터 통신",
       "summaryKo": "이라크, 카타이브 헤즈볼라의 위협 이후 보안군에 전국 최고 경보 발령 - 로이터"
-    },
-    {
-      "headline": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad - Reuters",
-      "summary": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "datetime": 1798293086,
-      "headlineKo": "이라크 민병대, 미국 대사관 근처 주민들에게 떠나라고 경고, 바그다드 보안 강화 - 로이터 통신",
-      "summaryKo": "이라크 민병대, 미국 대사관 근처 주민들에게 떠나라고 경고, 바그다드 보안 강화 Reuters"
     },
     {
       "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798231769,
       "headlineKo": "우크라이나 휴전으로 6세 다비드(Davyd)가 그의 첫 번째 큰 크리스마스 트리에 감탄하게 됐다 - 로이터 통신",
       "summaryKo": "우크라이나 휴전으로 6세의 Davyd는 그의 첫 번째 큰 크리스마스 트리에 놀랐습니다."
-    },
-    {
-      "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
-      "summary": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-      "datetime": 1798229931,
-      "headlineKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터 통신이 전했다.",
-      "summaryKo": "예멘 정부군 소식통에 따르면 예멘 라스 이사(Ras Isa) 항구에서 선박이 공격을 받았다고 로이터통신이 전했다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798300384.9501224,
+  "_news_last_success_at": 1798304201.9856362,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798300375.6029785,
-  "_updated_label": "2026-12-27 00:53",
-  "_last_attempt_at": 1798300375.6029785,
-  "_last_success_at": 1798300375.6029785,
+  "_fetched_at": 1798304190.9878354,
+  "_updated_label": "2026-12-27 01:57",
+  "_last_attempt_at": 1798304190.9878354,
+  "_last_success_at": 1798304190.9878354,
   "_collection_status": "ok",
   "_collection_errors": []
 };
