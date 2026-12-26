@@ -237,13 +237,22 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Israeli military says it struck senior Hezbollah member - Reuters",
-      "summary": "Israeli military says it struck senior Hezbollah member Reuters",
+      "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
+      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+      "datetime": 1798319145,
+      "headlineKo": "헤즈볼라, 베이루트 공항 밖에서 가장 긴 연좌농성을 벌여 항공편 취소 - Reuters",
+      "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 항공편을 취소했습니다."
+    },
+    {
+      "headline": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
+      "summary": "Israeli military says it struck Hezbollah's chief of staff Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "datetime": 1798316353,
-      "headlineKo": "이스라엘군, 헤즈볼라 고위 간부 공격했다고 밝혔다 - 로이터 통신",
-      "summaryKo": "이스라엘군, 헤즈볼라 고위 회원을 공격했다고 밝혔습니다 - 최신"
+      "datetime": 1798318791,
+      "headlineKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 로이터 통신",
+      "summaryKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 최신"
     },
     {
       "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1798314100,
       "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
       "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
-    },
-    {
-      "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
-      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-      "datetime": 1798305405,
-      "headlineKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 여행자의 접근을 방해했습니다. - Reuters",
-      "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 여행자의 접근을 방해했습니다."
     },
     {
       "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798320099.3972032,
+  "_news_last_success_at": 1798324082.8580554,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798320090.9256387,
-  "_updated_label": "2026-12-27 06:22",
-  "_last_attempt_at": 1798320090.9256387,
-  "_last_success_at": 1798320090.9256387,
+  "_fetched_at": 1798324072.6049817,
+  "_updated_label": "2026-12-27 07:28",
+  "_last_attempt_at": 1798324072.6049817,
+  "_last_success_at": 1798324072.6049817,
   "_collection_status": "ok",
   "_collection_errors": []
 };
