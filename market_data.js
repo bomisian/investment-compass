@@ -241,7 +241,7 @@ const MARKET_DATA = {
       "summary": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "datetime": 1798289884,
+      "datetime": 1798293086,
       "headlineKo": "이라크 민병대, 미국 대사관 근처 주민들에게 떠나라고 경고, 바그다드 보안 강화 - 로이터 통신",
       "summaryKo": "이라크 민병대, 미국 대사관 근처 주민들에게 떠나라고 경고, 바그다드 보안 강화 Reuters"
     },
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798292593.5646799,
+  "_news_last_success_at": 1798296406.5560212,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798292582.9206533,
-  "_updated_label": "2026-12-26 22:43",
-  "_last_attempt_at": 1798292582.9206533,
-  "_last_success_at": 1798292582.9206533,
+  "_fetched_at": 1798296399.4157772,
+  "_updated_label": "2026-12-26 23:47",
+  "_last_attempt_at": 1798296399.4157772,
+  "_last_success_at": 1798296399.4157772,
   "_collection_status": "ok",
   "_collection_errors": []
 };
