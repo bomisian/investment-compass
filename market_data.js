@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
+      "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
+      "datetime": 1798284915,
+      "headlineKo": "사막의 하늘에서 걸프만 구매자까지, 리비아의 매는 힘든 노동자들에게 생명줄을 제공합니다 - 로이터 통신",
+      "summaryKo": "사막의 하늘에서 걸프만 구매자까지, 리비아의 매는 힘든 노동자들에게 생명줄을 제공합니다 - 최신"
+    },
+    {
+      "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+      "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "datetime": 1798275892,
+      "headlineKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 발표 - 로이터 통신",
+      "summaryKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 로이터 통신"
+    },
+    {
       "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
       "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798209909,
       "headlineKo": "방글라데시 축출된 셰이크 하시나 총리, 사형 선고에도 불구하고 귀국 계획 - 로이터",
       "summaryKo": "축출된 방글라데시 총리 셰이크 하시나, 사형 선고에도 불구하고 귀국할 계획 - 최신"
-    },
-    {
-      "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
-      "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
-      "datetime": 1798209096,
-      "headlineKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? - 로이터",
-      "summaryKo": "셰이크 하시나의 방글라데시 귀국 계획이 논란의 여지가 있는 이유는 무엇입니까? 로이터"
-    },
-    {
-      "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
-      "summary": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
-      "datetime": 1798206103,
-      "headlineKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - Reuters",
-      "summaryKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798284535.4300861,
+  "_news_last_success_at": 1798288325.156543,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798284528.1807246,
-  "_updated_label": "2026-12-26 20:29",
-  "_last_attempt_at": 1798284528.1807246,
-  "_last_success_at": 1798284528.1807246,
+  "_fetched_at": 1798288315.680475,
+  "_updated_label": "2026-12-26 21:32",
+  "_last_attempt_at": 1798288315.680475,
+  "_last_success_at": 1798288315.680475,
   "_collection_status": "ok",
   "_collection_errors": []
 };
