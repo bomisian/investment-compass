@@ -345,18 +345,16 @@ const MARKET_DATA = {
       "summaryKo": "러시아 정부는 석유 공장의 새로운 장비가 연료 공급을 늘릴 것이라고 말했습니다 - 최신"
     }
   ],
-  "_news_collection_status": "empty_kept_previous",
-  "_news_last_success_at": 1798265053.8703501,
+  "_news_collection_status": "ok",
+  "_news_last_success_at": 1798273110.4855607,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798269301.5754724,
-  "_updated_label": "2026-12-26 16:15",
-  "_last_attempt_at": 1798269301.5754724,
-  "_last_success_at": 1798265046.847078,
-  "_collection_status": "partial",
-  "_collection_errors": [
-    "시장 헤드라인(0건, 이전 유지)"
-  ]
+  "_fetched_at": 1798273102.9398277,
+  "_updated_label": "2026-12-26 17:18",
+  "_last_attempt_at": 1798273102.9398277,
+  "_last_success_at": 1798273102.9398277,
+  "_collection_status": "ok",
+  "_collection_errors": []
 };
