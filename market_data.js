@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Israel central bank chief to step down nearly two years early - Reuters",
+      "summary": "Israel central bank chief to step down nearly two years early Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "datetime": 1798399912,
+      "headlineKo": "이스라엘 중앙은행 총재, 거의 2년 일찍 사임 - Reuters",
+      "summaryKo": "이스라엘 중앙은행 총재, 약 2년 일찍 사임 - 중앙일보"
+    },
+    {
       "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
       "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
       "source": "Reuters",
@@ -244,15 +253,6 @@ const MARKET_DATA = {
       "datetime": 1798391841,
       "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
       "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
-    },
-    {
-      "headline": "Israel's central bank governor to step down early in March after eight years - Reuters",
-      "summary": "Israel's central bank governor to step down early in March after eight years Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-      "datetime": 1798389943,
-      "headlineKo": "이스라엘 중앙은행 총재, 8년 만에 3월 초 사임 - 로이터",
-      "summaryKo": "이스라엘 중앙은행 총재, 8년 만에 3월 초 사임 - 로이터"
     },
     {
       "headline": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
@@ -300,6 +300,15 @@ const MARKET_DATA = {
       "summaryKo": "슬로바키아 총리 피코가 푸틴 대통령과 회담을 위해 모스크바로 향한다고 야당 지도자가 로이터 통신을 통해 밝혔습니다."
     },
     {
+      "headline": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters",
+      "summary": "Japan's SMFG plans to buy India's Yes Bank, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+      "datetime": 1798381085,
+      "headlineKo": "일본 SMFG가 인도 예스뱅크(Yes Bank)를 인수할 계획이라고 소식통이 전했습니다.",
+      "summaryKo": "일본 SMFG가 인도 예스뱅크(Yes Bank)를 인수할 계획이라고 소식통이 전했다."
+    },
+    {
       "headline": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
       "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798378406,
       "headlineKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 로이터 통신",
       "summaryKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 최신"
-    },
-    {
-      "headline": "Four killed in Nepal helicopter crash - Reuters",
-      "summary": "Four killed in Nepal helicopter crash Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
-      "datetime": 1798377177,
-      "headlineKo": "네팔 헬리콥터 추락사고로 4명 사망 - 로이터통신",
-      "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798398953.473934,
+  "_news_last_success_at": 1798403257.3180385,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798398945.0216877,
-  "_updated_label": "2026-12-28 04:16",
-  "_last_attempt_at": 1798398945.0216877,
-  "_last_success_at": 1798398945.0216877,
+  "_fetched_at": 1798403246.3166227,
+  "_updated_label": "2026-12-28 05:28",
+  "_last_attempt_at": 1798403246.3166227,
+  "_last_success_at": 1798403246.3166227,
   "_collection_status": "ok",
   "_collection_errors": []
 };
