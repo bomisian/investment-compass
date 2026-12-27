@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
+      "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+      "datetime": 1798391841,
+      "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
+      "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
+    },
+    {
       "headline": "Israel's central bank governor to step down early in March after eight years - Reuters",
       "summary": "Israel's central bank governor to step down early in March after eight years Reuters",
       "source": "Reuters",
@@ -262,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1798388828,
       "headlineKo": "이스라엘, 헤즈볼라 군 사령관 살해 후 레바논 동부에 공습 개시 - 로이터 통신",
       "summaryKo": "이스라엘, 헤즈볼라 사령관 살해 후 레바논 동부에 공습 개시 - 최신"
+    },
+    {
+      "headline": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
+      "summary": "Haiti omits former president from candidate list for 2027 presidential election Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
+      "datetime": 1798387378,
+      "headlineKo": "아이티, 2027년 대선 후보 명단에서 전 대통령 제외 - 로이터",
+      "summaryKo": "아이티, 2027년 대선 후보 명단에서 전 대통령 제외 - 최신"
     },
     {
       "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798377177,
       "headlineKo": "네팔 헬리콥터 추락사고로 4명 사망 - 로이터통신",
       "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
-    },
-    {
-      "headline": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
-      "summary": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
-      "datetime": 1798377082,
-      "headlineKo": "유조선 공격, 사우디-후티 반군, 이란 위험으로 대부분의 걸프 시장 하락 - Reuters",
-      "summaryKo": "유조선 공격, 사우디-후티 반군, 이란 위험으로 인해 대부분의 걸프 시장은 하락 - Reuters"
-    },
-    {
-      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
-      "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-      "datetime": 1798376983,
-      "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
-      "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798395128.2296438,
+  "_news_last_success_at": 1798398953.473934,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798395119.8775337,
-  "_updated_label": "2026-12-28 03:12",
-  "_last_attempt_at": 1798395119.8775337,
-  "_last_success_at": 1798395119.8775337,
+  "_fetched_at": 1798398945.0216877,
+  "_updated_label": "2026-12-28 04:16",
+  "_last_attempt_at": 1798398945.0216877,
+  "_last_success_at": 1798398945.0216877,
   "_collection_status": "ok",
   "_collection_errors": []
 };
