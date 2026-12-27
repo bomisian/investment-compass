@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 80.93000030517578,
+      "current": 80.62999725341797,
       "prevClose": 81.29000091552734,
-      "changeAbs": -0.3600006103515625,
-      "changePct": -0.4428596460783139,
-      "pctRank": 60.22275258552108,
+      "changeAbs": -0.660003662109375,
+      "changePct": -0.8119124796113841,
+      "pctRank": 59.26809864757359,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -28.348824708458498,
-      "ma20": 81.72950019836426,
-      "ma60": 88.90216687520345,
-      "chg1m": -1.1200027465820312,
-      "chg3m": -11.480003356933594,
-      "chg1mPct": -1.3650246251368503,
-      "chg3mPct": -12.4229010951124,
+      "drawdown1y": -28.614431667168994,
+      "ma20": 81.71450004577636,
+      "ma60": 88.89716682434081,
+      "chg1m": -1.4200057983398438,
+      "chg3m": -11.780006408691406,
+      "chg1mPct": -1.7306590439053273,
+      "chg3mPct": -12.747544575113496,
       "lastDate": "2026-12-24",
       "bars": 1257,
       "symbol": "CL=F",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3646.699951171875,
+      "current": 3651.5,
       "prevClose": 3618.60009765625,
-      "changeAbs": 28.099853515625,
-      "changePct": 0.776539345528265,
-      "pctRank": 74.56279809220986,
+      "changeAbs": 32.89990234375,
+      "changePct": 0.9091886767222249,
+      "pctRank": 74.6422893481717,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -31.43238533896593,
-      "ma20": 3701.3750244140624,
-      "ma60": 3903.169991048177,
-      "chg1m": 84.800048828125,
-      "chg3m": -674.500244140625,
-      "chg1mPct": 2.3807532820427126,
-      "chg3mPct": -15.60909501189742,
+      "drawdown1y": -31.34213171162945,
+      "ma20": 3701.615026855469,
+      "ma60": 3903.249991861979,
+      "chg1m": 89.60009765625,
+      "chg3m": -669.7001953125,
+      "chg1mPct": 2.5155141950309337,
+      "chg3mPct": -15.498013631466772,
       "lastDate": "2026-12-24",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,6 +237,60 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
+      "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
+      "datetime": 1798380901,
+      "headlineKo": "저는 1,000명이 넘는 아이들과 함께 일했습니다. 자녀가 긴장할 때 도움을 주는 가장 좋은 방법 – 모든 연령대",
+      "summaryKo": "아동 생활 전문가이자 치료사인 켈시 모라(Kelsey Mora)는 부모가 아이들이 초조함을 인식하고 지지받는 느낌을 받으며 대처 방법을 배우도록 다시마를 만들 수 있다고 말합니다. 그녀의 연령별 조언은 다음과 같습니다."
+    },
+    {
+      "headline": "Brazil retirement home fire kills at least 14 on Christmas Day - Reuters",
+      "summary": "Brazil retirement home fire kills at least 14 on Christmas Day Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+      "datetime": 1798380011,
+      "headlineKo": "브라질 은퇴자택 화재, 크리스마스 당일 최소 14명 사망 - 로이터 통신",
+      "summaryKo": "브라질 요양원 화재, 크리스마스 당일 최소 14명 사망 - 최신"
+    },
+    {
+      "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "datetime": 1798378926,
+      "headlineKo": "이란의 핵활동은 '이전보다 강력하다'고 원자력에너지국장이 밝혔습니다.",
+      "summaryKo": "이란 원자력기구(Atomic Energy Organization)의 수장은 이란이 국제 사찰단을 허용할 계획이 없다고 말했습니다."
+    },
+    {
+      "headline": "Israel's central bank governor Amir Yaron announces his resignation - Reuters",
+      "summary": "Israel's central bank governor Amir Yaron announces his resignation Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "datetime": 1798378897,
+      "headlineKo": "이스라엘 중앙은행 총재 아미르 야론, 사임 발표 - 로이터",
+      "summaryKo": "이스라엘 중앙은행 총재 아미르 야론이 사임을 발표했습니다."
+    },
+    {
+      "headline": "China completes US trade barrier probes, holds back findings - Reuters",
+      "summary": "China completes US trade barrier probes, holds back findings Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+      "datetime": 1798378406,
+      "headlineKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 로이터 통신",
+      "summaryKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 최신"
+    },
+    {
+      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "datetime": 1798377468,
+      "headlineKo": "이스라엘, 헤즈볼라 군 사령관 살해 후 레바논 동부에 공습 개시 - 로이터 통신",
+      "summaryKo": "이스라엘, 헤즈볼라 사령관 살해 후 레바논 동부에 공습 개시 - 최신"
+    },
+    {
       "headline": "Four killed in Nepal helicopter crash - Reuters",
       "summary": "Four killed in Nepal helicopter crash Reuters",
       "source": "Reuters",
@@ -244,6 +298,15 @@ const MARKET_DATA = {
       "datetime": 1798377177,
       "headlineKo": "네팔 헬리콥터 추락사고로 4명 사망 - 로이터통신",
       "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
+    },
+    {
+      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
+      "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+      "datetime": 1798376983,
+      "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
+      "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
     },
     {
       "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
@@ -255,22 +318,13 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘군, 헤즈볼라 헤즈볼라 사령관 살해 후 베카 공격 예정 - 로이터통신"
     },
     {
-      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
+      "headline": "Iraq appoints new navy and air defence commanders amid heightened security alert - Reuters",
+      "summary": "Iraq appoints new navy and air defence commanders amid heightened security alert Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-      "datetime": 1798374945,
-      "headlineKo": "이스라엘, 헤즈볼라 군 사령관 살해 후 레바논 동부에 공습 개시 - 로이터 통신",
-      "summaryKo": "이스라엘, 헤즈볼라 사령관 살해 후 레바논 동부에 공습 개시 - 최신"
-    },
-    {
-      "headline": "China completes US trade barrier probes, holds back findings - Reuters",
-      "summary": "China completes US trade barrier probes, holds back findings Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-      "datetime": 1798372407,
-      "headlineKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 로이터 통신",
-      "summaryKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+      "datetime": 1798374609,
+      "headlineKo": "이라크, 보안 경보 강화 속에 새로운 해군 및 방공 사령관 임명 - 로이터 통신",
+      "summaryKo": "이라크, 보안 경보 강화 속에 새로운 해군 및 방공 사령관 임명 - 최신"
     },
     {
       "headline": "Iran prioritises military spending as war squeezes finances - Reuters",
@@ -289,72 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798364961,
       "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
       "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
-    },
-    {
-      "headline": "Israeli shelling damages water pumping station in southern Syria - Reuters",
-      "summary": "Israeli shelling damages water pumping station in southern Syria Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
-      "datetime": 1798364539,
-      "headlineKo": "이스라엘, 시리아 남부 양수장 피해 - 로이터 통신",
-      "summaryKo": "이스라엘의 포격으로 시리아 남부의 양수장 손상 - ​​최신"
-    },
-    {
-      "headline": "Congo Ebola cases top 14,000, government data show - Reuters",
-      "summary": "Congo Ebola cases top 14,000, government data show Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
-      "datetime": 1798360635,
-      "headlineKo": "콩고 에볼라 사례 상위 14,000명, 정부 데이터 표시 - Reuters",
-      "summaryKo": "콩고 에볼라 사례 상위 14,000명, 정부 데이터 표시 로이터"
-    },
-    {
-      "headline": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
-      "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
-      "datetime": 1798356432,
-      "headlineKo": "러시아, 우크라이나 오데사 근처에서 화물선을 공격했다고 밝혔습니다 - 로이터 통신",
-      "summaryKo": "러시아, 우크라이나 오데사 근처 화물선 공격했다고 밝혔습니다."
-    },
-    {
-      "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
-      "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-      "datetime": 1798332153,
-      "headlineKo": "SK하이닉스, 삼성 경쟁 심화로 HBM4E 칩 생산 시작 - 로이터",
-      "summaryKo": "SK하이닉스, 삼성 경쟁 심화로 HBM4E 칩 생산 시작 로이터"
-    },
-    {
-      "headline": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
-      "summary": "Chilean court orders extension of shutdown at Anglo American's copper mine Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
-      "datetime": 1798331977,
-      "headlineKo": "칠레 법원, 앵글로 아메리칸 구리 광산 폐쇄 연장 명령 - 로이터 통신",
-      "summaryKo": "칠레 법원, 앵글로 아메리칸 구리 광산 폐쇄 연장 명령 - 최신"
-    },
-    {
-      "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
-      "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "datetime": 1798329458,
-      "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
-      "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798378930.1827402,
+  "_news_last_success_at": 1798383245.7613225,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798378921.0728295,
-  "_updated_label": "2026-12-27 22:42",
-  "_last_attempt_at": 1798378921.0728295,
-  "_last_success_at": 1798378921.0728295,
+  "_fetched_at": 1798383228.8201873,
+  "_updated_label": "2026-12-27 23:54",
+  "_last_attempt_at": 1798383228.8201873,
+  "_last_success_at": 1798383228.8201873,
   "_collection_status": "ok",
   "_collection_errors": []
 };
