@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798357687.9299638,
+  "generatedAt": 1798359662.9134922,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798225660,
       "signal": "우호적 변화",
       "netScore": 3.14,
@@ -157,7 +157,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798304643,
       "signal": "중립·확인 대기",
       "netScore": 1.95,
@@ -379,7 +379,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798299520,
       "signal": "우호적 변화",
       "netScore": 6.54,
@@ -597,7 +597,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798299520,
       "signal": "중립·확인 대기",
       "netScore": -1.34,
@@ -735,7 +735,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798305602,
       "signal": "주의 강화",
       "netScore": -4.9,
@@ -862,7 +862,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798252207,
       "signal": "중립·확인 대기",
       "netScore": 1.46,
@@ -999,25 +999,25 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1798357687.9299638,
-      "dataAsOf": 1798336340,
-      "signal": "주의 강화",
-      "netScore": -2.16,
-      "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
+      "updatedAt": 1798359662.9134922,
+      "dataAsOf": 1798218558,
+      "signal": "중립·확인 대기",
+      "netScore": -0.98,
+      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 1.4,
+          "score": 1.22,
           "level": "우호적"
         },
         "growth": {
           "label": "성장성",
-          "score": 1.92,
+          "score": 2.1,
           "level": "우호적"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -2.62,
+          "score": -2.1,
           "level": "주의"
         },
         "customerConcentration": {
@@ -1032,12 +1032,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -2.27,
+          "score": -1.75,
           "level": "주의"
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -1.57,
+          "score": -1.22,
           "level": "주의"
         },
         "insiderSignal": {
@@ -1047,21 +1047,6 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
-        {
-          "eventId": "bbea491aa48cea681f61",
-          "headline": "Micron의 \"훌륭한 수익\"은 AI 지출 \"조사\"로 인해 보상을 받지 못했습니다. Oracle의 24% Week에서는 메모리가 진짜 걱정거리라고 밝혔습니다.",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1798336340,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=ca1ae16cfe8e0465550ca8d3b05ddbbbe94c2967d5b8719ffba33b4ab21ca1c1",
-          "factorChanges": {
-            "growth": -1,
-            "valuationBurden": -1,
-            "businessRisk": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
-        },
         {
           "eventId": "02a5122021e362847ec8",
           "headline": "Michael Burry가 '실패할 수 있다' 경고를 발표하는 동안 Oracle은 올해 38% 하락했습니다. ORCL 주식을 150달러로 되돌리려면 무엇이 필요합니까?",
@@ -1088,7 +1073,7 @@ const EVENT_ANALYSIS_DATA = {
             "longTermCompetitiveness": 1,
             "shortTermMomentum": 1
           },
-          "reason": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인"
+          "reason": "회사 실적과의 연결고리 확인"
         },
         {
           "eventId": "9154f2abee1de2388e51",
@@ -1148,12 +1133,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 7,
+      "unverifiedEvidenceCount": 6,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798044660,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -1221,7 +1206,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798293306,
       "signal": "중립·확인 대기",
       "netScore": -0.69,
@@ -1345,7 +1330,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798348802,
       "signal": "우호적 변화",
       "netScore": 2.43,
@@ -1568,7 +1553,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798339620,
       "signal": "우호적 변화",
       "netScore": 6.01,
@@ -1781,7 +1766,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798318202,
       "signal": "주의 강화",
       "netScore": -3.37,
@@ -1999,7 +1984,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798147202,
       "signal": "주의 강화",
       "netScore": -2.24,
@@ -2124,7 +2109,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798300658,
       "signal": "주의 강화",
       "netScore": -2.31,
@@ -2193,7 +2178,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798295161,
       "signal": "중립·확인 대기",
       "netScore": 1.89,
@@ -2303,7 +2288,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798139868,
       "signal": "주의 강화",
       "netScore": -2.73,
@@ -2428,7 +2413,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -2482,7 +2467,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798106988,
       "signal": "중립·확인 대기",
       "netScore": 0.14,
@@ -2565,7 +2550,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -2619,7 +2604,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798336340,
       "signal": "주의 강화",
       "netScore": -5.45,
@@ -2717,7 +2702,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798052752,
       "signal": "중립·확인 대기",
       "netScore": -1.88,
@@ -2786,10 +2771,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798339620,
       "signal": "우호적 변화",
-      "netScore": 5.72,
+      "netScore": 5.3,
       "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -2804,7 +2789,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -3.15,
+          "score": -3.67,
           "level": "주의"
         },
         "customerConcentration": {
@@ -2846,6 +2831,21 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "AI 서버 메모리 수요와 가격 강세"
+        },
+        {
+          "eventId": "bbea491aa48cea681f61",
+          "headline": "Micron의 \"훌륭한 수익\"은 AI 지출 \"조사\"로 인해 보상을 받지 못했습니다. Oracle의 24% Week에서는 메모리가 진짜 걱정거리라고 밝혔습니다.",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798336340,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=ca1ae16cfe8e0465550ca8d3b05ddbbbe94c2967d5b8719ffba33b4ab21ca1c1",
+          "factorChanges": {
+            "growth": -1,
+            "valuationBurden": -1,
+            "businessRisk": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
         },
         {
           "eventId": "054cbbe0c4df6b85a698",
@@ -2982,28 +2982,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
-          "eventId": "bed3bd9bf26a70684e4a",
-          "headline": "SpaceX가 Nvidia로부터 2,500억 달러 상당의 인공지능(AI) 칩을 구매한 것으로 알려졌습니다. 내가 거래를 좋아하지 않는 이유는 다음과 같습니다.",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1798208402,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=57b9dfd13a97386cab3e3436b7cae0972e3ebe25fa804c648b537abfc17110fe",
-          "factorChanges": {
-            "growth": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "AI 서버 메모리 수요와 가격 강세"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 43,
+      "unverifiedEvidenceCount": 44,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798307427,
       "signal": "우호적 변화",
       "netScore": 5.8,
@@ -3213,7 +3200,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798205230,
       "signal": "중립·확인 대기",
       "netScore": -0.98,
@@ -3324,7 +3311,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798067401,
       "signal": "중립·확인 대기",
       "netScore": -0.56,
@@ -3406,7 +3393,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798047604,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -3475,7 +3462,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798192165,
       "signal": "우호적 변화",
       "netScore": 4.2,
@@ -3558,7 +3545,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798226402,
       "signal": "주의 강화",
       "netScore": -2.52,
@@ -3641,7 +3628,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798128038,
       "signal": "우호적 변화",
       "netScore": 2.09,
@@ -3710,7 +3697,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798114647,
       "signal": "우호적 변화",
       "netScore": 3.49,
@@ -3793,7 +3780,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798050033,
       "signal": "주의 강화",
       "netScore": -2.31,
@@ -3862,7 +3849,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798047585,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -3930,7 +3917,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3984,7 +3971,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4038,7 +4025,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4092,7 +4079,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798304643,
       "signal": "주의 강화",
       "netScore": -3.57,
@@ -4175,7 +4162,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4229,7 +4216,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798049818,
       "signal": "중립·확인 대기",
       "netScore": 0.7,
@@ -4297,7 +4284,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1798357687.9299638,
+      "updatedAt": 1798359662.9134922,
       "dataAsOf": 1798068841,
       "signal": "우호적 변화",
       "netScore": 2.8,
