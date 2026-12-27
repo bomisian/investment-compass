@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah - Reuters",
+      "summary": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "datetime": 1798365220,
+      "headlineKo": "이스라엘, 헤즈볼라에 대한 공격 확대로 레바논 동부에 공습 개시 - 로이터 통신",
+      "summaryKo": "이스라엘, 헤즈볼라에 대한 공격 확대로 레바논 동부에 공습 시작 Reuters"
+    },
+    {
       "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
       "summary": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
       "source": "Reuters",
@@ -250,7 +259,7 @@ const MARKET_DATA = {
       "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "datetime": 1798356870,
+      "datetime": 1798364961,
       "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
       "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
     },
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798323013,
       "headlineKo": "축구-알-힐랄 감독 인차기, 알-나스르 더비를 앞두고 응급 수술을 받다 - 로이터",
       "summaryKo": "축구-알-힐랄 감독 인차기, 알-나스르 더비를 앞두고 응급 수술을 받다 - 로이터"
-    },
-    {
-      "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
-      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-      "datetime": 1798321651,
-      "headlineKo": "헤즈볼라, 베이루트 공항 밖에서 가장 긴 연좌농성을 벌여 항공편 취소 - Reuters",
-      "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 항공편을 취소했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798367368.2522588,
+  "_news_last_success_at": 1798371232.712517,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798367356.353365,
-  "_updated_label": "2026-12-27 19:29",
-  "_last_attempt_at": 1798367356.353365,
-  "_last_success_at": 1798367356.353365,
+  "_fetched_at": 1798371223.8601375,
+  "_updated_label": "2026-12-27 20:34",
+  "_last_attempt_at": 1798371223.8601375,
+  "_last_success_at": 1798371223.8601375,
   "_collection_status": "ok",
   "_collection_errors": []
 };
