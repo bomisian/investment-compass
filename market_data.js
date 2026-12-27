@@ -237,6 +237,42 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+      "summary": "US asked Iran for direct talks, says senior Iranian official Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "datetime": 1798405063,
+      "headlineKo": "미국이 이란에 직접 대화를 요청했다고 이란 고위 관리가 밝혔습니다.",
+      "summaryKo": "미국이 이란에 직접 대화를 요청했다고 이란 고위 관리가 밝혔습니다."
+    },
+    {
+      "headline": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
+      "summary": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+      "datetime": 1798404974,
+      "headlineKo": "후티 반군 TV는 사우디의 예멘 공습으로 최소 18명이 사망했다고 보도했습니다.",
+      "summaryKo": "사우디가 예멘에서 공습을 가해 최소 18명이 사망했다고 후티 반군 TV가 로이터 통신을 통해 보도했습니다."
+    },
+    {
+      "headline": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+      "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+      "datetime": 1798403974,
+      "headlineKo": "미국 민주당과 일부 공화당 의원, 트럼프의 쿠바 공격 경고 - 로이터",
+      "summaryKo": "미국 민주당과 일부 공화당원, 트럼프의 쿠바 공격에 경고 - 로이터"
+    },
+    {
+      "headline": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
+      "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+      "datetime": 1798402724,
+      "headlineKo": "세르비아의 사이치치, 대선 투표에서 승리할 듯 - 로이터 통신",
+      "summaryKo": "세르비아의 사이치치, 대통령 투표 조사 기관에서 승리할 예정 Reuters"
+    },
+    {
       "headline": "Israel central bank chief to step down nearly two years early - Reuters",
       "summary": "Israel central bank chief to step down nearly two years early Reuters",
       "source": "Reuters",
@@ -246,6 +282,15 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘 중앙은행 총재, 약 2년 일찍 사임 - 중앙일보"
     },
     {
+      "headline": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say - Reuters",
+      "summary": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDVhZlFMeWwzZ3MxOC1pUE9mcnQzV1lkWWsxVUJXVGI5X2xuVjRaQ2EyWWtxaXFWYU5oTktmMUN0VGJVNjlNTDlORFdtd2tYZzJNUklrcVc5OVZzRHpFUWJsNjVRTnNVUlhIR28xSXVTb19kWVBrQVQwX3VtdVBzaE9Yd1hYWnBlbmtGWnJ2NmtGYlBCbHFZVTlqSm5wZFFTNXpmSkkzbzVMZ21veF9maWhzWXlLZG5WRHZ6cFZJdzM3SE04cjhveS1RSEVPWVVuOXc?oc=5",
+      "datetime": 1798392223,
+      "headlineKo": "폭발물을 실은 드론이 이라크의 이란 쿠르드 반군 캠프를 강타했다고 소식통이 전했습니다.",
+      "summaryKo": "폭발물을 실은 드론이 이라크의 이란 쿠르드 반군 캠프를 강타했다고 소식통이 로이터에 말했습니다."
+    },
+    {
       "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
       "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
       "source": "Reuters",
@@ -253,15 +298,6 @@ const MARKET_DATA = {
       "datetime": 1798391841,
       "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
       "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
-    },
-    {
-      "headline": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
-      "summary": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-      "datetime": 1798389188,
-      "headlineKo": "후티 반군 TV는 사우디의 예멘 공습으로 11명이 사망했다고 보도했습니다.",
-      "summaryKo": "예멘에서 사우디 공습으로 11명이 사망했다고 후티 반군 TV가 보도했습니다."
     },
     {
       "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798381085,
       "headlineKo": "일본 SMFG가 인도 예스뱅크(Yes Bank)를 인수할 계획이라고 소식통이 전했습니다.",
       "summaryKo": "일본 SMFG가 인도 예스뱅크(Yes Bank)를 인수할 계획이라고 소식통이 전했다."
-    },
-    {
-      "headline": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-      "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-      "datetime": 1798380901,
-      "headlineKo": "저는 1,000명이 넘는 아이들과 함께 일했습니다. 자녀가 긴장할 때 도움을 주는 가장 좋은 방법 – 모든 연령대",
-      "summaryKo": "아동 생활 전문가이자 치료사인 켈시 모라(Kelsey Mora)는 부모가 아이들이 초조함을 인식하고 지지받는 느낌을 받으며 대처 방법을 배우도록 다시마를 만들 수 있다고 말합니다. 그녀의 연령별 조언은 다음과 같습니다."
-    },
-    {
-      "headline": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
-      "summary": "Iran says it will continue nuclear activities 'stronger than before' Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
-      "datetime": 1798380581,
-      "headlineKo": "이란 \"이전보다 더 강력하게 핵활동 계속할 것\" - 로이터",
-      "summaryKo": "이란 \"이전보다 더 강력하게 핵 활동 계속할 것\" - 로이터"
-    },
-    {
-      "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "datetime": 1798378926,
-      "headlineKo": "이란의 핵활동은 '이전보다 강력하다'고 원자력에너지국장이 밝혔습니다.",
-      "summaryKo": "이란 원자력기구(Atomic Energy Organization)의 수장은 이란이 국제 사찰단을 허용할 계획이 없다고 말했습니다."
-    },
-    {
-      "headline": "China completes US trade barrier probes, holds back findings - Reuters",
-      "summary": "China completes US trade barrier probes, holds back findings Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-      "datetime": 1798378406,
-      "headlineKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 로이터 통신",
-      "summaryKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798403257.3180385,
+  "_news_last_success_at": 1798407184.3191092,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798403246.3166227,
-  "_updated_label": "2026-12-28 05:28",
-  "_last_attempt_at": 1798403246.3166227,
-  "_last_success_at": 1798403246.3166227,
+  "_fetched_at": 1798407169.1912994,
+  "_updated_label": "2026-12-28 06:33",
+  "_last_attempt_at": 1798407169.1912994,
+  "_last_success_at": 1798407169.1912994,
   "_collection_status": "ok",
   "_collection_errors": []
 };
