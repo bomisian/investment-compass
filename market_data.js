@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Three children, one woman killed in Florida mass stabbing - Reuters",
+      "summary": "Three children, one woman killed in Florida mass stabbing Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
+      "datetime": 1798324222,
+      "headlineKo": "플로리다에서 집단 칼부림으로 어린이 3명, 여성 1명 사망 - 로이터 통신",
+      "summaryKo": "플로리다에서 대량 칼부림으로 어린이 3명, 여성 1명 사망 - 로이터통신"
+    },
+    {
       "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
       "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798261313,
       "headlineKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 유출 - 로이터 통신",
       "summaryKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 노출 - 로이터"
-    },
-    {
-      "headline": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
-      "summary": "Myanmar's military-backed leader to visit China ahead of peace conference Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
-      "datetime": 1798250698,
-      "headlineKo": "군부 지원을 받는 미얀마 지도자, 평화 회담에 앞서 중국 방문 - 로이터",
-      "summaryKo": "군부 지원을 받는 미얀마 지도자, 평화 회담에 앞서 중국 방문 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798327915.204889,
+  "_news_last_success_at": 1798331774.7128878,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798327898.6046062,
-  "_updated_label": "2026-12-27 08:32",
-  "_last_attempt_at": 1798327898.6046062,
-  "_last_success_at": 1798327898.6046062,
+  "_fetched_at": 1798331764.990756,
+  "_updated_label": "2026-12-27 09:36",
+  "_last_attempt_at": 1798331764.990756,
+  "_last_success_at": 1798331764.990756,
   "_collection_status": "ok",
   "_collection_errors": []
 };
