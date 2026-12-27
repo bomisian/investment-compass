@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-28T06:15:43+09:00",
+  "generatedAt": "2026-12-28T07:35:42+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-28 06:01",
+      "detail": "2026-12-28 07:06",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 14분 전부터)",
+      "detail": "대기 중(다음 주기, 29분 전부터)",
       "kind": "system"
     },
     {
@@ -48,7 +48,7 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-28 06:00 생성 → 거래일 2026-12-24 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-28 07:05 생성 → 거래일 2026-12-24 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
@@ -144,7 +144,7 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "sec_ttm_autoverify",
-      "status": "green",
+      "status": "yellow",
       "label": "마지막 SEC 대조(분기 EPS)",
       "detail": "이번 시도 2026-12-25 06:21 · 새로 검증 30 · 직전 값 유지 0(가장 오래된 검증 2026-12-25) · 실패 0",
       "kind": "data"
@@ -181,14 +181,14 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/28 06:15)",
+      "detail": "정상(마지막 성공 12/28 07:35)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 157.4GB / 전체 465GB",
+      "detail": "D:\\ 여유 157.3GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-28 05:58 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-28 07:04 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]

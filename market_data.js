@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+      "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+      "datetime": 1798409383,
+      "headlineKo": "미국 민주당과 일부 공화당 의원, 트럼프의 쿠바 공격 경고 - 로이터",
+      "summaryKo": "미국 민주당과 일부 공화당원, 트럼프의 쿠바 공격에 경고 - 로이터"
+    },
+    {
+      "headline": "Trump says he will let export-control bill become law without his signature - Reuters",
+      "summary": "Trump says he will let export-control bill become law without his signature Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "datetime": 1798408461,
+      "headlineKo": "트럼프 \"수출통제법안 서명 없이 입법화할 것\" - 로이터",
+      "summaryKo": "트럼프는 자신의 서명 없이 수출 통제 법안을 법으로 만들 것이라고 말했습니다 - 최신"
+    },
+    {
+      "headline": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her - Reuters",
+      "summary": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+      "datetime": 1798406939,
+      "headlineKo": "인도의 서벵골은 셰이크 하시나에 대한 안전을 약속했고, 방글라데시는 그녀를 체포하겠다고 맹세했습니다.",
+      "summaryKo": "인도의 서 벵골은 셰이크 하시나에 대한 보안을 약속했고 방글라데시는 그녀를 체포하겠다고 맹세했습니다."
+    },
+    {
       "headline": "US asked Iran for direct talks, says senior Iranian official - Reuters",
       "summary": "US asked Iran for direct talks, says senior Iranian official Reuters",
       "source": "Reuters",
@@ -255,15 +282,6 @@ const MARKET_DATA = {
       "summaryKo": "사우디가 예멘에서 공습을 가해 최소 18명이 사망했다고 후티 반군 TV가 로이터 통신을 통해 보도했습니다."
     },
     {
-      "headline": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-      "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-      "datetime": 1798403974,
-      "headlineKo": "미국 민주당과 일부 공화당 의원, 트럼프의 쿠바 공격 경고 - 로이터",
-      "summaryKo": "미국 민주당과 일부 공화당원, 트럼프의 쿠바 공격에 경고 - 로이터"
-    },
-    {
       "headline": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
       "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
       "source": "Reuters",
@@ -271,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1798402724,
       "headlineKo": "세르비아의 사이치치, 대선 투표에서 승리할 듯 - 로이터 통신",
       "summaryKo": "세르비아의 사이치치, 대통령 투표 조사 기관에서 승리할 예정 Reuters"
+    },
+    {
+      "headline": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict - Reuters",
+      "summary": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+      "datetime": 1798401076,
+      "headlineKo": "수단, 국경 분쟁 후 에티오피아 아디스아바바 주재 대사 소환 - 로이터 통신",
+      "summaryKo": "수단, 국경 분쟁 이후 에티오피아 아디스아바바 주재 대사 소환 - 최신"
     },
     {
       "headline": "Israel central bank chief to step down nearly two years early - Reuters",
@@ -282,6 +309,15 @@ const MARKET_DATA = {
       "summaryKo": "이스라엘 중앙은행 총재, 약 2년 일찍 사임 - 중앙일보"
     },
     {
+      "headline": "Houthis claim responsibility for attack on Saudi power station - Reuters",
+      "summary": "Houthis claim responsibility for attack on Saudi power station Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
+      "datetime": 1798399502,
+      "headlineKo": "후티 반군, 사우디 발전소 공격이 자신들의 소행이라고 주장 - 로이터 통신",
+      "summaryKo": "후티 반군, 사우디 발전소 공격이 자신들의 소행이라고 주장 - 최신"
+    },
+    {
       "headline": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say - Reuters",
       "summary": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say Reuters",
       "source": "Reuters",
@@ -289,15 +325,6 @@ const MARKET_DATA = {
       "datetime": 1798392223,
       "headlineKo": "폭발물을 실은 드론이 이라크의 이란 쿠르드 반군 캠프를 강타했다고 소식통이 전했습니다.",
       "summaryKo": "폭발물을 실은 드론이 이라크의 이란 쿠르드 반군 캠프를 강타했다고 소식통이 로이터에 말했습니다."
-    },
-    {
-      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
-      "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-      "datetime": 1798391841,
-      "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
-      "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
     },
     {
       "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798387378,
       "headlineKo": "아이티, 2027년 대선 후보 명단에서 전 대통령 제외 - 로이터",
       "summaryKo": "아이티, 2027년 대선 후보 명단에서 전 대통령 제외 - 최신"
-    },
-    {
-      "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - Reuters",
-      "summary": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
-      "datetime": 1798386067,
-      "headlineKo": "이라크, 이란 지원 민병대와의 긴장 고조 속에서 새 군 사령관 임명 - 로이터 통신",
-      "summaryKo": "이라크, 이란 지원 민병대와의 긴장 고조 속에서 새로운 군 사령관 임명 - 최신"
-    },
-    {
-      "headline": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says - Reuters",
-      "summary": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5",
-      "datetime": 1798385744,
-      "headlineKo": "슬로바키아 총리 피코(Fico)가 푸틴 대통령과 회담을 위해 모스크바로 향한다고 야당 지도자가 밝혔습니다.",
-      "summaryKo": "슬로바키아 총리 피코가 푸틴 대통령과 회담을 위해 모스크바로 향한다고 야당 지도자가 로이터 통신을 통해 밝혔습니다."
-    },
-    {
-      "headline": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters",
-      "summary": "Japan's SMFG plans to buy India's Yes Bank, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
-      "datetime": 1798381085,
-      "headlineKo": "일본 SMFG가 인도 예스뱅크(Yes Bank)를 인수할 계획이라고 소식통이 전했습니다.",
-      "summaryKo": "일본 SMFG가 인도 예스뱅크(Yes Bank)를 인수할 계획이라고 소식통이 전했다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798407184.3191092,
+  "_news_last_success_at": 1798411049.8524985,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798407169.1912994,
-  "_updated_label": "2026-12-28 06:33",
-  "_last_attempt_at": 1798407169.1912994,
-  "_last_success_at": 1798407169.1912994,
+  "_fetched_at": 1798411038.6415222,
+  "_updated_label": "2026-12-28 07:37",
+  "_last_attempt_at": 1798411038.6415222,
+  "_last_success_at": 1798411038.6415222,
   "_collection_status": "ok",
   "_collection_errors": []
 };
