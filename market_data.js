@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 80.93000030517578,
+      "current": 80.62999725341797,
       "prevClose": 81.29000091552734,
-      "changeAbs": -0.3600006103515625,
-      "changePct": -0.4428596460783139,
-      "pctRank": 60.22275258552108,
+      "changeAbs": -0.660003662109375,
+      "changePct": -0.8119124796113841,
+      "pctRank": 59.26809864757359,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -28.348824708458498,
-      "ma20": 81.72950019836426,
-      "ma60": 88.90216687520345,
-      "chg1m": -1.1200027465820312,
-      "chg3m": -11.480003356933594,
-      "chg1mPct": -1.3650246251368503,
-      "chg3mPct": -12.4229010951124,
+      "drawdown1y": -28.614431667168994,
+      "ma20": 81.71450004577636,
+      "ma60": 88.89716682434081,
+      "chg1m": -1.4200057983398438,
+      "chg3m": -11.780006408691406,
+      "chg1mPct": -1.7306590439053273,
+      "chg3mPct": -12.747544575113496,
       "lastDate": "2026-12-24",
       "bars": 1257,
       "symbol": "CL=F",
@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
+      "summary": "Chilean court orders extension of shutdown at Anglo American's copper mine Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+      "datetime": 1798331977,
+      "headlineKo": "칠레 법원, 앵글로 아메리칸 구리 광산 폐쇄 연장 명령 - 로이터 통신",
+      "summaryKo": "칠레 법원, 앵글로 아메리칸 구리 광산 폐쇄 연장 명령 - 최신"
+    },
+    {
       "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
       "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798284915,
       "headlineKo": "사막의 하늘에서 걸프만 구매자까지, 리비아의 매는 힘든 노동자들에게 생명줄을 제공합니다 - 로이터 통신",
       "summaryKo": "사막의 하늘에서 걸프만 구매자까지, 리비아의 매는 힘든 노동자들에게 생명줄을 제공합니다 - 최신"
-    },
-    {
-      "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
-      "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-      "datetime": 1798275892,
-      "headlineKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 발표 - 로이터 통신",
-      "summaryKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 로이터 통신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798343786.7586281,
+  "_news_last_success_at": 1798347691.610999,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798343779.352311,
-  "_updated_label": "2026-12-27 12:56",
-  "_last_attempt_at": 1798343779.352311,
-  "_last_success_at": 1798343779.352311,
+  "_fetched_at": 1798347683.22944,
+  "_updated_label": "2026-12-27 14:01",
+  "_last_attempt_at": 1798347683.22944,
+  "_last_success_at": 1798347683.22944,
   "_collection_status": "ok",
   "_collection_errors": []
 };
