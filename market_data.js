@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
+      "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "datetime": 1798329458,
+      "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
+      "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
+    },
+    {
+      "headline": "Coinbase says hackers exploited bug to steal corporate cash - Reuters",
+      "summary": "Coinbase says hackers exploited bug to steal corporate cash Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+      "datetime": 1798327482,
+      "headlineKo": "코인베이스는 해커들이 기업 현금을 훔치기 위해 버그를 악용했다고 밝혔습니다 - Reuters",
+      "summaryKo": "코인베이스는 해커들이 기업 현금을 훔치기 위해 버그를 악용했다고 밝혔습니다."
+    },
+    {
       "headline": "Three children, one woman killed in Florida mass stabbing - Reuters",
       "summary": "Three children, one woman killed in Florida mass stabbing Reuters",
       "source": "Reuters",
@@ -271,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1798320375,
       "headlineKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 로이터 통신",
       "summaryKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 최신"
-    },
-    {
-      "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
-      "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "datetime": 1798314100,
-      "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
-      "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
     },
     {
       "headline": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798275892,
       "headlineKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 발표 - 로이터 통신",
       "summaryKo": "보코하람 공격으로 차드 군인 56명 사망, 군 성명 로이터 통신"
-    },
-    {
-      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-      "datetime": 1798261313,
-      "headlineKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 유출 - 로이터 통신",
-      "summaryKo": "한국, AI 해킹 의심으로 여행자 86만 명의 데이터 노출 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798331774.7128878,
+  "_news_last_success_at": 1798335968.970324,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798331764.990756,
-  "_updated_label": "2026-12-27 09:36",
-  "_last_attempt_at": 1798331764.990756,
-  "_last_success_at": 1798331764.990756,
+  "_fetched_at": 1798335960.6873085,
+  "_updated_label": "2026-12-27 10:46",
+  "_last_attempt_at": 1798335960.6873085,
+  "_last_success_at": 1798335960.6873085,
   "_collection_status": "ok",
   "_collection_errors": []
 };
