@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+      "datetime": 1798349612,
+      "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
+      "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
+    },
+    {
+      "headline": "Israeli military kills Hezbollah commander, group says - Reuters",
+      "summary": "Israeli military kills Hezbollah commander, group says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "datetime": 1798347103,
+      "headlineKo": "이스라엘군, 헤즈볼라 사령관 사살했다고 단체 주장 - 로이터 통신",
+      "summaryKo": "이스라엘군이 헤즈볼라 사령관을 살해했다고 단체가 밝혔습니다."
+    },
+    {
       "headline": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
       "summary": "Chilean court orders extension of shutdown at Anglo American's copper mine Reuters",
       "source": "Reuters",
@@ -253,6 +271,15 @@ const MARKET_DATA = {
       "datetime": 1798329458,
       "headlineKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 로이터 통신",
       "summaryKo": "이라크, 민병대 위협 이후 보안군에 최고 경보 발령 - 최신"
+    },
+    {
+      "headline": "Maresca concedes error-riddled Donnarumma may need to be dropped - Reuters",
+      "summary": "Maresca concedes error-riddled Donnarumma may need to be dropped Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ19ZaFQyUWlzUklzTm40aWdOMW9WSnk5RlVYQWxVNlVGaXd1WS01SWV2X2lZemVlU2pxdE9uY1llX3RJLTkwZUxWTUptNml5QXdTRHI2Vl9JRkI0T0NQOTFna2owbjYwMnVoSU9nY1NuRnVjekV0d0RoQzJzUkdJVTdTdEdoU1ItSEUzZlFhUnpCSDBfUnhQVG9rbWJzU3ZESGZxU2t5RkV6MTAySmpCdEhObw?oc=5",
+      "datetime": 1798327994,
+      "headlineKo": "Maresca는 오류가 많은 Donnarumma를 삭제해야 할 수도 있음을 인정합니다. - Reuters",
+      "summaryKo": "Maresca는 오류가 많은 Donnarumma를 삭제해야 할 수도 있음을 인정합니다."
     },
     {
       "headline": "Coinbase says hackers exploited bug to steal corporate cash - Reuters",
@@ -273,15 +300,6 @@ const MARKET_DATA = {
       "summaryKo": "플로리다에서 대량 칼부림으로 어린이 3명, 여성 1명 사망 - 로이터통신"
     },
     {
-      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "datetime": 1798322684,
-      "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
-      "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
-    },
-    {
       "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
       "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
       "source": "Reuters",
@@ -289,15 +307,6 @@ const MARKET_DATA = {
       "datetime": 1798321651,
       "headlineKo": "헤즈볼라, 베이루트 공항 밖에서 가장 긴 연좌농성을 벌여 항공편 취소 - Reuters",
       "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 항공편을 취소했습니다."
-    },
-    {
-      "headline": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
-      "summary": "Israeli military says it struck Hezbollah's chief of staff Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "datetime": 1798320375,
-      "headlineKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 로이터 통신",
-      "summaryKo": "이스라엘군, 헤즈볼라 참모총장 공격했다고 밝혔다 - 최신"
     },
     {
       "headline": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798293969,
       "headlineKo": "이라크, 카타이브 헤즈볼라 위협 이후 보안군에 전국 최고 경보 발령 - 로이터 통신",
       "summaryKo": "이라크, 카타이브 헤즈볼라의 위협 이후 보안군에 전국 최고 경보 발령 - 로이터"
-    },
-    {
-      "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
-      "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
-      "datetime": 1798284915,
-      "headlineKo": "사막의 하늘에서 걸프만 구매자까지, 리비아의 매는 힘든 노동자들에게 생명줄을 제공합니다 - 로이터 통신",
-      "summaryKo": "사막의 하늘에서 걸프만 구매자까지, 리비아의 매는 힘든 노동자들에게 생명줄을 제공합니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798347691.610999,
+  "_news_last_success_at": 1798351520.743527,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798347683.22944,
-  "_updated_label": "2026-12-27 14:01",
-  "_last_attempt_at": 1798347683.22944,
-  "_last_success_at": 1798347683.22944,
+  "_fetched_at": 1798351509.828276,
+  "_updated_label": "2026-12-27 15:05",
+  "_last_attempt_at": 1798351509.828276,
+  "_last_success_at": 1798351509.828276,
   "_collection_status": "ok",
   "_collection_errors": []
 };
