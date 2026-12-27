@@ -300,15 +300,6 @@ const MARKET_DATA = {
       "summaryKo": "이란 \"이전보다 더 강력하게 핵 활동 계속할 것\" - 로이터"
     },
     {
-      "headline": "Brazil retirement home fire kills at least 14 on Christmas Day - Reuters",
-      "summary": "Brazil retirement home fire kills at least 14 on Christmas Day Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-      "datetime": 1798380011,
-      "headlineKo": "브라질 은퇴자택 화재, 크리스마스 당일 최소 14명 사망 - 로이터 통신",
-      "summaryKo": "브라질 요양원 화재, 크리스마스 당일 최소 14명 사망 - 최신"
-    },
-    {
       "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
       "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
       "source": "CNBC",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1798377082,
       "headlineKo": "유조선 공격, 사우디-후티 반군, 이란 위험으로 대부분의 걸프 시장 하락 - Reuters",
       "summaryKo": "유조선 공격, 사우디-후티 반군, 이란 위험으로 인해 대부분의 걸프 시장은 하락 - Reuters"
+    },
+    {
+      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
+      "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+      "datetime": 1798376983,
+      "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
+      "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798391089.3842778,
+  "_news_last_success_at": 1798395128.2296438,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798391072.218073,
-  "_updated_label": "2026-12-28 02:05",
-  "_last_attempt_at": 1798391072.218073,
-  "_last_success_at": 1798391072.218073,
+  "_fetched_at": 1798395119.8775337,
+  "_updated_label": "2026-12-28 03:12",
+  "_last_attempt_at": 1798395119.8775337,
+  "_last_success_at": 1798395119.8775337,
   "_collection_status": "ok",
   "_collection_errors": []
 };
