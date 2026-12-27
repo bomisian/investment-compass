@@ -237,6 +237,51 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Israel's central bank governor to step down early in March after eight years - Reuters",
+      "summary": "Israel's central bank governor to step down early in March after eight years Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "datetime": 1798389943,
+      "headlineKo": "이스라엘 중앙은행 총재, 8년 만에 3월 초 사임 - 로이터",
+      "summaryKo": "이스라엘 중앙은행 총재, 8년 만에 3월 초 사임 - 로이터"
+    },
+    {
+      "headline": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
+      "summary": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+      "datetime": 1798389188,
+      "headlineKo": "후티 반군 TV는 사우디의 예멘 공습으로 11명이 사망했다고 보도했습니다.",
+      "summaryKo": "예멘에서 사우디 공습으로 11명이 사망했다고 후티 반군 TV가 보도했습니다."
+    },
+    {
+      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "datetime": 1798388828,
+      "headlineKo": "이스라엘, 헤즈볼라 군 사령관 살해 후 레바논 동부에 공습 개시 - 로이터 통신",
+      "summaryKo": "이스라엘, 헤즈볼라 사령관 살해 후 레바논 동부에 공습 개시 - 최신"
+    },
+    {
+      "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - Reuters",
+      "summary": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+      "datetime": 1798386067,
+      "headlineKo": "이라크, 이란 지원 민병대와의 긴장 고조 속에서 새 군 사령관 임명 - 로이터 통신",
+      "summaryKo": "이라크, 이란 지원 민병대와의 긴장 고조 속에서 새로운 군 사령관 임명 - 최신"
+    },
+    {
+      "headline": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says - Reuters",
+      "summary": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5",
+      "datetime": 1798385744,
+      "headlineKo": "슬로바키아 총리 피코(Fico)가 푸틴 대통령과 회담을 위해 모스크바로 향한다고 야당 지도자가 밝혔습니다.",
+      "summaryKo": "슬로바키아 총리 피코가 푸틴 대통령과 회담을 위해 모스크바로 향한다고 야당 지도자가 로이터 통신을 통해 밝혔습니다."
+    },
+    {
       "headline": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
       "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
       "source": "CNBC",
@@ -244,6 +289,15 @@ const MARKET_DATA = {
       "datetime": 1798380901,
       "headlineKo": "저는 1,000명이 넘는 아이들과 함께 일했습니다. 자녀가 긴장할 때 도움을 주는 가장 좋은 방법 – 모든 연령대",
       "summaryKo": "아동 생활 전문가이자 치료사인 켈시 모라(Kelsey Mora)는 부모가 아이들이 초조함을 인식하고 지지받는 느낌을 받으며 대처 방법을 배우도록 다시마를 만들 수 있다고 말합니다. 그녀의 연령별 조언은 다음과 같습니다."
+    },
+    {
+      "headline": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
+      "summary": "Iran says it will continue nuclear activities 'stronger than before' Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+      "datetime": 1798380581,
+      "headlineKo": "이란 \"이전보다 더 강력하게 핵활동 계속할 것\" - 로이터",
+      "summaryKo": "이란 \"이전보다 더 강력하게 핵 활동 계속할 것\" - 로이터"
     },
     {
       "headline": "Brazil retirement home fire kills at least 14 on Christmas Day - Reuters",
@@ -264,15 +318,6 @@ const MARKET_DATA = {
       "summaryKo": "이란 원자력기구(Atomic Energy Organization)의 수장은 이란이 국제 사찰단을 허용할 계획이 없다고 말했습니다."
     },
     {
-      "headline": "Israel's central bank governor Amir Yaron announces his resignation - Reuters",
-      "summary": "Israel's central bank governor Amir Yaron announces his resignation Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-      "datetime": 1798378897,
-      "headlineKo": "이스라엘 중앙은행 총재 아미르 야론, 사임 발표 - 로이터",
-      "summaryKo": "이스라엘 중앙은행 총재 아미르 야론이 사임을 발표했습니다."
-    },
-    {
       "headline": "China completes US trade barrier probes, holds back findings - Reuters",
       "summary": "China completes US trade barrier probes, holds back findings Reuters",
       "source": "Reuters",
@@ -280,15 +325,6 @@ const MARKET_DATA = {
       "datetime": 1798378406,
       "headlineKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 로이터 통신",
       "summaryKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 최신"
-    },
-    {
-      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-      "datetime": 1798377468,
-      "headlineKo": "이스라엘, 헤즈볼라 군 사령관 살해 후 레바논 동부에 공습 개시 - 로이터 통신",
-      "summaryKo": "이스라엘, 헤즈볼라 사령관 살해 후 레바논 동부에 공습 개시 - 최신"
     },
     {
       "headline": "Four killed in Nepal helicopter crash - Reuters",
@@ -300,61 +336,25 @@ const MARKET_DATA = {
       "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
     },
     {
-      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
-      "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
+      "headline": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+      "summary": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-      "datetime": 1798376983,
-      "headlineKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환에 대한 보안 약속 - 로이터 통신",
-      "summaryKo": "인도 정부, 셰이크 하시나의 방글라데시 귀환 계획에 대한 보안 약속 - 최신"
-    },
-    {
-      "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-      "summary": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "datetime": 1798376364,
-      "headlineKo": "이스라엘군, 헤즈볼라 헤즈볼라 사령관 살해 후 베카 공격 예정 - 로이터 통신",
-      "summaryKo": "이스라엘군, 헤즈볼라 헤즈볼라 사령관 살해 후 베카 공격 예정 - 로이터통신"
-    },
-    {
-      "headline": "Iraq appoints new navy and air defence commanders amid heightened security alert - Reuters",
-      "summary": "Iraq appoints new navy and air defence commanders amid heightened security alert Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
-      "datetime": 1798374609,
-      "headlineKo": "이라크, 보안 경보 강화 속에 새로운 해군 및 방공 사령관 임명 - 로이터 통신",
-      "summaryKo": "이라크, 보안 경보 강화 속에 새로운 해군 및 방공 사령관 임명 - 최신"
-    },
-    {
-      "headline": "Iran prioritises military spending as war squeezes finances - Reuters",
-      "summary": "Iran prioritises military spending as war squeezes finances Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
-      "datetime": 1798372209,
-      "headlineKo": "이란, 전쟁으로 재정 압박에 군사비 지출 우선순위 - 로이터",
-      "summaryKo": "이란, 전쟁으로 재정 압박에 군사비 지출 우선순위 - 로이터"
-    },
-    {
-      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "datetime": 1798364961,
-      "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
-      "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+      "datetime": 1798377082,
+      "headlineKo": "유조선 공격, 사우디-후티 반군, 이란 위험으로 대부분의 걸프 시장 하락 - Reuters",
+      "summaryKo": "유조선 공격, 사우디-후티 반군, 이란 위험으로 인해 대부분의 걸프 시장은 하락 - Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798387249.7303498,
+  "_news_last_success_at": 1798391089.3842778,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798387242.5058181,
-  "_updated_label": "2026-12-28 01:01",
-  "_last_attempt_at": 1798387242.5058181,
-  "_last_success_at": 1798387242.5058181,
+  "_fetched_at": 1798391072.218073,
+  "_updated_label": "2026-12-28 02:05",
+  "_last_attempt_at": 1798391072.218073,
+  "_last_success_at": 1798391072.218073,
   "_collection_status": "ok",
   "_collection_errors": []
 };
