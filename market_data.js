@@ -237,22 +237,49 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+      "summary": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "datetime": 1798365046,
+      "headlineKo": "이스라엘군, 헤즈볼라 헤즈볼라 사령관 살해 후 베카 공격 예정 - 로이터 통신",
+      "summaryKo": "이스라엘군, 헤즈볼라 헤즈볼라 사령관 살해 후 베카 공격 예정 - 로이터통신"
+    },
+    {
       "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
       "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "datetime": 1798352089,
+      "datetime": 1798356870,
       "headlineKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 - 로이터 통신",
       "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
     },
     {
-      "headline": "Israeli military kills Hezbollah commander, group says - Reuters",
-      "summary": "Israeli military kills Hezbollah commander, group says Reuters",
+      "headline": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
+      "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "datetime": 1798351761,
-      "headlineKo": "이스라엘군, 헤즈볼라 사령관 사살했다고 단체 주장 - 로이터 통신",
-      "summaryKo": "이스라엘군이 헤즈볼라 사령관을 살해했다고 단체가 밝혔습니다."
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
+      "datetime": 1798356432,
+      "headlineKo": "러시아, 우크라이나 오데사 근처에서 화물선을 공격했다고 밝혔습니다 - 로이터 통신",
+      "summaryKo": "러시아, 우크라이나 오데사 근처 화물선 공격했다고 밝혔습니다."
+    },
+    {
+      "headline": "Four killed in Nepal helicopter crash - Reuters",
+      "summary": "Four killed in Nepal helicopter crash Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
+      "datetime": 1798356161,
+      "headlineKo": "네팔 헬리콥터 추락사고로 4명 사망 - 로이터통신",
+      "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
+    },
+    {
+      "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "datetime": 1798332153,
+      "headlineKo": "SK하이닉스, 삼성 경쟁 심화로 HBM4E 칩 생산 시작 - 로이터",
+      "summaryKo": "SK하이닉스, 삼성 경쟁 심화로 HBM4E 칩 생산 시작 로이터"
     },
     {
       "headline": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
@@ -300,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "플로리다에서 대량 칼부림으로 어린이 3명, 여성 1명 사망 - 로이터통신"
     },
     {
+      "headline": "Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby - Reuters",
+      "summary": "Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOTcxLWdLQl9vem9SVEREX1NHUThkcGI3WTRaZDZaak9rRGZyc2RoLUZTTnZlSk9SeUlNTVBlSERYZ3FSMVRFZnl5aldBUzlJYS13a3lUTXBiSkRsem9haHNiTTNFSlVzcGVxWDcwLUl3ZlU2QkRzZGVwU1Ffa2k0c21RUHdyb1dOVWpwdUJub2pGbWRfc19iLXhWdnc4YWczb2NYSjFGVVJZbjZJcS1EeG9wWWduaTQtYjM5cTNvSG5obElwcHIw?oc=5",
+      "datetime": 1798323013,
+      "headlineKo": "축구-알-힐랄 감독 인차기, 알-나스르 더비를 앞두고 응급 수술을 받다 - 로이터",
+      "summaryKo": "축구-알-힐랄 감독 인차기, 알-나스르 더비를 앞두고 응급 수술을 받다 - 로이터"
+    },
+    {
       "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
       "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798321651,
       "headlineKo": "헤즈볼라, 베이루트 공항 밖에서 가장 긴 연좌농성을 벌여 항공편 취소 - Reuters",
       "summaryKo": "헤즈볼라는 베이루트 공항 밖에서 가장 긴 농성을 벌여 항공편을 취소했습니다."
-    },
-    {
-      "headline": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed - Reuters",
-      "summary": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
-      "datetime": 1798308603,
-      "headlineKo": "캐나다 로저스, 사이버 사고로 일부 인터넷, TV 고객 피해 입었다고 밝혀. 데이터 유출 발생 - 로이터 통신",
-      "summaryKo": "캐나다 로저스, 사이버 사고로 일부 인터넷, TV 고객 피해 입었다고 밝혀 - 로이터 통신"
-    },
-    {
-      "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
-      "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "datetime": 1798305081,
-      "headlineKo": "리야드에서 요격된 후티 미사일의 파편으로 여성 2명 사망 - 로이터 통신",
-      "summaryKo": "리야드에서 요격된 후티 미사일의 파편으로 여성 2명 사망 - 최신"
-    },
-    {
-      "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
-      "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
-      "datetime": 1798298196,
-      "headlineKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상 - 로이터 통신",
-      "summaryKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상"
-    },
-    {
-      "headline": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
-      "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
-      "datetime": 1798293969,
-      "headlineKo": "이라크, 카타이브 헤즈볼라 위협 이후 보안군에 전국 최고 경보 발령 - 로이터 통신",
-      "summaryKo": "이라크, 카타이브 헤즈볼라의 위협 이후 보안군에 전국 최고 경보 발령 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798363538.9581583,
+  "_news_last_success_at": 1798367368.2522588,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798363531.799276,
-  "_updated_label": "2026-12-27 18:26",
-  "_last_attempt_at": 1798363531.799276,
-  "_last_success_at": 1798363531.799276,
+  "_fetched_at": 1798367356.353365,
+  "_updated_label": "2026-12-27 19:29",
+  "_last_attempt_at": 1798367356.353365,
+  "_last_success_at": 1798367356.353365,
   "_collection_status": "ok",
   "_collection_errors": []
 };
