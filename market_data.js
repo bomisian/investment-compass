@@ -237,13 +237,31 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah - Reuters",
-      "summary": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah Reuters",
+      "headline": "Four killed in Nepal helicopter crash - Reuters",
+      "summary": "Four killed in Nepal helicopter crash Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
+      "datetime": 1798370908,
+      "headlineKo": "네팔 헬리콥터 추락사고로 4명 사망 - 로이터통신",
+      "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
+    },
+    {
+      "headline": "China completes US trade barrier probes, holds back findings - Reuters",
+      "summary": "China completes US trade barrier probes, holds back findings Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+      "datetime": 1798370642,
+      "headlineKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 로이터 통신",
+      "summaryKo": "중국, 미국 무역 장벽 조사 완료, 결과 보류 - 최신"
+    },
+    {
+      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-      "datetime": 1798365220,
-      "headlineKo": "이스라엘, 헤즈볼라에 대한 공격 확대로 레바논 동부에 공습 개시 - 로이터 통신",
-      "summaryKo": "이스라엘, 헤즈볼라에 대한 공격 확대로 레바논 동부에 공습 시작 Reuters"
+      "datetime": 1798369918,
+      "headlineKo": "이스라엘, 헤즈볼라 군 사령관 살해 후 레바논 동부에 공습 개시 - 로이터 통신",
+      "summaryKo": "이스라엘, 헤즈볼라 사령관 살해 후 레바논 동부에 공습 개시 - 최신"
     },
     {
       "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
@@ -264,6 +282,15 @@ const MARKET_DATA = {
       "summaryKo": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌하며 화재 발생 로이터 통신"
     },
     {
+      "headline": "Congo Ebola cases top 14,000, government data show - Reuters",
+      "summary": "Congo Ebola cases top 14,000, government data show Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+      "datetime": 1798360635,
+      "headlineKo": "콩고 에볼라 사례 상위 14,000명, 정부 데이터 표시 - Reuters",
+      "summaryKo": "콩고 에볼라 사례 상위 14,000명, 정부 데이터 표시 로이터"
+    },
+    {
       "headline": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
       "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters",
       "source": "Reuters",
@@ -271,15 +298,6 @@ const MARKET_DATA = {
       "datetime": 1798356432,
       "headlineKo": "러시아, 우크라이나 오데사 근처에서 화물선을 공격했다고 밝혔습니다 - 로이터 통신",
       "summaryKo": "러시아, 우크라이나 오데사 근처 화물선 공격했다고 밝혔습니다."
-    },
-    {
-      "headline": "Four killed in Nepal helicopter crash - Reuters",
-      "summary": "Four killed in Nepal helicopter crash Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
-      "datetime": 1798356161,
-      "headlineKo": "네팔 헬리콥터 추락사고로 4명 사망 - 로이터통신",
-      "summaryKo": "네팔 헬리콥터 추락으로 4명 사망 - 최신"
     },
     {
       "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798327482,
       "headlineKo": "코인베이스는 해커들이 기업 현금을 훔치기 위해 버그를 악용했다고 밝혔습니다 - Reuters",
       "summaryKo": "코인베이스는 해커들이 기업 현금을 훔치기 위해 버그를 악용했다고 밝혔습니다."
-    },
-    {
-      "headline": "Three children, one woman killed in Florida mass stabbing - Reuters",
-      "summary": "Three children, one woman killed in Florida mass stabbing Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
-      "datetime": 1798324222,
-      "headlineKo": "플로리다에서 집단 칼부림으로 어린이 3명, 여성 1명 사망 - 로이터 통신",
-      "summaryKo": "플로리다에서 대량 칼부림으로 어린이 3명, 여성 1명 사망 - 로이터통신"
-    },
-    {
-      "headline": "Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby - Reuters",
-      "summary": "Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOTcxLWdLQl9vem9SVEREX1NHUThkcGI3WTRaZDZaak9rRGZyc2RoLUZTTnZlSk9SeUlNTVBlSERYZ3FSMVRFZnl5aldBUzlJYS13a3lUTXBiSkRsem9haHNiTTNFSlVzcGVxWDcwLUl3ZlU2QkRzZGVwU1Ffa2k0c21RUHdyb1dOVWpwdUJub2pGbWRfc19iLXhWdnc4YWczb2NYSjFGVVJZbjZJcS1EeG9wWWduaTQtYjM5cTNvSG5obElwcHIw?oc=5",
-      "datetime": 1798323013,
-      "headlineKo": "축구-알-힐랄 감독 인차기, 알-나스르 더비를 앞두고 응급 수술을 받다 - 로이터",
-      "summaryKo": "축구-알-힐랄 감독 인차기, 알-나스르 더비를 앞두고 응급 수술을 받다 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798371232.712517,
+  "_news_last_success_at": 1798375066.027982,
   "fgi": {
     "score": 54.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798371223.8601375,
-  "_updated_label": "2026-12-27 20:34",
-  "_last_attempt_at": 1798371223.8601375,
-  "_last_success_at": 1798371223.8601375,
+  "_fetched_at": 1798375054.1481884,
+  "_updated_label": "2026-12-27 21:38",
+  "_last_attempt_at": 1798375054.1481884,
+  "_last_success_at": 1798375054.1481884,
   "_collection_status": "ok",
   "_collection_errors": []
 };
