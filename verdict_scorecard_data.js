@@ -1,7 +1,7 @@
 // 자동 생성 파일 - verdict_scoring.py 실행 시마다 갱신됨. 직접 수정하지 마세요.
 // 판정 성적표 데이터 - 개인 매매 정보 없음, 집계 숫자만.
 const VERDICT_SCORECARD_DATA = {
-  "generatedAt": "2026-12-28T00:29:12",
+  "generatedAt": "2026-12-29T00:14:36",
   "horizons": [
     5,
     20,
@@ -13,12 +13,12 @@ const VERDICT_SCORECARD_DATA = {
       "label": "매수 계열(분할 축적 검토)",
       "byHorizon": {
         "5": {
-          "n": 20,
-          "avgExcessVsSectorPct": 1.7,
-          "medianExcessVsSectorPct": 0.15,
-          "avgExcessVsSpyPct": 0.18,
-          "avgMddPct": -3.83,
-          "hitRate": 0.55
+          "n": 21,
+          "avgExcessVsSectorPct": 1.6,
+          "medianExcessVsSectorPct": 0.08,
+          "avgExcessVsSpyPct": 0.22,
+          "avgMddPct": -3.7,
+          "hitRate": 0.5238
         },
         "20": {
           "n": 19,
@@ -37,12 +37,12 @@ const VERDICT_SCORECARD_DATA = {
       "label": "회피 계열(신규 접근 중지)",
       "byHorizon": {
         "5": {
-          "n": 302,
-          "avgExcessVsSectorPct": 0.79,
-          "medianExcessVsSectorPct": -0.97,
-          "avgExcessVsSpyPct": 0.82,
-          "avgMddPct": -7.85,
-          "hitRate": 0.553
+          "n": 308,
+          "avgExcessVsSectorPct": 0.75,
+          "medianExcessVsSectorPct": -0.99,
+          "avgExcessVsSpyPct": 0.78,
+          "avgMddPct": -7.74,
+          "hitRate": 0.5584
         },
         "20": {
           "n": 205,
@@ -61,11 +61,11 @@ const VERDICT_SCORECARD_DATA = {
       "label": "중립(관찰/눌림 대기/추세 반전 대기)",
       "byHorizon": {
         "5": {
-          "n": 1199,
-          "avgExcessVsSectorPct": -0.21,
+          "n": 1231,
+          "avgExcessVsSectorPct": -0.22,
           "medianExcessVsSectorPct": -0.14,
-          "avgExcessVsSpyPct": -0.82,
-          "avgMddPct": -8.82
+          "avgExcessVsSpyPct": -0.9,
+          "avgMddPct": -8.71
         },
         "20": {
           "n": 751,
@@ -85,12 +85,12 @@ const VERDICT_SCORECARD_DATA = {
       "label": "매수 계열(분할 축적 검토)",
       "byHorizon": {
         "5": {
-          "n": 6,
-          "avgExcessVsSectorPct": 0.49,
-          "medianExcessVsSectorPct": 0.15,
-          "avgExcessVsSpyPct": -1.33,
-          "avgMddPct": -4.89,
-          "hitRate": 0.6667
+          "n": 7,
+          "avgExcessVsSectorPct": 0.37,
+          "medianExcessVsSectorPct": 0.08,
+          "avgExcessVsSpyPct": -1.0,
+          "avgMddPct": -4.35,
+          "hitRate": 0.5714
         },
         "20": {
           "n": 5,
@@ -133,11 +133,11 @@ const VERDICT_SCORECARD_DATA = {
       "label": "중립(관찰/눌림 대기/추세 반전 대기)",
       "byHorizon": {
         "5": {
-          "n": 169,
-          "avgExcessVsSectorPct": -1.45,
-          "medianExcessVsSectorPct": -1.07,
-          "avgExcessVsSpyPct": -2.61,
-          "avgMddPct": -9.47
+          "n": 173,
+          "avgExcessVsSectorPct": -1.35,
+          "medianExcessVsSectorPct": -0.97,
+          "avgExcessVsSpyPct": -2.54,
+          "avgMddPct": -9.3
         },
         "20": {
           "n": 130,
@@ -152,8 +152,8 @@ const VERDICT_SCORECARD_DATA = {
       }
     }
   },
-  "totalRowsScored": 1521,
-  "totalChangeDaysScored": 197,
+  "totalRowsScored": 1560,
+  "totalChangeDaysScored": 202,
   "perTickerHistory": {
     "NVDA": [
       {
