@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798446644.2936902,
+  "generatedAt": 1798448689.893429,
   "records": {
     "AAPL": [
       {
@@ -30092,6 +30092,29 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "INTC": [
       {
+        "changedAt": 1798448689.893429,
+        "dataAsOf": 1798434636,
+        "changes": [
+          {
+            "key": "valuationBurden",
+            "label": "밸류에이션 부담",
+            "before": -2.27,
+            "after": -1.92
+          },
+          {
+            "key": "businessRisk",
+            "label": "사업 리스크",
+            "before": -3.85,
+            "after": -4.2
+          }
+        ],
+        "cause": "사업·실적 연결 경로 확인 필요",
+        "newsHeadline": "NVDA, INTC, MU 재평가 예정? World Trade Securities는 2027년 칩 회복을 수익으로 보고, 주가 조정에도 불구하고 잔고 신호 확대",
+        "newsUrl": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
+        "eventId": "e9e3a88b589217224a6a",
+        "fingerprint": "{\"changes\": [{\"after\": -1.92, \"before\": -2.27, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": -4.2, \"before\": -3.85, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}], \"eventId\": \"e9e3a88b589217224a6a\"}"
+      },
+      {
         "changedAt": 1798446644.2936902,
         "dataAsOf": 1798434636,
         "changes": [
@@ -32005,47 +32028,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=b21c9baec2d94274b082c5644214e285cbad8da4649969a4ee1f46f0abef4644",
         "eventId": "bc84d361d43a381713ec",
         "fingerprint": "{\"changes\": [{\"after\": -0.17, \"before\": -0.7, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -1.75, \"before\": -2.8, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -0.52, \"before\": -1.05, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}, {\"after\": \"중립·확인 대기\", \"before\": \"주의 강화\", \"key\": \"signal\", \"label\": \"종합 시그널\"}], \"eventId\": \"bc84d361d43a381713ec\"}"
-      },
-      {
-        "changedAt": 1796559001.954264,
-        "dataAsOf": 1796403865,
-        "changes": [
-          {
-            "key": "growth",
-            "label": "성장성",
-            "before": -1.22,
-            "after": -0.7
-          },
-          {
-            "key": "customerConcentration",
-            "label": "고객 집중도",
-            "before": -0.35,
-            "after": 0.0
-          },
-          {
-            "key": "competitiveRisk",
-            "label": "경쟁 심화 리스크",
-            "before": -0.7,
-            "after": 0.0
-          },
-          {
-            "key": "businessRisk",
-            "label": "사업 리스크",
-            "before": -3.85,
-            "after": -2.8
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": -1.92,
-            "after": -1.05
-          }
-        ],
-        "cause": "사업·실적 연결 경로 확인 필요",
-        "newsHeadline": "Nvidia, Oracle, Micron, Intel, AMD 및 Broadcom이 오늘날 모두 무너지는 이유(그리고 투자자에게 의미하는 바)",
-        "newsUrl": "https://finnhub.io/api/news?id=b21c9baec2d94274b082c5644214e285cbad8da4649969a4ee1f46f0abef4644",
-        "eventId": "bc84d361d43a381713ec",
-        "fingerprint": "{\"changes\": [{\"after\": -0.7, \"before\": -1.22, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": 0.0, \"before\": -0.35, \"key\": \"customerConcentration\", \"label\": \"고객 집중도\"}, {\"after\": 0.0, \"before\": -0.7, \"key\": \"competitiveRisk\", \"label\": \"경쟁 심화 리스크\"}, {\"after\": -2.8, \"before\": -3.85, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -1.05, \"before\": -1.92, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"bc84d361d43a381713ec\"}"
       }
     ],
     "KLAC": [
@@ -45220,6 +45202,29 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "NVDA": [
       {
+        "changedAt": 1798448689.893429,
+        "dataAsOf": 1798434147,
+        "changes": [
+          {
+            "key": "longTermCompetitiveness",
+            "label": "장기 사업 경쟁력",
+            "before": 4.2,
+            "after": 3.85
+          },
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": -1.57,
+            "after": -1.92
+          }
+        ],
+        "cause": "회사 실적과의 연결고리 확인",
+        "newsHeadline": "USAR, MP, UUUU 주식은 트럼프의 중국 칩 이전 이후 하룻밤 사이에 급등했습니다: 소매 거래자들은 Nvidia, Micron, Sandisk, Broadcom이 미국 공급업체를 지원할 수 있다고 추측합니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=f286013ddac4072e32f9dd18a9e72dfab07beeaa3c4cec2446e4dfeace810ade",
+        "eventId": "36293903bd7ad7b5a380",
+        "fingerprint": "{\"changes\": [{\"after\": 3.85, \"before\": 4.2, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": -1.92, \"before\": -1.57, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"36293903bd7ad7b5a380\"}"
+      },
+      {
         "changedAt": 1798446644.2936902,
         "dataAsOf": 1798434147,
         "changes": [
@@ -46653,35 +46658,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=4578104c6b16d438849075fae7ffe67946a36368cec70ebef463a1918a0d6e88",
         "eventId": "c654df6baf1360ae4d65",
         "fingerprint": "{\"changes\": [{\"after\": 1.57, \"before\": 0.7, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": 5, \"before\": 2.98, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": 1.75, \"before\": 0.18, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}, {\"after\": \"중립·확인 대기\", \"before\": \"주의 강화\", \"key\": \"signal\", \"label\": \"종합 시그널\"}], \"eventId\": \"c654df6baf1360ae4d65\"}"
-      },
-      {
-        "changedAt": 1797318892.4492562,
-        "dataAsOf": 1797289442,
-        "changes": [
-          {
-            "key": "growth",
-            "label": "성장성",
-            "before": 3.85,
-            "after": 2.98
-          },
-          {
-            "key": "valuationBurden",
-            "label": "밸류에이션 부담",
-            "before": -4.55,
-            "after": -4.2
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": 1.05,
-            "after": 0.18
-          }
-        ],
-        "cause": "회사 실적과의 연결고리 확인",
-        "newsHeadline": "Jensen Huang의 증언에 묻혀 있음: Nvidia는 일부 고객에게 최신 AI 시스템 판매를 중단할 계획",
-        "newsUrl": "https://finnhub.io/api/news?id=198a0eb5be879052bffe17346f79b6340272252ef67d85157bc933164bf2a428",
-        "eventId": "0f2afdb45537322814e9",
-        "fingerprint": "{\"changes\": [{\"after\": 2.98, \"before\": 3.85, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -4.2, \"before\": -4.55, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": 0.18, \"before\": 1.05, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"0f2afdb45537322814e9\"}"
       }
     ],
     "ORCL": [
@@ -48584,6 +48560,35 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "PLTR": [
       {
+        "changedAt": 1798448689.893429,
+        "dataAsOf": 1798428395,
+        "changes": [
+          {
+            "key": "growth",
+            "label": "성장성",
+            "before": 3.32,
+            "after": 2.97
+          },
+          {
+            "key": "businessRisk",
+            "label": "사업 리스크",
+            "before": -1.57,
+            "after": -2.27
+          },
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 0.52,
+            "after": 0.18
+          }
+        ],
+        "cause": "사업·실적 연결 경로 확인 필요",
+        "newsHeadline": "다우, S&P 500, 나스닥 선물은 트럼프가 서명 없이 더욱 엄격한 칩 수출 통제를 추진하자 밤새 하락했습니다. — INTC, USAR, ANT, IREN 주식에 집중",
+        "newsUrl": "https://finnhub.io/api/news?id=95c14c43f8d603571e10045332c01b937962d08d3c7d46e8c764492bf49de9bf",
+        "eventId": "7117dc3f56d7eda2cd1b",
+        "fingerprint": "{\"changes\": [{\"after\": 2.97, \"before\": 3.32, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -2.27, \"before\": -1.57, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": 0.18, \"before\": 0.52, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"7117dc3f56d7eda2cd1b\"}"
+      },
+      {
         "changedAt": 1798403243.6839511,
         "dataAsOf": 1798385771,
         "changes": [
@@ -50449,41 +50454,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=7a49c374482011212fccbec80902d51ada51c714195055dee23e79083e7a7f77",
         "eventId": "4b9bd7aed6b070b7d987",
         "fingerprint": "{\"changes\": [{\"after\": 0.18, \"before\": -0.17, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": 0.88, \"before\": -0.17, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -1.57, \"before\": -2.27, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -1.4, \"before\": -2.1, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"4b9bd7aed6b070b7d987\"}"
-      },
-      {
-        "changedAt": 1796152156.7299001,
-        "dataAsOf": 1796143365,
-        "changes": [
-          {
-            "key": "longTermCompetitiveness",
-            "label": "장기 사업 경쟁력",
-            "before": 1.05,
-            "after": -0.17
-          },
-          {
-            "key": "growth",
-            "label": "성장성",
-            "before": 2.27,
-            "after": -0.17
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": -0.87,
-            "after": -2.1
-          },
-          {
-            "key": "signal",
-            "label": "종합 시그널",
-            "before": "중립·확인 대기",
-            "after": "주의 강화"
-          }
-        ],
-        "cause": "기사 사건이 사업·실적에 연결되는지 다음 공시에서 확인",
-        "newsHeadline": "Palantir, 의약품 제조 최적화를 위해 Bain Capital 지원 FIS와 5년 AI 계약 체결",
-        "newsUrl": "https://finnhub.io/api/news?id=b644304dcd97b3997c88597529b3c1349017da00652cbcfa2eadeb4da664f2ec",
-        "eventId": "2b67e7ee50f99760756b",
-        "fingerprint": "{\"changes\": [{\"after\": -0.17, \"before\": 1.05, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": -0.17, \"before\": 2.27, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -2.1, \"before\": -0.87, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}, {\"after\": \"주의 강화\", \"before\": \"중립·확인 대기\", \"key\": \"signal\", \"label\": \"종합 시그널\"}], \"eventId\": \"2b67e7ee50f99760756b\"}"
       }
     ],
     "PWR": [

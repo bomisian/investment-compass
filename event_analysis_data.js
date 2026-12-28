@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798446644.2936902,
+  "generatedAt": 1798448689.893429,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798429971,
       "signal": "우호적 변화",
       "netScore": 2.44,
@@ -144,7 +144,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798441520,
       "signal": "주의 강화",
       "netScore": -4.29,
@@ -363,7 +363,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798424025,
       "signal": "중립·확인 대기",
       "netScore": 1.39,
@@ -544,7 +544,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798424025,
       "signal": "주의 강화",
       "netScore": -3.71,
@@ -712,7 +712,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798395782,
       "signal": "주의 강화",
       "netScore": -10,
@@ -865,7 +865,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798392031,
       "signal": "주의 강화",
       "netScore": -5.66,
@@ -1030,7 +1030,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798370701,
       "signal": "중립·확인 대기",
       "netScore": -0.57,
@@ -1169,7 +1169,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -1223,10 +1223,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1798446644.2936902,
-      "dataAsOf": 1798385771,
+      "updatedAt": 1798448689.893429,
+      "dataAsOf": 1798428395,
       "signal": "우호적 변화",
-      "netScore": 3.49,
+      "netScore": 2.24,
       "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -1236,7 +1236,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": 3.32,
+          "score": 2.97,
           "level": "우호적"
         },
         "valuationBurden": {
@@ -1256,12 +1256,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -1.57,
+          "score": -2.27,
           "level": "주의"
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 0.52,
+          "score": 0.18,
           "level": "중립"
         },
         "insiderSignal": {
@@ -1271,6 +1271,20 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "7117dc3f56d7eda2cd1b",
+          "headline": "다우, S&P 500, 나스닥 선물은 트럼프가 서명 없이 더욱 엄격한 칩 수출 통제를 추진하자 밤새 하락했습니다. — INTC, USAR, ANT, IREN 주식에 집중",
+          "eventLabel": "공급망 문제",
+          "publishedAt": 1798428395,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=95c14c43f8d603571e10045332c01b937962d08d3c7d46e8c764492bf49de9bf",
+          "factorChanges": {
+            "businessRisk": -2,
+            "growth": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
         {
           "eventId": "7cb61d009cb75d726ccf",
           "headline": "JPMorgan은 Palantir를 262달러로 보고 있습니다. 마이클 버리(Michael Burry)는 키가 작다. 새로운 계약으로 해결될 것입니다",
@@ -1370,20 +1384,20 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 7,
+      "unverifiedEvidenceCount": 8,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798434147,
       "signal": "중립·확인 대기",
-      "netScore": -0.37,
+      "netScore": -1.07,
       "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 4.2,
+          "score": 3.85,
           "level": "우호적"
         },
         "growth": {
@@ -1413,7 +1427,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -1.57,
+          "score": -1.92,
           "level": "주의"
         },
         "insiderSignal": {
@@ -1593,12 +1607,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 53,
+      "unverifiedEvidenceCount": 52,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798422740,
       "signal": "중립·확인 대기",
       "netScore": 1.92,
@@ -1813,7 +1827,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798434147,
       "signal": "주의 강화",
       "netScore": -10,
@@ -2032,7 +2046,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798147202,
       "signal": "주의 강화",
       "netScore": -2.24,
@@ -2157,7 +2171,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798300658,
       "signal": "주의 강화",
       "netScore": -2.31,
@@ -2226,7 +2240,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798295161,
       "signal": "중립·확인 대기",
       "netScore": 1.89,
@@ -2336,7 +2350,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798434636,
       "signal": "주의 강화",
       "netScore": -10.0,
@@ -2354,7 +2368,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -2.27,
+          "score": -1.92,
           "level": "주의"
         },
         "customerConcentration": {
@@ -2369,7 +2383,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -3.85,
+          "score": -4.2,
           "level": "주의"
         },
         "shortTermMomentum": {
@@ -2398,6 +2412,20 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
+        },
+        {
+          "eventId": "7117dc3f56d7eda2cd1b",
+          "headline": "다우, S&P 500, 나스닥 선물은 트럼프가 서명 없이 더욱 엄격한 칩 수출 통제를 추진하자 밤새 하락했습니다. — INTC, USAR, ANT, IREN 주식에 집중",
+          "eventLabel": "공급망 문제",
+          "publishedAt": 1798428395,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=95c14c43f8d603571e10045332c01b937962d08d3c7d46e8c764492bf49de9bf",
+          "factorChanges": {
+            "businessRisk": -2,
+            "growth": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
         },
         {
           "eventId": "a0598c1ec2e66cb26164",
@@ -2435,21 +2463,6 @@ const EVENT_ANALYSIS_DATA = {
           "verificationStatus": "needs_confirmation",
           "sourceUrl": "https://finnhub.io/api/news?id=2f3659dbcbe8c3634f29a92df10e2739b8ea7962429a26a4d2dcfec06fd5abc3",
           "factorChanges": {
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "e207adacfcf3d9d36061",
-          "headline": "Arthur Hayes는 Oracle이나 SoftBank의 파산이 AI 거품이 터졌다는 신호일 것이라고 말합니다. 그는 5배의 수익을 위해 암호화폐와 금에 베팅할 것입니다",
-          "eventLabel": "AI·데이터센터 투자 변화",
-          "publishedAt": 1798367162,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe",
-          "factorChanges": {
-            "growth": -1,
-            "valuationBurden": -1,
-            "businessRisk": -1,
             "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
@@ -2531,7 +2544,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798393802,
       "signal": "중립·확인 대기",
       "netScore": -1.19,
@@ -2600,7 +2613,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798106988,
       "signal": "중립·확인 대기",
       "netScore": -1.26,
@@ -2669,7 +2682,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -2723,7 +2736,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798336340,
       "signal": "주의 강화",
       "netScore": -5.45,
@@ -2821,7 +2834,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -2875,7 +2888,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798444082,
       "signal": "우호적 변화",
       "netScore": 2.75,
@@ -3099,7 +3112,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798434147,
       "signal": "우호적 변화",
       "netScore": 5.25,
@@ -3308,7 +3321,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798205230,
       "signal": "중립·확인 대기",
       "netScore": -0.98,
@@ -3419,7 +3432,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3473,7 +3486,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3527,7 +3540,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798192165,
       "signal": "우호적 변화",
       "netScore": 4.2,
@@ -3610,7 +3623,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798421701,
       "signal": "주의 강화",
       "netScore": -5.66,
@@ -3721,7 +3734,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798128038,
       "signal": "우호적 변화",
       "netScore": 2.09,
@@ -3790,7 +3803,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798114647,
       "signal": "우호적 변화",
       "netScore": 2.09,
@@ -3859,7 +3872,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3913,7 +3926,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3967,7 +3980,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4021,7 +4034,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4075,7 +4088,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4129,7 +4142,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 1798304643,
       "signal": "주의 강화",
       "netScore": -2.31,
@@ -4198,7 +4211,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4252,7 +4265,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4306,7 +4319,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1798446644.2936902,
+      "updatedAt": 1798448689.893429,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
