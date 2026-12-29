@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 80.08000183105469,
+      "current": 80.77999877929688,
       "prevClose": 80.93000030517578,
-      "changeAbs": -0.8499984741210938,
-      "changePct": -1.0502884850066325,
-      "pctRank": 57.43834526650756,
+      "changeAbs": -0.15000152587890625,
+      "changePct": -0.18534724491940116,
+      "pctRank": 59.74542561654733,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -29.101368751917477,
-      "ma20": 81.57950019836426,
-      "ma60": 88.68900019327799,
-      "chg1m": -3.5999984741210938,
-      "chg3m": -12.519996643066406,
-      "chg1mPct": -4.302101411319457,
-      "chg3mPct": -13.520514956126451,
+      "drawdown1y": -28.481628187813747,
+      "ma20": 81.61450004577637,
+      "ma60": 88.70066680908204,
+      "chg1m": -2.9000015258789062,
+      "chg3m": -11.819999694824219,
+      "chg1mPct": -3.465584984826458,
+      "chg3mPct": -12.764578714466774,
       "lastDate": "2026-12-29",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,22 +95,22 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 106.4219970703125,
+      "current": 106.375,
       "prevClose": 106.05999755859375,
-      "changeAbs": 0.36199951171875,
-      "changePct": 0.3413157835674664,
-      "pctRank": 86.87350835322196,
+      "changeAbs": 0.31500244140625,
+      "changePct": 0.2970040058997967,
+      "pctRank": 86.63484486873509,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
       "high1y": 106.62000274658203,
-      "drawdown1y": -0.18571156553067736,
-      "ma20": 105.5411003112793,
-      "ma60": 103.50936711629232,
-      "chg1m": 2.7519989013671875,
-      "chg3m": 5.2220001220703125,
-      "chg1mPct": 2.6545760103925202,
-      "chg3mPct": 5.160079327612092,
-      "lastDate": "2026-12-28",
+      "drawdown1y": -0.2297906023922769,
+      "ma20": 105.53875045776367,
+      "ma60": 103.5085838317871,
+      "chg1m": 2.7050018310546875,
+      "chg3m": 5.1750030517578125,
+      "chg1mPct": 2.6092426727417264,
+      "chg3mPct": 5.113639533412753,
+      "lastDate": "2026-12-29",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3615.60009765625,
+      "current": 3622.199951171875,
       "prevClose": 3646.699951171875,
-      "changeAbs": -31.099853515625,
-      "changePct": -0.8528218370593116,
-      "pctRank": 74.00635930047694,
+      "changeAbs": -24.5,
+      "changePct": -0.671840302960129,
+      "pctRank": 74.0858505564388,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -32.01714492994591,
-      "ma20": 3700.1750244140626,
-      "ma60": 3893.3916625976562,
-      "chg1m": 79.800048828125,
-      "chg3m": -552.7998046875,
-      "chg1mPct": 2.2569163336759734,
-      "chg3mPct": -13.261678764954373,
+      "drawdown1y": -31.893050209037156,
+      "ma20": 3700.505017089844,
+      "ma60": 3893.50166015625,
+      "chg1m": 86.39990234375,
+      "chg3m": -546.199951171875,
+      "chg1mPct": 2.443574329730145,
+      "chg3mPct": -13.103348142407482,
       "lastDate": "2026-12-29",
       "bars": 1258,
       "symbol": "GC=F",
@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 5.085003049227521,
-        "ret3m": -3.306958974503149,
-        "ret6m": 14.724853997893007,
-        "ret1y": -2.996785977822003,
+        "ret1m": 5.4074384040663,
+        "ret3m": -4.581670928848558,
+        "ret6m": 18.154842723952292,
+        "ret1y": -1.784334304556423,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 12.958568166362205,
-        "ret3m": -29.390208621453027,
-        "ret6m": -36.03035845998451,
-        "ret1y": 66.16777518417842,
+        "ret1m": 9.552195362496608,
+        "ret3m": -31.5599119257162,
+        "ret6m": -33.7580129813342,
+        "ret1y": 65.18663822362582,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 35.28800659920015,
-        "ret3m": -9.45889928601158,
-        "ret6m": -8.356594850290488,
-        "ret1y": 70.56279119275581,
+        "ret1m": 33.90052790874345,
+        "ret3m": -11.168069834106376,
+        "ret6m": -4.366624761939097,
+        "ret1y": 72.4847932191169,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 19.39149669884328,
-        "ret3m": -6.0594791591467745,
-        "ret6m": -14.156592230095022,
-        "ret1y": 30.018602870705415,
+        "ret1m": 18.43283269117744,
+        "ret3m": -8.445328489019222,
+        "ret6m": -12.253625246836918,
+        "ret1y": 30.07953200506499,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,22 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7805505557577227,
-    "corrPctRank": 65.74539363484088,
+    "corr60": 0.7849799663852106,
+    "corrPctRank": 67.39312657166806,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6870860331148898,
+    "corrMedian5y": 0.6866874354255742,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "datetime": 1798502997,
+      "headlineKo": "트럼프, 하바나에 밤새 공격 명령한 후 쿠바가 미국에 '직접적인 위협'이라고 말 - 로이터",
+      "summaryKo": "트럼프, 하바나에 밤새 공격 명령한 후 쿠바가 미국에 '직접적인 위협'이라고 말 - 로이터"
+    },
     {
       "headline": "US prepared for Cuba retaliation that never came - Reuters",
       "summary": "US prepared for Cuba retaliation that never came Reuters",
@@ -246,15 +255,6 @@ const MARKET_DATA = {
       "summaryKo": "미국은 결코 오지 않은 쿠바 보복을 준비했습니다."
     },
     {
-      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-      "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-      "datetime": 1798501234,
-      "headlineKo": "트럼프, 하바나에 밤새 공격 명령한 후 쿠바가 미국에 '직접적인 위협'이라고 말 - 로이터",
-      "summaryKo": "트럼프, 하바나에 밤새 공격 명령한 후 쿠바가 미국에 '직접적인 위협'이라고 말 - 로이터"
-    },
-    {
       "headline": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
       "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
       "source": "Reuters",
@@ -262,6 +262,15 @@ const MARKET_DATA = {
       "datetime": 1798499891,
       "headlineKo": "미국 국회의원들과 전문가들은 트럼프의 쿠바에 대한 “치명적인 위협” 주장에 의문을 제기했습니다.",
       "summaryKo": "미국 국회의원들과 전문가들은 쿠바로부터의 \"치명적인 위협\"에 대한 트럼프의 주장에 의문을 제기합니다."
+    },
+    {
+      "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
+      "summary": "Explainer: Is the US attack on Cuba legal? Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+      "datetime": 1798498102,
+      "headlineKo": "설명자: 쿠바에 대한 미국의 공격은 합법적입니까? - 로이터",
+      "summaryKo": "설명자: 쿠바에 대한 미국의 공격은 합법적입니까? 로이터"
     },
     {
       "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
@@ -289,6 +298,15 @@ const MARKET_DATA = {
       "datetime": 1798495105,
       "headlineKo": "미국의 쿠바 공격 이후 세계 증시 압박, 달러 상승 - 로이터",
       "summaryKo": "압박을 받고 있는 세계 증시, 미국의 쿠바 공격 이후 달러 상승 - 로이터"
+    },
+    {
+      "headline": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says - Reuters",
+      "summary": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY?oc=5",
+      "datetime": 1798494713,
+      "headlineKo": "UKMTO는 호르무즈를 통과하던 중 오만 인근에서 유조선 2척이 발사체에 맞았다고 밝혔습니다.",
+      "summaryKo": "UKMTO는 로이터 통신에 따르면 호르무즈를 통과하던 중 오만 근처에서 유조선 2대가 발사체에 맞았다고 밝혔습니다."
     },
     {
       "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798482911,
       "headlineKo": "주택시장은 여전히 ​​어려움을 겪고 있지만 가격은 계속 상승하고 있습니다. 이유는 다음과 같습니다.",
       "summaryKo": "주택 판매가 감소하고 모기지 수요가 약화되며 모기지 금리가 상승하고 있습니다. 모두 일반적으로 주택 가격 하락을 지적합니다."
-    },
-    {
-      "headline": "Reuters | Breaking International News & Views - Reuters",
-      "summary": "Reuters | Breaking International News & Views Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-      "datetime": 1798482903,
-      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
-      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
-    },
-    {
-      "headline": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
-      "summary": "Trump's Cuba strikes defy voters' midterm rebuke Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
-      "datetime": 1798482307,
-      "headlineKo": "트럼프의 쿠바 공습, 유권자의 중간 질책에도 불구하고 - 로이터 통신",
-      "summaryKo": "트럼프의 쿠바 공습은 유권자의 중간 질책을 무시했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798504405.60019,
+  "_news_last_success_at": 1798508241.9362054,
   "fgi": {
     "score": 52.2857142857143,
     "rating": "neutral"
   },
-  "_fetched_at": 1798504397.1200113,
-  "_updated_label": "2026-12-29 09:33",
-  "_last_attempt_at": 1798504397.1200113,
-  "_last_success_at": 1798504397.1200113,
+  "_fetched_at": 1798508232.0198455,
+  "_updated_label": "2026-12-29 10:37",
+  "_last_attempt_at": 1798508232.0198455,
+  "_last_success_at": 1798508232.0198455,
   "_collection_status": "ok",
   "_collection_errors": []
 };
