@@ -1,266 +1,266 @@
 // earnings_evidence_watch.py가 자동 생성 - 직접 수정하지 마세요.
 const EVIDENCE_REVIEW_QUEUE_STATUS = {
   "META": {
-    "pendingDays": 68,
+    "pendingDays": 69,
     "form": "10-Q",
     "filingDate": "2026-10-22",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "TSLA": {
-    "pendingDays": 68,
+    "pendingDays": 69,
     "form": "10-Q",
     "filingDate": "2026-10-22",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "LRCX": {
-    "pendingDays": 68,
+    "pendingDays": 69,
     "form": "10-Q",
     "filingDate": "2026-10-22",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "WDC": {
-    "pendingDays": 67,
+    "pendingDays": 68,
     "form": "10-Q",
     "filingDate": "2026-10-23",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "FIX": {
-    "pendingDays": 68,
+    "pendingDays": 69,
     "form": "10-Q",
     "filingDate": "2026-10-22",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "BE": {
-    "pendingDays": 68,
+    "pendingDays": 69,
     "form": "10-Q",
     "filingDate": "2026-10-22",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "HUBB": {
-    "pendingDays": 63,
+    "pendingDays": 64,
     "form": "8-K",
     "filingDate": "2026-10-27",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "STX": {
-    "pendingDays": 63,
+    "pendingDays": 64,
     "form": "8-K",
     "filingDate": "2026-10-27",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "GEV": {
-    "pendingDays": 62,
+    "pendingDays": 63,
     "form": "10-Q",
     "filingDate": "2026-10-28",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "VRT": {
-    "pendingDays": 62,
+    "pendingDays": 63,
     "form": "8-K",
     "filingDate": "2026-10-28",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "MSFT": {
-    "pendingDays": 62,
+    "pendingDays": 63,
     "form": "10-Q",
     "filingDate": "2026-10-28",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "GOOGL": {
-    "pendingDays": 62,
+    "pendingDays": 63,
     "form": "8-K",
     "filingDate": "2026-10-28",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "KLAC": {
-    "pendingDays": 62,
+    "pendingDays": 63,
     "form": "8-K",
     "filingDate": "2026-10-28",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "PWR": {
-    "pendingDays": 61,
+    "pendingDays": 62,
     "form": "10-Q",
     "filingDate": "2026-10-29",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "EME": {
-    "pendingDays": 61,
+    "pendingDays": 62,
     "form": "8-K",
     "filingDate": "2026-10-29",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "AMZN": {
-    "pendingDays": 61,
+    "pendingDays": 62,
     "form": "8-K",
     "filingDate": "2026-10-29",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "INTC": {
-    "pendingDays": 61,
+    "pendingDays": 62,
     "form": "8-K",
     "filingDate": "2026-10-29",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "SNDK": {
-    "pendingDays": 61,
+    "pendingDays": 62,
     "form": "8-K",
     "filingDate": "2026-10-29",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "MRVL": {
-    "pendingDays": 57,
+    "pendingDays": 58,
     "form": "8-K",
     "filingDate": "2026-11-02",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "LITE": {
-    "pendingDays": 57,
+    "pendingDays": 58,
     "form": "8-K",
     "filingDate": "2026-11-02",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "AAPL": {
-    "pendingDays": 57,
+    "pendingDays": 58,
     "form": "8-K",
     "filingDate": "2026-11-02",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "PLTR": {
-    "pendingDays": 57,
+    "pendingDays": 58,
     "form": "8-K",
     "filingDate": "2026-11-02",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "ETN": {
-    "pendingDays": 56,
+    "pendingDays": 57,
     "form": "10-Q",
     "filingDate": "2026-11-03",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "AMD": {
-    "pendingDays": 56,
+    "pendingDays": 57,
     "form": "8-K",
     "filingDate": "2026-11-03",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "ANET": {
-    "pendingDays": 56,
+    "pendingDays": 57,
     "form": "8-K",
     "filingDate": "2026-11-03",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "MOD": {
-    "pendingDays": 56,
+    "pendingDays": 57,
     "form": "8-K",
     "filingDate": "2026-11-03",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "QCOM": {
-    "pendingDays": 55,
+    "pendingDays": 56,
     "form": "10-K",
     "filingDate": "2026-11-04",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "ARM": {
-    "pendingDays": 55,
+    "pendingDays": 56,
     "form": "6-K",
     "filingDate": "2026-11-04",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "COHR": {
-    "pendingDays": 55,
+    "pendingDays": 56,
     "form": "10-Q",
     "filingDate": "2026-11-04",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "VST": {
-    "pendingDays": 53,
+    "pendingDays": 54,
     "form": "8-K",
     "filingDate": "2026-11-06",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "CEG": {
-    "pendingDays": 50,
+    "pendingDays": 51,
     "form": "8-K",
     "filingDate": "2026-11-09",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "TSM": {
-    "pendingDays": 49,
+    "pendingDays": 50,
     "form": "6-K",
     "filingDate": "2026-11-10",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "AMAT": {
-    "pendingDays": 47,
+    "pendingDays": 48,
     "form": "8-K",
     "filingDate": "2026-11-12",
     "level": "danger",
     "confidenceLevel": "confirmed"
   },
   "NVDA": {
-    "pendingDays": 42,
+    "pendingDays": 43,
     "form": "8-K",
     "filingDate": "2026-11-17",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "CRM": {
-    "pendingDays": 26,
+    "pendingDays": 27,
     "form": "10-Q",
     "filingDate": "2026-12-03",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "AVGO": {
-    "pendingDays": 20,
+    "pendingDays": 21,
     "form": "8-K",
     "filingDate": "2026-12-09",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "ORCL": {
-    "pendingDays": 15,
+    "pendingDays": 16,
     "form": "8-K",
     "filingDate": "2026-12-14",
     "level": "numbers_reflected",
     "confidenceLevel": "confirmed"
   },
   "MU": {
-    "pendingDays": 11,
+    "pendingDays": 12,
     "form": "10-Q",
     "filingDate": "2026-12-18",
     "level": "numbers_reflected",
