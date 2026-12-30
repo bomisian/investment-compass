@@ -57,6 +57,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 66905913.0,
       "avgDailyVolume": 28652365.0,
       "daysToCover": 2.8
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 73359792.0,
+      "prevShortShares": 80190741.0,
+      "avgDailyVolume": 26269812.0,
+      "daysToCover": 2.79
     }
   ],
   "GOOGL": [
@@ -115,6 +122,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 78649008.0,
       "avgDailyVolume": 40892835.0,
       "daysToCover": 2.14
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 87542289.0,
+      "prevShortShares": 87515524.0,
+      "avgDailyVolume": 32912662.0,
+      "daysToCover": 2.66
     }
   ],
   "AMZN": [
@@ -173,6 +187,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 101201166.0,
       "avgDailyVolume": 46895907.0,
       "daysToCover": 2.17
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 106380880.0,
+      "prevShortShares": 101693563.0,
+      "avgDailyVolume": 37858746.0,
+      "daysToCover": 2.81
     }
   ],
   "META": [
@@ -231,6 +252,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 59889736.0,
       "avgDailyVolume": 15409697.0,
       "daysToCover": 3.85
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 56445257.0,
+      "prevShortShares": 59306095.0,
+      "avgDailyVolume": 14460085.0,
+      "daysToCover": 3.9
     }
   ],
   "AAPL": [
@@ -289,6 +317,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 143471087.0,
       "avgDailyVolume": 47351383.0,
       "daysToCover": 3.48
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 149531875.0,
+      "prevShortShares": 164838306.0,
+      "avgDailyVolume": 36441469.0,
+      "daysToCover": 4.1
     }
   ],
   "TSLA": [
@@ -347,6 +382,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 63648572.0,
       "avgDailyVolume": 33222699.0,
       "daysToCover": 1.9
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 57382164.0,
+      "prevShortShares": 63279086.0,
+      "avgDailyVolume": 36696096.0,
+      "daysToCover": 1.56
     }
   ],
   "ORCL": [
@@ -405,6 +447,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 52367533.0,
       "avgDailyVolume": 28821201.0,
       "daysToCover": 1.78
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 55258790.0,
+      "prevShortShares": 51259257.0,
+      "avgDailyVolume": 42564673.0,
+      "daysToCover": 1.3
     }
   ],
   "CRM": [
@@ -463,6 +512,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 22161030.0,
       "avgDailyVolume": 8157787.0,
       "daysToCover": 2.76
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 20460741.0,
+      "prevShortShares": 22535240.0,
+      "avgDailyVolume": 10719486.0,
+      "daysToCover": 1.91
     }
   ],
   "PLTR": [
@@ -521,6 +577,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 53902634.0,
       "avgDailyVolume": 22385635.0,
       "daysToCover": 2.35
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 50408287.0,
+      "prevShortShares": 52661487.0,
+      "avgDailyVolume": 17004495.0,
+      "daysToCover": 2.96
     }
   ],
   "NVDA": [
@@ -579,6 +642,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 305326286.0,
       "avgDailyVolume": 397322858.0,
       "daysToCover": 1.0
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 368321563.0,
+      "prevShortShares": 333748482.0,
+      "avgDailyVolume": 262574395.0,
+      "daysToCover": 1.4
     }
   ],
   "AMD": [
@@ -637,6 +707,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 49011074.0,
       "avgDailyVolume": 44484100.0,
       "daysToCover": 1.01
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 41422282.0,
+      "prevShortShares": 45076565.0,
+      "avgDailyVolume": 25028620.0,
+      "daysToCover": 1.65
     }
   ],
   "AVGO": [
@@ -695,6 +772,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 57820222.0,
       "avgDailyVolume": 31859797.0,
       "daysToCover": 1.9
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 63680572.0,
+      "prevShortShares": 60409816.0,
+      "avgDailyVolume": 32056229.0,
+      "daysToCover": 1.99
     }
   ],
   "QCOM": [
@@ -753,6 +837,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 35685738.0,
       "avgDailyVolume": 14518791.0,
       "daysToCover": 2.41
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 40413256.0,
+      "prevShortShares": 34946254.0,
+      "avgDailyVolume": 8751263.0,
+      "daysToCover": 4.62
     }
   ],
   "ARM": [
@@ -811,6 +902,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 16865282.0,
       "avgDailyVolume": 5862042.0,
       "daysToCover": 3.29
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 22669028.0,
+      "prevShortShares": 19308873.0,
+      "avgDailyVolume": 5224557.0,
+      "daysToCover": 4.34
     }
   ],
   "MRVL": [
@@ -869,6 +967,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 32730872.0,
       "avgDailyVolume": 28049393.0,
       "daysToCover": 1.28
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 40917882.0,
+      "prevShortShares": 35980548.0,
+      "avgDailyVolume": 27681032.0,
+      "daysToCover": 1.48
     }
   ],
   "INTC": [
@@ -927,6 +1032,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 169995067.0,
       "avgDailyVolume": 124240174.0,
       "daysToCover": 1.44
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 187186120.0,
+      "prevShortShares": 179277408.0,
+      "avgDailyVolume": 89409429.0,
+      "daysToCover": 2.09
     }
   ],
   "TSM": [
@@ -985,6 +1097,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 33382777.0,
       "avgDailyVolume": 21093947.0,
       "daysToCover": 1.54
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 32410950.0,
+      "prevShortShares": 32411038.0,
+      "avgDailyVolume": 13952161.0,
+      "daysToCover": 2.32
     }
   ],
   "ASML": [
@@ -1043,6 +1162,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 1528745.0,
       "avgDailyVolume": 1856168.0,
       "daysToCover": 1.14
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 2920091.0,
+      "prevShortShares": 2122507.0,
+      "avgDailyVolume": 1736713.0,
+      "daysToCover": 1.68
     }
   ],
   "AMAT": [
@@ -1101,6 +1227,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 16762244.0,
       "avgDailyVolume": 8593162.0,
       "daysToCover": 2.55
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 24338737.0,
+      "prevShortShares": 21932224.0,
+      "avgDailyVolume": 6691784.0,
+      "daysToCover": 3.64
     }
   ],
   "LRCX": [
@@ -1159,6 +1292,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 29390451.0,
       "avgDailyVolume": 14347507.0,
       "daysToCover": 2.24
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 35490736.0,
+      "prevShortShares": 32195567.0,
+      "avgDailyVolume": 11168338.0,
+      "daysToCover": 3.18
     }
   ],
   "KLAC": [
@@ -1217,6 +1357,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 23337809.0,
       "avgDailyVolume": 14171244.0,
       "daysToCover": 1.84
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 29802185.0,
+      "prevShortShares": 26098109.0,
+      "avgDailyVolume": 10314971.0,
+      "daysToCover": 2.89
     }
   ],
   "MU": [
@@ -1274,6 +1421,13 @@ const SHORT_INTEREST_DATA = {
       "shortShares": 24407771.0,
       "prevShortShares": 23925635.0,
       "avgDailyVolume": 38676176.0,
+      "daysToCover": 1.0
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 26195695.0,
+      "prevShortShares": 24407771.0,
+      "avgDailyVolume": 37740746.0,
       "daysToCover": 1.0
     }
   ],
@@ -1333,6 +1487,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 5326599.0,
       "avgDailyVolume": 111841220.0,
       "daysToCover": 1.0
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 57670627.0,
+      "prevShortShares": 58099017.0,
+      "avgDailyVolume": 113778111.0,
+      "daysToCover": 1.0
     }
   ],
   "WDC": [
@@ -1391,6 +1552,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 18272084.0,
       "avgDailyVolume": 7779346.0,
       "daysToCover": 1.56
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 10193836.0,
+      "prevShortShares": 12105870.0,
+      "avgDailyVolume": 5194120.0,
+      "daysToCover": 1.96
     }
   ],
   "ANET": [
@@ -1449,6 +1617,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 16479037.0,
       "avgDailyVolume": 8216859.0,
       "daysToCover": 1.7
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 14328547.0,
+      "prevShortShares": 13989666.0,
+      "avgDailyVolume": 7279663.0,
+      "daysToCover": 1.97
     }
   ],
   "COHR": [
@@ -1507,6 +1682,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 11808878.0,
       "avgDailyVolume": 9936752.0,
       "daysToCover": 1.18
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 12631485.0,
+      "prevShortShares": 11727807.0,
+      "avgDailyVolume": 7276977.0,
+      "daysToCover": 1.74
     }
   ],
   "LITE": [
@@ -1565,6 +1747,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 7141504.0,
       "avgDailyVolume": 4643015.0,
       "daysToCover": 1.46
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 7118795.0,
+      "prevShortShares": 6772454.0,
+      "avgDailyVolume": 3955375.0,
+      "daysToCover": 1.8
     }
   ],
   "GEV": [
@@ -1623,6 +1812,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 9544969.0,
       "avgDailyVolume": 4072754.0,
       "daysToCover": 2.61
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 11507567.0,
+      "prevShortShares": 10638054.0,
+      "avgDailyVolume": 3554804.0,
+      "daysToCover": 3.24
     }
   ],
   "CEG": [
@@ -1681,6 +1877,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 11927796.0,
       "avgDailyVolume": 3821983.0,
       "daysToCover": 3.01
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 11707591.0,
+      "prevShortShares": 11485943.0,
+      "avgDailyVolume": 3728308.0,
+      "daysToCover": 3.14
     }
   ],
   "VST": [
@@ -1739,6 +1942,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 9273289.0,
       "avgDailyVolume": 4810408.0,
       "daysToCover": 1.91
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 9092251.0,
+      "prevShortShares": 9185153.0,
+      "avgDailyVolume": 4468202.0,
+      "daysToCover": 2.03
     }
   ],
   "ETN": [
@@ -1797,6 +2007,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 8439306.0,
       "avgDailyVolume": 3193687.0,
       "daysToCover": 2.67
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 8552414.0,
+      "prevShortShares": 8537753.0,
+      "avgDailyVolume": 2715818.0,
+      "daysToCover": 3.15
     }
   ],
   "PWR": [
@@ -1855,6 +2072,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 3393671.0,
       "avgDailyVolume": 1566196.0,
       "daysToCover": 2.53
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 4413435.0,
+      "prevShortShares": 3965889.0,
+      "avgDailyVolume": 1445746.0,
+      "daysToCover": 3.05
     }
   ],
   "HUBB": [
@@ -1913,6 +2137,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 2859162.0,
       "avgDailyVolume": 519182.0,
       "daysToCover": 6.17
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 2748964.0,
+      "prevShortShares": 3205414.0,
+      "avgDailyVolume": 494884.0,
+      "daysToCover": 5.55
     }
   ],
   "VRT": [
@@ -1971,6 +2202,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 12303803.0,
       "avgDailyVolume": 7052484.0,
       "daysToCover": 2.04
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 15717504.0,
+      "prevShortShares": 14411390.0,
+      "avgDailyVolume": 5247422.0,
+      "daysToCover": 3.0
     }
   ],
   "MOD": [
@@ -2029,6 +2267,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 3846919.0,
       "avgDailyVolume": 2196148.0,
       "daysToCover": 1.51
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 4073670.0,
+      "prevShortShares": 3319524.0,
+      "avgDailyVolume": 6962114.0,
+      "daysToCover": 1.0
     }
   ],
   "STX": [
@@ -2087,6 +2332,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 8698195.0,
       "avgDailyVolume": 4364773.0,
       "daysToCover": 1.79
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 5705370.0,
+      "prevShortShares": 7827210.0,
+      "avgDailyVolume": 3500839.0,
+      "daysToCover": 1.63
     }
   ],
   "EME": [
@@ -2145,6 +2397,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 972928.0,
       "avgDailyVolume": 401698.0,
       "daysToCover": 2.36
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 972726.0,
+      "prevShortShares": 949383.0,
+      "avgDailyVolume": 337932.0,
+      "daysToCover": 2.88
     }
   ],
   "FIX": [
@@ -2203,6 +2462,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 1075557.0,
       "avgDailyVolume": 614294.0,
       "daysToCover": 2.22
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 1379510.0,
+      "prevShortShares": 1364656.0,
+      "avgDailyVolume": 431302.0,
+      "daysToCover": 3.2
     }
   ],
   "SBGSY": [
@@ -2270,6 +2536,13 @@ const SHORT_INTEREST_DATA = {
       "prevShortShares": 20875563.0,
       "avgDailyVolume": 17667612.0,
       "daysToCover": 1.4
+    },
+    {
+      "settlementDate": "2026-12-15",
+      "shortShares": 23825751.0,
+      "prevShortShares": 24776484.0,
+      "avgDailyVolume": 14871214.0,
+      "daysToCover": 1.6
     }
   ]
 };
