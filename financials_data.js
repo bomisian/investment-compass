@@ -5959,16 +5959,16 @@ const FINANCIALS_DATA = {
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1798647283.311928,
-    "_updated_label": "2026-12-31 01:14"
+    "_fetched_at": 1798649268.5626817,
+    "_updated_label": "2026-12-31 01:47"
   },
   "SPY": {
     "annual": [],
     "quarterly": [],
     "_not_applicable": true,
     "_source": "ETF - 기업 재무제표 대상 아님",
-    "_fetched_at": 1798647283.311928,
-    "_updated_label": "2026-12-31 01:14"
+    "_fetched_at": 1798649268.5626817,
+    "_updated_label": "2026-12-31 01:47"
   },
   "ORCL": {
     "annual": [
@@ -12639,8 +12639,8 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1798043732.2545986,
-    "_updated_label": "2026-12-24 01:35",
+    "_fetched_at": 1798649268.5626817,
+    "_updated_label": "2026-12-31 01:48",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -12702,7 +12702,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1798600802.523585,
+    "_yahoo_verified_at": 1798649287.096632,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "CEG": {
@@ -15023,8 +15023,8 @@ const FINANCIALS_DATA = {
       }
     ],
     "_shares_outstanding_source": "SEC dei:EntityCommonStockSharesOutstanding",
-    "_fetched_at": 1798043732.2545986,
-    "_updated_label": "2026-12-24 01:35",
+    "_fetched_at": 1798649268.5626817,
+    "_updated_label": "2026-12-31 01:48",
     "_data_quality_version": 16,
     "_collection_status": "partial",
     "_quarterly_eps_history": [
@@ -15086,7 +15086,7 @@ const FINANCIALS_DATA = {
     },
     "_special_items_version": 1,
     "_yahoo_enrich_version": 4,
-    "_yahoo_verified_at": 1798600802.523585,
+    "_yahoo_verified_at": 1798649287.096632,
     "_cashflow_source": "Yahoo Finance fundamentals-timeseries 보완"
   },
   "VRT": {
