@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 78.70999908447266,
+      "current": 78.5199966430664,
       "prevClose": 79.88999938964844,
-      "changeAbs": -1.1800003051757812,
-      "changePct": -1.4770313107909188,
-      "pctRank": 53.14240254574384,
+      "changeAbs": -1.3700027465820312,
+      "changePct": -1.7148613807093684,
+      "pctRank": 52.66507557677009,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -30.314297289852565,
-      "ma20": 81.38549995422363,
-      "ma60": 88.47916679382324,
-      "chg1m": -4.370002746582031,
-      "chg3m": -10.669998168945312,
-      "chg1mPct": -5.259993560747079,
-      "chg3mPct": -11.937792008085212,
+      "drawdown1y": -30.482515480680238,
+      "ma20": 81.37599983215333,
+      "ma60": 88.47600008646647,
+      "chg1m": -4.560005187988281,
+      "chg3m": -10.860000610351562,
+      "chg1mPct": -5.488691727837427,
+      "chg3mPct": -12.150370266358749,
       "lastDate": "2026-12-30",
       "bars": 1257,
       "symbol": "CL=F",
@@ -95,22 +95,22 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 106.77200317382812,
+      "current": 106.81700134277344,
       "prevClose": 106.4000015258789,
-      "changeAbs": 0.37200164794921875,
-      "changePct": 0.34962560396086034,
-      "pctRank": 89.49880668257757,
+      "changeAbs": 0.41699981689453125,
+      "changePct": 0.3919171155210063,
+      "pctRank": 89.57836117740652,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
-      "high1y": 106.77200317382812,
+      "high1y": 106.81700134277344,
       "drawdown1y": 0.0,
-      "ma20": 105.6591007232666,
-      "ma60": 103.58970057169596,
-      "chg1m": 2.7620010375976562,
-      "chg3m": 5.402000427246094,
-      "chg1mPct": 2.6555148359482157,
-      "chg3mPct": 5.328993075743245,
-      "lastDate": "2026-12-29",
+      "ma20": 105.66135063171387,
+      "ma60": 103.59045054117838,
+      "chg1m": 2.8069992065429688,
+      "chg3m": 5.446998596191406,
+      "chg1mPct": 2.6987781452656936,
+      "chg3mPct": 5.37338310013518,
+      "lastDate": "2026-12-30",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
       "label": "달러지수(DXY)",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3555.0,
+      "current": 3559.5,
       "prevClose": 3603.10009765625,
-      "changeAbs": -48.10009765625,
-      "changePct": -1.3349642350357744,
+      "changeAbs": -43.60009765625,
+      "changePct": -1.2100717847003766,
       "pctRank": 73.60890302066773,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -33.15658722027733,
-      "ma20": 3694.0100219726564,
-      "ma60": 3883.0616658528647,
-      "chg1m": -84.60009765625,
-      "chg3m": -624.7001953125,
-      "chg1mPct": -2.3244338769726083,
-      "chg3mPct": -14.946052733951976,
+      "drawdown1y": -33.071975305366294,
+      "ma20": 3694.2350219726563,
+      "ma60": 3883.1366658528646,
+      "chg1m": -80.10009765625,
+      "chg3m": -620.2001953125,
+      "chg1mPct": -2.200793919854852,
+      "chg3mPct": -14.838389509564573,
       "lastDate": "2026-12-30",
       "bars": 1258,
       "symbol": "GC=F",
@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 1.9106798399233238,
-        "ret3m": -3.980316380916027,
-        "ret6m": 13.424650636263614,
-        "ret1y": -2.9161220759432616,
+        "ret1m": 5.085003049227521,
+        "ret3m": -3.306958974503149,
+        "ret6m": 14.724853997893007,
+        "ret1y": -2.996785977822003,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 4.883669204716945,
-        "ret3m": -31.781828046230864,
-        "ret6m": -39.64843626863325,
-        "ret1y": 62.60317634754975,
+        "ret1m": 12.958568166362205,
+        "ret3m": -29.390208621453027,
+        "ret6m": -36.03035845998451,
+        "ret1y": 66.16777518417842,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 22.116689281531343,
-        "ret3m": -12.839258374834062,
-        "ret6m": -10.91723806699335,
-        "ret1y": 68.80365156827828,
+        "ret1m": 35.28800659920015,
+        "ret3m": -9.45889928601158,
+        "ret6m": -8.356594850290488,
+        "ret1y": 70.56279119275581,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 16.024220198635298,
-        "ret3m": -8.444582846595484,
-        "ret6m": -17.133570829622123,
-        "ret1y": 29.573316831710716,
+        "ret1m": 19.395430452373642,
+        "ret3m": -6.056383973428192,
+        "ret6m": -14.153763830940047,
+        "ret1y": 30.022886769912628,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,40 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7822644814424644,
-    "corrPctRank": 66.33165829145729,
+    "corr60": 0.7805505557577227,
+    "corrPctRank": 65.80050293378038,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6870860331148898,
+    "corrMedian5y": 0.6866874354255742,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+      "summary": "FAA eases Cuba airspace restrictions for US airlines after military strikes Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+      "datetime": 1798590940,
+      "headlineKo": "FAA, 군사 공격 후 미국 항공사에 대한 쿠바 영공 제한 완화 - Reuters",
+      "summaryKo": "FAA, 군사 공격 후 미국 항공사에 대한 쿠바 영공 제한 완화 - 최신"
+    },
+    {
+      "headline": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
+      "summary": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
+      "datetime": 1798590124,
+      "headlineKo": "적십자, 예멘 포위된 타이즈에 의료용품 전달 - 로이터",
+      "summaryKo": "적십자, 포위된 예멘 타이즈에 의료용품 전달 - Reuters"
+    },
+    {
+      "headline": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
+      "summary": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
+      "datetime": 1798587615,
+      "headlineKo": "예멘 후티 반군이 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다.",
+      "summaryKo": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설을 공격했다고 밝혔습니다 - 최신"
+    },
     {
       "headline": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
       "summary": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport Reuters",
@@ -244,6 +271,24 @@ const MARKET_DATA = {
       "datetime": 1798586452,
       "headlineKo": "폭탄 위협으로 뉴욕 공항에서 프론티어 항공 여객기 대피 - 로이터 통신",
       "summaryKo": "폭탄 위협으로 뉴욕 공항에서 프론티어 항공 비행기 대피 - 최신"
+    },
+    {
+      "headline": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
+      "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+      "datetime": 1798584613,
+      "headlineKo": "민주당이 규제를 추구함에 따라 AI 보스 중 머스크, 알트만, 미국 의회에 직면 - 로이터",
+      "summaryKo": "민주당이 규제를 모색함에 따라 AI 보스 중 머스크, 알트만, 미국 의회에 직면-로이터"
+    },
+    {
+      "headline": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac - Reuters",
+      "summary": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+      "datetime": 1798584061,
+      "headlineKo": "애리조나 주 방위군 전투기 두 대가 투산 활주로에서 충돌 - 로이터 통신",
+      "summaryKo": "애리조나 주 방위군 전투기 두 대가 투산 활주로에서 충돌했습니다."
     },
     {
       "headline": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
@@ -264,6 +309,15 @@ const MARKET_DATA = {
       "summaryKo": "걸프만 유조선 공격에도 불구하고 유가 하락 - 최신"
     },
     {
+      "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+      "summary": "Trump faces mounting questions over Cuba strikes as US considers next moves Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+      "datetime": 1798583175,
+      "headlineKo": "트럼프는 미국이 다음 조치를 고려하면서 쿠바 공격에 대해 점점 더 많은 질문에 직면하고 있습니다 - 로이터",
+      "summaryKo": "트럼프는 미국이 다음 조치를 고려하면서 쿠바 공격에 대해 점점 더 많은 질문에 직면하고 있습니다."
+    },
+    {
       "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
       "summary": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' Reuters",
       "source": "Reuters",
@@ -271,24 +325,6 @@ const MARKET_DATA = {
       "datetime": 1798582918,
       "headlineKo": "100명 이상의 법률 전문가들이 서신에서 미국의 쿠바 공격은 '명백히 불법'이라고 밝혔습니다.",
       "summaryKo": "100명 이상의 법률 전문가들이 서신에서 미국의 쿠바 공격은 '명백히 불법'이라고 밝혔습니다."
-    },
-    {
-      "headline": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-      "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-      "datetime": 1798582443,
-      "headlineKo": "민주당이 규제를 추구함에 따라 AI 보스 중 머스크, 알트만, 미국 의회에 직면 - 로이터",
-      "summaryKo": "민주당이 규제를 모색함에 따라 AI 보스 중 머스크, 알트만, 미국 의회에 직면-로이터"
-    },
-    {
-      "headline": "Two Arizona Air National Guard fighter jets collide on Tucson runway - Reuters",
-      "summary": "Two Arizona Air National Guard fighter jets collide on Tucson runway Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
-      "datetime": 1798581142,
-      "headlineKo": "투산 활주로에서 애리조나 주 방위군 전투기 두 대가 충돌 - 로이터 통신",
-      "summaryKo": "애리조나 주 방위군 전투기 두 대가 투산 활주로에서 충돌했습니다."
     },
     {
       "headline": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798580623,
       "headlineKo": "독점: 트럼프는 쿠바 드론 위협을 주장하는 이스라엘 정보부에 대해 브리핑을 받았다고 소식통은 전했습니다.",
       "summaryKo": "독점: 트럼프는 쿠바 드론 위협을 주장하는 이스라엘 정보부에 대해 브리핑을 받았다고 소식통은 로이터에 말했습니다."
-    },
-    {
-      "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-      "summary": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE?oc=5",
-      "datetime": 1798580050,
-      "headlineKo": "우크라이나 자포리지아에 대한 러시아의 공습으로 최소 5명이 사망했다고 주지사가 밝혔습니다 - 로이터 통신",
-      "summaryKo": "러시아가 우크라이나 자포리지아에 공습을 가해 최소 5명이 사망했다고 주지사가 로이터통신에 밝혔습니다."
-    },
-    {
-      "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
-      "summary": "Trump faces mounting questions over Cuba strikes as US considers next moves Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-      "datetime": 1798579542,
-      "headlineKo": "트럼프는 미국이 다음 조치를 고려하면서 쿠바 공격에 대해 점점 더 많은 질문에 직면하고 있습니다 - 로이터",
-      "summaryKo": "트럼프는 미국이 다음 조치를 고려하면서 쿠바 공격에 대해 점점 더 많은 질문에 직면하고 있습니다."
-    },
-    {
-      "headline": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-      "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
-      "datetime": 1798576725,
-      "headlineKo": "미국 국회의원들과 전문가들은 트럼프의 쿠바에 대한 “치명적인 위협” 주장에 의문을 제기했습니다.",
-      "summaryKo": "미국 국회의원들과 전문가들은 쿠바로부터의 \"치명적인 위협\"에 대한 트럼프의 주장에 의문을 제기합니다."
-    },
-    {
-      "headline": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts - Reuters",
-      "summary": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
-      "datetime": 1798574504,
-      "headlineKo": "캐나다의 New Stratus Energy, 베네수엘라 석유 계약 2건에서 최대 지분 확보 - Reuters",
-      "summaryKo": "캐나다의 New Stratus Energy, 두 개의 베네수엘라 석유 계약에서 대주주 확보 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798591227.810371,
+  "_news_last_success_at": 1798595065.2524076,
   "fgi": {
     "score": 49.1714285714286,
     "rating": "neutral"
   },
-  "_fetched_at": 1798591217.6861882,
-  "_updated_label": "2026-12-30 09:40",
-  "_last_attempt_at": 1798591217.6861882,
-  "_last_success_at": 1798591217.6861882,
+  "_fetched_at": 1798595054.051303,
+  "_updated_label": "2026-12-30 10:44",
+  "_last_attempt_at": 1798595054.051303,
+  "_last_success_at": 1798595054.051303,
   "_collection_status": "ok",
   "_collection_errors": []
 };
