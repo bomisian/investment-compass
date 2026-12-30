@@ -12,7 +12,7 @@ const SIGMA_DATA = {
     "sigmaMove": 16.542854576989075,
     "sigmaScore": -0.6776352847983844,
     "zScore": -0.6776352847983844,
-    "previousSigmaScore": -0.5794055631722054,
+    "previousSigmaScore": -0.6776352847983844,
     "sector": "지수ETF",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -35,7 +35,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "SPY": {
     "ticker": "SPY",
@@ -46,7 +46,7 @@ const SIGMA_DATA = {
     "sigmaMove": 12.680217280417336,
     "sigmaScore": -0.8272721202163619,
     "zScore": -0.8272721202163619,
-    "previousSigmaScore": -0.6847276292809502,
+    "previousSigmaScore": -0.8272721202163619,
     "sector": "지수ETF",
     "benchmarkTicker": null,
     "expirationDays": 7,
@@ -69,7 +69,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -80,7 +80,7 @@ const SIGMA_DATA = {
     "sigmaMove": 17.899097664839694,
     "sigmaScore": -0.24917409461590695,
     "zScore": -0.24917409461590695,
-    "previousSigmaScore": -0.2106262338942193,
+    "previousSigmaScore": -0.24917409461590695,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -103,7 +103,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -114,7 +114,7 @@ const SIGMA_DATA = {
     "sigmaMove": 12.102031080300463,
     "sigmaScore": -0.8973713418087667,
     "zScore": -0.8973713418087667,
-    "previousSigmaScore": -0.9031535783751999,
+    "previousSigmaScore": -0.8973713418087667,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -137,7 +137,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "AMZN": {
     "ticker": "AMZN",
@@ -148,7 +148,7 @@ const SIGMA_DATA = {
     "sigmaMove": 9.869245414935166,
     "sigmaScore": -0.24013944506851329,
     "zScore": -0.24013944506851329,
-    "previousSigmaScore": -0.10335025331605613,
+    "previousSigmaScore": -0.24013944506851329,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -171,7 +171,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "META": {
     "ticker": "META",
@@ -182,7 +182,7 @@ const SIGMA_DATA = {
     "sigmaMove": 30.719806237859792,
     "sigmaScore": -1.0319079476472552,
     "zScore": -1.0319079476472552,
-    "previousSigmaScore": -1.005866514092156,
+    "previousSigmaScore": -1.0319079476472552,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -205,7 +205,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -216,7 +216,7 @@ const SIGMA_DATA = {
     "sigmaMove": 9.621734088079016,
     "sigmaScore": -0.5913697457567404,
     "zScore": -0.5913697457567404,
-    "previousSigmaScore": -0.589812424516909,
+    "previousSigmaScore": -0.5913697457567404,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -239,7 +239,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "TSLA": {
     "ticker": "TSLA",
@@ -250,7 +250,7 @@ const SIGMA_DATA = {
     "sigmaMove": 20.70598471899222,
     "sigmaScore": -0.28880444711547393,
     "zScore": -0.28880444711547393,
-    "previousSigmaScore": -0.43513889198337047,
+    "previousSigmaScore": -0.28880444711547393,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -273,7 +273,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "ORCL": {
     "ticker": "ORCL",
@@ -284,7 +284,7 @@ const SIGMA_DATA = {
     "sigmaMove": 8.313979301832191,
     "sigmaScore": -0.7962496063856149,
     "zScore": -0.7962496063856149,
-    "previousSigmaScore": -0.7493407345337819,
+    "previousSigmaScore": -0.7962496063856149,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -307,7 +307,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "CRM": {
     "ticker": "CRM",
@@ -318,7 +318,7 @@ const SIGMA_DATA = {
     "sigmaMove": 8.009173308098461,
     "sigmaScore": -0.46446756457893756,
     "zScore": -0.46446756457893756,
-    "previousSigmaScore": -0.24159766359871132,
+    "previousSigmaScore": -0.46446756457893756,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -341,7 +341,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "PLTR": {
     "ticker": "PLTR",
@@ -352,7 +352,7 @@ const SIGMA_DATA = {
     "sigmaMove": 11.269530821944631,
     "sigmaScore": 0.42237734489948975,
     "zScore": 0.42237734489948975,
-    "previousSigmaScore": 0.4103986291065422,
+    "previousSigmaScore": 0.42237734489948975,
     "sector": "빅테크·AI SW",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -375,7 +375,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -386,7 +386,7 @@ const SIGMA_DATA = {
     "sigmaMove": 9.180600043447566,
     "sigmaScore": -0.5620551638988134,
     "zScore": -0.5620551638988134,
-    "previousSigmaScore": -0.5288320702963419,
+    "previousSigmaScore": -0.5620551638988134,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -409,7 +409,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "AMD": {
     "ticker": "AMD",
@@ -420,7 +420,7 @@ const SIGMA_DATA = {
     "sigmaMove": 37.66193954115855,
     "sigmaScore": -0.2137441249341255,
     "zScore": -0.2137441249341255,
-    "previousSigmaScore": -0.11643080040614681,
+    "previousSigmaScore": -0.2137441249341255,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -443,7 +443,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "AVGO": {
     "ticker": "AVGO",
@@ -454,7 +454,7 @@ const SIGMA_DATA = {
     "sigmaMove": 21.07282531761367,
     "sigmaScore": -0.22256163427151474,
     "zScore": -0.22256163427151474,
-    "previousSigmaScore": -0.13287341722547694,
+    "previousSigmaScore": -0.22256163427151474,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -477,7 +477,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "QCOM": {
     "ticker": "QCOM",
@@ -488,7 +488,7 @@ const SIGMA_DATA = {
     "sigmaMove": 10.665748946940816,
     "sigmaScore": -0.42003573774573316,
     "zScore": -0.42003573774573316,
-    "previousSigmaScore": -0.36659438371937814,
+    "previousSigmaScore": -0.42003573774573316,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -511,7 +511,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "ARM": {
     "ticker": "ARM",
@@ -522,7 +522,7 @@ const SIGMA_DATA = {
     "sigmaMove": 15.728716759401964,
     "sigmaScore": -0.5969971697809036,
     "zScore": -0.5969971697809036,
-    "previousSigmaScore": -0.5779235825107607,
+    "previousSigmaScore": -0.5969971697809036,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -545,7 +545,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "MRVL": {
     "ticker": "MRVL",
@@ -556,7 +556,7 @@ const SIGMA_DATA = {
     "sigmaMove": 13.309491082406602,
     "sigmaScore": -0.19910557662022996,
     "zScore": -0.19910557662022996,
-    "previousSigmaScore": -0.14125295033238494,
+    "previousSigmaScore": -0.19910557662022996,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -579,7 +579,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "INTC": {
     "ticker": "INTC",
@@ -590,7 +590,7 @@ const SIGMA_DATA = {
     "sigmaMove": 4.874011567315377,
     "sigmaScore": -0.10258490220929077,
     "zScore": -0.10258490220929077,
-    "previousSigmaScore": -0.04310582026732558,
+    "previousSigmaScore": -0.10258490220929077,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -613,7 +613,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "TSM": {
     "ticker": "TSM",
@@ -624,7 +624,7 @@ const SIGMA_DATA = {
     "sigmaMove": 18.431381772276495,
     "sigmaScore": -0.365137055479632,
     "zScore": -0.365137055479632,
-    "previousSigmaScore": -0.33773786810171647,
+    "previousSigmaScore": -0.365137055479632,
     "sector": "반도체 설계·파운드리",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -647,7 +647,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "ASML": {
     "ticker": "ASML",
@@ -658,7 +658,7 @@ const SIGMA_DATA = {
     "sigmaMove": 79.74119059688091,
     "sigmaScore": 0.2900634503909355,
     "zScore": 0.2900634503909355,
-    "previousSigmaScore": 0.3304437190955133,
+    "previousSigmaScore": 0.2900634503909355,
     "sector": "반도체 장비",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -681,7 +681,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "AMAT": {
     "ticker": "AMAT",
@@ -692,7 +692,7 @@ const SIGMA_DATA = {
     "sigmaMove": 22.48728777731616,
     "sigmaScore": -0.2841598415129997,
     "zScore": -0.2841598415129997,
-    "previousSigmaScore": -0.30016959211990873,
+    "previousSigmaScore": -0.2841598415129997,
     "sector": "반도체 장비",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -715,7 +715,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "LRCX": {
     "ticker": "LRCX",
@@ -726,7 +726,7 @@ const SIGMA_DATA = {
     "sigmaMove": 14.610574842093975,
     "sigmaScore": -0.21970434076412645,
     "zScore": -0.21970434076412645,
-    "previousSigmaScore": -0.21012228179919848,
+    "previousSigmaScore": -0.21970434076412645,
     "sector": "반도체 장비",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -749,7 +749,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "KLAC": {
     "ticker": "KLAC",
@@ -760,7 +760,7 @@ const SIGMA_DATA = {
     "sigmaMove": 11.668312111990009,
     "sigmaScore": -0.11227097842512136,
     "zScore": -0.11227097842512136,
-    "previousSigmaScore": -0.08313123709695601,
+    "previousSigmaScore": -0.11227097842512136,
     "sector": "반도체 장비",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -783,7 +783,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "MU": {
     "ticker": "MU",
@@ -794,7 +794,7 @@ const SIGMA_DATA = {
     "sigmaMove": 57.39918931503053,
     "sigmaScore": -1.0796325257864539,
     "zScore": -1.0796325257864539,
-    "previousSigmaScore": -1.0458340964957769,
+    "previousSigmaScore": -1.0796325257864539,
     "sector": "메모리·스토리지",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -817,7 +817,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "SNDK": {
     "ticker": "SNDK",
@@ -828,7 +828,7 @@ const SIGMA_DATA = {
     "sigmaMove": 9.876453799493635,
     "sigmaScore": -0.19338884902319586,
     "zScore": -0.19338884902319586,
-    "previousSigmaScore": -0.13264849583864047,
+    "previousSigmaScore": -0.19338884902319586,
     "sector": "메모리·스토리지",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -851,7 +851,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "WDC": {
     "ticker": "WDC",
@@ -862,7 +862,7 @@ const SIGMA_DATA = {
     "sigmaMove": 29.542916541673282,
     "sigmaScore": -0.23525035788695645,
     "zScore": -0.23525035788695645,
-    "previousSigmaScore": -0.28602395019237753,
+    "previousSigmaScore": -0.23525035788695645,
     "sector": "메모리·스토리지",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -885,7 +885,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "ANET": {
     "ticker": "ANET",
@@ -896,7 +896,7 @@ const SIGMA_DATA = {
     "sigmaMove": 14.963615230388402,
     "sigmaScore": -0.08687658516697952,
     "zScore": -0.08687658516697952,
-    "previousSigmaScore": 0.04210245138708684,
+    "previousSigmaScore": -0.08687658516697952,
     "sector": "AI 네트워킹·광통신",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -919,7 +919,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "COHR": {
     "ticker": "COHR",
@@ -930,7 +930,7 @@ const SIGMA_DATA = {
     "sigmaMove": 26.16894250361441,
     "sigmaScore": -0.4921860951104339,
     "zScore": -0.4921860951104339,
-    "previousSigmaScore": -0.4543553637295894,
+    "previousSigmaScore": -0.4921860951104339,
     "sector": "AI 네트워킹·광통신",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -953,7 +953,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "LITE": {
     "ticker": "LITE",
@@ -964,7 +964,7 @@ const SIGMA_DATA = {
     "sigmaMove": 50.11798574768342,
     "sigmaScore": -0.2378396451390402,
     "zScore": -0.2378396451390402,
-    "previousSigmaScore": -0.19633723719480448,
+    "previousSigmaScore": -0.2378396451390402,
     "sector": "AI 네트워킹·광통신",
     "benchmarkTicker": "QQQ",
     "expirationDays": 7,
@@ -987,7 +987,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "GEV": {
     "ticker": "GEV",
@@ -998,7 +998,7 @@ const SIGMA_DATA = {
     "sigmaMove": 53.89047944193874,
     "sigmaScore": -0.1241407111364451,
     "zScore": -0.1241407111364451,
-    "previousSigmaScore": -0.1857472761289816,
+    "previousSigmaScore": -0.1241407111364451,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -1021,7 +1021,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "CEG": {
     "ticker": "CEG",
@@ -1032,7 +1032,7 @@ const SIGMA_DATA = {
     "sigmaMove": 17.350650909198478,
     "sigmaScore": -0.5570401131059558,
     "zScore": -0.5570401131059558,
-    "previousSigmaScore": -0.6596298538950581,
+    "previousSigmaScore": -0.5570401131059558,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -1055,7 +1055,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "VST": {
     "ticker": "VST",
@@ -1066,7 +1066,7 @@ const SIGMA_DATA = {
     "sigmaMove": 8.906246184807749,
     "sigmaScore": -0.7028785905675174,
     "zScore": -0.7028785905675174,
-    "previousSigmaScore": -0.7315090167574422,
+    "previousSigmaScore": -0.7028785905675174,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -1089,7 +1089,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "ETN": {
     "ticker": "ETN",
@@ -1100,7 +1100,7 @@ const SIGMA_DATA = {
     "sigmaMove": 20.447120162999678,
     "sigmaScore": -0.20247272466031335,
     "zScore": -0.20247272466031335,
-    "previousSigmaScore": -0.26116129290195483,
+    "previousSigmaScore": -0.20247272466031335,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -1123,7 +1123,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "PWR": {
     "ticker": "PWR",
@@ -1198,7 +1198,7 @@ const SIGMA_DATA = {
     "sigmaMove": 14.162336251844051,
     "sigmaScore": -0.3509308868482762,
     "zScore": -0.3509308868482762,
-    "previousSigmaScore": -0.38835400474860604,
+    "previousSigmaScore": -0.3509308868482762,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -1221,7 +1221,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "MOD": {
     "ticker": "MOD",
@@ -1264,7 +1264,7 @@ const SIGMA_DATA = {
     "sigmaMove": 60.14190297895345,
     "sigmaScore": 0.09228154611121896,
     "zScore": 0.09228154611121896,
-    "previousSigmaScore": 0.056370992953929555,
+    "previousSigmaScore": 0.09228154611121896,
     "sector": "메모리·스토리지",
     "benchmarkTicker": "SOXX",
     "expirationDays": 7,
@@ -1287,7 +1287,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "EME": {
     "ticker": "EME",
@@ -1362,7 +1362,7 @@ const SIGMA_DATA = {
     "sigmaMove": 9.0298871955898,
     "sigmaScore": -0.4363273978152771,
     "zScore": -0.4363273978152771,
-    "previousSigmaScore": -0.3765267298294637,
+    "previousSigmaScore": -0.4363273978152771,
     "sector": null,
     "benchmarkTicker": null,
     "expirationDays": 7,
@@ -1385,7 +1385,7 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   },
   "BE": {
     "ticker": "BE",
@@ -1396,7 +1396,7 @@ const SIGMA_DATA = {
     "sigmaMove": 20.712624015022353,
     "sigmaScore": -0.09945613636880024,
     "zScore": -0.09945613636880024,
-    "previousSigmaScore": -0.1894981074783719,
+    "previousSigmaScore": -0.09945613636880024,
     "sector": "AI 전력·인프라",
     "benchmarkTicker": "SPY",
     "expirationDays": 7,
@@ -1419,6 +1419,6 @@ const SIGMA_DATA = {
     "captureTiming": "after_anchor",
     "optionSampleCount": 6,
     "_fetched_at": 1798470817.8737419,
-    "_updated_label": "2026-12-31 06:20"
+    "_updated_label": "2026-12-31 06:53"
   }
 };
