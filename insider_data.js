@@ -9,8 +9,8 @@ const INSIDER_DATA = {
   },
   "SPY": {
     "transactions": [],
-    "_fetched_at": 1798687296.1891463,
-    "_updated_label": "2026-12-31"
+    "_fetched_at": 1798761098.019145,
+    "_updated_label": "2027-01-01"
   },
   "MSFT": {
     "transactions": [
@@ -4925,8 +4925,8 @@ const INSIDER_DATA = {
   },
   "ASML": {
     "transactions": [],
-    "_fetched_at": 1798687296.1891463,
-    "_updated_label": "2026-12-31"
+    "_fetched_at": 1798761098.019145,
+    "_updated_label": "2027-01-01"
   },
   "AMAT": {
     "transactions": [],
