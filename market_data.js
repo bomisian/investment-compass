@@ -3,21 +3,21 @@
 const MARKET_DATA = {
   "indicators": {
     "vix": {
-      "current": 17.729999542236328,
+      "current": 17.65999984741211,
       "prevClose": 16.81999969482422,
-      "changeAbs": 0.9099998474121094,
-      "changePct": 5.41022511250182,
-      "pctRank": 50.07949125596184,
+      "changeAbs": 0.8400001525878906,
+      "changePct": 4.994055694581088,
+      "pctRank": 49.44356120826709,
       "min5y": 11.859999656677246,
       "max5y": 52.33000183105469,
       "high1y": 35.88999938964844,
-      "drawdown1y": -50.599053096250266,
-      "ma20": 19.867999887466432,
-      "ma60": 20.462999947865804,
-      "chg1m": -1.5300006866455078,
-      "chg3m": 2.419999122619629,
-      "chg1mPct": -7.943928704378495,
-      "chg3mPct": 15.80665614821855,
+      "drawdown1y": -50.794092650484444,
+      "ma20": 19.86449990272522,
+      "ma60": 20.4618332862854,
+      "chg1m": -1.6000003814697266,
+      "chg3m": 2.34999942779541,
+      "chg1mPct": -8.307374675263006,
+      "chg3mPct": 15.349440649161291,
       "lastDate": "2026-12-31",
       "bars": 1258,
       "symbol": "^VIX",
@@ -72,21 +72,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "oil": {
-      "current": 80.63999938964844,
+      "current": 80.55000305175781,
       "prevClose": 76.36000061035156,
-      "changeAbs": 4.279998779296875,
-      "changePct": 5.605027167478397,
-      "pctRank": 59.26809864757359,
+      "changeAbs": 4.19000244140625,
+      "changePct": 5.487169208898935,
+      "pctRank": 58.94988066825776,
       "min5y": 55.27000045776367,
       "max5y": 123.69999694824219,
       "high1y": 112.94999694824219,
-      "drawdown1y": -28.605576300634496,
-      "ma20": 80.57649993896484,
-      "ma60": 88.11833343505859,
-      "chg1m": -5.7700042724609375,
-      "chg3m": -12.230003356933594,
-      "chg1mPct": -6.6774725470716225,
-      "chg3mPct": -13.16894906346248,
+      "drawdown1y": -28.685254335448306,
+      "ma20": 80.5720001220703,
+      "ma60": 88.11683349609375,
+      "chg1m": -5.8600006103515625,
+      "chg3m": -12.319999694824219,
+      "chg1mPct": -6.781622916330418,
+      "chg3mPct": -13.265854775995084,
       "lastDate": "2026-12-31",
       "bars": 1257,
       "symbol": "CL=F",
@@ -118,21 +118,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "gold": {
-      "current": 3575.300048828125,
+      "current": 3574.89990234375,
       "prevClose": 3533.60009765625,
-      "changeAbs": 41.699951171875,
-      "changePct": 1.1800982006858545,
+      "changeAbs": 41.2998046875,
+      "changePct": 1.168774155142602,
       "pctRank": 73.68839427662957,
       "min5y": 1630.9000244140625,
       "max5y": 5318.39990234375,
       "high1y": 5318.39990234375,
-      "drawdown1y": -32.77489255269172,
-      "ma20": 3684.555029296875,
-      "ma60": 3862.631669108073,
-      "chg1m": -52.39990234375,
-      "chg3m": -626.999755859375,
-      "chg1mPct": -1.4444387090730308,
-      "chg3mPct": -14.920395616704488,
+      "drawdown1y": -32.782416366089016,
+      "ma20": 3684.535021972656,
+      "ma60": 3862.625,
+      "chg1m": -52.800048828125,
+      "chg3m": -627.39990234375,
+      "chg1mPct": -1.4554690172506886,
+      "chg3mPct": -14.929917699920175,
       "lastDate": "2026-12-31",
       "bars": 1258,
       "symbol": "GC=F",
@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
+      "summary": "Fed tightening sets gold for worst year since 2013 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "datetime": 1798708935,
+      "headlineKo": "연준의 긴축정책으로 2013년 이후 최악의 해를 기록 - Reuters",
+      "summaryKo": "연준의 긴축정책으로 금은 2013년 이후 최악의 해로 기록 - Reuters"
+    },
+    {
+      "headline": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
+      "summary": "Oil prices up 5% after report that US is weighing new Iran strikes Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "datetime": 1798707971,
+      "headlineKo": "미국이 이란에 대한 추가 공격을 고려하고 있다는 보도 이후 유가 5% 상승 - 로이터 통신",
+      "summaryKo": "미국이 이란의 새로운 공격을 고려하고 있다는 보도 이후 유가는 5% 상승 - 로이터"
+    },
+    {
       "headline": "Around 60 feared killed in avalanche in Indian Kashmir, official says - Reuters",
       "summary": "Around 60 feared killed in avalanche in Indian Kashmir, official says Reuters",
       "source": "Reuters",
@@ -255,13 +273,22 @@ const MARKET_DATA = {
       "summaryKo": "트럼프의 쿠바 공격은 명확한 최종 게임 없이 새로운 장을 열었습니다 - 최신"
     },
     {
-      "headline": "Oil prices up over 4% after report that US is weighing new Iran strikes - Reuters",
-      "summary": "Oil prices up over 4% after report that US is weighing new Iran strikes Reuters",
+      "headline": "India proposes local battery storage equipment rules, would allow imported cells - Reuters",
+      "summary": "India proposes local battery storage equipment rules, would allow imported cells Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "datetime": 1798705928,
-      "headlineKo": "미국이 이란에 대한 추가 공격을 고려하고 있다는 보도 이후 유가는 4% 이상 상승 - 로이터 통신",
-      "summaryKo": "미국이 이란의 새로운 공격을 고려하고 있다는 보도 이후 유가는 4% 이상 상승했습니다."
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3h6aElEWTJaaEVyMWNXY1RVYjRFdkFLM2I0YjVzVjktTW1VUjR2SHliUmNYVUp1T2VycDJzY3paSk82YkVENTZiUXNHdTFZUF9ZTnptRnFNTUZvRFNWUlBIN19oXzVaWkJWVW4yNXlsX2swTkx2ZElicjliR0h3a2M5MU5waWJsVmFDQW81TFZYOVdfU2FIbENhaks2RmlFSjBDaU5taGQ0OFZLTjliN2lFYUtsMkJiZWlKZmk0TTFWTnhZOU9JZ2lJTQ?oc=5",
+      "datetime": 1798705526,
+      "headlineKo": "인도, 현지 배터리 저장 장비 규정 제안, 셀 수입 허용 - Reuters",
+      "summaryKo": "인도, 현지 배터리 저장 장비 규정 제안, 셀 수입 허용 - 최신"
+    },
+    {
+      "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+      "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+      "datetime": 1798705394,
+      "headlineKo": "뉴욕, 해외 분쟁 속에서 타임스퀘어 새해맞이 보안 강화 - Reuters",
+      "summaryKo": "뉴욕, 해외 분쟁 속에서 타임스퀘어 새해맞이 보안 강화 - 로이터"
     },
     {
       "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
@@ -273,22 +300,13 @@ const MARKET_DATA = {
       "summaryKo": "전쟁, 해킹, AI 경쟁이 투자자들의 2027년 지정학적 위험 감시 목록 1위에 올랐습니다."
     },
     {
-      "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-      "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters",
+      "headline": "Reaction to US imposing import tariffs on refined copper - Reuters",
+      "summary": "Reaction to US imposing import tariffs on refined copper Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-      "datetime": 1798703104,
-      "headlineKo": "뉴욕, 해외 분쟁 속에서 타임스퀘어 새해맞이 보안 강화 - Reuters",
-      "summaryKo": "뉴욕, 해외 분쟁 속에서 타임스퀘어 새해맞이 보안 강화 - 로이터"
-    },
-    {
-      "headline": "Gold heads for worst year since 2013 as rate hikes dim shine - Reuters",
-      "summary": "Gold heads for worst year since 2013 as rate hikes dim shine Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "datetime": 1798701967,
-      "headlineKo": "금은 금리 인상으로 인해 2013년 이후 최악의 해를 맞이했습니다 - Reuters",
-      "summaryKo": "금리 인상이 희미해지면서 금은 2013년 이후 최악의 해를 향하고 있습니다."
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+      "datetime": 1798704791,
+      "headlineKo": "미국의 정련 구리 수입 관세 부과에 대한 반응 - 로이터 통신",
+      "summaryKo": "미국의 정련 구리 수입 관세 부과에 대한 반응 - 최신"
     },
     {
       "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798696746,
       "headlineKo": "터키 버스사고로 23명 사망, 24명 이상 부상 - 로이터 통신",
       "summaryKo": "터키 버스사고로 23명 사망, 24명 이상 부상 - 로이터통신"
-    },
-    {
-      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-      "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-      "datetime": 1798696177,
-      "headlineKo": "미국 정보기관은 쿠바가 트럼프가 언급한 미사일을 개발하고 있다는 사실을 발견하지 못했다고 소식통은 전했습니다.",
-      "summaryKo": "로이터통신은 미 정보당국이 트럼프 대통령이 언급한 쿠바가 미사일을 개발하고 있다는 사실을 발견하지 못했다고 전했다."
-    },
-    {
-      "headline": "Trump's Taiwan comments become backdrop to annual speech by China's Xi - Reuters",
-      "summary": "Trump's Taiwan comments become backdrop to annual speech by China's Xi Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "datetime": 1798695764,
-      "headlineKo": "트럼프의 대만 발언, 중국 시의 연례 연설 배경이 되다 - 로이터",
-      "summaryKo": "트럼프의 대만 발언은 중국 시진핑의 연례 연설의 배경이 되었습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798710701.4756858,
+  "_news_last_success_at": 1798714490.7435956,
   "fgi": {
     "score": 44.4285714285714,
     "rating": "fear"
   },
-  "_fetched_at": 1798710691.606499,
-  "_updated_label": "2026-12-31 18:52",
-  "_last_attempt_at": 1798710691.606499,
-  "_last_success_at": 1798710691.606499,
+  "_fetched_at": 1798714479.616507,
+  "_updated_label": "2026-12-31 19:55",
+  "_last_attempt_at": 1798714479.616507,
+  "_last_success_at": 1798714479.616507,
   "_collection_status": "ok",
   "_collection_errors": []
 };
