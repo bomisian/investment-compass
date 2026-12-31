@@ -838,20 +838,20 @@ const EPS_DATA = {
         "revenueAvg": 22464970040.0
       }
     ],
-    "updatedAt": "2026-12-23T21:14:19+09:00"
+    "updatedAt": "2026-12-31T11:47:04+09:00"
   },
   "MU": {
     "symbol": "MU",
     "targetLabel": "다음 회계연도",
     "fiscalDate": "2028-08-31",
-    "analystCount": 38.0,
-    "epsNow": 206.0443,
-    "eps7d": 203.5924,
-    "eps30d": 207.7605,
+    "analystCount": 39.0,
+    "epsNow": 205.7411,
+    "eps7d": 203.6098,
+    "eps30d": 204.9897,
     "eps60d": 206.8938,
-    "eps90d": 178.1976,
-    "change30dPct": -0.83,
-    "change90dPct": 15.63,
+    "eps90d": 179.5134,
+    "change30dPct": 0.37,
+    "change90dPct": 14.61,
     "revisionUp30": 1,
     "revisionDown30": 4,
     "revisionUp7": 0,
@@ -862,23 +862,23 @@ const EPS_DATA = {
       {
         "label": "현재 회계연도",
         "date": "2027-08-31",
-        "epsAvg": 180.4536,
+        "epsAvg": 180.2157,
         "epsHigh": 192.85,
         "epsLow": 162.5,
-        "analystCount": 29.0,
-        "revenueAvg": 277635297630.0
+        "analystCount": 31.0,
+        "revenueAvg": 278106772830.0
       },
       {
         "label": "다음 회계연도",
         "date": "2028-08-31",
-        "epsAvg": 206.0443,
+        "epsAvg": 205.7411,
         "epsHigh": 318.18,
         "epsLow": 128.49,
-        "analystCount": 38.0,
-        "revenueAvg": 313814195470.0
+        "analystCount": 39.0,
+        "revenueAvg": 315326746680.0
       }
     ],
-    "updatedAt": "2026-12-23T21:14:32+09:00"
+    "updatedAt": "2026-12-31T11:47:18+09:00"
   },
   "SNDK": {
     "symbol": "SNDK",
@@ -918,7 +918,7 @@ const EPS_DATA = {
         "revenueAvg": 60201136180.0
       }
     ],
-    "updatedAt": "2026-12-23T21:14:46+09:00"
+    "updatedAt": "2026-12-31T11:47:31+09:00"
   },
   "WDC": {
     "symbol": "WDC",
@@ -958,7 +958,7 @@ const EPS_DATA = {
         "revenueAvg": 29593209280.0
       }
     ],
-    "updatedAt": "2026-12-23T21:14:59+09:00"
+    "updatedAt": "2026-12-31T11:47:45+09:00"
   },
   "ANET": {
     "symbol": "ANET",
@@ -966,12 +966,12 @@ const EPS_DATA = {
     "fiscalDate": "2027-12-31",
     "analystCount": 30.0,
     "epsNow": 6.0657,
-    "eps7d": 6.037,
+    "eps7d": 6.0371,
     "eps30d": 6.037,
     "eps60d": 5.2224,
-    "eps90d": 5.1603,
+    "eps90d": 5.1874,
     "change30dPct": 0.48,
-    "change90dPct": 17.55,
+    "change90dPct": 16.93,
     "revisionUp30": 28,
     "revisionDown30": 0,
     "revisionUp7": 26,
@@ -998,7 +998,7 @@ const EPS_DATA = {
         "revenueAvg": 18738388680.0
       }
     ],
-    "updatedAt": "2026-12-23T21:15:13+09:00"
+    "updatedAt": "2026-12-31T11:47:58+09:00"
   },
   "COHR": {
     "symbol": "COHR",
@@ -1561,4 +1561,4 @@ const EPS_DATA = {
     "updatedAt": "2026-12-24T17:38:10+09:00"
   }
 };
-const EPS_DATA_GENERATED_AT = "2026-12-30T15:29:19";
+const EPS_DATA_GENERATED_AT = "2026-12-31T11:47:58";
