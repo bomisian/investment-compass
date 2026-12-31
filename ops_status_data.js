@@ -1,12 +1,12 @@
 // ops_status_report.py가 자동 생성합니다. 직접 수정하지 마세요.
 const OPS_STATUS_DATA = {
-  "generatedAt": "2026-12-31T08:55:43+09:00",
+  "generatedAt": "2026-12-31T10:15:43+09:00",
   "items": [
     {
       "key": "last_success",
       "status": "green",
       "label": "마지막 정상 완료",
-      "detail": "2026-12-31 08:36",
+      "detail": "2026-12-31 10:12",
       "kind": "system"
     },
     {
@@ -20,7 +20,7 @@ const OPS_STATUS_DATA = {
       "key": "loop_progress",
       "status": "green",
       "label": "루프 진행",
-      "detail": "대기 중(다음 주기, 19분 전부터)",
+      "detail": "대기 중(다음 주기, 3분 전부터)",
       "kind": "system"
     },
     {
@@ -48,14 +48,14 @@ const OPS_STATUS_DATA = {
       "key": "market_expectation_asof",
       "status": "green",
       "label": "시장 기대 기준일",
-      "detail": "2026-12-31 08:36 생성 → 거래일 2026-12-30 (최신 거래일 기준, 놓친 거래일 0개)",
+      "detail": "2026-12-31 10:11 생성 → 거래일 2026-12-30 (최신 거래일 기준, 놓친 거래일 0개)",
       "kind": "system"
     },
     {
       "key": "eps",
       "status": "green",
       "label": "EPS 수집",
-      "detail": "가장 오래된 종목 KLAC 7일 전",
+      "detail": "가장 오래된 종목 KLAC 8일 전",
       "kind": "data"
     },
     {
@@ -74,9 +74,9 @@ const OPS_STATUS_DATA = {
     },
     {
       "key": "deploy_whitelist_watch",
-      "status": "yellow",
+      "status": "green",
       "label": "배포 목록 의도적 제외 감시",
-      "detail": "smart_money_data.js(4사이클 연속, Smart Money 세트 확인 실패(이번 사이클 제외): 상태 building / 세대 불일치), smart_money_state.js(4사이클 연속, Smart Money 세트 확인 실패(이번 사이클 제외): 상태 building / 세대 불일치)",
+      "detail": "연속 3사이클 넘게 제외된 파일 없음",
       "kind": "data"
     },
     {
@@ -181,14 +181,14 @@ const OPS_STATUS_DATA = {
       "key": "telegram_send",
       "status": "green",
       "label": "알림 전송(텔레그램)",
-      "detail": "정상(마지막 성공 12/31 08:55)",
+      "detail": "정상(마지막 성공 12/31 10:15)",
       "kind": "system"
     },
     {
       "key": "disk_space",
       "status": "green",
       "label": "디스크 여유 공간",
-      "detail": "D:\\ 여유 125.8GB / 전체 465GB",
+      "detail": "D:\\ 여유 124.7GB / 전체 465GB",
       "kind": "system"
     },
     {
@@ -216,7 +216,7 @@ const OPS_STATUS_DATA = {
       "key": "external_peer_cache_freshness",
       "status": "green",
       "label": "외부보충 비교군 캐시 신선도",
-      "detail": "2026-12-31 08:34 KST 정상 갱신(실패 0개)",
+      "detail": "2026-12-31 10:10 KST 정상 갱신(실패 0개)",
       "kind": "data"
     }
   ]
