@@ -1,20 +1,20 @@
 const PRICE_MAP_DATA = {
   "_meta": {
     "title": "WO17 가격지도(price_map) - 화면용 production 데이터",
-    "as_of": "2026-12-31",
-    "input_snapshot_hash": "3bc7e3a942d217e324fd1e9f102390342fc51c2f75c5d5594f0dce5e5eb2eb8e",
+    "as_of": "2027-01-01",
+    "input_snapshot_hash": "414525cf754a70a504d6b67bebb2afa1dae45200cbb65bb24a80e06b5dfe0442",
     "generated_by": "price_map_engine.py write_price_map_data_js()",
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "session_date_source": "daily_run_arg(확정 종가 거래일)",
     "fxRates": {
       "EURUSD": {
-        "rate": 1.0601,
-        "asOf": "2026-12-30",
+        "rate": 1.0543,
+        "asOf": "2026-12-31",
         "source": "Yahoo Finance chart API(query1.finance.yahoo.com)"
       },
       "TWDUSD": {
-        "rate": 0.0303,
-        "asOf": "2026-12-30",
+        "rate": 0.0302,
+        "asOf": "2026-12-31",
         "source": "Yahoo Finance chart API(query1.finance.yahoo.com)"
       }
     },
@@ -70,7 +70,7 @@ const PRICE_MAP_DATA = {
         "one_off_items.json": "f4f5d32d5e6c",
         "fiscal_period_map.json": null
       },
-      "computedAt": "2026-12-31T06:21:15"
+      "computedAt": "2027-01-01T06:32:47"
     },
     "note": "142 엔진(computePriceValidity/pvIntegratedAction)과 완전히 독립된 산출물 - 기존 판정 로직을 전혀 안 건드림.",
     "riskOverlay": {
@@ -80,14 +80,14 @@ const PRICE_MAP_DATA = {
       "source": "risk_events_by_id_v2.json",
       "sourceMd5": "90c06bfc1793",
       "registry": "sec_filings_cache.json",
-      "registryMd5": "81caa939fc87",
+      "registryMd5": "ae31fe5b202c",
       "fields": "bizRiskBadge·bizRiskDetail = 엔진 재무 위험(그대로) / disclosureRisk* = 공시 위험(매 실행 재구성) / displayRiskBadge = 둘 중 하나",
       "isolation": "격리 후보 - 운영 미반영"
     },
     "opinionPipeline": {
-      "runId": "20261231T062115-919d6e",
-      "engineMd5": "c579d8d42667",
-      "sessionDate": "2026-12-30",
+      "runId": "20270101T063247-901510",
+      "engineMd5": "54826ea5282a",
+      "sessionDate": "2026-12-31",
       "opinionMd5": "49cf6e792911",
       "opinionContentSha256": "02a6df4bc6209b22567ff3bb1f6b67149aa6da3fb13d13483ce29e48f947a826",
       "mode": "A",
@@ -95,7 +95,7 @@ const PRICE_MAP_DATA = {
       "overlay": "ok",
       "watch": "ok",
       "finalOpinion": "ok 49cf6e792911",
-      "at": "2026-12-31T06:21:17+09:00"
+      "at": "2027-01-01T06:32:49+09:00"
     },
     "opinionBundle": {
       "bundleVersion": "P0-34c-GPT",
@@ -420,8 +420,8 @@ const PRICE_MAP_DATA = {
       "secFilingsIndex": {
         "_meta": {
           "source": "sec_filings_cache.json",
-          "sourceMd5": "81caa939fc87",
-          "generatedAt": "2026-12-31T06:21:16+09:00",
+          "sourceMd5": "ae31fe5b202c",
+          "generatedAt": "2027-01-01T06:32:49+09:00",
           "forms": [
             "10-Q",
             "10-K",
@@ -866,16 +866,6 @@ const PRICE_MAP_DATA = {
             },
             {
               "form": "8-K",
-              "accessionNumber": "0001193125-26-463554",
-              "filingDate": "2026-11-16",
-              "reportDate": "2026-11-13",
-              "items": [
-                "1.01",
-                "9.01"
-              ]
-            },
-            {
-              "form": "8-K",
               "accessionNumber": "0001628280-26-075289",
               "filingDate": "2026-11-20",
               "reportDate": "2026-11-20",
@@ -984,15 +974,6 @@ const PRICE_MAP_DATA = {
             },
             {
               "form": "8-K",
-              "accessionNumber": "0001140361-26-044139",
-              "filingDate": "2026-11-16",
-              "reportDate": "2026-11-16",
-              "items": [
-                "7.01"
-              ]
-            },
-            {
-              "form": "8-K",
               "accessionNumber": "0001140361-26-048913",
               "filingDate": "2026-12-21",
               "reportDate": "2026-12-21",
@@ -1060,16 +1041,6 @@ const PRICE_MAP_DATA = {
               "accessionNumber": "0001104659-26-122523",
               "filingDate": "2026-11-04",
               "reportDate": "2026-09-30"
-            },
-            {
-              "form": "8-K",
-              "accessionNumber": "0001104659-26-128553",
-              "filingDate": "2026-11-16",
-              "reportDate": "2026-11-13",
-              "items": [
-                "7.01",
-                "9.01"
-              ]
             },
             {
               "form": "8-K",
@@ -1152,19 +1123,19 @@ const PRICE_MAP_DATA = {
       },
       "watch": {
         "_meta": {
-          "generatedAt": "2026-12-31T06:21:16+09:00",
-          "runId": "20261231T062115-919d6e",
+          "generatedAt": "2027-01-01T06:32:49+09:00",
+          "runId": "20270101T063247-901510",
           "opinion": "final_opinion_current.json",
           "opinionMd5": "49cf6e792911",
           "analysisDate": "2026-12-16",
           "inputs": {
             "opinionMd5": "49cf6e792911",
-            "priceMapEngineMd5": "c579d8d42667",
-            "priceMapMd5": "15087e3ffc23",
-            "sessionDate": "2026-12-30",
+            "priceMapEngineMd5": "54826ea5282a",
+            "priceMapMd5": "03a516573622",
+            "sessionDate": "2026-12-31",
             "overlayStatus": "ok"
           },
-          "ntAmendMonitoring": "NT·정정 공시 감시 연결됨(SEC 실조회, 2026-12-31 06:21)",
+          "ntAmendMonitoring": "NT·정정 공시 감시 연결됨(SEC 실조회, 2027-01-01 06:32)",
           "formsExtStage": "ok",
           "classes": {
             "A": "전제 훼손",
@@ -1175,22 +1146,22 @@ const PRICE_MAP_DATA = {
         },
         "tickers": {
           "AMZN": {
-            "runId": "20261231T062115-919d6e",
+            "runId": "20270101T063247-901510",
             "status": "ok",
             "items": [],
             "failures": [],
             "analysisDate": "2026-12-16",
-            "checkedAt": "2026-12-31T06:21:16+09:00",
-            "lastOkCheckAt": "2026-12-31T06:21:16+09:00",
+            "checkedAt": "2027-01-01T06:32:49+09:00",
+            "lastOkCheckAt": "2027-01-01T06:32:49+09:00",
             "split": null,
             "splitUnknown": [],
             "priceBasis": {
-              "close": 271.84,
-              "sessionDate": "2026-12-30",
+              "close": 270.02,
+              "sessionDate": "2026-12-31",
               "source": "price_map_data.js currentPrice + _meta.session_date(정기 실행 확정 종가)",
-              "prevSessionDate": "2026-12-29",
-              "prevCloseRaw": 273.99,
-              "prevClose": 273.99,
+              "prevSessionDate": "2026-12-30",
+              "prevCloseRaw": 271.84,
+              "prevClose": 271.84,
               "prevUnit": "같은 단위(사이에 분할 없음)"
             },
             "detail": {
@@ -1200,16 +1171,18 @@ const PRICE_MAP_DATA = {
                 {
                   "fy": "FY2026",
                   "snapshot": 12.8,
-                  "current": 12.79863,
-                  "chgPct": -0.011,
+                  "current": 12.79807,
+                  "chgPct": -0.015,
                   "endDate": "2026-12-31",
-                  "exactDateBaseline": false
+                  "exactDateBaseline": false,
+                  "comparisonOnly": true,
+                  "daysAfterFY0": 1
                 },
                 {
                   "fy": "FY2027",
                   "snapshot": 10.69,
-                  "current": 10.69616,
-                  "chgPct": 0.058,
+                  "current": 10.69904,
+                  "chgPct": 0.085,
                   "endDate": "2027-12-31",
                   "exactDateBaseline": false
                 }
@@ -1218,28 +1191,28 @@ const PRICE_MAP_DATA = {
               "formsExtFetch": {
                 "status": "ok",
                 "reason": null,
-                "lastOkAt": "2026-12-31T06:21:16+09:00",
+                "lastOkAt": "2027-01-01T06:32:48+09:00",
                 "mode": "fetch"
               }
             }
           },
           "NVDA": {
-            "runId": "20261231T062115-919d6e",
+            "runId": "20270101T063247-901510",
             "status": "ok",
             "items": [],
             "failures": [],
             "analysisDate": "2026-12-16",
-            "checkedAt": "2026-12-31T06:21:16+09:00",
-            "lastOkCheckAt": "2026-12-31T06:21:16+09:00",
+            "checkedAt": "2027-01-01T06:32:49+09:00",
+            "lastOkCheckAt": "2027-01-01T06:32:49+09:00",
             "split": null,
             "splitUnknown": [],
             "priceBasis": {
-              "close": 136.67,
-              "sessionDate": "2026-12-30",
+              "close": 134.85,
+              "sessionDate": "2026-12-31",
               "source": "price_map_data.js currentPrice + _meta.session_date(정기 실행 확정 종가)",
-              "prevSessionDate": "2026-12-29",
-              "prevCloseRaw": 140.11,
-              "prevClose": 140.11,
+              "prevSessionDate": "2026-12-30",
+              "prevCloseRaw": 136.67,
+              "prevClose": 136.67,
               "prevUnit": "같은 단위(사이에 분할 없음)"
             },
             "detail": {
@@ -1267,7 +1240,7 @@ const PRICE_MAP_DATA = {
               "formsExtFetch": {
                 "status": "ok",
                 "reason": null,
-                "lastOkAt": "2026-12-31T06:21:16+09:00",
+                "lastOkAt": "2027-01-01T06:32:48+09:00",
                 "mode": "fetch"
               }
             }
@@ -1320,8 +1293,8 @@ const PRICE_MAP_DATA = {
             "NVDA"
           ],
           "pilotListMismatch": false,
-          "runId": "20261231T062115-919d6e",
-          "sessionDate": "2026-12-30",
+          "runId": "20270101T063247-901510",
+          "sessionDate": "2026-12-31",
           "opinionMd5": "49cf6e792911",
           "opinionDate": "2026-12-16",
           "bundleWhy": null,
@@ -1330,14 +1303,14 @@ const PRICE_MAP_DATA = {
           "riskLedger": {
             "schema": 1,
             "initialized": true,
-            "runId": "20261231T062115-919d6e",
-            "sessionDate": "2026-12-30",
+            "runId": "20270101T063247-901510",
+            "sessionDate": "2026-12-31",
             "tickers": {
               "AMZN": {
                 "open": {},
                 "resolved": {},
-                "lastConfirmedSession": "2026-12-30",
-                "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
+                "lastConfirmedSession": "2026-12-31",
+                "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
                 "lastKnownCap": "없음"
               },
               "NVDA": {
@@ -1346,9 +1319,9 @@ const PRICE_MAP_DATA = {
                     "eventId": "NVDA-E01",
                     "type": "INVESTIGATION",
                     "lastUpdated": "2026-12-09",
-                    "lastConfirmedSession": "2026-12-30",
-                    "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
-                    "runId": "20261231T062115-919d6e",
+                    "lastConfirmedSession": "2026-12-31",
+                    "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
+                    "runId": "20270101T063247-901510",
                     "sourceMd5": "90c06bfc1793",
                     "accession": "0001045810-26-000101"
                   },
@@ -1356,9 +1329,9 @@ const PRICE_MAP_DATA = {
                     "eventId": "NVDA-E02",
                     "type": "DC_NOT_EFFECTIVE",
                     "lastUpdated": "2026-12-09",
-                    "lastConfirmedSession": "2026-12-30",
-                    "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
-                    "runId": "20261231T062115-919d6e",
+                    "lastConfirmedSession": "2026-12-31",
+                    "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
+                    "runId": "20270101T063247-901510",
                     "sourceMd5": "90c06bfc1793",
                     "accession": "0001045810-26-000101"
                   },
@@ -1366,9 +1339,9 @@ const PRICE_MAP_DATA = {
                     "eventId": "NVDA-E03",
                     "type": "MATERIAL_WEAKNESS",
                     "lastUpdated": "2026-12-09",
-                    "lastConfirmedSession": "2026-12-30",
-                    "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
-                    "runId": "20261231T062115-919d6e",
+                    "lastConfirmedSession": "2026-12-31",
+                    "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
+                    "runId": "20270101T063247-901510",
                     "sourceMd5": "90c06bfc1793",
                     "accession": "0001045810-26-000101"
                   },
@@ -1376,9 +1349,9 @@ const PRICE_MAP_DATA = {
                     "eventId": "NVDA-E04",
                     "type": "NON_RELIANCE",
                     "lastUpdated": "2026-12-09",
-                    "lastConfirmedSession": "2026-12-30",
-                    "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
-                    "runId": "20261231T062115-919d6e",
+                    "lastConfirmedSession": "2026-12-31",
+                    "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
+                    "runId": "20270101T063247-901510",
                     "sourceMd5": "90c06bfc1793",
                     "accession": "0001045810-26-000101"
                   }
@@ -1388,36 +1361,36 @@ const PRICE_MAP_DATA = {
                     "eventId": "NVDA-E07",
                     "type": "NT_UNRESOLVED",
                     "lastUpdated": "2026-12-09",
-                    "lastConfirmedSession": "2026-12-30",
-                    "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
-                    "runId": "20261231T062115-919d6e",
+                    "lastConfirmedSession": "2026-12-31",
+                    "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
+                    "runId": "20270101T063247-901510",
                     "sourceMd5": "90c06bfc1793",
                     "resolutionCheck": "같은 회사·같은 보고기간(2026-10-25) 10-Q 접수 확인(0001045810-26-000101, 2026-12-09 > 2026-12-04 사건 공시 중 해소 문서 제외 최근일) - NT는 해당 공시 접수 자체가 해소 근거",
                     "accession": "0001045810-26-000101",
                     "wasOpen": false
                   }
                 },
-                "lastConfirmedSession": "2026-12-30",
-                "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
+                "lastConfirmedSession": "2026-12-31",
+                "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
                 "lastKnownCap": "1/3"
               }
             }
           },
           "riskAssessment": {
             "AMZN": {
-              "runId": "20261231T062115-919d6e",
-              "sessionDate": "2026-12-30",
+              "runId": "20270101T063247-901510",
+              "sessionDate": "2026-12-31",
               "cap": "",
               "effectiveCap": null,
               "openIds": [],
-              "lastConfirmedSession": "2026-12-30",
-              "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
+              "lastConfirmedSession": "2026-12-31",
+              "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
               "why": null,
               "status": "none"
             },
             "NVDA": {
-              "runId": "20261231T062115-919d6e",
-              "sessionDate": "2026-12-30",
+              "runId": "20270101T063247-901510",
+              "sessionDate": "2026-12-31",
               "cap": "1/3(회계 위험: NVDA-E01,NVDA-E02,NVDA-E03,NVDA-E04)",
               "effectiveCap": "1/3",
               "openIds": [
@@ -1426,8 +1399,8 @@ const PRICE_MAP_DATA = {
                 "NVDA-E03",
                 "NVDA-E04"
               ],
-              "lastConfirmedSession": "2026-12-30",
-              "lastConfirmedAt": "2026-12-31T06:21:17+09:00",
+              "lastConfirmedSession": "2026-12-31",
+              "lastConfirmedAt": "2027-01-01T06:32:49+09:00",
               "why": null,
               "status": "open"
             }
@@ -1436,8 +1409,8 @@ const PRICE_MAP_DATA = {
         "tickers": {
           "AMZN": {
             "ticker": "AMZN",
-            "sessionDate": "2026-12-30",
-            "runId": "20261231T062115-919d6e",
+            "sessionDate": "2026-12-31",
+            "runId": "20270101T063247-901510",
             "opinionMd5": "49cf6e792911",
             "opinionDate": "2026-12-16",
             "riskCap": "",
@@ -1450,12 +1423,12 @@ const PRICE_MAP_DATA = {
             "zoneLabel": "부담 구간",
             "sizeStep": "",
             "display": "대기",
-            "close": 271.84,
+            "close": 270.02,
             "splitRatio": 1,
             "why": null,
-            "prevSessionDate": "2026-12-29",
-            "prevCloseRaw": 273.99,
-            "prevClose": 273.99,
+            "prevSessionDate": "2026-12-30",
+            "prevCloseRaw": 271.84,
+            "prevClose": 271.84,
             "prevUnit": "같은 단위(사이에 분할 없음)",
             "unitChangedSincePrev": false,
             "watchStatus": "ok",
@@ -1464,8 +1437,8 @@ const PRICE_MAP_DATA = {
           },
           "NVDA": {
             "ticker": "NVDA",
-            "sessionDate": "2026-12-30",
-            "runId": "20261231T062115-919d6e",
+            "sessionDate": "2026-12-31",
+            "runId": "20270101T063247-901510",
             "opinionMd5": "49cf6e792911",
             "opinionDate": "2026-12-16",
             "riskCap": "1/3(회계 위험: NVDA-E01,NVDA-E02,NVDA-E03,NVDA-E04)",
@@ -1483,12 +1456,12 @@ const PRICE_MAP_DATA = {
             "zoneLabel": "네 조합 중 가장 낮은 칸 위",
             "sizeStep": "",
             "display": "대기",
-            "close": 136.67,
+            "close": 134.85,
             "splitRatio": 1,
             "why": null,
-            "prevSessionDate": "2026-12-29",
-            "prevCloseRaw": 140.11,
-            "prevClose": 140.11,
+            "prevSessionDate": "2026-12-30",
+            "prevCloseRaw": 136.67,
+            "prevClose": 136.67,
             "prevUnit": "같은 단위(사이에 분할 없음)",
             "unitChangedSincePrev": false,
             "watchStatus": "ok",
@@ -1502,7 +1475,7 @@ const PRICE_MAP_DATA = {
   "tickers": {
     "AMAT": {
       "ticker": "AMAT",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -1512,32 +1485,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -1552,7 +1525,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -1562,12 +1535,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 291.1300048828125,
-      "fairPrice": 519.2348564459013,
-      "ratio": 0.5606904106468537,
-      "bandAggressiveLe": 415.38788515672104,
-      "bandDcaHigh": 467.31137080131117,
-      "bandFairHigh": 571.1583420904915,
+      "currentPrice": 286.239990234375,
+      "fairPrice": 519.6144817553095,
+      "ratio": 0.5508699243089372,
+      "bandAggressiveLe": 415.69158540424763,
+      "bandDcaHigh": 467.65303357977854,
+      "bandFairHigh": 571.5759299308405,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±47% (±40% 밖)",
@@ -1605,13 +1578,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 20.286446986301367,
+      "epsUsedForCandidates": 20.301278904109587,
       "ttmEps": 12.62,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 12.274022938497609,
-        "peTTM": 23.7192,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 12.308803316048445,
+        "peTTM": 23.2549,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-25",
@@ -1628,7 +1601,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.4%)",
           "공시 주식수 대조 +1.7%"
         ],
-        "gapPct": -2.7414981101615665,
+        "gapPct": -2.4659008237048696,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -1636,7 +1609,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 273.3893674702041,
-        "fairHistProxy": 367.711945175629,
+        "fairHistProxy": 367.98078837678827,
         "proxyPer": 18.125990491283677,
         "trailingPer": 21.66318284232996,
         "modelSplitEligible": false,
@@ -1651,7 +1624,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -1664,15 +1637,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6220902067533948,
-        "candSpread": 2.2261048965460217,
-        "fairAltExCappedGrowth": 396.3121119580527,
-        "fairAltGapPct": -23.673823696898864,
+        "epsTtmNtmRatio": 0.6216357136714836,
+        "candSpread": 2.227732456309461,
+        "fairAltExCappedGrowth": 396.5019246127568,
+        "fairAltGapPct": -23.69305734641309,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 25.59516,
+      "convertedFairPer": 25.595159999999996,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -1684,16 +1657,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 519.2348564459013,
+          "fairPrice": 519.6144817553095,
           "per": 25.59516,
-          "eps": 20.286446986301367,
+          "eps": 20.301278904109587,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 608.593409589041,
+          "fairPrice": 609.0383671232876,
           "per": 30,
-          "eps": 20.286446986301367,
+          "eps": 20.301278904109587,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -1701,17 +1674,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": null,
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 516.9571045894521,
-          "newFairPrice": 518.4756058270849,
-          "changePct": 0.2937383438880731,
-          "epsEffect": 1.5185012376328377,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 20.1975->20.2568(적정PER 25.60배 유지 가정 시 +1.52) + 적정PER 25.60->25.60배(EPS 20.2568 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 518.4756058270849,
@@ -1733,13 +1695,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 20.2716->20.2864(적정PER 25.60배 유지 가정 시 +0.38) + 적정PER 25.60->25.60배(EPS 20.2864 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 519.2348564459013,
+          "newFairPrice": 519.6144817553095,
+          "changePct": 0.07311244703537165,
+          "epsEffect": 0.3796253094082322,
+          "perEffect": -7.212463125977417e-14,
+          "otherEffect": 0,
+          "note": "EPS 20.2864->20.3013(적정PER 25.60배 유지 가정 시 +0.38) + 적정PER 25.60->25.60배(EPS 20.3013 유지 가정 시 -0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "LRCX": {
       "ticker": "LRCX",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -1756,12 +1729,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 175.83999633789062,
-      "fairPrice": 279.45310957138844,
-      "ratio": 0.6292289844531894,
-      "bandAggressiveLe": 223.56248765711075,
-      "bandDcaHigh": 251.5077986142496,
-      "bandFairHigh": 307.3984205285273,
+      "currentPrice": 172.2899932861328,
+      "fairPrice": 279.6289707601808,
+      "ratio": 0.6161378515886843,
+      "bandAggressiveLe": 223.70317660814464,
+      "bandDcaHigh": 251.6660736841627,
+      "bandFairHigh": 307.5918678361989,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±44% (±40% 밖)",
@@ -1799,13 +1772,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 10.918201315068492,
+      "epsUsedForCandidates": 10.92507219178082,
       "ttmEps": 6.71,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 6.397298914303356,
-        "peTTM": 27.4866,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 6.431058752090601,
+        "peTTM": 26.7903,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-28",
@@ -1822,7 +1795,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.6%)",
           "공시 주식수 대조 +0.6%"
         ],
-        "gapPct": -4.660224824093062,
+        "gapPct": -4.157097584342761,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -1830,7 +1803,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 157.15951313800122,
-        "fairHistProxy": 210.17620449248898,
+        "fairHistProxy": 210.30846939100664,
         "proxyPer": 19.250075944507394,
         "trailingPer": 23.421686011624622,
         "modelSplitEligible": false,
@@ -1845,7 +1818,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -1858,15 +1831,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6145700932203325,
-        "candSpread": 2.084162981368094,
-        "fairAltExCappedGrowth": 218.30631135469483,
-        "fairAltGapPct": -21.880879518742013,
+        "epsTtmNtmRatio": 0.6141835845302775,
+        "candSpread": 2.0854745551777483,
+        "fairAltExCappedGrowth": 218.394241949091,
+        "fairAltGapPct": -21.898563887933754,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 25.595159999999996,
+      "convertedFairPer": 25.59516,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -1878,16 +1851,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 279.45310957138844,
+          "fairPrice": 279.6289707601808,
           "per": 25.59516,
-          "eps": 10.918201315068492,
+          "eps": 10.92507219178082,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 327.54603945205474,
+          "fairPrice": 327.7521657534246,
           "per": 30,
-          "eps": 10.918201315068492,
+          "eps": 10.92507219178082,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -1895,17 +1868,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": null,
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 278.9137368041918,
-          "newFairPrice": 279.1013871938039,
-          "changePct": 0.067279005961555,
-          "epsEffect": 0.18765038961207514,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 10.8971->10.9045(적정PER 25.60배 유지 가정 시 +0.19) + 적정PER 25.60->25.60배(EPS 10.9045 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 279.1013871938039,
@@ -1927,13 +1889,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 10.9113->10.9182(적정PER 25.60배 유지 가정 시 +0.18) + 적정PER 25.60->25.60배(EPS 10.9182 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 279.45310957138844,
+          "newFairPrice": 279.6289707601808,
+          "changePct": 0.06293048199108132,
+          "epsEffect": 0.17586118879232615,
+          "perEffect": 3.881365341762269e-14,
+          "otherEffect": 0,
+          "note": "EPS 10.9182->10.9251(적정PER 25.60배 유지 가정 시 +0.18) + 적정PER 25.60->25.60배(EPS 10.9251 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "KLAC": {
       "ticker": "KLAC",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -1943,32 +1916,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "관망(적정가 근처)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -1983,7 +1956,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 1,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -1993,12 +1966,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 137.2899932861328,
-      "fairPrice": 145.00268260423888,
-      "ratio": 0.9468100232382831,
-      "bandAggressiveLe": 116.00214608339111,
-      "bandDcaHigh": 130.502414343815,
-      "bandFairHigh": 159.50295086466278,
+      "currentPrice": 134.24000549316406,
+      "fairPrice": 145.0818711265315,
+      "ratio": 0.925270707158775,
+      "bandAggressiveLe": 116.0654969012252,
+      "bandDcaHigh": 130.57368401387836,
+      "bandFairHigh": 159.59005823918466,
       "modelCheckNeeded": false,
       "confidence": "보통",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±33%",
@@ -2036,13 +2009,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 6.414594684931506,
+      "epsUsedForCandidates": 6.418097808219178,
       "ttmEps": 4,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 3.90841161979266,
-        "peTTM": 35.1268,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 3.8854398903939003,
+        "peTTM": 34.5495,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -2059,7 +2032,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.7%)",
           "공시 주식수 대조 +0.7%"
         ],
-        "gapPct": -2.2897095051835015,
+        "gapPct": -2.8640027401524937,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -2067,7 +2040,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 96.99626457539618,
-        "fairHistProxy": 153.26141101540088,
+        "fairHistProxy": 153.3451097749329,
         "proxyPer": 23.892610296239997,
         "trailingPer": 24.249066143849046,
         "modelSplitEligible": false,
@@ -2082,7 +2055,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -2095,10 +2068,10 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6235779806004549,
-        "candSpread": 1.9839716652012027,
-        "fairAltExCappedGrowth": 120.99947358981754,
-        "fairAltGapPct": -16.55363099725139,
+        "epsTtmNtmRatio": 0.6232376195447659,
+        "candSpread": 1.9850551471176479,
+        "fairAltExCappedGrowth": 121.03906785096385,
+        "fairAltGapPct": -16.571886679486646,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
@@ -2115,16 +2088,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 145.00268260423888,
+          "fairPrice": 145.0818711265315,
           "per": 22.60512,
-          "eps": 6.414594684931506,
+          "eps": 6.418097808219178,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 192.4378405479452,
+          "fairPrice": 192.54293424657536,
           "per": 30,
-          "eps": 6.414594684931506,
+          "eps": 6.418097808219178,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -2132,17 +2105,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": null,
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 144.52755147048327,
-          "newFairPrice": 144.8443055596537,
-          "changePct": 0.21916519441976898,
-          "epsEffect": 0.31675408917040954,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 6.3936->6.4076(적정PER 22.61배 유지 가정 시 +0.32) + 적정PER 22.61->22.61배(EPS 6.4076 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 144.8443055596537,
@@ -2164,13 +2126,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 6.4111->6.4146(적정PER 22.61배 유지 가정 시 +0.08) + 적정PER 22.61->22.61배(EPS 6.4146 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 145.00268260423888,
+          "newFairPrice": 145.0818711265315,
+          "changePct": 0.05461176363801718,
+          "epsEffect": 0.07918852229261744,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 6.4146->6.4181(적정PER 22.61배 유지 가정 시 +0.08) + 적정PER 22.61->22.61배(EPS 6.4181 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "ASML": {
       "ticker": "ASML",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -2187,9 +2160,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 1367.6700439453125,
+      "currentPrice": 1354.2900390625,
       "fairPrice": 1289.0974311648,
-      "ratio": 1.0609516479367398,
+      "ratio": 1.050572289046293,
       "bandAggressiveLe": 1031.27794493184,
       "bandDcaHigh": 1160.1876880483198,
       "bandFairHigh": 1418.00717428128,
@@ -2201,7 +2174,7 @@ const PRICE_MAP_DATA = {
       "stockType": "분류불가(이력부족)",
       "stockTypeReason": "유효 연간 EPS 4개년(<5년 기준) - 필터 없음(원본 그대로)",
       "candidates": {
-        "historicalPer": 34.32902735907108,
+        "historicalPer": 34.51788096685124,
         "historicalPerYearsUsed": 4,
         "historicalPerEpsBasis": "TTM EPS",
         "sectorPer": 22.60512,
@@ -2231,12 +2204,12 @@ const PRICE_MAP_DATA = {
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
       "epsUsedForCandidates": 57.02679,
-      "ttmEps": 37.103500000000004,
+      "ttmEps": 36.9005,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 28.73582389483917,
-        "peTTM": 47.5946,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 28.47228728277186,
+        "peTTM": 47.5652,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -2246,25 +2219,25 @@ const PRICE_MAP_DATA = {
         ],
         "secVerified": false,
         "secVerifiedSource": null,
-        "quarterly": 37.103500000000004,
+        "quarterly": 36.9005,
         "checks": [
           "분기 연속 OK",
           "최신성 OK(승인 근거 2026-09-30)",
           "역산 주식수 일관(±0.8%)",
-          "EUR35.00(보통주1주) x ADR비율1 x EURUSD=X(1.0601) = $37.10(ADR 1주)"
+          "EUR35.00(보통주1주) x ADR비율1 x EURUSD=X(1.0543) = $36.90(ADR 1주)"
         ],
-        "gapPct": -22.552255461508565,
-        "gapPrevPct": -1.6090359765081663,
+        "gapPct": -22.84037538035566,
+        "gapPrevPct": -1.9750685412866953,
         "gapCause": "period",
         "source": "quarterly_sum(검증 통과)"
       },
       "normalizationSensitivity": null,
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 1273.7270666172938,
-        "fairHistProxy": 1508.8383836706885,
-        "proxyPer": 26.458413382038312,
-        "trailingPer": 34.32902735907108,
+        "fairHistTrailing": 1273.7270666172942,
+        "fairHistProxy": 1517.1389268038479,
+        "proxyPer": 26.603968534856126,
+        "trailingPer": 34.51788096685124,
         "modelSplitEligible": false,
         "modelSplitRatio": null,
         "actionBeforeModelSplit": null,
@@ -2277,7 +2250,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": null,
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -2290,10 +2263,10 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6506327990756626,
-        "candSpread": 1.34314779424722,
-        "fairAltExCappedGrowth": 1281.4122488910468,
-        "fairAltGapPct": -0.5961676819733364,
+        "epsTtmNtmRatio": 0.6470730686401953,
+        "candSpread": 1.3431477942472194,
+        "fairAltExCappedGrowth": 1281.412248891047,
+        "fairAltGapPct": -0.5961676819733253,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
@@ -2303,9 +2276,9 @@ const PRICE_MAP_DATA = {
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 1273.7270666172938,
-          "per": 34.32902735907108,
-          "eps": 37.103500000000004,
+          "fairPrice": 1273.7270666172942,
+          "per": 34.51788096685124,
+          "eps": 36.9005,
           "epsBasis": "TTM EPS"
         },
         {
@@ -2324,7 +2297,7 @@ const PRICE_MAP_DATA = {
         }
       ],
       "growthPerCapped": true,
-      "dispersionFlag": "최대/최소 1.52배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
+      "dispersionFlag": "최대/최소 1.53배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
       "qualityWarnings": [
         "ADR 통화환산 적용(EUR->USD)",
         "WO8-B 분류 불가(이력 부족 - 유효 4개년 <5년; 필터 없음(원본 그대로))"
@@ -2368,7 +2341,7 @@ const PRICE_MAP_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -2378,22 +2351,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -2418,7 +2391,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -2428,12 +2401,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 698.219970703125,
-      "fairPrice": 1199.1295597858652,
-      "ratio": 0.5822723366337577,
-      "bandAggressiveLe": 959.3036478286922,
-      "bandDcaHigh": 1079.2166038072787,
-      "bandFairHigh": 1319.0425157644518,
+      "currentPrice": 680.030029296875,
+      "fairPrice": 1201.180606070166,
+      "ratio": 0.5661347060220114,
+      "bandAggressiveLe": 960.9444848561329,
+      "bandDcaHigh": 1081.0625454631495,
+      "bandFairHigh": 1321.2986666771828,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "EPS 품질 경고: 경기순환형(WO8-B 최종본, 39종목 적용) - 정상화 EPS 사용(과거PER 후보 포함); 경기순환형(item2)인데 비교군 정상화 EPS 유효 비교군 부족 - 업종PER 후보를 비움(forwardPE 기준으로 섞어 쓰지 않음, 원래 forwardPE 기준 업종PER None는 참고용으로만 보관) - 업종 비교 불가(정상화기준 유효 비교군 1개 <3개) / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): EPS 하향 수정이 상향보다 많음(방향은 혼조)",
@@ -2459,7 +2432,7 @@ const PRICE_MAP_DATA = {
         "peers": [
           {
             "ticker": "STX",
-            "per": 51.98306741823013
+            "per": 51.41316953549475
           }
         ],
         "excluded": [
@@ -2474,13 +2447,13 @@ const PRICE_MAP_DATA = {
         ],
         "note": "업종 비교 불가(정상화 비교군 부족) - 업종 비교 불가(정상화기준 유효 비교군 1개 <3개)"
       },
-      "epsUsedForCandidates": 54.021,
+      "epsUsedForCandidates": 54.1134,
       "ttmEps": 110.8,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 105.04445240685509,
-        "peTTM": 6.6469,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 107.1774227012049,
+        "peTTM": 6.3449,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-02-26",
@@ -2497,15 +2470,15 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.4%)",
           "공시 주식수 대조 +1.4%"
         ],
-        "gapPct": -5.194537538939448,
+        "gapPct": -3.2694740963854607,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
       "normalizationSensitivity": {
-        "ntm_eps_raw": 189.36088364383562,
-        "normalized_eps": 54.021,
-        "change_pct": -71.47193287204617,
-        "fair_without_normalization": 3637.8929981697584,
+        "ntm_eps_raw": 189.43584457534246,
+        "normalized_eps": 54.1134,
+        "change_pct": -71.4344451963113,
+        "fair_without_normalization": 3639.017412142361,
         "basis_without_normalization": "적정가 후보 2개 평균",
         "candidates_without_normalization": [
           {
@@ -2517,9 +2490,9 @@ const PRICE_MAP_DATA = {
           },
           {
             "candidate": "growth_per_peg",
-            "fairPrice": 5680.8265093150685,
+            "fairPrice": 5683.075337260274,
             "per": 30,
-            "eps": 189.36088364383562,
+            "eps": 189.43584457534246,
             "epsBasis": "NTM EPS"
           }
         ],
@@ -2527,12 +2500,12 @@ const PRICE_MAP_DATA = {
       },
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 777.6291195717304,
-        "fairHistProxy": 597.9763923663425,
+        "fairHistTrailing": 778.9592121403319,
+        "fairHistProxy": 598.9991986575004,
         "proxyPer": 11.069332155390356,
         "trailingPer": 14.394941218632205,
         "modelSplitEligible": false,
-        "modelSplitRatio": 2.0840654744160583,
+        "modelSplitRatio": 2.0840654744160587,
         "actionBeforeModelSplit": null,
         "modelSplitMode": "on"
       },
@@ -2543,7 +2516,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": "2026-12-17",
         "earningsReleaseAtUtc": "2026-12-18T04:59:00+00:00",
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -2556,29 +2529,29 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 2.051054219655319,
-        "candSpread": 2.0840654744160583,
-        "fairAltExCappedGrowth": 777.6291195717304,
+        "epsTtmNtmRatio": 2.0475519926672505,
+        "candSpread": 2.0840654744160587,
+        "fairAltExCappedGrowth": 778.9592121403319,
         "fairAltGapPct": -35.150533716257016,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
-      "epsBasisNote": "경기순환형(WO8-B 최종본: (A) EPS 30%+·매출 5%+ 동반 감소 2회(2019→2020 EPS -57%·매출 -8%, 2022→2023 EPS -169%·매출 -49%, 기준 2회 이상)) - NTM EPS(189.3609) 대신 정상화 EPS 54.0210(순이익률 사이클 중앙값 22% x NTM매출/주식수 245.55, 기준연수 8) 사용 - 업종PER·성장PER·과거PER 후보 전부 동일 기준 적용(item3)",
-      "convertedFairPer": 22.197470609316102,
+      "epsBasisNote": "경기순환형(WO8-B 최종본: (A) EPS 30%+·매출 5%+ 동반 감소 2회(2019→2020 EPS -57%·매출 -8%, 2022→2023 EPS -169%·매출 -49%, 기준 2회 이상)) - NTM EPS(189.4358) 대신 정상화 EPS 54.1134(순이익률 사이클 중앙값 22% x NTM매출/주식수 245.97, 기준연수 8) 사용 - 업종PER·성장PER·과거PER 후보 전부 동일 기준 적용(item3)",
+      "convertedFairPer": 22.197470609316106,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 777.6291195717304,
+          "fairPrice": 778.9592121403319,
           "per": 14.394941218632205,
-          "eps": 54.021,
+          "eps": 54.1134,
           "epsBasis": "정상화 EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 1620.63,
+          "fairPrice": 1623.402,
           "per": 30,
-          "eps": 54.021,
+          "eps": 54.1134,
           "epsBasis": "NTM EPS(또는 정상화 EPS)"
         }
       ],
@@ -2590,17 +2563,6 @@ const PRICE_MAP_DATA = {
         "⚠ 사업 경고(현금흐름/EPS 하향): EPS 하향 수정이 상향보다 많음(방향은 혼조)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-16",
-          "prevFairPrice": 1185.993096679272,
-          "newFairPrice": 1192.3415732735364,
-          "changePct": 0.5352878201432929,
-          "epsEffect": 6.348476594264436,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "규칙 변경(TTM 출처) - 시장 변화 아님 · EPS 53.4292->53.7152(적정PER 22.20배 유지 가정 시 +6.35) + 적정PER 22.20->22.20배(EPS 53.7152 유지 가정 시 +0.00)",
-          "ruleChange": "TTM 출처(Finnhub 역산 66.33 → SEC 검증 분기 합 74.21)"
-        },
         {
           "date": "2026-12-19",
           "prevFairPrice": 1192.3415732735364,
@@ -2622,13 +2584,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 53.7526->54.0210(적정PER 22.20배 유지 가정 시 +5.96) + 적정PER 22.20->22.20배(EPS 54.0210 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 1199.1295597858652,
+          "newFairPrice": 1201.180606070166,
+          "changePct": 0.17104459376908995,
+          "epsEffect": 2.0510462843007593,
+          "perEffect": 1.9224941638640302e-13,
+          "otherEffect": 0,
+          "note": "EPS 54.0210->54.1134(적정PER 22.20배 유지 가정 시 +2.05) + 적정PER 22.20->22.20배(EPS 54.1134 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "SNDK": {
       "ticker": "SNDK",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.13배)",
       "actionRaw": "적극 모아가기 · 모델 점검 필요(현재가/적정가 0.13배)",
@@ -2638,37 +2611,37 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.13배)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.13배)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.13배)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "altLabel": "Finnhub 쪽 결과",
-        "altAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.13배)",
+        "altAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.12배)",
         "chosenAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.13배)",
         "lastQuarter": "2026-10-02",
         "approvedThrough": "2026-07-03",
@@ -2678,7 +2651,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -2688,12 +2661,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 85.55000305175781,
-      "fairPrice": 661.7921547929976,
-      "ratio": 0.12927019825207364,
-      "bandAggressiveLe": 529.4337238343982,
-      "bandDcaHigh": 595.6129393136979,
-      "bandFairHigh": 727.9713702722975,
+      "currentPrice": 83.7699966430664,
+      "fairPrice": 662.0818043820387,
+      "ratio": 0.12652514551620103,
+      "bandAggressiveLe": 529.6654435056311,
+      "bandDcaHigh": 595.8736239438349,
+      "bandFairHigh": 728.2899848202427,
       "modelCheckNeeded": true,
       "confidence": "낮음",
       "confidenceNote": "현재가/적정가가 2배 초과 또는 0.5배 미만 - 모델 점검 필요로 강제 낮음 / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): EPS 하향 수정이 상향보다 많음(방향은 혼조)",
@@ -2734,13 +2707,13 @@ const PRICE_MAP_DATA = {
         ],
         "note": "유효 비교군 2개 이하(최소 3개 기준 미달)"
       },
-      "epsUsedForCandidates": 31.82234495890411,
+      "epsUsedForCandidates": 31.841654931506852,
       "ttmEps": 15.59375,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 16.689427048723722,
-        "peTTM": 5.126,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 16.297347647529502,
+        "peTTM": 5.1401,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-02",
@@ -2763,7 +2736,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±1.9%)",
           "공시 주식수 대조 +8.2%"
         ],
-        "gapPct": 7.026385883599029,
+        "gapPct": 4.512049042273358,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -2775,7 +2748,7 @@ const PRICE_MAP_DATA = {
         "proxyPer": null,
         "trailingPer": 23.657809110629067,
         "modelSplitEligible": false,
-        "modelSplitRatio": 2.587785907174827,
+        "modelSplitRatio": 2.589356189787056,
         "actionBeforeModelSplit": null,
         "modelSplitMode": "on"
       },
@@ -2786,7 +2759,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -2799,15 +2772,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.49002517005387314,
-        "candSpread": 2.587785907174827,
+        "epsTtmNtmRatio": 0.48972800043034864,
+        "candSpread": 2.589356189787056,
         "fairAltExCappedGrowth": 368.913960818872,
-        "fairAltGapPct": -44.25531367408475,
+        "fairAltGapPct": -44.27970103132469,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": "WO8-B 분류 불가(이력 부족, 유효 4개년 <5년) - 필터 없음(원본 그대로) - 경기순환 여부 판단 안 함, NTM EPS 그대로 사용",
-      "convertedFairPer": 20.796460966269038,
+      "convertedFairPer": 20.792945775155626,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
         {
@@ -2819,9 +2792,9 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 954.6703487671233,
+          "fairPrice": 955.2496479452055,
           "per": 30,
-          "eps": 31.82234495890411,
+          "eps": 31.841654931506852,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -2833,17 +2806,6 @@ const PRICE_MAP_DATA = {
         "⚠ 사업 경고(현금흐름/EPS 하향): EPS 하향 수정이 상향보다 많음(방향은 혼조)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 660.054257258751,
-          "newFairPrice": 661.2128556149154,
-          "changePct": 0.17553077545111173,
-          "epsEffect": 1.6079523888476268,
-          "perEffect": -0.44935403268329954,
-          "otherEffect": 0,
-          "note": "EPS 31.7065->31.7837(적정PER 20.82배 유지 가정 시 +1.61) + 적정PER 20.82->20.80배(EPS 31.7837 유지 가정 시 -0.45)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 661.2128556149154,
@@ -2865,54 +2827,65 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 31.8030->31.8223(적정PER 20.80배 유지 가정 시 +0.40) + 적정PER 20.80->20.80배(EPS 31.8223 유지 가정 시 -0.11)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 661.7921547929976,
+          "newFairPrice": 662.0818043820387,
+          "changePct": 0.04376745583085954,
+          "epsEffect": 0.40157909149263304,
+          "perEffect": -0.11192950245154758,
+          "otherEffect": 0,
+          "note": "EPS 31.8223->31.8417(적정PER 20.80배 유지 가정 시 +0.40) + 적정PER 20.80->20.79배(EPS 31.8417 유지 가정 시 -0.11)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "WDC": {
       "ticker": "WDC",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
-      "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.46배)",
-      "actionRaw": "적극 모아가기 · 모델 점검 필요(현재가/적정가 0.46배)",
+      "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.45배)",
+      "actionRaw": "적극 모아가기 · 모델 점검 필요(현재가/적정가 0.45배)",
       "actionCapReason": "low_confidence_cap",
       "dataDeficitPrevAction": null,
       "dataDeficit": null,
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.46배)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.46배)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.46배)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "altLabel": "Finnhub 쪽 결과",
-        "altAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.43배)",
-        "chosenAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.46배)",
+        "altAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.42배)",
+        "chosenAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.45배)",
         "lastQuarter": "2026-10-02",
         "approvedThrough": "2026-07-03",
         "note": null,
@@ -2921,7 +2894,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -2931,12 +2904,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 352.82000732421875,
-      "fairPrice": 769.8388338471259,
-      "ratio": 0.458303727756973,
-      "bandAggressiveLe": 615.8710670777008,
-      "bandDcaHigh": 692.8549504624133,
-      "bandFairHigh": 846.8227172318385,
+      "currentPrice": 346.04998779296875,
+      "fairPrice": 770.4557612443862,
+      "ratio": 0.4491497178683602,
+      "bandAggressiveLe": 616.364608995509,
+      "bandDcaHigh": 693.4101851199475,
+      "bandFairHigh": 847.5013373688248,
       "modelCheckNeeded": true,
       "confidence": "낮음",
       "confidenceNote": "현재가/적정가가 2배 초과 또는 0.5배 미만 - 모델 점검 필요로 강제 낮음 / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): EPS 하향 수정이 상향보다 많음(방향은 혼조)",
@@ -2977,13 +2950,13 @@ const PRICE_MAP_DATA = {
         ],
         "note": "유효 비교군 2개 이하(최소 3개 기준 미달)"
       },
-      "epsUsedForCandidates": 32.250862739726024,
+      "epsUsedForCandidates": 32.29199123287671,
       "ttmEps": 25.773367999999998,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 30.529477041388873,
-        "peTTM": 11.5567,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 30.321748575519056,
+        "peTTM": 11.4126,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-02",
@@ -3000,8 +2973,8 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±1.9%)",
           "공시 주식수 대조 +2.6%"
         ],
-        "gapPct": 18.45357984020124,
-        "gapPrevPct": 26.085214751573904,
+        "gapPct": 17.647598775290298,
+        "gapPrevPct": 25.22730656684793,
         "gapCause": "definition_unexplained",
         "source": "quarterly_sum(검증 통과)"
       },
@@ -3013,7 +2986,7 @@ const PRICE_MAP_DATA = {
         "proxyPer": null,
         "trailingPer": 22.199341021416803,
         "modelSplitEligible": false,
-        "modelSplitRatio": 1.6910300845117299,
+        "modelSplitRatio": 1.6931866010616816,
         "actionBeforeModelSplit": null,
         "modelSplitMode": "on"
       },
@@ -3024,7 +2997,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -3037,15 +3010,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.7991528229182171,
-        "candSpread": 1.6910300845117299,
+        "epsTtmNtmRatio": 0.7981349869115517,
+        "candSpread": 1.6931866010616816,
         "fairAltExCappedGrowth": 572.1517855024711,
-        "fairAltGapPct": -25.679017432356677,
+        "fairAltGapPct": -25.738528507026594,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": "WO8-B 분류 불가(이력 부족, 유효 1개년 <5년) - corporate_events.json 기업분할/분리상장(2025-02-21) 이전 회계연도 7개 제외 - 경기순환 여부 판단 안 함, NTM EPS 그대로 사용",
-      "convertedFairPer": 23.87033302209471,
+      "convertedFairPer": 23.859035377786785,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
         {
@@ -3057,9 +3030,9 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 967.5258821917807,
+          "fairPrice": 968.7597369863013,
           "per": 30,
-          "eps": 32.250862739726024,
+          "eps": 32.29199123287671,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -3071,17 +3044,6 @@ const PRICE_MAP_DATA = {
         "⚠ 사업 경고(현금흐름/EPS 하향): EPS 하향 수정이 상향보다 많음(방향은 혼조)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 823.1367162965948,
-          "newFairPrice": 768.6049790526054,
-          "changePct": -6.624869983850952,
-          "epsEffect": 4.23125555696211,
-          "perEffect": -58.76299280095153,
-          "otherEffect": 0,
-          "note": "EPS 32.0041->32.1686(적정PER 25.72배 유지 가정 시 +4.23) + 적정PER 25.72->23.89배(EPS 32.1686 유지 가정 시 -58.76)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 768.6049790526054,
@@ -3103,38 +3065,49 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 32.2097->32.2509(적정PER 23.88배 유지 가정 시 +0.98) + 적정PER 23.88->23.87배(EPS 32.2509 유지 가정 시 -0.37)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 769.8388338471259,
+          "newFairPrice": 770.4557612443862,
+          "changePct": 0.08013721445790024,
+          "epsEffect": 0.9817508282038401,
+          "perEffect": -0.36482343094362024,
+          "otherEffect": 0,
+          "note": "EPS 32.2509->32.2920(적정PER 23.87배 유지 가정 시 +0.98) + 적정PER 23.87->23.86배(EPS 32.2920 유지 가정 시 -0.36)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "STX": {
       "ticker": "STX",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
-      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.04배)",
-      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.04배)",
+      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
+      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
       "actionCapReason": null,
       "dataDeficitPrevAction": null,
       "dataDeficit": null,
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
-        "baseAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.03배)",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
+        "baseAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.04배)",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.03배)",
+            "session": "2026-12-30",
+            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.04배)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -3149,8 +3122,8 @@ const PRICE_MAP_DATA = {
           "unconfirmed": null
         },
         "altLabel": "Finnhub 쪽 결과",
-        "altAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.04배)",
-        "chosenAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.04배)",
+        "altAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
+        "chosenAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
         "lastQuarter": "2026-10-02",
         "approvedThrough": "2026-07-03",
         "note": null,
@@ -3159,7 +3132,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -3169,9 +3142,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 606.5800170898438,
+      "currentPrice": 599.9299926757812,
       "fairPrice": 296.9252865944078,
-      "ratio": 2.0428708650820173,
+      "ratio": 2.020474576472397,
       "bandAggressiveLe": 237.54022927552626,
       "bandDcaHigh": 267.232757934967,
       "bandFairHigh": 326.6178152538486,
@@ -3200,7 +3173,7 @@ const PRICE_MAP_DATA = {
         "peers": [
           {
             "ticker": "MU",
-            "per": 12.924973079045648
+            "per": 12.566758497837412
           }
         ],
         "excluded": [
@@ -3219,9 +3192,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 19.040250999999998,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 19.151811907282845,
-        "peTTM": 31.6722,
-        "finnhubUpdated": "2026-12-30 16:02",
+        "finnhub": 19.059676223322274,
+        "peTTM": 31.4764,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-02",
@@ -3238,15 +3211,15 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±1.7%)",
           "공시 주식수 대조 +1.1%"
         ],
-        "gapPct": 0.5859214108198785,
+        "gapPct": 0.10202188680326074,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
       "normalizationSensitivity": {
-        "ntm_eps_raw": 52.56662989041095,
+        "ntm_eps_raw": 52.63361315068494,
         "normalized_eps": 11.668800000000001,
-        "change_pct": -77.80188681616703,
-        "fair_without_normalization": 987.395544953283,
+        "change_pct": -77.8301368621733,
+        "fair_without_normalization": 988.4002938573929,
         "basis_without_normalization": "적정가 후보 2개 평균",
         "candidates_without_normalization": [
           {
@@ -3258,9 +3231,9 @@ const PRICE_MAP_DATA = {
           },
           {
             "candidate": "growth_per_peg",
-            "fairPrice": 1576.9988967123286,
+            "fairPrice": 1579.008394520548,
             "per": 30,
-            "eps": 52.56662989041095,
+            "eps": 52.63361315068494,
             "epsBasis": "NTM EPS"
           }
         ],
@@ -3284,7 +3257,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -3304,7 +3277,7 @@ const PRICE_MAP_DATA = {
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
-      "epsBasisNote": "경기순환형(WO8-B 최종본: (B) EPS 30%+·매출 5%+ 동반 감소 1회(2022→2023 EPS -135%·매출 -37%) + 이익 정점 의심(당해 회계연도 예상 EPS $40.24 · 2027-06-30 결산이 과거 8년 EPS 중앙값 $6.06의 3배 초과)) - NTM EPS(52.5666) 대신 정상화 EPS 11.6688(순이익률 사이클 중앙값 13.2% x NTM매출/주식수 88.4, 기준연수 8) 사용 - 업종PER·성장PER·과거PER 후보 전부 동일 기준 적용(item3)",
+      "epsBasisNote": "경기순환형(WO8-B 최종본: (B) EPS 30%+·매출 5%+ 동반 감소 1회(2022→2023 EPS -135%·매출 -37%) + 이익 정점 의심(당해 회계연도 예상 EPS $40.24 · 2027-06-30 결산이 과거 8년 EPS 중앙값 $6.06의 3배 초과)) - NTM EPS(52.6336) 대신 정상화 EPS 11.6688(순이익률 사이클 중앙값 13.2% x NTM매출/주식수 88.4, 기준연수 8) 사용 - 업종PER·성장PER·과거PER 후보 전부 동일 기준 적용(item3)",
       "convertedFairPer": 25.44608585239337,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
@@ -3358,7 +3331,7 @@ const PRICE_MAP_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -3368,32 +3341,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
-        "baseMismatch": true,
+        "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-15",
-            "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.46배)",
+            "session": "2026-12-30",
+            "action": "분할매수",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-15, applied=on)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -3408,7 +3381,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -3418,9 +3391,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 136.6699981689453,
+      "currentPrice": 134.85000610351562,
       "fairPrice": 256.66716871517406,
-      "ratio": 0.5324794707990459,
+      "ratio": 0.5253886064920127,
       "bandAggressiveLe": 205.33373497213927,
       "bandDcaHigh": 231.00045184365666,
       "bandFairHigh": 282.3338855866915,
@@ -3447,13 +3420,13 @@ const PRICE_MAP_DATA = {
         "peers": [
           {
             "ticker": "AVGO",
-            "per": 36.75670147062341
+            "per": 36.118088089808836
           }
         ],
         "excluded": [
           {
             "ticker": "AMD",
-            "reason": "정상화기준 PER 247.5배 >80배 제외"
+            "reason": "정상화기준 PER 244.0배 >80배 제외"
           },
           {
             "ticker": "MRVL",
@@ -3466,9 +3439,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 9.31,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 9.083054634500941,
-        "peTTM": 15.0467,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 9.073415338580391,
+        "peTTM": 14.8621,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-25",
@@ -3485,16 +3458,16 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.9%)",
           "공시 주식수 대조 +0.8%"
         ],
-        "gapPct": -2.4376516165312445,
+        "gapPct": -2.5411886296413444,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
       "normalizationSensitivity": {
-        "ntm_eps_raw": 16.047171095890413,
+        "ntm_eps_raw": 16.066314931506852,
         "normalized_eps": 6.31512,
-        "change_pct": -60.646521668749045,
-        "fair_without_normalization": 479.978114057569,
-        "basis_without_normalization": "B안: 성장 PER 상한 후보 제외, 나머지 두 후보의 평균 (A안 상한 포함 $481.42, 낮은 쪽 적용)",
+        "change_pct": -60.69341335009105,
+        "fair_without_normalization": 480.26590582708957,
+        "basis_without_normalization": "B안: 성장 PER 상한 후보 제외, 나머지 두 후보의 평균 (A안 상한 포함 $481.99, 낮은 쪽 적용)",
         "candidates_without_normalization": [
           {
             "candidate": "historical_per",
@@ -3505,16 +3478,16 @@ const PRICE_MAP_DATA = {
           },
           {
             "candidate": "sector_per",
-            "fairPrice": 482.4784184335261,
+            "fairPrice": 483.0540019725672,
             "per": 30.06626,
-            "eps": 16.047171095890413,
+            "eps": 16.066314931506852,
             "epsBasis": "NTM EPS"
           },
           {
             "candidate": "growth_per_peg",
-            "fairPrice": 481.4151328767124,
+            "fairPrice": 481.9894479452056,
             "per": 30,
-            "eps": 16.047171095890413,
+            "eps": 16.066314931506852,
             "epsBasis": "NTM EPS"
           }
         ],
@@ -3538,7 +3511,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": "2026-11-17",
         "earningsReleaseAtUtc": "2026-11-18T04:59:00+00:00",
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -3558,7 +3531,7 @@ const PRICE_MAP_DATA = {
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
-      "epsBasisNote": "경기순환형(WO8-B 최종본: (B) EPS 30%+·매출 5%+ 동반 감소 1회(2019→2020 EPS -32%·매출 -7%) + 이익 정점 의심(당해 회계연도 예상 EPS $9.65 · 2027-01-31 결산이 과거 8년 EPS 중앙값 $0.28의 3배 초과)) - NTM EPS(16.0472) 대신 정상화 EPS 6.3151(순이익률 사이클 중앙값 35.8% x NTM매출/주식수 17.64, 기준연수 8) 사용 - 업종PER·성장PER·과거PER 후보 전부 동일 기준 적용(item3)",
+      "epsBasisNote": "경기순환형(WO8-B 최종본: (B) EPS 30%+·매출 5%+ 동반 감소 1회(2019→2020 EPS -32%·매출 -7%) + 이익 정점 의심(당해 회계연도 예상 EPS $9.65 · 2027-01-31 결산이 과거 8년 EPS 중앙값 $0.28의 3배 초과)) - NTM EPS(16.0663) 대신 정상화 EPS 6.3151(순이익률 사이클 중앙값 35.8% x NTM매출/주식수 17.64, 기준연수 8) 사용 - 업종PER·성장PER·과거PER 후보 전부 동일 기준 적용(item3)",
       "convertedFairPer": 40.643276567218685,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
@@ -3746,7 +3719,7 @@ const PRICE_MAP_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -3756,32 +3729,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "신규 추격 금지",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -3796,7 +3769,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -3806,9 +3779,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 473.04998779296875,
+      "currentPrice": 466.3699951171875,
       "fairPrice": 299.9234903728,
-      "ratio": 1.5772355383200407,
+      "ratio": 1.5549632159104883,
       "bandAggressiveLe": 239.93879229824003,
       "bandDcaHigh": 269.93114133552,
       "bandFairHigh": 329.91583941008,
@@ -3853,9 +3826,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 4.6,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 4.539164995058003,
-        "peTTM": 104.2152,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 4.542435103644968,
+        "peTTM": 102.6696,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-27",
@@ -3872,7 +3845,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±1.3%)",
           "공시 주식수 대조 +1.4%"
         ],
-        "gapPct": -1.322500107434721,
+        "gapPct": -1.251410790326768,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -3895,7 +3868,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -3983,7 +3956,7 @@ const PRICE_MAP_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -3994,18 +3967,18 @@ const PRICE_MAP_DATA = {
       "pendingEpsHold": null,
       "cashflowVeto": false,
       "fairPriceUpper": 924.2565,
-      "fairPriceB": 627.2315730148056,
+      "fairPriceB": 626.8684300128525,
       "fairBasisMode": "ex_capped_growth_floor_b",
       "candidateBadge": null,
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 393.69000244140625,
-      "fairPrice": 627.2315730148056,
-      "ratio": 0.6276629228804994,
-      "bandAggressiveLe": 501.7852584118445,
-      "bandDcaHigh": 564.508415713325,
-      "bandFairHigh": 689.9547303162861,
+      "currentPrice": 386.8500061035156,
+      "fairPrice": 626.8684300128525,
+      "ratio": 0.6171151514131668,
+      "bandAggressiveLe": 501.49474401028203,
+      "bandDcaHigh": 564.1815870115673,
+      "bandFairHigh": 689.5552730141378,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±48% (±40% 밖)",
@@ -4044,12 +4017,12 @@ const PRICE_MAP_DATA = {
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
       "epsUsedForCandidates": 30.80855,
-      "ttmEps": 9.258523312490887,
+      "ttmEps": 9.23803261319224,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 9.258523312490887,
-        "peTTM": 42.5219,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 9.23803261319224,
+        "peTTM": 41.8758,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-02-01",
@@ -4069,7 +4042,7 @@ const PRICE_MAP_DATA = {
       "normalizationSensitivity": null,
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 328.16527150661113,
+        "fairHistTrailing": 327.438985502705,
         "fairHistProxy": 1091.0231047354007,
         "proxyPer": 35.41299751969504,
         "trailingPer": 35.44466654459635,
@@ -4085,7 +4058,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": "2026-12-09",
         "earningsReleaseAtUtc": "2026-12-10T04:59:00+00:00",
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -4098,22 +4071,22 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.3005179832381234,
-        "candSpread": 2.8226566152791066,
-        "fairAltExCappedGrowth": 627.2315730148056,
+        "epsTtmNtmRatio": 0.29985288542278815,
+        "candSpread": 2.8289174946620634,
+        "fairAltExCappedGrowth": 626.8684300128525,
         "fairAltGapPct": 0,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 20.35900985326494,
+      "convertedFairPer": 20.34722276812289,
       "fairPriceBasis": "B안: 성장 PER 상한 후보 제외, 나머지 두 후보의 평균 (A안 상한 포함 $924.26, 낮은 쪽 적용)",
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 328.16527150661113,
+          "fairPrice": 327.438985502705,
           "per": 35.44466654459635,
-          "eps": 9.258523312490887,
+          "eps": 9.23803261319224,
           "epsBasis": "TTM EPS"
         },
         {
@@ -4136,17 +4109,6 @@ const PRICE_MAP_DATA = {
       "qualityWarnings": [],
       "recentChanges": [
         {
-          "date": "2026-12-29",
-          "prevFairPrice": 635.6667679929666,
-          "newFairPrice": 634.0055220490564,
-          "changePct": -0.261339120991865,
-          "epsEffect": 0,
-          "perEffect": -1.6612459439101257,
-          "otherEffect": 0,
-          "note": "EPS 30.8086->30.8086(적정PER 20.63배 유지 가정 시 +0.00) + 적정PER 20.63->20.58배(EPS 30.8086 유지 가정 시 -1.66)",
-          "ruleChange": null
-        },
-        {
           "date": "2026-12-30",
           "prevFairPrice": 634.0055220490564,
           "newFairPrice": 631.4096180306367,
@@ -4167,13 +4129,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 30.8086->30.8086(적정PER 20.49배 유지 가정 시 +0.00) + 적정PER 20.49->20.36배(EPS 30.8086 유지 가정 시 -4.18)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 627.2315730148056,
+          "newFairPrice": 626.8684300128525,
+          "changePct": -0.05789616109527234,
+          "epsEffect": 0,
+          "perEffect": -0.3631430019530998,
+          "otherEffect": 0,
+          "note": "EPS 30.8086->30.8086(적정PER 20.36배 유지 가정 시 +0.00) + 적정PER 20.36->20.35배(EPS 30.8086 유지 가정 시 -0.36)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "MRVL": {
       "ticker": "MRVL",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -4183,32 +4156,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "신규 추격 금지",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -4223,7 +4196,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -4233,12 +4206,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 157.9600067138672,
-      "fairPrice": 140.99722350538738,
-      "ratio": 1.1203057960062006,
-      "bandAggressiveLe": 112.79777880430991,
-      "bandDcaHigh": 126.89750115484864,
-      "bandFairHigh": 155.09694585592612,
+      "currentPrice": 155.5399932861328,
+      "fairPrice": 141.19840955532328,
+      "ratio": 1.101570433944515,
+      "bandAggressiveLe": 112.95872764425863,
+      "bandDcaHigh": 127.07856859979096,
+      "bandFairHigh": 155.31825051085562,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "EPS 품질 경고: 과거 PER 이력 부족(1년치)",
@@ -4276,13 +4249,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 8.298806684931506,
+      "epsUsedForCandidates": 8.310648082191781,
       "ttmEps": 1.58,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 1.5904933561348393,
-        "peTTM": 99.3151,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 1.5898439009759726,
+        "peTTM": 97.8335,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-31",
@@ -4299,7 +4272,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 흔들림 8.4% - SEC 대조 확인(SEC 자동 대조): SEC XBRL EarningsPerShareDiluted 4개 분기 자동 일치",
           "공시 주식수 대조 +5.2%"
         ],
-        "gapPct": 0.664136464230336,
+        "gapPct": 0.6230317073400382,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -4322,7 +4295,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": "2026-12-01",
         "earningsReleaseAtUtc": "2026-12-02T04:59:00+00:00",
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -4335,10 +4308,10 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.19038881853566644,
-        "candSpread": 15.337733711105189,
-        "fairAltExCappedGrowth": 78.61468043785035,
-        "fairAltGapPct": -44.24380957058594,
+        "epsTtmNtmRatio": 0.19011754370704914,
+        "candSpread": 15.359618809148898,
+        "fairAltExCappedGrowth": 78.7152734628183,
+        "fairAltGapPct": -44.252011257976186,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
@@ -4355,16 +4328,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 140.99722350538738,
+          "fairPrice": 141.19840955532328,
           "per": 16.99006,
-          "eps": 8.298806684931506,
+          "eps": 8.310648082191781,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 248.96420054794518,
+          "fairPrice": 249.31944246575344,
           "per": 30,
-          "eps": 8.298806684931506,
+          "eps": 8.310648082191781,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -4374,17 +4347,6 @@ const PRICE_MAP_DATA = {
         "과거 PER 이력 부족(1년치)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 139.79010720577205,
-          "newFairPrice": 140.5948514055156,
-          "changePct": 0.5756803652485778,
-          "epsEffect": 0.8047441997435635,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 8.2278->8.2751(적정PER 16.99배 유지 가정 시 +0.80) + 적정PER 16.99->16.99배(EPS 8.2751 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 140.5948514055156,
@@ -4406,13 +4368,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 8.2870->8.2988(적정PER 16.99배 유지 가정 시 +0.20) + 적정PER 16.99->16.99배(EPS 8.2988 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 140.99722350538738,
+          "newFairPrice": 141.19840955532328,
+          "changePct": 0.14268795153133756,
+          "epsEffect": 0.20118604993590597,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 8.2988->8.3106(적정PER 16.99배 유지 가정 시 +0.20) + 적정PER 16.99->16.99배(EPS 8.3106 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "TSM": {
       "ticker": "TSM",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -4429,9 +4402,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 341.3800048828125,
+      "currentPrice": 339.0899963378906,
       "fairPrice": 552.1805895575,
-      "ratio": 0.6182397775995415,
+      "ratio": 0.6140925681752534,
       "bandAggressiveLe": 441.74447164599997,
       "bandDcaHigh": 496.96253060174996,
       "bandFairHigh": 607.39864851325,
@@ -4443,7 +4416,7 @@ const PRICE_MAP_DATA = {
       "stockType": "분류불가(이력부족)",
       "stockTypeReason": "유효 연간 EPS 4개년(<5년 기준) - 필터 없음(원본 그대로)",
       "candidates": {
-        "historicalPer": 25.01733266719146,
+        "historicalPer": 25.10017151708282,
         "historicalPerYearsUsed": 4,
         "historicalPerEpsBasis": "TTM EPS",
         "sectorPer": 23.57275,
@@ -4473,12 +4446,12 @@ const PRICE_MAP_DATA = {
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
       "epsUsedForCandidates": 23.42453,
-      "ttmEps": 14.88639,
+      "ttmEps": 14.83726,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 15.820963535632274,
-        "peTTM": 21.5777,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 15.568012613533261,
+        "peTTM": 21.7812,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -4488,24 +4461,24 @@ const PRICE_MAP_DATA = {
         ],
         "secVerified": false,
         "secVerifiedSource": null,
-        "quarterly": 14.88639,
+        "quarterly": 14.83726,
         "checks": [
           "분기 연속 OK",
           "최신성 OK(승인 근거 2026-09-30)",
           "역산 주식수 일관(±4.2%)",
-          "TWD491.30(원천값이 이미 ADR 1주 기준, ADR비율 미적용) x TWDUSD=X(0.0303) = $14.89(ADR 1주)"
+          "TWD491.30(원천값이 이미 ADR 1주 기준, ADR비율 미적용) x TWDUSD=X(0.0302) = $14.84(ADR 1주)"
         ],
-        "gapPct": 6.278040113367123,
+        "gapPct": 4.925118340807266,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
       "normalizationSensitivity": null,
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 372.4177708435523,
-        "fairHistProxy": 356.13626457743845,
-        "proxyPer": 15.203560736434774,
-        "trailingPer": 25.01733266719146,
+        "fairHistTrailing": 372.41777084355226,
+        "fairHistProxy": 357.3155237316684,
+        "proxyPer": 15.253903652780584,
+        "trailingPer": 25.10017151708282,
         "modelSplitEligible": false,
         "modelSplitRatio": null,
         "actionBeforeModelSplit": null,
@@ -4518,7 +4491,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": null,
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -4531,10 +4504,10 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6355043196170852,
-        "candSpread": 1.8869558732609726,
-        "fairAltExCappedGrowth": 462.29918020052617,
-        "fairAltGapPct": -16.27753873583313,
+        "epsTtmNtmRatio": 0.6334069456249496,
+        "candSpread": 1.8869558732609728,
+        "fairAltExCappedGrowth": 462.2991802005261,
+        "fairAltGapPct": -16.27753873583314,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
@@ -4544,9 +4517,9 @@ const PRICE_MAP_DATA = {
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 372.4177708435523,
-          "per": 25.01733266719146,
-          "eps": 14.88639,
+          "fairPrice": 372.41777084355226,
+          "per": 25.10017151708282,
+          "eps": 14.83726,
           "epsBasis": "TTM EPS"
         },
         {
@@ -4609,7 +4582,7 @@ const PRICE_MAP_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -4626,9 +4599,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 56.56999969482422,
+      "currentPrice": 55.52000045776367,
       "fairPrice": 43.84660007555,
-      "ratio": 1.290179845127128,
+      "ratio": 1.2662327378200313,
       "bandAggressiveLe": 35.07728006044,
       "bandDcaHigh": 39.461940067995,
       "bandFairHigh": 48.231260083105006,
@@ -4677,7 +4650,7 @@ const PRICE_MAP_DATA = {
         "rule": "verified_quarterly_sum",
         "finnhub": null,
         "peTTM": null,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-27",
@@ -4730,7 +4703,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -4815,7 +4788,7 @@ const PRICE_MAP_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -4825,32 +4798,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "관망(적정가 근처)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -4865,7 +4838,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 1,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -4875,12 +4848,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 160.3800048828125,
-      "fairPrice": 175.5329099930959,
-      "ratio": 0.9136748481473964,
-      "bandAggressiveLe": 140.42632799447674,
-      "bandDcaHigh": 157.97961899378632,
-      "bandFairHigh": 193.0862009924055,
+      "currentPrice": 158.27999877929688,
+      "fairPrice": 175.65138606889042,
+      "ratio": 0.9011030446251048,
+      "bandAggressiveLe": 140.52110885511235,
+      "bandDcaHigh": 158.08624746200138,
+      "bandFairHigh": 193.21652467577948,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±21% / 사업 위험으로 신뢰도 1단계 하향(보통→낮음): EPS 수정 방향 하향(하향)",
@@ -4920,13 +4893,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 10.305611835616439,
+      "epsUsedForCandidates": 10.312567616438356,
       "ttmEps": 12.7,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 12.423313261666706,
-        "peTTM": 12.9096,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 12.360699938250923,
+        "peTTM": 12.8051,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-28",
@@ -4943,7 +4916,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±1.1%)",
           "공시 주식수 대조 -0.1%"
         ],
-        "gapPct": -2.178635734907819,
+        "gapPct": -2.6716540295202873,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -4951,7 +4924,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 213.01183860992714,
-        "fairHistProxy": 137.29995993197403,
+        "fairHistProxy": 137.3926306480245,
         "proxyPer": 13.322834405373401,
         "trailingPer": 16.7725857173171,
         "modelSplitEligible": false,
@@ -4966,7 +4939,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -4979,8 +4952,8 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 1.2323382835076806,
-        "candSpread": 1.5336301207904308,
+        "epsTtmNtmRatio": 1.231507076836621,
+        "candSpread": 1.5325956941200924,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
         "fairAltApplicable": false,
@@ -4999,16 +4972,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 175.5329099930959,
+          "fairPrice": 175.65138606889042,
           "per": 17.03275,
-          "eps": 10.305611835616439,
+          "eps": 10.312567616438356,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 138.893880422837,
+          "fairPrice": 138.98762695677766,
           "per": 13.4774997,
-          "eps": 10.305611835616439,
+          "eps": 10.312567616438356,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -5018,17 +4991,6 @@ const PRICE_MAP_DATA = {
         "⚠ 사업 경고(현금흐름/EPS 하향): EPS 수정 방향 하향(하향)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 174.8220535383288,
-          "newFairPrice": 175.29595784150686,
-          "changePct": 0.27107810118142384,
-          "epsEffect": 0.47390430317808396,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 10.2639->10.2917(적정PER 17.03배 유지 가정 시 +0.47) + 적정PER 17.03->17.03배(EPS 10.2917 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 175.29595784150686,
@@ -5050,54 +5012,65 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 10.2987->10.3056(적정PER 17.03배 유지 가정 시 +0.12) + 적정PER 17.03->17.03배(EPS 10.3056 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 175.5329099930959,
+          "newFairPrice": 175.65138606889042,
+          "changePct": 0.06749507872864319,
+          "epsEffect": 0.11847607579450586,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 10.3056->10.3126(적정PER 17.03배 유지 가정 시 +0.12) + 적정PER 17.03->17.03배(EPS 10.3126 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "ARM": {
       "ticker": "ARM",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
-      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
-      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
+      "action": "신규 추격 금지",
+      "actionRaw": "신규 추격 금지",
       "actionCapReason": null,
       "dataDeficitPrevAction": null,
       "dataDeficit": null,
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
-        "baseAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.08배)",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
+        "baseAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.08배)",
+            "session": "2026-12-30",
+            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.08배)",
+            "session": "2026-12-30",
+            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "altLabel": "Finnhub 쪽 결과",
-        "altAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
-        "chosenAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.02배)",
+        "altAction": "신규 추격 금지",
+        "chosenAction": "신규 추격 금지",
         "lastQuarter": "2026-09-30",
         "approvedThrough": "2026-06-30",
         "note": null,
@@ -5106,7 +5079,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -5116,15 +5089,15 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 175.39999389648438,
-      "fairPrice": 86.65488904109588,
-      "ratio": 2.0241211527407454,
-      "bandAggressiveLe": 69.32391123287671,
-      "bandDcaHigh": 77.9894001369863,
-      "bandFairHigh": 95.32037794520548,
-      "modelCheckNeeded": true,
+      "currentPrice": 171.55999755859375,
+      "fairPrice": 86.72308027397261,
+      "ratio": 1.978250738057357,
+      "bandAggressiveLe": 69.3784642191781,
+      "bandDcaHigh": 78.05077224657535,
+      "bandFairHigh": 95.39538830136988,
+      "modelCheckNeeded": false,
       "confidence": "낮음",
-      "confidenceNote": "현재가/적정가가 2배 초과 또는 0.5배 미만 - 모델 점검 필요로 강제 낮음",
+      "confidenceNote": "적정가 후보 부족(2개 미만)",
       "bizRiskBadge": false,
       "bizRiskDetail": [],
       "stockType": "분류불가(이력부족)",
@@ -5155,13 +5128,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 2개 이하(최소 3개 기준 미달)"
       },
-      "epsUsedForCandidates": 2.888496301369863,
+      "epsUsedForCandidates": 2.8907693424657537,
       "ttmEps": 0.87,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 0.8303154815332168,
-        "peTTM": 211.245,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 0.8020251535520736,
+        "peTTM": 213.9085,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -5178,7 +5151,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±2.0%)",
           "공시 주식수 대조 +1.8%"
         ],
-        "gapPct": -4.561438904227955,
+        "gapPct": -7.813200741140969,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -5201,7 +5174,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": null,
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -5214,7 +5187,7 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.30119477722280774,
+        "epsTtmNtmRatio": 0.30095794473104237,
         "candSpread": null,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
@@ -5227,9 +5200,9 @@ const PRICE_MAP_DATA = {
       "fairPriceCandidates": [
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 86.65488904109588,
+          "fairPrice": 86.72308027397261,
           "per": 30,
-          "eps": 2.888496301369863,
+          "eps": 2.8907693424657537,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -5240,17 +5213,6 @@ const PRICE_MAP_DATA = {
         "WO8-B 분류 불가(이력 부족 - 유효 4개년 <5년; 필터 없음(원본 그대로))"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 86.2457416438356,
-          "newFairPrice": 86.51850657534246,
-          "changePct": 0.3162648106538161,
-          "epsEffect": 0.27276493150685255,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 2.8749->2.8840(적정PER 30.00배 유지 가정 시 +0.27) + 적정PER 30.00->30.00배(EPS 2.8840 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 86.51850657534246,
@@ -5272,13 +5234,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 2.8862->2.8885(적정PER 30.00배 유지 가정 시 +0.07) + 적정PER 30.00->30.00배(EPS 2.8885 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 86.65488904109588,
+          "newFairPrice": 86.72308027397261,
+          "changePct": 0.07869288580404125,
+          "epsEffect": 0.06819123287672646,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 2.8885->2.8908(적정PER 30.00배 유지 가정 시 +0.07) + 적정PER 30.00->30.00배(EPS 2.8908 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "ANET": {
       "ticker": "ANET",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -5288,32 +5261,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "신규 추격 금지",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -5328,7 +5301,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -5338,9 +5311,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 233.24000549316406,
+      "currentPrice": 228.02000427246094,
       "fairPrice": 179.60987644708806,
-      "ratio": 1.2985923163411066,
+      "ratio": 1.269529319784562,
       "bandAggressiveLe": 143.68790115767044,
       "bandDcaHigh": 161.64888880237925,
       "bandFairHigh": 197.57086409179686,
@@ -5350,7 +5323,7 @@ const PRICE_MAP_DATA = {
       "bizRiskBadge": false,
       "bizRiskDetail": [],
       "stockType": "고성장형",
-      "stockTypeReason": "NTM PER 53.2배(기준 40 초과); 당해 회계연도 예상 EPS 성장률 46.9% · 2026-12-31 결산(기준 30% 초과)",
+      "stockTypeReason": "NTM PER 53.4배(기준 40 초과); 당해 회계연도 예상 EPS 성장률 46.9% · 2026-12-31 결산(기준 30% 초과)",
       "candidates": {
         "historicalPer": 47.64727228338068,
         "historicalPerYearsUsed": 5,
@@ -5371,7 +5344,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "CIEN",
-            "per": 20.759365510310705
+            "per": 20.455405594162904
           }
         ],
         "excluded": [],
@@ -5381,9 +5354,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 3.7199999999999998,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 3.7380362567898797,
-        "peTTM": 62.3964,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 3.6853087754770835,
+        "peTTM": 61.8727,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -5400,7 +5373,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.4%)",
           "공시 주식수 대조 +1.2%"
         ],
-        "gapPct": 0.48484561263117953,
+        "gapPct": -0.9325597990031298,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -5423,7 +5396,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -5504,7 +5477,7 @@ const PRICE_MAP_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "분할매수",
@@ -5514,32 +5487,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -5554,7 +5527,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -5564,12 +5537,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 331.1400146484375,
-      "fairPrice": 403.56424680000003,
-      "ratio": 0.820538532028446,
-      "bandAggressiveLe": 322.85139744,
-      "bandDcaHigh": 363.20782212000006,
-      "bandFairHigh": 443.92067148000007,
+      "currentPrice": 324.489990234375,
+      "fairPrice": 403.40036339999995,
+      "ratio": 0.8043869556771327,
+      "bandAggressiveLe": 322.72029072,
+      "bandDcaHigh": 363.06032705999996,
+      "bandFairHigh": 443.74039974,
       "modelCheckNeeded": false,
       "confidence": "보통",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±24%",
@@ -5584,7 +5557,7 @@ const PRICE_MAP_DATA = {
         "sectorPer": 26.89923,
         "sectorPerValidPeers": 3,
         "sectorPerEpsBasis": "NTM EPS",
-        "growthPerPeg": 24.6675,
+        "growthPerPeg": 24.659999999999997,
         "growthPerPegEpsBasis": "NTM EPS"
       },
       "sectorPeerDisplay": {
@@ -5601,19 +5574,19 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "MOD",
-            "per": 49.36492050199438
+            "per": 49.32017946989658
           }
         ],
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 16.36016,
+      "epsUsedForCandidates": 16.35849,
       "ttmEps": 10.01,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 9.888820641529147,
-        "peTTM": 33.4863,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 9.774854810593167,
+        "peTTM": 33.1964,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -5630,7 +5603,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.3%)",
           "공시 주식수 대조 +0.2%"
         ],
-        "gapPct": -1.210583001706822,
+        "gapPct": -2.349102791277047,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -5638,7 +5611,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 305.09906198601976,
-        "fairHistProxy": 414.7214580026727,
+        "fairHistProxy": 414.67912438033255,
         "proxyPer": 25.34947445518092,
         "trailingPer": 30.479426771830145,
         "modelSplitEligible": false,
@@ -5653,7 +5626,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -5666,15 +5639,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6118522068243831,
-        "candSpread": 1.4424026865640287,
+        "epsTtmNtmRatio": 0.611914669385744,
+        "candSpread": 1.4422554500769427,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
         "fairAltApplicable": false,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 24.6675,
+      "convertedFairPer": 24.659999999999997,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -5686,16 +5659,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 440.0757066768,
+          "fairPrice": 440.03078496269995,
           "per": 26.89923,
-          "eps": 16.36016,
+          "eps": 16.35849,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 403.56424680000003,
-          "per": 24.6675,
-          "eps": 16.36016,
+          "fairPrice": 403.40036339999995,
+          "per": 24.659999999999997,
+          "eps": 16.35849,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -5703,17 +5676,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": null,
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 402.51773385698624,
-          "newFairPrice": 403.2154091523288,
-          "changePct": 0.17332784040527058,
-          "epsEffect": 0.6976752953425299,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 16.3177->16.3460(적정PER 24.67배 유지 가정 시 +0.70) + 적정PER 24.67->24.67배(EPS 16.3460 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 403.2154091523288,
@@ -5735,13 +5697,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 16.3531->16.3602(적정PER 24.67배 유지 가정 시 +0.17) + 적정PER 24.67->24.67배(EPS 16.3602 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 403.56424680000003,
+          "newFairPrice": 403.40036339999995,
+          "changePct": -0.040608998765271284,
+          "epsEffect": -0.04119472500001792,
+          "perEffect": -0.12268867500006277,
+          "otherEffect": 0,
+          "note": "EPS 16.3602->16.3585(적정PER 24.67배 유지 가정 시 -0.04) + 적정PER 24.67->24.66배(EPS 16.3585 유지 가정 시 -0.12)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "HUBB": {
       "ticker": "HUBB",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -5751,22 +5724,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "관망(적정가 근처)",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -5791,7 +5764,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 1,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -5801,9 +5774,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 440.2900085449219,
+      "currentPrice": 428.6000061035156,
       "fairPrice": 458.0723307193263,
-      "ratio": 0.9611800997748974,
+      "ratio": 0.9356601072814651,
       "bandAggressiveLe": 366.4578645754611,
       "bandDcaHigh": 412.2650976473937,
       "bandFairHigh": 503.879563791259,
@@ -5838,7 +5811,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "MOD",
-            "per": 49.36492050199438
+            "per": 49.32017946989658
           }
         ],
         "excluded": [],
@@ -5848,9 +5821,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 17.060000000000002,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 16.92622369205806,
-        "peTTM": 26.0123,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 16.552608642559267,
+        "peTTM": 25.8932,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -5867,7 +5840,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.7%)",
           "공시 주식수 대조 +0.4%"
         ],
-        "gapPct": -0.7841518636690692,
+        "gapPct": -2.9741580154791003,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -5890,7 +5863,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -5978,7 +5951,7 @@ const PRICE_MAP_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "적극 모아가기",
       "actionRaw": "적극 모아가기",
@@ -5988,22 +5961,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "적극 모아가기",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "적극 모아가기",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -6028,7 +6001,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 3,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 적극 모아가기 · Finnhub 쪽 결과 적극 모아가기"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 적극 모아가기 · Finnhub 쪽 결과 적극 모아가기"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -6038,9 +6011,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 180.5800018310547,
+      "currentPrice": 176.1300048828125,
       "fairPrice": 254.17990340515314,
-      "ratio": 0.7104416966561554,
+      "ratio": 0.692934423702522,
       "bandAggressiveLe": 203.34392272412254,
       "bandDcaHigh": 228.76191306463784,
       "bandFairHigh": 279.5978937456685,
@@ -6075,7 +6048,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "MOD",
-            "per": 49.36492050199438
+            "per": 49.32017946989658
           }
         ],
         "excluded": [],
@@ -6085,9 +6058,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 5.35,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 5.8044339031604775,
-        "peTTM": 31.1107,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 5.775379135539665,
+        "peTTM": 30.4967,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -6104,7 +6077,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.8%)",
           "공시 주식수 대조 +1.8%"
         ],
-        "gapPct": 8.494091647859392,
+        "gapPct": 7.951011879246073,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -6127,7 +6100,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -6215,7 +6188,7 @@ const PRICE_MAP_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -6225,32 +6198,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "관망(적정가 근처)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -6265,7 +6238,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 1,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -6275,12 +6248,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 253.5399932861328,
-      "fairPrice": 245.7130710139342,
-      "ratio": 1.031853910904702,
-      "bandAggressiveLe": 196.57045681114738,
-      "bandDcaHigh": 221.1417639125408,
-      "bandFairHigh": 270.2843781153276,
+      "currentPrice": 253.4199981689453,
+      "fairPrice": 246.08557097280163,
+      "ratio": 1.0298043772625511,
+      "bandAggressiveLe": 196.86845677824132,
+      "bandDcaHigh": 221.47701387552146,
+      "bandFairHigh": 270.69412807008183,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "EPS 품질 경고: 과거 PER 이력 부족(0년치); WO8-B 분류 불가(이력 부족 - 유효 0개년 <5년; corporate_events.json 기업분할/분리상장(2026-10-01) 이전 회계연도 8개 제외)",
@@ -6318,13 +6291,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 9.173210684931506,
+      "epsUsedForCandidates": 9.187117232876712,
       "ttmEps": 2.39,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 2.437732192566165,
-        "peTTM": 104.0065,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 2.436386377780692,
+        "peTTM": 104.0147,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -6341,7 +6314,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±2.4%)",
           "공시 주식수 대조 +0.7%"
         ],
-        "gapPct": 1.9971628688771892,
+        "gapPct": 1.940852626807188,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -6364,7 +6337,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -6377,29 +6350,29 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.2605412741610704,
+        "epsTtmNtmRatio": 0.26014689259077106,
         "candSpread": 1.2727028985384279,
-        "fairAltExCappedGrowth": 216.2298214799233,
+        "fairAltExCappedGrowth": 216.55762495930193,
         "fairAltGapPct": -11.999056221286232,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": "WO8-B 분류 불가(이력 부족, 유효 0개년 <5년) - corporate_events.json 기업분할/분리상장(2026-10-01) 이전 회계연도 8개 제외 - 경기순환 여부 판단 안 함, NTM EPS 그대로 사용",
-      "convertedFairPer": 26.785939999999997,
+      "convertedFairPer": 26.78594,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
         {
           "candidate": "sector_per",
-          "fairPrice": 216.2298214799233,
+          "fairPrice": 216.55762495930193,
           "per": 23.57188,
-          "eps": 9.173210684931506,
+          "eps": 9.187117232876712,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 275.19632054794516,
+          "fairPrice": 275.61351698630136,
           "per": 30,
-          "eps": 9.173210684931506,
+          "eps": 9.187117232876712,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -6410,17 +6383,6 @@ const PRICE_MAP_DATA = {
         "WO8-B 분류 불가(이력 부족 - 유효 0개년 <5년; corporate_events.json 기업분할/분리상장(2026-10-01) 이전 회계연도 8개 제외)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 243.47807126072985,
-          "newFairPrice": 244.96807109619942,
-          "changePct": 0.611964694707147,
-          "epsEffect": 1.4899998354695574,
-          "perEffect": 3.249097911265542e-14,
-          "otherEffect": 0,
-          "note": "EPS 9.0898->9.1454(적정PER 26.79배 유지 가정 시 +1.49) + 적정PER 26.79->26.79배(EPS 9.1454 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 244.96807109619942,
@@ -6442,13 +6404,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 9.1593->9.1732(적정PER 26.79배 유지 가정 시 +0.37) + 적정PER 26.79->26.79배(EPS 9.1732 유지 가정 시 -0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 245.7130710139342,
+          "newFairPrice": 246.08557097280163,
+          "changePct": 0.1515995699090416,
+          "epsEffect": 0.37249995886741305,
+          "perEffect": 3.26391970619849e-14,
+          "otherEffect": 0,
+          "note": "EPS 9.1732->9.1871(적정PER 26.79배 유지 가정 시 +0.37) + 적정PER 26.79->26.79배(EPS 9.1871 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "PWR": {
       "ticker": "PWR",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -6458,22 +6431,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "신규 추격 금지",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "신규 추격 금지",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -6498,7 +6471,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -6508,9 +6481,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 669.239990234375,
+      "currentPrice": 659.2999877929688,
       "fairPrice": 476.4864067382812,
-      "ratio": 1.4045311277934676,
+      "ratio": 1.3836700868469922,
       "bandAggressiveLe": 381.18912539062495,
       "bandDcaHigh": 428.8377660644531,
       "bandFairHigh": 524.1350474121093,
@@ -6545,7 +6518,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "MTZ",
-            "per": 20.74093365053168
+            "per": 20.638826465655313
           }
         ],
         "excluded": [],
@@ -6555,9 +6528,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 11.04,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 11.166692644545549,
-        "peTTM": 59.9318,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 10.999699486018365,
+        "peTTM": 59.938,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -6574,7 +6547,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.7%)",
           "공시 주식수 대조 +1.4%"
         ],
-        "gapPct": 1.1475783020430175,
+        "gapPct": -0.36504088751480035,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -6597,7 +6570,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -6685,42 +6658,42 @@ const PRICE_MAP_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
-      "actionRaw": "분할매수",
-      "actionCapReason": null,
+      "actionRaw": "적극 모아가기",
+      "actionCapReason": "low_confidence_cap",
       "dataDeficitPrevAction": null,
       "dataDeficit": null,
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -6735,7 +6708,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -6745,12 +6718,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 684.75,
-      "fairPrice": 851.6779065743413,
-      "ratio": 0.804001130843271,
-      "bandAggressiveLe": 681.342325259473,
-      "bandDcaHigh": 766.5101159169071,
-      "bandFairHigh": 936.8456972317755,
+      "currentPrice": 672.3300170898438,
+      "fairPrice": 847.4851139582058,
+      "ratio": 0.7933236891320784,
+      "bandAggressiveLe": 677.9880911665647,
+      "bandDcaHigh": 762.7366025623853,
+      "bandFairHigh": 932.2336253540265,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±45% (±40% 밖)",
@@ -6762,7 +6735,7 @@ const PRICE_MAP_DATA = {
         "historicalPer": 18.28518526053723,
         "historicalPerYearsUsed": 5,
         "historicalPerEpsBasis": "TTM EPS",
-        "sectorPer": 20.74093365053168,
+        "sectorPer": 20.638826465655313,
         "sectorPerValidPeers": 3,
         "sectorPerEpsBasis": "NTM EPS",
         "growthPerPeg": 30,
@@ -6770,7 +6743,7 @@ const PRICE_MAP_DATA = {
       },
       "sectorPeerDisplay": {
         "basis": "forwardPE",
-        "medianPer": 20.74093365053168,
+        "medianPer": 20.638826465655313,
         "peers": [
           {
             "ticker": "PWR",
@@ -6782,7 +6755,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "MTZ",
-            "per": 20.74093365053168
+            "per": 20.638826465655313
           }
         ],
         "excluded": [],
@@ -6792,9 +6765,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 34.62,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 34.87554815346769,
-        "peTTM": 19.6341,
-        "finnhubUpdated": "2026-12-30 16:02",
+        "finnhub": 34.4494895108649,
+        "peTTM": 19.5164,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -6811,7 +6784,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±1.5%)",
           "공시 주식수 대조 +1.0%"
         ],
-        "gapPct": 0.7381518008887644,
+        "gapPct": -0.49252018814297527,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -6834,7 +6807,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -6849,13 +6822,13 @@ const PRICE_MAP_DATA = {
       "diag": {
         "epsTtmNtmRatio": 0.8431017376857709,
         "candSpread": 1.9459958307098453,
-        "fairAltExCappedGrowth": 742.35551014707,
-        "fairAltGapPct": -12.836119803435187,
+        "fairAltExCappedGrowth": 740.2591138390023,
+        "fairAltGapPct": -12.652257644786358,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 20.74093365053168,
+      "convertedFairPer": 20.638826465655313,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -6867,8 +6840,8 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 851.6779065743413,
-          "per": 20.74093365053168,
+          "fairPrice": 847.4851139582058,
+          "per": 20.638826465655313,
           "eps": 41.06266,
           "epsBasis": "NTM EPS"
         },
@@ -6884,17 +6857,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": "최대/최소 1.64배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 841.8326342290984,
-          "newFairPrice": 856.0718186627894,
-          "changePct": 1.6914507533591163,
-          "epsEffect": 1.3800665007404032,
-          "perEffect": 12.859117932950594,
-          "otherEffect": 0,
-          "note": "EPS 40.9619->41.0291(적정PER 20.55배 유지 가정 시 +1.38) + 적정PER 20.55->20.86배(EPS 41.0291 유지 가정 시 +12.86)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 856.0718186627894,
@@ -6916,13 +6878,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 41.0459->41.0627(적정PER 21.27배 유지 가정 시 +0.36) + 적정PER 21.27->20.74배(EPS 41.0627 유지 가정 시 -21.87)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 851.6779065743413,
+          "newFairPrice": 847.4851139582058,
+          "changePct": -0.49229791964427816,
+          "epsEffect": 0,
+          "perEffect": -4.192792616135393,
+          "otherEffect": 0,
+          "note": "EPS 41.0627->41.0627(적정PER 20.74배 유지 가정 시 +0.00) + 적정PER 20.74->20.64배(EPS 41.0627 유지 가정 시 -4.19)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "FIX": {
       "ticker": "FIX",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "분할매수",
@@ -6932,32 +6905,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -6972,7 +6945,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -6982,12 +6955,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 1174.530029296875,
-      "fairPrice": 1396.1307334501819,
-      "ratio": 0.8412751049425886,
-      "bandAggressiveLe": 1116.9045867601455,
-      "bandDcaHigh": 1256.5176601051637,
-      "bandFairHigh": 1535.7438067952003,
+      "currentPrice": 1153.6600341796875,
+      "fairPrice": 1389.2576108938924,
+      "ratio": 0.8304147662271117,
+      "bandAggressiveLe": 1111.406088715114,
+      "bandDcaHigh": 1250.3318498045032,
+      "bandFairHigh": 1528.1833719832819,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±45% (±40% 밖)",
@@ -6999,7 +6972,7 @@ const PRICE_MAP_DATA = {
         "historicalPer": 25.175573140306934,
         "historicalPerYearsUsed": 5,
         "historicalPerEpsBasis": "TTM EPS",
-        "sectorPer": 20.74093365053168,
+        "sectorPer": 20.638826465655313,
         "sectorPerValidPeers": 3,
         "sectorPerEpsBasis": "NTM EPS",
         "growthPerPeg": 30,
@@ -7007,7 +6980,7 @@ const PRICE_MAP_DATA = {
       },
       "sectorPeerDisplay": {
         "basis": "forwardPE",
-        "medianPer": 20.74093365053168,
+        "medianPer": 20.638826465655313,
         "peers": [
           {
             "ticker": "PWR",
@@ -7019,7 +6992,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "MTZ",
-            "per": 20.74093365053168
+            "per": 20.638826465655313
           }
         ],
         "excluded": [],
@@ -7029,9 +7002,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 46.32,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 46.19023951049724,
-        "peTTM": 25.4281,
-        "finnhubUpdated": "2026-12-30 16:02",
+        "finnhub": 45.458343874306,
+        "peTTM": 25.3784,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -7048,7 +7021,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.4%)",
           "공시 주식수 대조 +0.5%"
         ],
-        "gapPct": -0.28013922604221975,
+        "gapPct": -1.8602247964032759,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -7071,7 +7044,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -7086,13 +7059,13 @@ const PRICE_MAP_DATA = {
       "diag": {
         "epsTtmNtmRatio": 0.6881304334003537,
         "candSpread": 1.7316938830903288,
-        "fairAltExCappedGrowth": 1281.1316406545996,
-        "fairAltGapPct": -8.236985981347988,
+        "fairAltExCappedGrowth": 1277.695079376455,
+        "fairAltGapPct": -8.030370367786189,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 20.74093365053168,
+      "convertedFairPer": 20.638826465655313,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -7104,8 +7077,8 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 1396.1307334501819,
-          "per": 20.74093365053168,
+          "fairPrice": 1389.2576108938924,
+          "per": 20.638826465655313,
           "eps": 67.31282,
           "epsBasis": "NTM EPS"
         },
@@ -7121,17 +7094,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": null,
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 1377.8425940556413,
-          "newFairPrice": 1402.6062634655825,
-          "changePct": 1.7972785510317322,
-          "epsEffect": 3.6950172686146976,
-          "perEffect": 21.068652141326556,
-          "otherEffect": 0,
-          "note": "EPS 67.0431->67.2229(적정PER 20.55배 유지 가정 시 +3.70) + 적정PER 20.55->20.86배(EPS 67.2229 유지 가정 시 +21.07)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 1402.6062634655825,
@@ -7153,13 +7115,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 67.2679->67.3128(적정PER 21.27배 유지 가정 시 +0.96) + 적정PER 21.27->20.74배(EPS 67.3128 유지 가정 시 -35.84)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 1396.1307334501819,
+          "newFairPrice": 1389.2576108938924,
+          "changePct": -0.49229791964426367,
+          "epsEffect": 0,
+          "perEffect": -6.873122556289603,
+          "otherEffect": 0,
+          "note": "EPS 67.3128->67.3128(적정PER 20.74배 유지 가정 시 +0.00) + 적정PER 20.74->20.64배(EPS 67.3128 유지 가정 시 -6.87)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "COHR": {
       "ticker": "COHR",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "관망(모델 민감도 높음)",
       "actionRaw": "분할매수",
@@ -7169,32 +7142,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
-        "baseAction": "관망(적정가 근처)",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
+        "baseAction": "관망(모델 민감도 높음)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "관망(적정가 근처)",
+            "session": "2026-12-30",
+            "action": "관망(모델 민감도 높음)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "관망(적정가 근처)",
+            "session": "2026-12-30",
+            "action": "관망(모델 민감도 높음)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -7209,7 +7182,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 1,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(모델 민감도 높음)"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(모델 민감도 높음)"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -7219,12 +7192,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 244.52000427246094,
-      "fairPrice": 275.66572759047637,
-      "ratio": 0.8870163382649986,
-      "bandAggressiveLe": 220.5325820723811,
-      "bandDcaHigh": 248.09915483142873,
-      "bandFairHigh": 303.23230034952405,
+      "currentPrice": 239.4600067138672,
+      "fairPrice": 275.8889596452709,
+      "ratio": 0.8679579169161286,
+      "bandAggressiveLe": 220.71116771621675,
+      "bandDcaHigh": 248.30006368074382,
+      "bandFairHigh": 303.47785560979804,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "EPS 품질 경고: 과거 PER 이력 부족(2년치)",
@@ -7258,13 +7231,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 2개 이하(최소 3개 기준 미달)"
       },
-      "epsUsedForCandidates": 13.094463205479451,
+      "epsUsedForCandidates": 13.109345342465755,
       "ttmEps": 4.82,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 4.745804901704098,
-        "peTTM": 51.5234,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 4.718758507280658,
+        "peTTM": 50.7464,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -7281,7 +7254,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 흔들림 6.0% - SEC 대조 확인(SEC 자동 대조): SEC XBRL EarningsPerShareDiluted 4개 분기 자동 일치",
           "공시 주식수 대조 +2.8%"
         ],
-        "gapPct": -1.5393173920311698,
+        "gapPct": -2.1004459070403048,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -7289,11 +7262,11 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 158.4975590165692,
-        "fairHistProxy": 283.5332647020589,
+        "fairHistProxy": 283.85550631053536,
         "proxyPer": 21.652912399143847,
         "trailingPer": 32.88331099928821,
         "modelSplitEligible": true,
-        "modelSplitRatio": 2.4784854643932843,
+        "modelSplitRatio": 2.4813023160366745,
         "actionBeforeModelSplit": "분할매수",
         "modelSplitMode": "on"
       },
@@ -7304,7 +7277,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -7317,15 +7290,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.36809450867623533,
-        "candSpread": 2.4784854643932843,
+        "epsTtmNtmRatio": 0.36767663632953007,
+        "candSpread": 2.4813023160366745,
         "fairAltExCappedGrowth": 158.4975590165692,
-        "fairAltGapPct": -42.503712593525556,
+        "fairAltGapPct": -42.55023498571301,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 21.05208310296542,
+      "convertedFairPer": 21.045212589798066,
       "fairPriceBasis": "적정가 후보 2개 평균",
       "fairPriceCandidates": [
         {
@@ -7337,9 +7310,9 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 392.83389616438353,
+          "fairPrice": 393.28036027397263,
           "per": 30,
-          "eps": 13.094463205479451,
+          "eps": 13.109345342465755,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -7349,17 +7322,6 @@ const PRICE_MAP_DATA = {
         "과거 PER 이력 부족(2년치)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 274.32633526170923,
-          "newFairPrice": 275.2192634808873,
-          "changePct": 0.32549854111754484,
-          "epsEffect": 1.2556735451848056,
-          "perEffect": -0.3627453260067167,
-          "otherEffect": 0,
-          "note": "EPS 13.0052->13.0647(적정PER 21.09배 유지 가정 시 +1.26) + 적정PER 21.09->21.07배(EPS 13.0647 유지 가정 시 -0.36)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 275.2192634808873,
@@ -7381,13 +7343,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 13.0796->13.0945(적정PER 21.06배 유지 가정 시 +0.31) + 적정PER 21.06->21.05배(EPS 13.0945 유지 가정 시 -0.09)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 275.66572759047637,
+          "newFairPrice": 275.8889596452709,
+          "changePct": 0.08097925583487105,
+          "epsEffect": 0.3132999845853714,
+          "perEffect": -0.09006792979079144,
+          "otherEffect": 0,
+          "note": "EPS 13.0945->13.1093(적정PER 21.05배 유지 가정 시 +0.31) + 적정PER 21.05->21.05배(EPS 13.1093 유지 가정 시 -0.09)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "LITE": {
       "ticker": "LITE",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -7404,12 +7377,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 620.4099731445312,
-      "fairPrice": 980.3060745205479,
-      "ratio": 0.6328737414464802,
-      "bandAggressiveLe": 784.2448596164384,
-      "bandDcaHigh": 882.2754670684931,
-      "bandFairHigh": 1078.3366819726027,
+      "currentPrice": 605.4400024414062,
+      "fairPrice": 981.5466575342466,
+      "ratio": 0.6168224381328324,
+      "bandAggressiveLe": 785.2373260273973,
+      "bandDcaHigh": 883.391991780822,
+      "bandFairHigh": 1079.7013232876714,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "적정가 후보 부족(2개 미만)",
@@ -7433,7 +7406,7 @@ const PRICE_MAP_DATA = {
         "peers": [
           {
             "ticker": "COHR",
-            "per": 23.894719979297662
+            "per": 23.535841480929204
           },
           {
             "ticker": "AAOI",
@@ -7443,13 +7416,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 2개 이하(최소 3개 기준 미달)"
       },
-      "epsUsedForCandidates": 32.67686915068493,
+      "epsUsedForCandidates": 32.71822191780822,
       "ttmEps": null,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
         "finnhub": null,
         "peTTM": null,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-27",
@@ -7473,7 +7446,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": null,
-        "fairHistProxy": 997.2980436297072,
+        "fairHistProxy": 998.5601300787044,
         "proxyPer": 30.51999991280692,
         "trailingPer": 29.03731331896426,
         "modelSplitEligible": false,
@@ -7488,7 +7461,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -7514,9 +7487,9 @@ const PRICE_MAP_DATA = {
       "fairPriceCandidates": [
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 980.3060745205479,
+          "fairPrice": 981.5466575342466,
           "per": 30,
-          "eps": 32.67686915068493,
+          "eps": 32.71822191780822,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -7526,17 +7499,6 @@ const PRICE_MAP_DATA = {
         "TTM EPS 미확보(peTTM 없음) - 과거PER 후보가 적정가에 못 들어감"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 972.8625764383562,
-          "newFairPrice": 977.8249084931507,
-          "changePct": 0.5100753359186215,
-          "epsEffect": 4.962332054794487,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 32.4288->32.5942(적정PER 30.00배 유지 가정 시 +4.96) + 적정PER 30.00->30.00배(EPS 32.5942 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 977.8249084931507,
@@ -7558,13 +7520,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 32.6355->32.6769(적정PER 30.00배 유지 가정 시 +1.24) + 적정PER 30.00->30.00배(EPS 32.6769 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 980.3060745205479,
+          "newFairPrice": 981.5466575342466,
+          "changePct": 0.1265505790429239,
+          "epsEffect": 1.2405830136987817,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 32.6769->32.7182(적정PER 30.00배 유지 가정 시 +1.24) + 적정PER 30.00->30.00배(EPS 32.7182 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "CEG": {
       "ticker": "CEG",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -7581,15 +7554,15 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 270.989990234375,
-      "fairPrice": 285.68531489198557,
+      "currentPrice": 267.20001220703125,
+      "fairPrice": 281.68981282477284,
       "ratio": 0.9485611479079115,
-      "bandAggressiveLe": 228.54825191358847,
-      "bandDcaHigh": 257.116783402787,
-      "bandFairHigh": 314.25384638118413,
+      "bandAggressiveLe": 225.3518502598183,
+      "bandDcaHigh": 253.52083154229555,
+      "bandFairHigh": 309.85879410725016,
       "modelCheckNeeded": false,
       "confidence": "낮음",
-      "confidenceNote": "적정가 후보 중 최대 괴리 ±44% (±40% 밖)",
+      "confidenceNote": "적정가 후보 중 최대 괴리 ±43% (±40% 밖)",
       "bizRiskBadge": false,
       "bizRiskDetail": [],
       "stockType": "고성장형",
@@ -7625,12 +7598,12 @@ const PRICE_MAP_DATA = {
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
       "epsUsedForCandidates": 13.38232,
-      "ttmEps": 12.244703867588518,
+      "ttmEps": 12.073453414502207,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 12.244703867588518,
+        "finnhub": 12.073453414502207,
         "peTTM": 22.1312,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -7653,7 +7626,7 @@ const PRICE_MAP_DATA = {
       "normalizationSensitivity": null,
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 285.68531489198557,
+        "fairHistTrailing": 281.68981282477284,
         "fairHistProxy": 230.27740418126152,
         "proxyPer": 17.207584647599333,
         "trailingPer": 23.331337203522644,
@@ -7669,7 +7642,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -7682,22 +7655,22 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.9149911127210019,
+        "epsTtmNtmRatio": 0.9021943440675614,
         "candSpread": 2.521559332291089,
-        "fairAltExCappedGrowth": 222.45006442999278,
-        "fairAltGapPct": -22.134582061350027,
+        "fairAltExCappedGrowth": 220.45231339638642,
+        "fairAltGapPct": -21.739337611928356,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 21.34796618912009,
+      "convertedFairPer": 21.0494004645512,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 285.68531489198557,
+          "fairPrice": 281.68981282477284,
           "per": 23.331337203522644,
-          "eps": 12.244703867588518,
+          "eps": 12.073453414502207,
           "epsBasis": "TTM EPS"
         },
         {
@@ -7720,17 +7693,6 @@ const PRICE_MAP_DATA = {
       "qualityWarnings": [],
       "recentChanges": [
         {
-          "date": "2026-12-29",
-          "prevFairPrice": 289.8986343879336,
-          "newFairPrice": 284.1948486028176,
-          "changePct": -1.9675104014058111,
-          "epsEffect": 0.17522032202498072,
-          "perEffect": -5.879006107141,
-          "otherEffect": 0,
-          "note": "EPS 13.3702->13.3783(적정PER 21.68배 유지 가정 시 +0.18) + 적정PER 21.68->21.24배(EPS 13.3783 유지 가정 시 -5.88)",
-          "ruleChange": null
-        },
-        {
           "date": "2026-12-30",
           "prevFairPrice": 284.1948486028176,
           "newFairPrice": 288.0797297762761,
@@ -7751,13 +7713,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 13.3803->13.3823(적정PER 21.53배 유지 가정 시 +0.04) + 적정PER 21.53->21.35배(EPS 13.3823 유지 가정 시 -2.44)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 285.68531489198557,
+          "newFairPrice": 281.68981282477284,
+          "changePct": -1.3985675353048443,
+          "epsEffect": 0,
+          "perEffect": -3.9955020672127266,
+          "otherEffect": 0,
+          "note": "EPS 13.3823->13.3823(적정PER 21.35배 유지 가정 시 +0.00) + 적정PER 21.35->21.05배(EPS 13.3823 유지 가정 시 -4.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "VST": {
       "ticker": "VST",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -7774,15 +7747,15 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 142.47999572753906,
-      "fairPrice": 125.80562946510653,
-      "ratio": 1.132540700549949,
-      "bandAggressiveLe": 100.64450357208523,
-      "bandDcaHigh": 113.22506651859588,
-      "bandFairHigh": 138.3861924116172,
+      "currentPrice": 138.67999267578125,
+      "fairPrice": 125.2048081960741,
+      "ratio": 1.107625135758402,
+      "bandAggressiveLe": 100.16384655685928,
+      "bandDcaHigh": 112.68432737646668,
+      "bandFairHigh": 137.7252890156815,
       "modelCheckNeeded": false,
       "confidence": "낮음",
-      "confidenceNote": "적정가 후보 중 최대 괴리 ±142% (±40% 밖) / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): 현금흐름 거부권 발동(2/3: FCF 2년 연속 악화(3.8B→2.5B→1.3B), 부채/자본 3.45)",
+      "confidenceNote": "적정가 후보 중 최대 괴리 ±143% (±40% 밖) / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): 현금흐름 거부권 발동(2/3: FCF 2년 연속 악화(3.8B→2.5B→1.3B), 부채/자본 3.45)",
       "bizRiskBadge": true,
       "bizRiskDetail": [
         "현금흐름 거부권(2/3: FCF 2년 연속 악화(3.8B→2.5B→1.3B), 부채/자본 3.45)"
@@ -7820,12 +7793,12 @@ const PRICE_MAP_DATA = {
         "note": "유효 비교군 3개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
       "epsUsedForCandidates": 10.16108,
-      "ttmEps": 8.318785329297274,
+      "ttmEps": 8.279056557384543,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 8.318785329297274,
-        "peTTM": 17.1275,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 8.279056557384543,
+        "peTTM": 16.7507,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -7845,7 +7818,7 @@ const PRICE_MAP_DATA = {
       "normalizationSensitivity": null,
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 125.80562946510653,
+        "fairHistTrailing": 125.2048081960741,
         "fairHistProxy": 125.04683602052093,
         "proxyPer": 12.306451284757223,
         "trailingPer": 15.123076805701622,
@@ -7861,7 +7834,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -7874,22 +7847,22 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.8186910573774908,
+        "epsTtmNtmRatio": 0.8147811608002833,
         "candSpread": 2.521559332291089,
-        "fairAltExCappedGrowth": 123.34803132855326,
-        "fairAltGapPct": -1.9534882079620397,
+        "fairAltExCappedGrowth": 123.04762069403705,
+        "fairAltGapPct": -1.7229270449892309,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 12.381127740860867,
+      "convertedFairPer": 12.321998074621408,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 125.80562946510653,
+          "fairPrice": 125.2048081960741,
           "per": 15.123076805701622,
-          "eps": 8.318785329297274,
+          "eps": 8.279056557384543,
           "epsBasis": "TTM EPS"
         },
         {
@@ -7914,17 +7887,6 @@ const PRICE_MAP_DATA = {
       ],
       "recentChanges": [
         {
-          "date": "2026-12-29",
-          "prevFairPrice": 129.48013119242952,
-          "newFairPrice": 127.85066348759092,
-          "changePct": -1.258469303229958,
-          "epsEffect": 0.17306259741973193,
-          "perEffect": -1.802530302258344,
-          "otherEffect": 0,
-          "note": "EPS 10.1407->10.1543(적정PER 12.77배 유지 가정 시 +0.17) + 적정PER 12.77->12.59배(EPS 10.1543 유지 가정 시 -1.80)",
-          "ruleChange": null
-        },
-        {
           "date": "2026-12-30",
           "prevFairPrice": 127.85066348759092,
           "newFairPrice": 128.82260027290764,
@@ -7945,13 +7907,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 10.1577->10.1611(적정PER 12.68배 유지 가정 시 +0.04) + 적정PER 12.68->12.38배(EPS 10.1611 유지 가정 시 -3.06)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 125.80562946510653,
+          "newFairPrice": 125.2048081960741,
+          "changePct": -0.477579001501742,
+          "epsEffect": 0,
+          "perEffect": -0.600821269032439,
+          "otherEffect": 0,
+          "note": "EPS 10.1611->10.1611(적정PER 12.38배 유지 가정 시 +0.00) + 적정PER 12.38->12.32배(EPS 10.1611 유지 가정 시 -0.60)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "GEV": {
       "ticker": "GEV",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -7961,22 +7934,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "관망(적정가 근처)",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "관망(적정가 근처)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -8001,7 +7974,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 1,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 관망 · Finnhub 쪽 결과 관망(적정가 근처)"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -8011,9 +7984,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 807.0499877929688,
+      "currentPrice": 796.6799926757812,
       "fairPrice": 787.4139,
-      "ratio": 1.024937441151304,
+      "ratio": 1.0117677534975966,
       "bandAggressiveLe": 629.9311200000001,
       "bandDcaHigh": 708.67251,
       "bandFairHigh": 866.15529,
@@ -8058,9 +8031,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 38.11,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 38.84642354866663,
-        "peTTM": 20.7754,
-        "finnhubUpdated": "2026-12-30 16:01",
+        "finnhub": 38.23684655325942,
+        "peTTM": 20.8354,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -8077,7 +8050,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±2.0%)",
           "공시 주식수 대조 +1.4%"
         ],
-        "gapPct": 1.9323630245778878,
+        "gapPct": 0.3328432255560676,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -8100,7 +8073,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -8192,7 +8165,7 @@ const PRICE_MAP_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -8209,9 +8182,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 210.36000061035156,
+      "currentPrice": 205.5399932861328,
       "fairPrice": 161.5449,
-      "ratio": 1.3021766741652108,
+      "ratio": 1.2723397228023465,
       "bandAggressiveLe": 129.23592000000002,
       "bandDcaHigh": 145.39041,
       "bandFairHigh": 177.69939000000002,
@@ -8243,12 +8216,12 @@ const PRICE_MAP_DATA = {
         "note": "비교군 없음(peer_groups.json에 비교군 정의 자체가 없음)"
       },
       "epsUsedForCandidates": 5.38483,
-      "ttmEps": 1.7221223513269703,
+      "ttmEps": 1.7280966914113307,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 1.7221223513269703,
-        "peTTM": 122.1516,
-        "finnhubUpdated": "2026-12-30 16:02",
+        "finnhub": 1.7280966914113307,
+        "peTTM": 118.9401,
+        "finnhubUpdated": "2026-12-31 12:20",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -8284,7 +8257,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -8297,7 +8270,7 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.31980997567740677,
+        "epsTtmNtmRatio": 0.3209194517582413,
         "candSpread": null,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
@@ -8361,7 +8334,7 @@ const PRICE_MAP_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
       "action": "신규 추격 금지",
       "actionRaw": "신규 추격 금지",
@@ -8378,15 +8351,15 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 339.9800109863281,
-      "fairPrice": 196.41910150674795,
-      "ratio": 1.7308907757866316,
-      "bandAggressiveLe": 157.13528120539837,
-      "bandDcaHigh": 176.77719135607316,
-      "bandFairHigh": 216.06101165742277,
+      "currentPrice": 337.3299865722656,
+      "fairPrice": 196.4835316147452,
+      "ratio": 1.7168359291998319,
+      "bandAggressiveLe": 157.18682529179617,
+      "bandDcaHigh": 176.8351784532707,
+      "bandFairHigh": 216.13188477621975,
       "modelCheckNeeded": false,
       "confidence": "낮음",
-      "confidenceNote": "적정가 후보 중 최대 괴리 ±57% (±40% 밖) / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): EPS 수정 방향 하향(하향)",
+      "confidenceNote": "적정가 후보 중 최대 괴리 ±56% (±40% 밖) / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): EPS 수정 방향 하향(하향)",
       "bizRiskBadge": true,
       "bizRiskDetail": [
         "EPS 수정 방향 하향(하향)"
@@ -8427,13 +8400,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 4개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 9.727498136986302,
-      "ttmEps": 8.995322447991494,
+      "epsUsedForCandidates": 9.73068898630137,
+      "ttmEps": 8.934568291121465,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 8.995322447991494,
-        "peTTM": 37.7952,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 8.934568291121465,
+        "peTTM": 37.7556,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-27",
@@ -8453,8 +8426,8 @@ const PRICE_MAP_DATA = {
       "normalizationSensitivity": null,
       "wo32": {
         "histMode": "trailing",
-        "fairHistTrailing": 308.0355406108991,
-        "fairHistProxy": 273.9218785102887,
+        "fairHistTrailing": 305.9550771629215,
+        "fairHistProxy": 274.01173136105444,
         "proxyPer": 28.15954057793868,
         "trailingPer": 34.243968728400425,
         "modelSplitEligible": false,
@@ -8469,7 +8442,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -8482,8 +8455,8 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.9247313462635476,
-        "candSpread": 2.4251557017862404,
+        "epsTtmNtmRatio": 0.9181845503128643,
+        "candSpread": 2.4079863913779986,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
         "fairAltApplicable": false,
@@ -8495,23 +8468,23 @@ const PRICE_MAP_DATA = {
       "fairPriceCandidates": [
         {
           "candidate": "historical_per",
-          "fairPrice": 308.0355406108991,
+          "fairPrice": 305.9550771629215,
           "per": 34.243968728400425,
-          "eps": 8.995322447991494,
+          "eps": 8.934568291121465,
           "epsBasis": "TTM EPS"
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 196.41910150674795,
+          "fairPrice": 196.4835316147452,
           "per": 20.192149999999998,
-          "eps": 9.727498136986302,
+          "eps": 9.73068898630137,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 127.01680984194809,
+          "fairPrice": 127.05847435783684,
           "per": 13.057500300000001,
-          "eps": 9.727498136986302,
+          "eps": 9.73068898630137,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -8521,17 +8494,6 @@ const PRICE_MAP_DATA = {
         "⚠ 사업 경고(현금흐름/EPS 하향): EPS 수정 방향 하향(하향)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 196.03252085876434,
-          "newFairPrice": 196.2902412907534,
-          "changePct": 0.13146820275537402,
-          "epsEffect": 0.25772043198904343,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 9.7084->9.7211(적정PER 20.19배 유지 가정 시 +0.26) + 적정PER 20.19->20.19배(EPS 9.7211 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 196.2902412907534,
@@ -8553,13 +8515,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 9.7243->9.7275(적정PER 20.19배 유지 가정 시 +0.06) + 적정PER 20.19->20.19배(EPS 9.7275 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 196.41910150674795,
+          "newFairPrice": 196.4835316147452,
+          "changePct": 0.032802363671865224,
+          "epsEffect": 0.06443010799725189,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 9.7275->9.7307(적정PER 20.19배 유지 가정 시 +0.06) + 적정PER 20.19->20.19배(EPS 9.7307 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "MSFT": {
       "ticker": "MSFT",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "적극 모아가기",
       "actionRaw": "적극 모아가기",
@@ -8569,32 +8542,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "적극 모아가기",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "적극 모아가기",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "적극 모아가기",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -8609,7 +8582,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 3,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 적극 모아가기 · Finnhub 쪽 결과 적극 모아가기"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 적극 모아가기 · Finnhub 쪽 결과 적극 모아가기"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -8619,12 +8592,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 462.1700134277344,
-      "fairPrice": 617.5672525497438,
-      "ratio": 0.7483719570938673,
-      "bandAggressiveLe": 494.0538020397951,
-      "bandDcaHigh": 555.8105272947694,
-      "bandFairHigh": 679.3239778047182,
+      "currentPrice": 457.30999755859375,
+      "fairPrice": 617.886986177028,
+      "ratio": 0.7401191606058068,
+      "bandAggressiveLe": 494.30958894162245,
+      "bandDcaHigh": 556.0982875593252,
+      "bandFairHigh": 679.6756847947308,
       "modelCheckNeeded": false,
       "confidence": "보통",
       "confidenceNote": "적정가 후보 중 최대 괴리 ±27%",
@@ -8666,13 +8639,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 4개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 22.19469131506849,
+      "epsUsedForCandidates": 22.20618219178082,
       "ttmEps": 19.16,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 19.141834100011778,
-        "peTTM": 24.1445,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 19.018052722004555,
+        "peTTM": 24.0461,
+        "finnhubUpdated": "2026-12-31 12:18",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -8689,7 +8662,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.2%)",
           "공시 주식수 대조 +0.3%"
         ],
-        "gapPct": -0.09481158657735911,
+        "gapPct": -0.7408521816046232,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -8697,7 +8670,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 674.0440665000726,
-        "fairHistProxy": 623.0613203923739,
+        "fairHistProxy": 623.3838984681496,
         "proxyPer": 28.07253822761496,
         "trailingPer": 35.179752948855565,
         "modelSplitEligible": false,
@@ -8712,7 +8685,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -8725,15 +8698,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.8632694966562492,
-        "candSpread": 1.5040304088791805,
+        "epsTtmNtmRatio": 0.8628227866693671,
+        "candSpread": 1.5032521288555922,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
         "fairAltApplicable": false,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 27.824998500000003,
+      "convertedFairPer": 27.8249985,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -8745,16 +8718,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 448.15853623756016,
+          "fairPrice": 448.390561743767,
           "per": 20.192149999999998,
-          "eps": 22.19469131506849,
+          "eps": 22.20618219178082,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 617.5672525497438,
+          "fairPrice": 617.886986177028,
           "per": 27.8249985,
-          "eps": 22.19469131506849,
+          "eps": 22.20618219178082,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -8762,17 +8735,6 @@ const PRICE_MAP_DATA = {
       "dispersionFlag": "최대/최소 1.74배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 615.6956272766674,
-          "newFairPrice": 616.974287347463,
-          "changePct": 0.20767730257421593,
-          "epsEffect": 1.2786600707955698,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 22.1274->22.1734(적정PER 27.82배 유지 가정 시 +1.28) + 적정PER 27.82->27.82배(EPS 22.1734 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 616.974287347463,
@@ -8794,13 +8756,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 22.1832->22.1947(적정PER 27.82배 유지 가정 시 +0.32) + 적정PER 27.82->27.82배(EPS 22.1947 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 617.5672525497438,
+          "newFairPrice": 617.886986177028,
+          "changePct": 0.05177308640704978,
+          "epsEffect": 0.31973362728425675,
+          "perEffect": -7.88922072266758e-14,
+          "otherEffect": 0,
+          "note": "EPS 22.1947->22.2062(적정PER 27.82배 유지 가정 시 +0.32) + 적정PER 27.82->27.82배(EPS 22.2062 유지 가정 시 -0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "분할매수",
@@ -8810,22 +8783,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -8850,7 +8823,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -8860,12 +8833,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 282.04998779296875,
-      "fairPrice": 345.067855175,
-      "ratio": 0.8173754337387586,
-      "bandAggressiveLe": 276.05428414,
-      "bandDcaHigh": 310.5610696575,
-      "bandFairHigh": 379.5746406925,
+      "currentPrice": 281.25,
+      "fairPrice": 345.10718442,
+      "ratio": 0.8149641986523092,
+      "bandAggressiveLe": 276.08574753600004,
+      "bandDcaHigh": 310.596465978,
+      "bandFairHigh": 379.61790286200005,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "EPS 품질 경고: EPS 일회성 정상화 적용; 다음회계연도 대안 기준 사용; 과거 PER 중 일회성 정상화 적용된 연도 있음 / 사업 위험으로 신뢰도 1단계 하향(낮음→낮음): EPS 하향 수정이 상향보다 많음(방향은 보합)",
@@ -8909,13 +8882,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 4개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 14.9155,
+      "epsUsedForCandidates": 14.9172,
       "ttmEps": 10.950000000000001,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 18.85953393064457,
-        "peTTM": 14.9553,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 19.129920215479423,
+        "peTTM": 14.7021,
+        "finnhubUpdated": "2026-12-31 12:18",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -8931,7 +8904,7 @@ const PRICE_MAP_DATA = {
           "최신성 OK(승인 근거 2026-06-30)",
           "역산 주식수 일관(±1.0%)"
         ],
-        "gapPct": -1.568194516468846,
+        "gapPct": -0.15699261232033912,
         "gapCause": null,
         "oneOffApplied": [
           {
@@ -8972,7 +8945,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 263.7250908161032,
-        "fairHistProxy": 259.14754122074567,
+        "fairHistProxy": 259.17707766404794,
         "proxyPer": 17.374378413110232,
         "trailingPer": 24.0844831795528,
         "modelSplitEligible": false,
@@ -8987,7 +8960,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -9000,10 +8973,10 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.7341356307197212,
-        "candSpread": 1.6967100044038643,
-        "fairAltExCappedGrowth": 304.39647299555156,
-        "fairAltGapPct": -11.78648824267391,
+        "epsTtmNtmRatio": 0.734051966857051,
+        "candSpread": 1.6969033875963477,
+        "fairAltExCappedGrowth": 304.4161376180516,
+        "fairAltGapPct": -11.790843146408347,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
@@ -9020,16 +8993,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 345.067855175,
+          "fairPrice": 345.10718442,
           "per": 23.13485,
-          "eps": 14.9155,
+          "eps": 14.9172,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 447.465,
+          "fairPrice": 447.51599999999996,
           "per": 30,
-          "eps": 14.9155,
+          "eps": 14.9172,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -9042,17 +9015,6 @@ const PRICE_MAP_DATA = {
         "⚠ 사업 경고(현금흐름/EPS 하향): EPS 하향 수정이 상향보다 많음(방향은 보합)"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-22",
-          "prevFairPrice": 344.44992333150003,
-          "newFairPrice": 344.327539975,
-          "changePct": -0.03553008672969556,
-          "epsEffect": -0.12238335650001067,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 14.8888->14.8835(적정PER 23.13배 유지 가정 시 -0.12) + 적정PER 23.13->23.13배(EPS 14.8835 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-23",
           "prevFairPrice": 344.327539975,
@@ -9074,13 +9036,24 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 14.9156->14.9155(적정PER 23.13배 유지 가정 시 -0.00) + 적정PER 23.13->23.13배(EPS 14.9155 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 345.067855175,
+          "newFairPrice": 345.10718442,
+          "changePct": 0.01139753947237056,
+          "epsEffect": 0.039329244999990534,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 14.9155->14.9172(적정PER 23.13배 유지 가정 시 +0.04) + 적정PER 23.13->23.13배(EPS 14.9172 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "META": {
       "ticker": "META",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "적정",
       "action": "관망(적정가 근처)",
       "actionRaw": "관망(적정가 근처)",
@@ -9097,9 +9070,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 705.1900024414062,
+      "currentPrice": 703.1300048828125,
       "fairPrice": 779.3240273275,
-      "ratio": 0.9048739390978127,
+      "ratio": 0.9022306258078863,
       "bandAggressiveLe": 623.459221862,
       "bandDcaHigh": 701.3916245947499,
       "bandFairHigh": 857.2564300602501,
@@ -9150,9 +9123,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 29.33,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 28.47158866778394,
-        "peTTM": 24.7682,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 28.665253572620674,
+        "peTTM": 24.529,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -9168,7 +9141,7 @@ const PRICE_MAP_DATA = {
           "최신성 OK(승인 근거 2026-09-30)",
           "역산 주식수 일관(±0.4%)"
         ],
-        "gapPct": -2.9267348524243397,
+        "gapPct": -2.2664385522649932,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -9191,7 +9164,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -9281,7 +9254,7 @@ const PRICE_MAP_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "분할매수",
@@ -9291,22 +9264,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -9331,22 +9304,22 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
-      "fairPriceB": 434.0270727737066,
+      "fairPriceB": 434.0582451737066,
       "fairBasisMode": "a_kept_b_higher",
       "candidateBadge": null,
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 271.8399963378906,
-      "fairPrice": 320.88480000000004,
-      "ratio": 0.8471575977979966,
-      "bandAggressiveLe": 256.70784000000003,
-      "bandDcaHigh": 288.79632000000004,
-      "bandFairHigh": 352.9732800000001,
+      "currentPrice": 270.0199890136719,
+      "fairPrice": 320.9712,
+      "ratio": 0.8412592438626015,
+      "bandAggressiveLe": 256.77696000000003,
+      "bandDcaHigh": 288.87408,
+      "bandFairHigh": 353.06832,
       "modelCheckNeeded": false,
       "confidence": "낮음",
       "confidenceNote": "EPS 품질 경고: 다음회계연도 대안 기준 사용",
@@ -9388,13 +9361,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 4개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 10.69616,
+      "epsUsedForCandidates": 10.69904,
       "ttmEps": 12.37,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 12.364287854392616,
-        "peTTM": 21.9859,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 12.283797915260438,
+        "peTTM": 21.9818,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -9411,7 +9384,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±0.7%)",
           "공시 주식수 대조 +1.2%"
         ],
-        "gapPct": -0.0461774099222545,
+        "gapPct": -0.6968640641839996,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -9419,7 +9392,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 636.5090219474132,
-        "fairHistProxy": 327.2845935664689,
+        "fairHistProxy": 327.37271674614004,
         "proxyPer": 30.598326274706896,
         "trailingPer": 51.45586272816599,
         "modelSplitEligible": false,
@@ -9434,7 +9407,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -9447,10 +9420,10 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 1.1564898056872746,
-        "candSpread": 2.7489631914986834,
-        "fairAltExCappedGrowth": 434.0270727737066,
-        "fairAltGapPct": 35.25946781327958,
+        "epsTtmNtmRatio": 1.1561784982577876,
+        "candSpread": 2.748223217258797,
+        "fairAltExCappedGrowth": 434.0582451737066,
+        "fairAltGapPct": 35.23277015934969,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
@@ -9467,16 +9440,16 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 231.54512360000004,
+          "fairPrice": 231.60746840000002,
           "per": 21.6475,
-          "eps": 10.69616,
+          "eps": 10.69904,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 320.88480000000004,
+          "fairPrice": 320.9712,
           "per": 30,
-          "eps": 10.69616,
+          "eps": 10.69904,
           "epsBasis": "NTM EPS"
         }
       ],
@@ -9486,17 +9459,6 @@ const PRICE_MAP_DATA = {
         "다음회계연도 대안 기준 사용"
       ],
       "recentChanges": [
-        {
-          "date": "2026-12-12",
-          "prevFairPrice": 320.7498,
-          "newFairPrice": 320.7627,
-          "changePct": 0.004021826358115238,
-          "epsEffect": 0.01289999999999125,
-          "perEffect": 3.798593439796605e-14,
-          "otherEffect": 0,
-          "note": "EPS 10.6917->10.6921(적정PER 30.00배 유지 가정 시 +0.01) + 적정PER 30.00->30.00배(EPS 10.6921 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-15",
           "prevFairPrice": 320.7627,
@@ -9517,6 +9479,17 @@ const PRICE_MAP_DATA = {
           "perEffect": 0,
           "otherEffect": 0,
           "note": "EPS 10.6906->10.6962(적정PER 30.00배 유지 가정 시 +0.17) + 적정PER 30.00->30.00배(EPS 10.6962 유지 가정 시 +0.00)",
+          "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 320.88480000000004,
+          "newFairPrice": 320.9712,
+          "changePct": 0.0269255508518849,
+          "epsEffect": 0.08639999999997983,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 10.6962->10.6990(적정PER 30.00배 유지 가정 시 +0.09) + 적정PER 30.00->30.00배(EPS 10.6990 유지 가정 시 +0.00)",
           "ruleChange": null
         }
       ],
@@ -9577,7 +9550,7 @@ const PRICE_MAP_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수",
       "actionRaw": "적극 모아가기",
@@ -9587,22 +9560,22 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
         "baseAction": "분할매수",
         "baseFrom": "verdict_log",
         "baseMismatch": true,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
+            "session": "2026-12-30",
             "action": "분할매수",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -9627,7 +9600,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": true,
       "fairPriceUpper": null,
@@ -9637,9 +9610,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 113.41999816894531,
+      "currentPrice": 111.04000091552734,
       "fairPrice": 202.2177245298504,
-      "ratio": 0.5608805975472383,
+      "ratio": 0.5491111185910716,
       "bandAggressiveLe": 161.77417962388031,
       "bandDcaHigh": 181.99595207686536,
       "bandFairHigh": 222.43949698283544,
@@ -9656,7 +9629,7 @@ const PRICE_MAP_DATA = {
         "historicalPer": 34.508144117721905,
         "historicalPerYearsUsed": 5,
         "historicalPerEpsBasis": "TTM EPS",
-        "sectorPer": 17.24831925641049,
+        "sectorPer": 17.345940616876984,
         "sectorPerValidPeers": 4,
         "sectorPerEpsBasis": "NTM EPS",
         "growthPerPeg": 30,
@@ -9664,7 +9637,7 @@ const PRICE_MAP_DATA = {
       },
       "sectorPeerDisplay": {
         "basis": "forwardPE",
-        "medianPer": 17.24831925641049,
+        "medianPer": 17.345940616876984,
         "peers": [
           {
             "ticker": "CRM",
@@ -9676,7 +9649,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "NOW",
-            "per": 20.34834851282098
+            "per": 20.54359123375397
           },
           {
             "ticker": "ADBE",
@@ -9686,13 +9659,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 4개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 9.76532983561644,
+      "epsUsedForCandidates": 9.772635068493152,
       "ttmEps": 5.86,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 5.445658557344356,
-        "peTTM": 20.8276,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 5.4447119958972126,
+        "peTTM": 20.3941,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-02-28",
@@ -9709,7 +9682,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±6.0%)",
           "공시 주식수 대조 -1.7%"
         ],
-        "gapPct": -7.070673082860823,
+        "gapPct": -7.086826008579994,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -9717,7 +9690,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 202.2177245298504,
-        "fairHistProxy": 277.26501471166733,
+        "fairHistProxy": 277.4724306960867,
         "proxyPer": 28.39279567397888,
         "trailingPer": 34.508144117721905,
         "modelSplitEligible": false,
@@ -9732,7 +9705,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": "2026-12-14",
         "earningsReleaseAtUtc": "2026-12-15T04:59:00+00:00",
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -9745,15 +9718,15 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6000821373823146,
-        "candSpread": 1.7392999024441316,
-        "fairAltExCappedGrowth": 185.32662558935664,
-        "fairAltGapPct": -8.352927014565614,
+        "epsTtmNtmRatio": 0.599633564430597,
+        "candSpread": 1.729511282357964,
+        "fairAltExCappedGrowth": 185.86663604917106,
+        "fairAltGapPct": -8.085882935679878,
         "fairAltApplicable": true,
         "note": "2026-10-22 지시[2] 병행 기록/진단용 - 판정·적정가·신뢰도 계산에는 전혀 반영 안 됨. 성장률PER이 30배 상한에 안 걸렸으면 fairAlt*는 비움."
       },
       "epsBasisNote": null,
-      "convertedFairPer": 20.70772087925951,
+      "convertedFairPer": 20.692241459194328,
       "fairPriceBasis": "세 적정가 후보 중앙값",
       "fairPriceCandidates": [
         {
@@ -9765,21 +9738,21 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 168.43552664886292,
-          "per": 17.24831925641049,
-          "eps": 9.76532983561644,
+          "fairPrice": 169.51554756849174,
+          "per": 17.345940616876984,
+          "eps": 9.772635068493152,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 292.9598950684932,
+          "fairPrice": 293.17905205479457,
           "per": 30,
-          "eps": 9.76532983561644,
+          "eps": 9.772635068493152,
           "epsBasis": "NTM EPS"
         }
       ],
       "growthPerCapped": true,
-      "dispersionFlag": "최대/최소 2.00배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
+      "dispersionFlag": "최대/최소 1.99배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
       "qualityWarnings": [
         "⚠ 사업 경고(현금흐름/EPS 하향): 현금흐름 거부권 발동(3/3: FCF 2년 연속 악화(11.8B→-0.4B→-23.7B), 부채/자본 1.79, 발행주식수 +9.0%(3개분기))"
       ],
@@ -9822,7 +9795,7 @@ const PRICE_MAP_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "매수",
       "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.40배)",
       "actionRaw": "적극 모아가기 · 모델 점검 필요(현재가/적정가 0.40배)",
@@ -9832,32 +9805,32 @@ const PRICE_MAP_DATA = {
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
-        "baseAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.41배)",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
+        "baseAction": "분할매수 · 모델 점검 필요(현재가/적정가 0.40배)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.41배)",
+            "session": "2026-12-30",
+            "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.40배)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.41배)",
+            "session": "2026-12-30",
+            "action": "분할매수 · 모델 점검 필요(현재가/적정가 0.40배)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
@@ -9872,7 +9845,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 2,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 분할매수 · Finnhub 쪽 결과 분할매수"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -9882,12 +9855,12 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": "median",
       "sectorFewPeers": true,
-      "currentPrice": 152.9499969482422,
-      "fairPrice": 379.66374161506855,
-      "ratio": 0.40285647583201223,
-      "bandAggressiveLe": 303.73099329205485,
-      "bandDcaHigh": 341.6973674535617,
-      "bandFairHigh": 417.63011577657545,
+      "currentPrice": 152.52999877929688,
+      "fairPrice": 379.58749461780826,
+      "ratio": 0.40183093737814873,
+      "bandAggressiveLe": 303.6699956942466,
+      "bandDcaHigh": 341.62874515602743,
+      "bandFairHigh": 417.54624407958914,
       "modelCheckNeeded": true,
       "confidence": "낮음",
       "confidenceNote": "현재가/적정가가 2배 초과 또는 0.5배 미만 - 모델 점검 필요로 강제 낮음",
@@ -9899,7 +9872,7 @@ const PRICE_MAP_DATA = {
         "historicalPer": 52.61206667563132,
         "historicalPerYearsUsed": 4,
         "historicalPerEpsBasis": "TTM EPS",
-        "sectorPer": 17.17778925641049,
+        "sectorPer": 17.275410616876982,
         "sectorPerValidPeers": 4,
         "sectorPerEpsBasis": "NTM EPS",
         "growthPerPeg": 23.43,
@@ -9907,7 +9880,7 @@ const PRICE_MAP_DATA = {
       },
       "sectorPeerDisplay": {
         "basis": "forwardPE",
-        "medianPer": 17.17778925641049,
+        "medianPer": 17.275410616876982,
         "peers": [
           {
             "ticker": "ORCL",
@@ -9919,7 +9892,7 @@ const PRICE_MAP_DATA = {
           },
           {
             "ticker": "NOW",
-            "per": 20.34834851282098
+            "per": 20.54359123375397
           },
           {
             "ticker": "ADBE",
@@ -9929,13 +9902,13 @@ const PRICE_MAP_DATA = {
         "excluded": [],
         "note": "유효 비교군 4개 중앙값 (제외 0개) · 비교군 소수(5개 미만)"
       },
-      "epsUsedForCandidates": 16.20417164383562,
+      "epsUsedForCandidates": 16.200917397260277,
       "ttmEps": 11.25,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 11.834571104011312,
-        "peTTM": 12.924,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 11.78238156433822,
+        "peTTM": 12.9456,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q1'26~Q4'26",
         "endDates": [
           "2026-01-31",
@@ -9952,7 +9925,7 @@ const PRICE_MAP_DATA = {
           "역산 주식수 흔들림 14.2% - SEC 대조 확인(SEC 자동 대조): SEC XBRL EarningsPerShareDiluted 4개 분기 자동 일치",
           "공시 주식수 대조 +3.5%"
         ],
-        "gapPct": 5.196187591211654,
+        "gapPct": 4.732280571895275,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -9960,7 +9933,7 @@ const PRICE_MAP_DATA = {
       "wo32": {
         "histMode": "trailing",
         "fairHistTrailing": 591.8857501008523,
-        "fairHistProxy": 692.1691398034986,
+        "fairHistProxy": 692.030133064847,
         "proxyPer": 42.71549049326525,
         "trailingPer": 52.61206667563132,
         "modelSplitEligible": false,
@@ -9975,7 +9948,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q1'26~Q4'26",
         "earningsReleaseDate": "2026-12-02",
         "earningsReleaseAtUtc": "2026-12-03T04:59:00+00:00",
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -9988,8 +9961,8 @@ const PRICE_MAP_DATA = {
         }
       },
       "diag": {
-        "epsTtmNtmRatio": 0.6942656648715344,
-        "candSpread": 2.1263942004173466,
+        "epsTtmNtmRatio": 0.6944051206570856,
+        "candSpread": 2.1148029021214065,
         "fairAltExCappedGrowth": null,
         "fairAltGapPct": null,
         "fairAltApplicable": false,
@@ -10008,34 +9981,23 @@ const PRICE_MAP_DATA = {
         },
         {
           "candidate": "sector_per",
-          "fairPrice": 278.351845572511,
-          "per": 17.17778925641049,
-          "eps": 16.20417164383562,
+          "fairPrice": 279.8775004077772,
+          "per": 17.275410616876982,
+          "eps": 16.200917397260277,
           "epsBasis": "NTM EPS"
         },
         {
           "candidate": "growth_per_peg",
-          "fairPrice": 379.66374161506855,
+          "fairPrice": 379.58749461780826,
           "per": 23.43,
-          "eps": 16.20417164383562,
+          "eps": 16.200917397260277,
           "epsBasis": "NTM EPS"
         }
       ],
       "growthPerCapped": false,
-      "dispersionFlag": "최대/최소 3.06배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
+      "dispersionFlag": "최대/최소 3.05배 > 기준 1.5배 - 계산은 그대로, 원인 점검 필요",
       "qualityWarnings": [],
       "recentChanges": [
-        {
-          "date": "2026-12-29",
-          "prevFairPrice": 380.12122359863014,
-          "newFairPrice": 379.8162356095891,
-          "changePct": -0.08023440158212806,
-          "epsEffect": -0.30498798904101176,
-          "perEffect": 0,
-          "otherEffect": 0,
-          "note": "EPS 16.2237->16.2107(적정PER 23.43배 유지 가정 시 -0.30) + 적정PER 23.43->23.43배(EPS 16.2107 유지 가정 시 +0.00)",
-          "ruleChange": null
-        },
         {
           "date": "2026-12-30",
           "prevFairPrice": 379.8162356095891,
@@ -10057,54 +10019,65 @@ const PRICE_MAP_DATA = {
           "otherEffect": 0,
           "note": "EPS 16.2074->16.2042(적정PER 23.43배 유지 가정 시 -0.08) + 적정PER 23.43->23.43배(EPS 16.2042 유지 가정 시 +0.00)",
           "ruleChange": null
+        },
+        {
+          "date": "2027-01-01",
+          "prevFairPrice": 379.66374161506855,
+          "newFairPrice": 379.58749461780826,
+          "changePct": -0.020082770331434307,
+          "epsEffect": -0.07624699726025294,
+          "perEffect": 0,
+          "otherEffect": 0,
+          "note": "EPS 16.2042->16.2009(적정PER 23.43배 유지 가정 시 -0.08) + 적정PER 23.43->23.43배(EPS 16.2009 유지 가정 시 +0.00)",
+          "ruleChange": null
         }
       ],
       "nextUpdateDate": "2027-01-01"
     },
     "PLTR": {
       "ticker": "PLTR",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
-      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
-      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
+      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.73배)",
+      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.73배)",
       "actionCapReason": null,
       "dataDeficitPrevAction": null,
       "dataDeficit": null,
       "pendingEpsHoldPrevAction": null,
       "pendingEpsHold": {
         "kind": "pending_last_quarter",
-        "engineSession": "2026-12-30",
-        "baseSession": "2026-12-29",
-        "baseAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.71배)",
+        "engineSession": "2026-12-31",
+        "baseSession": "2026-12-30",
+        "baseAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
         "baseFrom": "verdict_log",
         "baseMismatch": false,
         "baseTtmSourceStatus": "확인",
-        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
+        "baseEvidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)",
         "baseNote": null,
         "baseUnconfirmed": null,
         "baseVerdictLog": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.71배)",
+            "session": "2026-12-30",
+            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
             "source": "verdict_log.csv",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "baseFairPeHistory": {
           "confirmed": {
-            "session": "2026-12-29",
-            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.71배)",
+            "session": "2026-12-30",
+            "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
             "source": "fair_pe_history.json",
             "ttmSourceStatus": "확인",
-            "evidence": "ttm_eps_rule_compare_history(2026-12-29, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
+            "evidence": "ttm_eps_rule_compare_history(2026-12-30, applied 빈 값 · guard.status=applied·changed 없음·verdict_on=off → on 적용 입증)"
           },
           "unconfirmed": null
         },
         "altLabel": "Finnhub 쪽 결과",
-        "altAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
-        "chosenAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.76배)",
+        "altAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.73배)",
+        "chosenAction": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 2.73배)",
         "lastQuarter": "2026-09-30",
         "approvedThrough": "2026-06-30",
         "note": null,
@@ -10113,7 +10086,7 @@ const PRICE_MAP_DATA = {
         "ceilingRank": 0,
         "ceilingFrom": "base",
         "ceiling": null,
-        "ceilingText": "직전 확정 세션(2026-12-29, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
+        "ceilingText": "직전 확정 세션(2026-12-30, verdict_log) 행동 신규 추격 금지 · Finnhub 쪽 결과 신규 추격 금지"
       },
       "cashflowVeto": false,
       "fairPriceUpper": null,
@@ -10123,9 +10096,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": true,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 212.9199981689453,
+      "currentPrice": 210.5399932861328,
       "fairPrice": 77.022,
-      "ratio": 2.7644049514287516,
+      "ratio": 2.7335046257709847,
       "bandAggressiveLe": 61.61760000000001,
       "bandDcaHigh": 69.3198,
       "bandFairHigh": 84.72420000000001,
@@ -10152,13 +10125,13 @@ const PRICE_MAP_DATA = {
         "peers": [
           {
             "ticker": "NOW",
-            "per": 20.34834851282098
+            "per": 20.54359123375397
           }
         ],
         "excluded": [
           {
             "ticker": "SNOW",
-            "reason": "NTM PER 136.6배 >80배 제외"
+            "reason": "NTM PER 138.1배 >80배 제외"
           },
           {
             "ticker": "DDOG",
@@ -10171,9 +10144,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 1.43,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 1.5676803835187791,
-        "peTTM": 135.8185,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 1.5374458950042342,
+        "peTTM": 136.9414,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -10189,7 +10162,7 @@ const PRICE_MAP_DATA = {
           "최신성 OK(승인 근거 2026-06-30)",
           "역산 주식수 일관(±2.1%)"
         ],
-        "gapPct": 9.62799884746708,
+        "gapPct": 7.51369895134506,
         "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
@@ -10212,7 +10185,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
@@ -10288,10 +10261,10 @@ const PRICE_MAP_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "verdict": "고평가",
-      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 8.71배)",
-      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 8.71배)",
+      "action": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 8.77배)",
+      "actionRaw": "신규 추격 금지 · 모델 점검 필요(현재가/적정가 8.77배)",
       "actionCapReason": null,
       "dataDeficitPrevAction": null,
       "dataDeficit": null,
@@ -10305,9 +10278,9 @@ const PRICE_MAP_DATA = {
       "lowConfidenceCapEligible": false,
       "sectorPerMethod": null,
       "sectorFewPeers": null,
-      "currentPrice": 387.5400085449219,
+      "currentPrice": 389.989990234375,
       "fairPrice": 44.47819542896447,
-      "ratio": 8.713033539408244,
+      "ratio": 8.768116297731162,
       "bandAggressiveLe": 35.582556343171575,
       "bandDcaHigh": 40.03037588606802,
       "bandFairHigh": 48.92601497186092,
@@ -10339,9 +10312,9 @@ const PRICE_MAP_DATA = {
       "ttmEps": 0.91,
       "ttmEpsSelection": {
         "rule": "verified_quarterly_sum",
-        "finnhub": 0.8022420060333174,
-        "peTTM": 483.0712,
-        "finnhubUpdated": "2026-12-30 16:00",
+        "finnhub": 0.8234043497015716,
+        "peTTM": 473.6312,
+        "finnhubUpdated": "2026-12-31 12:19",
         "periods": "Q4'25~Q3'26",
         "endDates": [
           "2025-12-31",
@@ -10358,9 +10331,8 @@ const PRICE_MAP_DATA = {
           "역산 주식수 일관(±5.2%)",
           "공시 주식수 대조 -9.5%"
         ],
-        "gapPct": -11.84153779853655,
-        "gapPrevPct": -25.718332774692843,
-        "gapCause": "definition_unexplained",
+        "gapPct": -9.516005527299832,
+        "gapCause": null,
         "source": "quarterly_sum(검증 통과)"
       },
       "normalizationSensitivity": null,
@@ -10382,7 +10354,7 @@ const PRICE_MAP_DATA = {
         "valuationPeriods": "Q4'25~Q3'26",
         "earningsReleaseDate": null,
         "earningsReleaseAtUtc": null,
-        "consensusUpdatedAtUtc": "2026-12-30T04:23:25.951745+00:00",
+        "consensusUpdatedAtUtc": "2026-12-31T04:25:24.983685+00:00",
         "periodCompareMethod": "fiscal_period",
         "pendingReflection": false,
         "consensusPreRelease": false,
