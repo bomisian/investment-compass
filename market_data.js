@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": 0.1747231553162365,
-        "ret3m": -5.057382220331197,
-        "ret6m": 9.457327604450526,
-        "ret1y": -2.724907494283102,
+        "ret1m": -1.7266886372672707,
+        "ret3m": -5.920764027712899,
+        "ret6m": 9.080725314199146,
+        "ret1y": -3.269184393838598,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": 0.26173888405067736,
-        "ret3m": -32.819686015164095,
-        "ret6m": -35.90807001031009,
-        "ret1y": 61.18726928968137,
+        "ret1m": -5.635731534522181,
+        "ret3m": -34.79760634136069,
+        "ret6m": -32.408830339461616,
+        "ret1y": 59.0305793026489,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 13.722523914234696,
-        "ret3m": -13.10901799140357,
-        "ret6m": -6.9160705128266775,
-        "ret1y": 69.94778394089988,
+        "ret1m": 3.4499503408811583,
+        "ret3m": -20.119268170944448,
+        "ret6m": -1.5720048785410223,
+        "ret1y": 67.72163922652292,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 10.813577236917627,
-        "ret3m": -7.687847469531972,
-        "ret6m": -13.693194177168856,
-        "ret1y": 29.30339280465837,
+        "ret1m": 2.847440112148125,
+        "ret3m": -10.928120262956586,
+        "ret6m": -12.653519502377852,
+        "ret1y": 27.761603646765565,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,22 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7820833398412489,
-    "corrPctRank": 66.3872590108969,
+    "corr60": 0.7840665457096172,
+    "corrPctRank": 67.25293132328308,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6866874354255742,
+    "corrMedian5y": 0.6870860331148898,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+      "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+      "datetime": 1798764417,
+      "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
+      "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
+    },
     {
       "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
       "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
@@ -273,15 +282,6 @@ const MARKET_DATA = {
       "summaryKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다."
     },
     {
-      "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-      "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-      "datetime": 1798752724,
-      "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
-      "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
-    },
-    {
       "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
       "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
       "source": "CNBC",
@@ -298,15 +298,6 @@ const MARKET_DATA = {
       "datetime": 1798748477,
       "headlineKo": "2026년 원자재 중 석유가 가장 많이 상승하고 귀금속이 압도당함 - Reuters",
       "summaryKo": "2026년 원자재 중 석유가 가장 많이 상승하고 귀금속이 압도당했습니다."
-    },
-    {
-      "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-      "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-      "datetime": 1798748115,
-      "headlineKo": "뉴욕, 해외 분쟁 속에서 타임스퀘어 새해맞이 보안 강화 - Reuters",
-      "summaryKo": "뉴욕, 해외 분쟁 속에서 타임스퀘어 새해맞이 보안 강화 - 로이터"
     },
     {
       "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1798744848,
       "headlineKo": "트레이더들은 인플레이션 위험이 높아짐에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다 - Reuters",
       "summaryKo": "트레이더들은 인플레이션 위험이 증가함에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다."
+    },
+    {
+      "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
+      "summary": "Precious metals market report will not be published on Friday, Jan 1 Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "datetime": 1798743825,
+      "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
+      "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798767748.1287541,
+  "_news_last_success_at": 1798771540.1811173,
   "fgi": {
     "score": 40.7714285714286,
     "rating": "fear"
   },
-  "_fetched_at": 1798767739.6503553,
-  "_updated_label": "2027-01-01 10:42",
-  "_last_attempt_at": 1798767739.6503553,
-  "_last_success_at": 1798767739.6503553,
+  "_fetched_at": 1798771531.568798,
+  "_updated_label": "2027-01-01 11:46",
+  "_last_attempt_at": 1798771531.568798,
+  "_last_success_at": 1798771531.568798,
   "_collection_status": "ok",
   "_collection_errors": []
 };
