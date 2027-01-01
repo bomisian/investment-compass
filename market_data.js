@@ -255,6 +255,15 @@ const MARKET_DATA = {
       "summaryKo": "사우디아라비아, 경제 압박에 따라 2027년 670억 달러 차입 계획 승인 - 최신"
     },
     {
+      "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+      "summary": "PODCAST: British tobacco ban, Canada tariffs and AI hacking Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+      "datetime": 1798817971,
+      "headlineKo": "팟캐스트: 영국 담배 금지, 캐나다 관세 및 AI 해킹 - Reuters",
+      "summaryKo": "팟캐스트: 영국 담배 금지, 캐나다 관세 및 AI 해킹 Reuters"
+    },
+    {
       "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
       "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798792818,
       "headlineKo": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐 - 로이터 통신",
       "summaryKo": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐 - 로이터"
-    },
-    {
-      "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
-      "summary": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
-      "datetime": 1798789303,
-      "headlineKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - Reuters",
-      "summaryKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798830976.6593332,
+  "_news_last_success_at": 1798835025.8701293,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798830967.326967,
-  "_updated_label": "2027-01-02 04:16",
-  "_last_attempt_at": 1798830967.326967,
-  "_last_success_at": 1798830967.326967,
+  "_fetched_at": 1798835017.5565379,
+  "_updated_label": "2027-01-02 05:24",
+  "_last_attempt_at": 1798835017.5565379,
+  "_last_success_at": 1798835017.5565379,
   "_collection_status": "ok",
   "_collection_errors": []
 };
