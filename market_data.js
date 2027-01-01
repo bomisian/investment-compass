@@ -95,21 +95,21 @@ const MARKET_DATA = {
       "digits": 1
     },
     "dollar": {
-      "current": 107.4489974975586,
+      "current": 107.4469985961914,
       "prevClose": 107.0,
-      "changeAbs": 0.44899749755859375,
-      "changePct": 0.41962382949401283,
+      "changeAbs": 0.44699859619140625,
+      "changePct": 0.41775569737514606,
       "pctRank": 91.64677804295943,
       "min5y": 94.79000091552734,
       "max5y": 114.11000061035156,
-      "high1y": 107.4489974975586,
+      "high1y": 107.4469985961914,
       "drawdown1y": 0.0,
-      "ma20": 105.90545043945312,
-      "ma60": 103.7644837697347,
-      "chg1m": 2.7289962768554688,
-      "chg3m": 5.3489990234375,
-      "chg1mPct": 2.6059933585217974,
-      "chg3mPct": 5.238980512613123,
+      "ma20": 105.90535049438476,
+      "ma60": 103.76445045471192,
+      "chg1m": 2.7269973754882812,
+      "chg3m": 5.3470001220703125,
+      "chg1mPct": 2.60408455280762,
+      "chg3mPct": 5.2370227247609575,
       "lastDate": "2026-12-31",
       "bars": 1257,
       "symbol": "DX-Y.NYB",
@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "로이터통신은 미 정보당국이 트럼프 대통령이 언급한 쿠바가 미사일을 개발하고 있다는 사실을 발견하지 못했다고 전했다."
     },
     {
+      "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
+      "summary": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+      "datetime": 1798754740,
+      "headlineKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다.",
+      "summaryKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다."
+    },
+    {
       "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
       "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798743825,
       "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
       "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
-    },
-    {
-      "headline": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
-      "summary": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
-      "datetime": 1798738936,
-      "headlineKo": "유엔인권대표, 알자지라 카메라맨 살해한 수단 공습 조사 촉구 - 로이터 통신",
-      "summaryKo": "유엔인권대표, 알자지라 카메라맨 살해한 수단 공습 조사 촉구 - 중앙일보"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798758499.0729458,
+  "_news_last_success_at": 1798763070.2535844,
   "fgi": {
     "score": 40.7714285714286,
     "rating": "fear"
   },
-  "_fetched_at": 1798758491.911662,
-  "_updated_label": "2027-01-01 08:08",
-  "_last_attempt_at": 1798758491.911662,
-  "_last_success_at": 1798758491.911662,
+  "_fetched_at": 1798763061.83434,
+  "_updated_label": "2027-01-01 09:24",
+  "_last_attempt_at": 1798763061.83434,
+  "_last_success_at": 1798763061.83434,
   "_collection_status": "ok",
   "_collection_errors": []
 };
