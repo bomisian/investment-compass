@@ -214,8 +214,8 @@ const TOP100_REFERENCE_SAMPLE_DATA = {
       "t": "MSFT",
       "d": "2026-12-01",
       "ret": -2.8,
-      "benchmark_ret": -1.26,
-      "excess": -1.54,
+      "benchmark_ret": -1.28,
+      "excess": -1.52,
       "hit": false,
       "benchmark": "SPY"
     }
