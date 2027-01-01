@@ -191,34 +191,34 @@ const MARKET_DATA = {
   "sector": {
     "groups": {
       "빅테크·SW": {
-        "ret1m": -1.7266886372672707,
-        "ret3m": -5.920764027712899,
-        "ret6m": 9.080725314199146,
-        "ret1y": -3.269184393838598,
+        "ret1m": 0.1747231553162365,
+        "ret3m": -5.057382220331197,
+        "ret6m": 9.457327604450526,
+        "ret1y": -2.724907494283102,
         "winRate": 60.8,
         "count": 9
       },
       "반도체": {
-        "ret1m": -5.635731534522181,
-        "ret3m": -34.79760634136069,
-        "ret6m": -32.408830339461616,
-        "ret1y": 59.0305793026489,
+        "ret1m": 0.26173888405067736,
+        "ret3m": -32.819686015164095,
+        "ret6m": -35.90807001031009,
+        "ret1y": 61.18726928968137,
         "winRate": 71.5,
         "count": 16
       },
       "AI 네트워킹·광통신": {
-        "ret1m": 3.4499503408811583,
-        "ret3m": -20.119268170944448,
-        "ret6m": -1.5720048785410223,
-        "ret1y": 67.72163922652292,
+        "ret1m": 13.722523914234696,
+        "ret3m": -13.10901799140357,
+        "ret6m": -6.9160705128266775,
+        "ret1y": 69.94778394089988,
         "winRate": null,
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 2.847440112148125,
-        "ret3m": -10.928120262956586,
-        "ret6m": -12.653519502377852,
-        "ret1y": 27.761603646765565,
+        "ret1m": 10.813577236917627,
+        "ret3m": -7.687847469531972,
+        "ret6m": -13.693194177168856,
+        "ret1y": 29.30339280465837,
         "winRate": null,
         "count": 12
       }
@@ -229,13 +229,31 @@ const MARKET_DATA = {
       "AI 네트워킹·광통신",
       "AI 전력·인프라"
     ],
-    "corr60": 0.7840665457096172,
-    "corrPctRank": 67.25293132328308,
+    "corr60": 0.7820833398412489,
+    "corrPctRank": 66.3872590108969,
     "corrMin5y": 0.036257837878636255,
-    "corrMedian5y": 0.6870860331148898,
+    "corrMedian5y": 0.6866874354255742,
     "corrMax5y": 0.9306761077384692
   },
   "news": [
+    {
+      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "datetime": 1798759844,
+      "headlineKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 맞이합니다 - Reuters",
+      "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
+    },
+    {
+      "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "datetime": 1798759560,
+      "headlineKo": "트럼프 대통령이 공습 재개를 고려하고 있는 가운데 이란은 전쟁 재개 준비가 돼 있다고 밝혔습니다.",
+      "summaryKo": "이란은 트럼프가 공격 재개를 고려함에 따라 새로운 전쟁을 할 준비가 되어 있다고 말했습니다 - 최신"
+    },
     {
       "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
       "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
@@ -273,22 +291,13 @@ const MARKET_DATA = {
       "summaryKo": "FAA는 항공 여행을 개선하고 현재 인프라를 현대화하기 위해 항공 AI 회사와 계약을 체결했다고 목요일 발표했습니다."
     },
     {
-      "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-      "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
+      "headline": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
+      "summary": "Oil top gainer among commodities in 2026, precious metals take a beating Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "datetime": 1798751636,
-      "headlineKo": "트럼프 대통령이 공습 재개를 고려하고 있는 가운데 이란은 전쟁 재개 준비가 돼 있다고 밝혔습니다.",
-      "summaryKo": "이란은 트럼프가 공격 재개를 고려함에 따라 새로운 전쟁을 할 준비가 되어 있다고 말했습니다 - 최신"
-    },
-    {
-      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
-      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-      "datetime": 1798751616,
-      "headlineKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 맞이합니다 - Reuters",
-      "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+      "datetime": 1798748477,
+      "headlineKo": "2026년 원자재 중 석유가 가장 많이 상승하고 귀금속이 압도당함 - Reuters",
+      "summaryKo": "2026년 원자재 중 석유가 가장 많이 상승하고 귀금속이 압도당했습니다."
     },
     {
       "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798744848,
       "headlineKo": "트레이더들은 인플레이션 위험이 높아짐에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다 - Reuters",
       "summaryKo": "트레이더들은 인플레이션 위험이 증가함에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다."
-    },
-    {
-      "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
-      "summary": "Precious metals market report will not be published on Friday, Jan 1 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "datetime": 1798743825,
-      "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
-      "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798763070.2535844,
+  "_news_last_success_at": 1798767748.1287541,
   "fgi": {
     "score": 40.7714285714286,
     "rating": "fear"
   },
-  "_fetched_at": 1798763061.83434,
-  "_updated_label": "2027-01-01 09:24",
-  "_last_attempt_at": 1798763061.83434,
-  "_last_success_at": 1798763061.83434,
+  "_fetched_at": 1798767739.6503553,
+  "_updated_label": "2027-01-01 10:42",
+  "_last_attempt_at": 1798767739.6503553,
+  "_last_success_at": 1798767739.6503553,
   "_collection_status": "ok",
   "_collection_errors": []
 };
