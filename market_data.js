@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - 최신"
     },
     {
+      "headline": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
+      "summary": "Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+      "datetime": 1798812552,
+      "headlineKo": "레바논은 새해 전야 시위로 보안요원 24명이 부상했다고 밝혔습니다.",
+      "summaryKo": "레바논은 새해 전야 시위로 보안요원 24명이 부상했다고 밝혔습니다."
+    },
+    {
       "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
       "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
       "source": "Reuters",
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1798811641,
       "headlineKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국산 자동차 판매 증가 - Reuters",
       "summaryKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국 자동차 판매 증가 - 최신"
-    },
-    {
-      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "datetime": 1798806173,
-      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
-      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
     },
     {
       "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
@@ -327,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - 최신"
     },
     {
+      "headline": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
+      "summary": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+      "datetime": 1798772702,
+      "headlineKo": "트럼프 발언에 대만 총통 \"대만은 대만, 중국은 중국\" - 로이터",
+      "summaryKo": "트럼프 발언에 대만 총통 \"대만은 대만, 중국은 중국\""
+    },
+    {
       "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
       "summary": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798769760,
       "headlineKo": "트럼프, 공산당을 불법화한 냉전 시대 법을 활용해 연방 조사 촉구 - 로이터 통신",
       "summaryKo": "트럼프, 공산당을 불법화한 냉전 시대 법을 활용해 연방 조사 촉구 - 로이터"
-    },
-    {
-      "headline": "South Korea exports post best year in more than half a century on AI boom - Reuters",
-      "summary": "South Korea exports post best year in more than half a century on AI boom Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
-      "datetime": 1798765551,
-      "headlineKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 - 로이터",
-      "summaryKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798822521.0341773,
+  "_news_last_success_at": 1798826469.8266551,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798822509.8178613,
-  "_updated_label": "2027-01-02 01:55",
-  "_last_attempt_at": 1798822509.8178613,
-  "_last_success_at": 1798822509.8178613,
+  "_fetched_at": 1798826459.8616586,
+  "_updated_label": "2027-01-02 03:01",
+  "_last_attempt_at": 1798826459.8616586,
+  "_last_success_at": 1798826459.8616586,
   "_collection_status": "ok",
   "_collection_errors": []
 };
