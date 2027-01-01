@@ -246,13 +246,13 @@ const MARKET_DATA = {
       "summaryKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국 자동차 판매 증가 - 최신"
     },
     {
-      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+      "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
+      "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "datetime": 1798806173,
-      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
-      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+      "datetime": 1798809224,
+      "headlineKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - Reuters",
+      "summaryKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - 최신"
     },
     {
       "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
@@ -289,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1798797923,
       "headlineKo": "루피는 2027년 방어세로 시작하고 유가 하락 및 달러 우려로 하락 - Reuters",
       "summaryKo": "루피는 방어적인 상태로 2027년을 시작하고 유가 하락 및 달러 우려 Reuters"
-    },
-    {
-      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
-      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-      "datetime": 1798790333,
-      "headlineKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 맞이합니다 - Reuters",
-      "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
     },
     {
       "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
@@ -343,18 +334,27 @@ const MARKET_DATA = {
       "datetime": 1798754740,
       "headlineKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다.",
       "summaryKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다."
+    },
+    {
+      "headline": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
+      "summary": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
+      "datetime": 1798753424,
+      "headlineKo": "나이지리아, 쿠바에 대한 미국의 공격에 대한 발언 보도에 대해 유엔 대사를 소환 - 로이터",
+      "summaryKo": "나이지리아, 쿠바에 대한 미국의 공격에 대한 발언 보도에 대해 유엔 대사를 소환 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798814522.31273,
+  "_news_last_success_at": 1798818583.9125931,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798814495.3530817,
-  "_updated_label": "2027-01-01 23:42",
-  "_last_attempt_at": 1798814495.3530817,
-  "_last_success_at": 1798814495.3530817,
+  "_fetched_at": 1798818574.3582926,
+  "_updated_label": "2027-01-02 00:50",
+  "_last_attempt_at": 1798818574.3582926,
+  "_last_success_at": 1798818574.3582926,
   "_collection_status": "ok",
   "_collection_errors": []
 };
