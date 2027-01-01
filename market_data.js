@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+      "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "datetime": 1798838229,
+      "headlineKo": "미국 정보당국은 쿠바와 니카라과가 드론 시스템을 중국에 의존하고 있다고 밝혔습니다.",
+      "summaryKo": "쿠바, 니카라과, 드론 시스템 중국 의존"
+    },
+    {
       "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
       "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
       "source": "CNBC",
@@ -244,15 +253,6 @@ const MARKET_DATA = {
       "datetime": 1798837113,
       "headlineKo": "트럼프가 대규모 군사 공격을 고려함에 따라 영국은이란에서 대사관 직원을 철수합니다",
       "summaryKo": "도널드 트럼프 미국 대통령이 금요일 국가안보팀과 만나 이란에 대해 논의할 예정이라고 미국 관리가 악시오스에 말했습니다."
-    },
-    {
-      "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
-      "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-      "datetime": 1798824260,
-      "headlineKo": "미국 정보당국은 쿠바와 니카라과가 드론 시스템을 중국에 의존하고 있다고 밝혔습니다.",
-      "summaryKo": "쿠바, 니카라과, 드론 시스템 중국 의존"
     },
     {
       "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
@@ -295,7 +295,7 @@ const MARKET_DATA = {
       "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
-      "datetime": 1798811641,
+      "datetime": 1798811667,
       "headlineKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국산 자동차 판매 증가 - Reuters",
       "summaryKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국 자동차 판매 증가 - 최신"
     },
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798838947.0723639,
+  "_news_last_success_at": 1798842786.5761065,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798838938.8581998,
-  "_updated_label": "2027-01-02 06:29",
-  "_last_attempt_at": 1798838938.8581998,
-  "_last_success_at": 1798838938.8581998,
+  "_fetched_at": 1798842779.1401715,
+  "_updated_label": "2027-01-02 07:33",
+  "_last_attempt_at": 1798842779.1401715,
+  "_last_success_at": 1798842779.1401715,
   "_collection_status": "ok",
   "_collection_errors": []
 };
