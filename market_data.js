@@ -237,13 +237,58 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Blasts hit across Iran in apparent resumption of US strikes - Reuters",
+      "summary": "Blasts hit across Iran in apparent resumption of US strikes Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798845973,
+      "headlineKo": "미국의 공습 재개로 이란 전역에 폭발 발생 - 로이터 통신",
+      "summaryKo": "미국의 공습 재개로 이란 전역에 폭발 발생 - 최신"
+    },
+    {
+      "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
+      "summary": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
+      "datetime": 1798844174,
+      "headlineKo": "예멘 후티 반군 알 마시라 TV, 사우디 사나 북부 공습으로 11명 사망 - 로이터 통신",
+      "summaryKo": "예멘 후티 반도의 알 마시라 TV는 사나 북쪽에서 사우디 공습으로 11명이 사망했다고 보도했습니다."
+    },
+    {
+      "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
+      "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+      "datetime": 1798843721,
+      "headlineKo": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시했다고 Axios 기자가 밝혔습니다 - Reuters",
+      "summaryKo": "미국, 이스라엘이이란에 대한 새로운 공격을 시작했다고 Axios 기자가 로이터 통신에 말했습니다."
+    },
+    {
+      "headline": "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
+      "summary": "Hungarians hold candlelit vigil for slain Roma girl Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+      "datetime": 1798841769,
+      "headlineKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 로이터 통신",
+      "summaryKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 최신"
+    },
+    {
       "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
       "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-      "datetime": 1798838229,
+      "datetime": 1798841546,
       "headlineKo": "미국 정보당국은 쿠바와 니카라과가 드론 시스템을 중국에 의존하고 있다고 밝혔습니다.",
       "summaryKo": "쿠바, 니카라과, 드론 시스템 중국 의존"
+    },
+    {
+      "headline": "At least 29 members of Colombian armed group killed in bombing, president says - Reuters",
+      "summary": "At least 29 members of Colombian armed group killed in bombing, president says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
+      "datetime": 1798839583,
+      "headlineKo": "대통령 \"폭탄 테러로 최소 29명 사망\" - 로이터 통신",
+      "summaryKo": "콜롬비아 무장단체 테러로 최소 29명 사망, 대통령 \"로이터 통신\""
     },
     {
       "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
@@ -253,6 +298,15 @@ const MARKET_DATA = {
       "datetime": 1798837113,
       "headlineKo": "트럼프가 대규모 군사 공격을 고려함에 따라 영국은이란에서 대사관 직원을 철수합니다",
       "summaryKo": "도널드 트럼프 미국 대통령이 금요일 국가안보팀과 만나 이란에 대해 논의할 예정이라고 미국 관리가 악시오스에 말했습니다."
+    },
+    {
+      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "datetime": 1798833302,
+      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
+      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
     },
     {
       "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
@@ -273,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "팟캐스트: 영국 담배 금지, 캐나다 관세 및 AI 해킹 Reuters"
     },
     {
+      "headline": "Pope warns against 'worship of power' in New Year homily - Reuters",
+      "summary": "Pope warns against 'worship of power' in New Year homily Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
+      "datetime": 1798816887,
+      "headlineKo": "교황, 신년 강론에서 '권력 숭배' 경고 - 로이터",
+      "summaryKo": "교황, 신년 강론에서 '권력 숭배' 경고 - 중앙일보"
+    },
+    {
       "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
       "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
       "source": "Reuters",
@@ -280,81 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798815915,
       "headlineKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - Reuters",
       "summaryKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - 최신"
-    },
-    {
-      "headline": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
-      "summary": "Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
-      "datetime": 1798812552,
-      "headlineKo": "레바논은 새해 전야 시위로 보안요원 24명이 부상했다고 밝혔습니다.",
-      "summaryKo": "레바논은 새해 전야 시위로 보안요원 24명이 부상했다고 밝혔습니다."
-    },
-    {
-      "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
-      "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
-      "datetime": 1798811667,
-      "headlineKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국산 자동차 판매 증가 - Reuters",
-      "summaryKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국 자동차 판매 증가 - 최신"
-    },
-    {
-      "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
-      "summary": "India cuts windfall tax on diesel exports to zero Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
-      "datetime": 1798805240,
-      "headlineKo": "인도, 디젤 수출에 대한 횡재세를 0으로 인하 - Reuters",
-      "summaryKo": "인도, 디젤 수출에 대한 횡재세를 0으로 인하 - 최신"
-    },
-    {
-      "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
-      "summary": "Pope Leo urges Mozambique to protect Christians after deadly attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
-      "datetime": 1798804904,
-      "headlineKo": "교황 레오, 치명적인 공격 이후 모잠비크에 기독교인들을 보호할 것을 촉구 - 로이터 통신",
-      "summaryKo": "교황 레오, 치명적인 공격 이후 모잠비크에 기독교인들을 보호할 것을 촉구 - 최신"
-    },
-    {
-      "headline": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
-      "summary": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
-      "datetime": 1798803453,
-      "headlineKo": "인도의 마루티 스즈키(Maruti Suzuki)는 공급업체 화재 사고로 딜러 재고가 단 하루 만에 끝났다고 말했습니다 - Reuters",
-      "summaryKo": "인도의 마루티 스즈키(Maruti Suzuki)는 공급업체에서 화재가 발생한 가운데 딜러 재고가 단 하루 만에 끝났다고 밝혔습니다."
-    },
-    {
-      "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-      "summary": "Indian shares end the week little changed; oil, Fed dent risk appetite Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-      "datetime": 1798799314,
-      "headlineKo": "인도 주식은 거의 변하지 않은 채 이번 주를 마감합니다. 원유, Fed 덴트 위험 선호 - Reuters",
-      "summaryKo": "인도 주식은 거의 변하지 않은 채 이번 주를 마감합니다. 석유, 연준의 위험 선호 Reuters"
-    },
-    {
-      "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
-      "summary": "Rupee starts 2027 on the defensive, slips on oil and dollar worries Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-      "datetime": 1798797923,
-      "headlineKo": "루피는 2027년 방어세로 시작하고 유가 하락 및 달러 우려로 하락 - Reuters",
-      "summaryKo": "루피는 방어적인 상태로 2027년을 시작하고 유가 하락 및 달러 우려 Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798842786.5761065,
+  "_news_last_success_at": 1798846560.5756023,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798842779.1401715,
-  "_updated_label": "2027-01-02 07:33",
-  "_last_attempt_at": 1798842779.1401715,
-  "_last_success_at": 1798842779.1401715,
+  "_fetched_at": 1798846544.7835267,
+  "_updated_label": "2027-01-02 08:36",
+  "_last_attempt_at": 1798846544.7835267,
+  "_last_success_at": 1798846544.7835267,
   "_collection_status": "ok",
   "_collection_errors": []
 };
