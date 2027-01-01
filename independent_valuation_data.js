@@ -186,7 +186,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -199,7 +199,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 8.92427,
@@ -223,7 +223,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -239,7 +239,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "대상종목(VST) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": false,
       "reason": "대상종목(VST) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
       "referenceKind": null,
@@ -256,7 +256,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": null,
       "targetCurrentPriceType": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -344,7 +344,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       ],
       "changeReasonVsPrevious": "입력값 완전 동일(변경 없음) -- 밴드(EPS·peer 배수) 근거 불변, 현재가만 바뀌었어도 밴드 자체는 재계산하지 않음",
-      "generatedAt": "2027-01-01T13:20:54.983612+09:00",
+      "generatedAt": "2027-01-01T13:53:59.490238+09:00",
       "asOfDate": "2027-01-01",
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
@@ -1836,7 +1836,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       ],
       "changeReasonVsPrevious": "입력값 완전 동일(변경 없음) -- 밴드(EPS·peer 배수) 근거 불변, 현재가만 바뀌었어도 밴드 자체는 재계산하지 않음",
-      "generatedAt": "2027-01-01T13:20:55.420274+09:00",
+      "generatedAt": "2027-01-01T13:53:59.926880+09:00",
       "asOfDate": "2027-01-01",
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
@@ -2294,7 +2294,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       ],
       "changeReasonVsPrevious": "입력값 완전 동일(변경 없음) -- 밴드(EPS·peer 배수) 근거 불변, 현재가만 바뀌었어도 밴드 자체는 재계산하지 않음",
-      "generatedAt": "2027-01-01T13:20:55.853046+09:00",
+      "generatedAt": "2027-01-01T13:54:00.351827+09:00",
       "asOfDate": "2027-01-01",
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
@@ -2738,7 +2738,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "대상종목 비교가격 자료상태 문제: 통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
-      "withheldCheckedAt": "2027-01-01T13:20:56.261588+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:00.775589+09:00",
       "neverSucceeded": true
     },
     "longTermScenario": {
@@ -3072,7 +3072,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "가격 자료상태 문제: 통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": false,
       "reason": "가격 자료상태 문제: 통화 불일치: financial_currency='EUR', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
       "diagnosticKind": null,
@@ -3088,7 +3088,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "estimatesFetchedAt": null,
       "multiples": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -3111,7 +3111,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "band_high(564.0364837505188)<=band_low(564.0364837505188) -- 밴드 폭이 0 이하",
-      "withheldCheckedAt": "2027-01-01T13:20:56.384237+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:00.904875+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3128,7 +3128,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
@@ -3145,7 +3145,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": "2026-12-31",
       "targetCurrentPriceType": "confirmed_close",
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3186,7 +3186,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetPricePossibleMissingSessionDates": [],
       "targetPricePossibleMissingSessionDatesCalendarConfirmed": [],
       "targetPricePossibleMissingSessionCalendarSource": "no_candidates",
-      "targetEstimatesFetchedAt": "2026-12-31",
+      "targetEstimatesFetchedAt": "2027-01-01",
       "peerCurrentPriceType": "confirmed_close",
       "peerPricePossibleMissingSessionDates": [],
       "peerPricePossibleMissingSessionDatesCalendarConfirmed": [],
@@ -3218,7 +3218,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "band_high(368.07152129881877)<=band_low(368.07152129881877) -- 밴드 폭이 0 이하",
-      "withheldCheckedAt": "2027-01-01T13:20:56.446819+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:00.975217+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3235,7 +3235,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
@@ -3252,7 +3252,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": "2026-12-31",
       "targetCurrentPriceType": "confirmed_close",
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3293,7 +3293,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetPricePossibleMissingSessionDates": [],
       "targetPricePossibleMissingSessionDatesCalendarConfirmed": [],
       "targetPricePossibleMissingSessionCalendarSource": "no_candidates",
-      "targetEstimatesFetchedAt": "2026-12-31",
+      "targetEstimatesFetchedAt": "2027-01-01",
       "peerCurrentPriceType": "confirmed_close",
       "peerPricePossibleMissingSessionDates": [],
       "peerPricePossibleMissingSessionDatesCalendarConfirmed": [],
@@ -3325,7 +3325,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "선정 기준을 통과한 동종업계 배수가 하나도 없음 -- 밴드 산출 보류(0으로 채우지 않음)",
-      "withheldCheckedAt": "2027-01-01T13:20:56.509838+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:01.044927+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3342,7 +3342,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -3355,7 +3355,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 28.26931,
@@ -3385,7 +3385,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3406,7 +3406,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "withheldCheckedAt": "2027-01-01T13:20:56.543870+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:01.084858+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3423,7 +3423,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -3436,7 +3436,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 18.18406,
@@ -3460,7 +3460,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3476,7 +3476,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "대상종목(PWR) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": false,
       "reason": "대상종목(PWR) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
       "referenceKind": null,
@@ -3493,7 +3493,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": null,
       "targetCurrentPriceType": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -3549,7 +3549,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "withheldCheckedAt": "2027-01-01T13:20:56.576752+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:01.123906+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3566,7 +3566,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "대상종목(EME) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": false,
       "reason": "대상종목(EME) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
       "referenceKind": null,
@@ -3583,7 +3583,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": null,
       "targetCurrentPriceType": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -3639,7 +3639,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "available": false,
       "withheldStatus": "JUDGMENT_WITHHELD",
       "withheldReason": "창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "withheldCheckedAt": "2027-01-01T13:20:56.638495+09:00",
+      "withheldCheckedAt": "2027-01-01T13:54:01.194154+09:00",
       "neverSucceeded": false,
       "priorLocalSnapshotFound": true,
       "priorLocalSnapshotNote": "로컬에 이전 산출물(스냅샷)이 있었고, peer 적합성/입력 정의 재검토 결과 무효화되어 지금은 보류 상태임. 이 필드는 로컬 산출 이력만 나타내며, 그 값이 실제로 공개 URL에 노출된 적이 있었는지는 이 함수가 확인할 수 없다 -- 공개 이력은 별도로 확보한 증거(공개 URL 캡처 등)로만 판단해야 한다. 아래 prior* 필드는 로컬 역사적 기록일 뿐 현재 유효한 참고범위가 아니다.",
@@ -3656,7 +3656,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "대상종목(FIX) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": false,
       "reason": "대상종목(FIX) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
       "referenceKind": null,
@@ -3673,7 +3673,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": null,
       "targetCurrentPriceType": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -3726,7 +3726,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
@@ -3743,7 +3743,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": "2026-12-31",
       "targetCurrentPriceType": "confirmed_close",
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3784,7 +3784,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetPricePossibleMissingSessionDates": [],
       "targetPricePossibleMissingSessionDatesCalendarConfirmed": [],
       "targetPricePossibleMissingSessionCalendarSource": "no_candidates",
-      "targetEstimatesFetchedAt": "2026-12-31",
+      "targetEstimatesFetchedAt": "2027-01-01",
       "peerCurrentPriceType": "confirmed_close",
       "peerPricePossibleMissingSessionDates": [],
       "peerPricePossibleMissingSessionDatesCalendarConfirmed": [],
@@ -3813,7 +3813,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": true,
       "reason": null,
       "referenceKind": "single_comparison",
@@ -3830,7 +3830,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": "2026-12-31",
       "targetCurrentPriceType": "confirmed_close",
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3871,7 +3871,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetPricePossibleMissingSessionDates": [],
       "targetPricePossibleMissingSessionDatesCalendarConfirmed": [],
       "targetPricePossibleMissingSessionCalendarSource": "no_candidates",
-      "targetEstimatesFetchedAt": "2026-12-31",
+      "targetEstimatesFetchedAt": "2027-01-01",
       "peerCurrentPriceType": "confirmed_close",
       "peerPricePossibleMissingSessionDates": [],
       "peerPricePossibleMissingSessionDatesCalendarConfirmed": [],
@@ -3900,7 +3900,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -3913,7 +3913,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 9.43394,
@@ -3943,7 +3943,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -3961,7 +3961,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -3974,22 +3974,22 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
-          "eps": 8.09416,
+          "eps": 8.0938,
           "period_end": "2026-12-31",
           "period_label": "FY0(당해 회계연도)",
           "eps_basis_note": "회계연도 0y 컨센서스 평균 EPS(그대로, 계절성 조정 없음)",
-          "per": 57.618084534675305,
+          "per": 57.62064730005529,
           "per_price_basis_note": "현재가 $466.3700(2026-12-31) / 해당 기간 EPS"
         },
         "fy_next": {
-          "eps": 17.65288,
+          "eps": 17.66877,
           "period_end": "2027-12-31",
           "period_label": "FY1(익년 회계연도)",
           "eps_basis_note": "회계연도 +1y 컨센서스 평균 EPS",
-          "per": 26.418918336112153,
+          "per": 26.395159092409237,
           "per_price_basis_note": "현재가 $466.3700(2026-12-31) / 해당 기간 EPS"
         },
         "ntm": {
@@ -3998,7 +3998,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4016,7 +4016,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4029,7 +4029,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 12.79807,
@@ -4053,7 +4053,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4071,7 +4071,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4084,7 +4084,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 4.37637,
@@ -4108,7 +4108,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4126,7 +4126,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4139,7 +4139,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 2.26341,
@@ -4169,7 +4169,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4187,7 +4187,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4200,22 +4200,22 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
-          "eps": 19.75174,
+          "eps": 19.74802,
           "period_end": "2026-10-31",
           "period_label": "FY0(당해 회계연도)",
           "eps_basis_note": "회계연도 0y 컨센서스 평균 EPS(그대로, 계절성 조정 없음)",
-          "per": 19.585616563579492,
+          "per": 19.58930597110574,
           "per_price_basis_note": "현재가 $386.8500(2026-12-31) / 해당 기간 EPS"
         },
         "fy_next": {
-          "eps": 30.80855,
+          "eps": 30.78443,
           "period_end": "2027-10-31",
           "period_label": "FY1(익년 회계연도)",
           "eps_basis_note": "회계연도 +1y 컨센서스 평균 EPS",
-          "per": 12.556579459387592,
+          "per": 12.566417702179823,
           "per_price_basis_note": "현재가 $386.8500(2026-12-31) / 해당 기간 EPS"
         },
         "ntm": {
@@ -4224,7 +4224,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4242,7 +4242,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4255,7 +4255,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 3.26858,
@@ -4279,7 +4279,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4297,7 +4297,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4310,7 +4310,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 12.64491,
@@ -4334,7 +4334,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4350,7 +4350,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "singleComparisonReference": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "대상종목(CEG) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
-      "lastCheckCheckedAt": "2027-01-01T13:20:59.595533+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:04.256480+09:00",
       "ok": false,
       "reason": "대상종목(CEG) NTM EPS 블렌딩 실패: 창 끝(2028-01-01)이 +1y 마감일(2027-12-31)을 넘어감 -- 그 이후 구간은 이 두 추정치로 답할 수 없어 억지로 채우지 않고 산출 보류 (재현: as_of가 늦어질수록 이 조건에 걸리게 됨)",
       "referenceKind": null,
@@ -4367,7 +4367,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "targetCurrentPriceAsOf": null,
       "targetCurrentPriceType": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:20:59.595533+09:00",
+      "generatedAt": "2027-01-01T13:54:04.256480+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -4420,7 +4420,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4433,7 +4433,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 17.29109,
@@ -4463,7 +4463,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4481,7 +4481,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4494,7 +4494,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 13.77932,
@@ -4518,7 +4518,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4536,7 +4536,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4549,7 +4549,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 31.80436,
@@ -4573,7 +4573,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4591,7 +4591,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4604,7 +4604,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 19.5335,
@@ -4628,7 +4628,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4646,7 +4646,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4659,7 +4659,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 20.58089,
@@ -4683,7 +4683,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4701,7 +4701,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4714,7 +4714,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 1.48572,
@@ -4738,7 +4738,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4756,7 +4756,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4769,7 +4769,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 28.99875,
@@ -4793,7 +4793,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4811,7 +4811,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4824,7 +4824,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 5.34891,
@@ -4854,7 +4854,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4872,7 +4872,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4885,7 +4885,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 4.34378,
@@ -4915,7 +4915,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4933,7 +4933,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -4946,7 +4946,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 20.08037,
@@ -4976,7 +4976,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -4994,7 +4994,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5007,7 +5007,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 180.21565,
@@ -5018,26 +5018,26 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $680.0300(2026-12-31) / 해당 기간 EPS"
         },
         "fy_next": {
-          "eps": 207.57639,
+          "eps": 208.03116,
           "period_end": "2028-08-31",
           "period_label": "FY1(익년 회계연도)",
           "eps_basis_note": "회계연도 +1y 컨센서스 평균 EPS",
-          "per": 3.2760470942619,
+          "per": 3.2688854366666753,
           "per_price_basis_note": "현재가 $680.0300(2026-12-31) / 해당 기간 EPS"
         },
         "ntm": {
-          "eps": 189.4358445753425,
+          "eps": 189.58909583561643,
           "period_end": null,
           "period_label": "NTM(향후 365일 일수보간)",
           "window_start": "2027-01-01",
           "window_end": "2028-01-01",
           "eps_basis_note": "0y 2027-08-31(가중66%) / +1y 2028-08-31(가중34%) 일수 가중 선형보간(ntm_method=annual_day_weighted_approximation, 계절성 미반영 근사, blend_ntm_eps_from_annual_estimates와 완전히 동일한 계산).",
-          "per": 3.5897642857469525,
+          "per": 3.5868625582058593,
           "per_price_basis_note": "현재가 $680.0300(2026-12-31) / 해당 기간 EPS"
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5055,7 +5055,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5068,7 +5068,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 9.65313,
@@ -5098,7 +5098,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5116,7 +5116,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5129,7 +5129,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 8.20201,
@@ -5159,7 +5159,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5177,7 +5177,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5190,7 +5190,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 1.70671,
@@ -5214,7 +5214,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5232,7 +5232,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5245,7 +5245,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 9.66568,
@@ -5275,7 +5275,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5293,7 +5293,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5306,7 +5306,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 1.72755,
@@ -5317,11 +5317,11 @@ const INDEPENDENT_VALUATION_DATA = {
           "per_price_basis_note": "현재가 $389.9900(2026-12-31) / 해당 기간 EPS"
         },
         "fy_next": {
-          "eps": 2.16031,
+          "eps": 2.15414,
           "period_end": "2027-12-31",
           "period_label": "FY1(익년 회계연도)",
           "eps_basis_note": "회계연도 +1y 컨센서스 평균 EPS",
-          "per": 180.5250127224218,
+          "per": 181.04208186764788,
           "per_price_basis_note": "현재가 $389.9900(2026-12-31) / 해당 기간 EPS"
         },
         "ntm": {
@@ -5330,7 +5330,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
@@ -5348,7 +5348,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK_WITHHELD",
       "lastCheckNote": "가격 자료상태 문제: 통화 불일치: financial_currency='TWD', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": false,
       "reason": "가격 자료상태 문제: 통화 불일치: financial_currency='TWD', quote_currency='USD' (둘 다 'USD'이어야 함, 환전 미적용)",
       "diagnosticKind": null,
@@ -5364,7 +5364,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "estimatesFetchedAt": null,
       "multiples": null,
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "missing",
@@ -5384,7 +5384,7 @@ const INDEPENDENT_VALUATION_DATA = {
     "priceMultipleDiagnosticOnly": {
       "lastCheckStatus": "OK",
       "lastCheckNote": null,
-      "lastCheckCheckedAt": "2027-01-01T13:21:00.417699+09:00",
+      "lastCheckCheckedAt": "2027-01-01T13:54:05.153296+09:00",
       "ok": true,
       "reason": null,
       "diagnosticKind": "price_multiple_only_no_peer",
@@ -5397,7 +5397,7 @@ const INDEPENDENT_VALUATION_DATA = {
       "pricePossibleMissingSessionCalendarSource": "no_candidates",
       "financialCurrency": "USD",
       "quoteCurrency": "USD",
-      "estimatesFetchedAt": "2026-12-31",
+      "estimatesFetchedAt": "2027-01-01",
       "multiples": {
         "fy_current": {
           "eps": 7.19072,
@@ -5421,7 +5421,7 @@ const INDEPENDENT_VALUATION_DATA = {
         }
       },
       "asOfDate": "2027-01-01",
-      "generatedAt": "2027-01-01T13:21:00.417699+09:00",
+      "generatedAt": "2027-01-01T13:54:05.153296+09:00",
       "generatedAtClass": "ok",
       "generatedAtAgeDays": 0,
       "priceDateClass": "ok",
