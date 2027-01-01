@@ -164,21 +164,21 @@ const MARKET_DATA = {
       "digits": 2
     },
     "dow": {
-      "current": 49520.78125,
+      "current": 49520.80078125,
       "prevClose": 49962.51171875,
-      "changeAbs": -441.73046875,
-      "changePct": -0.8841238231508421,
+      "changeAbs": -441.7109375,
+      "changePct": -0.884084731341147,
       "pctRank": 86.76236044657098,
       "min5y": 28725.509765625,
       "max5y": 54349.12109375,
       "high1y": 54349.12109375,
-      "drawdown1y": -8.883933625019091,
-      "ma20": 49764.021875,
-      "ma60": 50958.069986979164,
-      "chg1m": -1414.546875,
-      "chg3m": -1405.77734375,
-      "chg1mPct": -2.777142951800706,
-      "chg3mPct": -2.760401218083731,
+      "drawdown1y": -8.883897688375397,
+      "ma20": 49764.0228515625,
+      "ma60": 50958.0703125,
+      "chg1m": -1414.52734375,
+      "chg3m": -1405.7578125,
+      "chg1mPct": -2.77710460660746,
+      "chg3mPct": -2.7603628662874593,
       "lastDate": "2026-12-31",
       "bars": 1254,
       "symbol": "^DJI",
@@ -215,10 +215,10 @@ const MARKET_DATA = {
         "count": 3
       },
       "AI 전력·인프라": {
-        "ret1m": 2.847440112148125,
-        "ret3m": -10.928120262956586,
-        "ret6m": -12.653519502377852,
-        "ret1y": 27.761603646765565,
+        "ret1m": 2.800559227227706,
+        "ret3m": -10.968721842724094,
+        "ret6m": -12.6933345944788,
+        "ret1y": 27.703366154113528,
         "winRate": null,
         "count": 12
       }
@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "datetime": 1798772389,
+      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
+      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
+    },
+    {
       "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
       "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
       "source": "Reuters",
@@ -253,15 +262,6 @@ const MARKET_DATA = {
       "datetime": 1798764417,
       "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
       "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
-    },
-    {
-      "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-      "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "datetime": 1798759560,
-      "headlineKo": "트럼프 대통령이 공습 재개를 고려하고 있는 가운데 이란은 전쟁 재개 준비가 돼 있다고 밝혔습니다.",
-      "summaryKo": "이란은 트럼프가 공격 재개를 고려함에 따라 새로운 전쟁을 할 준비가 되어 있다고 말했습니다 - 최신"
     },
     {
       "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798775336.4248848,
+  "_news_last_success_at": 1798779186.0888596,
   "fgi": {
     "score": 40.7714285714286,
     "rating": "fear"
   },
-  "_fetched_at": 1798775329.0909734,
-  "_updated_label": "2027-01-01 12:49",
-  "_last_attempt_at": 1798775329.0909734,
-  "_last_success_at": 1798775329.0909734,
+  "_fetched_at": 1798779177.8686433,
+  "_updated_label": "2027-01-01 13:53",
+  "_last_attempt_at": 1798779177.8686433,
+  "_last_success_at": 1798779177.8686433,
   "_collection_status": "ok",
   "_collection_errors": []
 };
