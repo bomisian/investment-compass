@@ -246,6 +246,15 @@ const MARKET_DATA = {
       "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
     },
     {
+      "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
+      "summary": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
+      "datetime": 1798789303,
+      "headlineKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - Reuters",
+      "summaryKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - 최신"
+    },
+    {
       "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
       "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798743825,
       "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
       "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
-    },
-    {
-      "headline": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters",
-      "summary": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
-      "datetime": 1798743715,
-      "headlineKo": "우크라이나 젤렌스키, 전 사령관 잘루즈니 영국 주재 대사 해임 - 로이터",
-      "summaryKo": "우크라이나 젤렌스키, 잘루즈니 전 사령관을 영국 주재 대사에서 해임 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798798853.1862683,
+  "_news_last_success_at": 1798802656.1985228,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798798843.8281882,
-  "_updated_label": "2027-01-01 19:21",
-  "_last_attempt_at": 1798798843.8281882,
-  "_last_success_at": 1798798843.8281882,
+  "_fetched_at": 1798802647.897241,
+  "_updated_label": "2027-01-01 20:24",
+  "_last_attempt_at": 1798802647.897241,
+  "_last_success_at": 1798802647.897241,
   "_collection_status": "ok",
   "_collection_errors": []
 };
