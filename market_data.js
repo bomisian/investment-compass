@@ -318,6 +318,15 @@ const MARKET_DATA = {
       "summaryKo": "달러는 10년 만에 최고의 해를 기록했습니다."
     },
     {
+      "headline": "Palestinian US citizen detained by Israel begins hunger strike, family says - Reuters",
+      "summary": "Palestinian US citizen detained by Israel begins hunger strike, family says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaE5wdTZ0eXhrUlBrdTY0azljRVphOXJDZ1NsVk5rM05QcEhoUkZTcXN1SEptZWdxWGViVG9HaHBYdmw3M2VNTWZhZmxxNUUzTmtheTR6NDJRVkVGNk9HcDN2TksyaExUN1lvRVloQnRXSkNBUS12dVNrY1U0VWtnUUFEbFl6M05DZi03LVhXd2hRdW5FV2VPT1EwOTItZzNQNEE2YS1kNTlvN1hBb19FejdIT0pJX1NfWUF5OUxHcmh4ZFpyNzRj?oc=5",
+      "datetime": 1798746352,
+      "headlineKo": "이스라엘에 구금된 팔레스타인 미국 시민이 단식투쟁을 시작했다고 가족이 밝혔습니다.",
+      "summaryKo": "이스라엘에 구금된 팔레스타인 미국 시민이 단식투쟁을 시작했다고 가족이 밝혔습니다."
+    },
+    {
       "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "source": "CNBC",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798744848,
       "headlineKo": "트레이더들은 인플레이션 위험이 높아짐에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다 - Reuters",
       "summaryKo": "트레이더들은 인플레이션 위험이 증가함에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다."
-    },
-    {
-      "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
-      "summary": "Precious metals market report will not be published on Friday, Jan 1 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "datetime": 1798743825,
-      "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
-      "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798783371.8357875,
+  "_news_last_success_at": 1798787338.2379556,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798783364.8134885,
-  "_updated_label": "2027-01-01 15:03",
-  "_last_attempt_at": 1798783364.8134885,
-  "_last_success_at": 1798783364.8134885,
+  "_fetched_at": 1798787329.7387598,
+  "_updated_label": "2027-01-01 16:09",
+  "_last_attempt_at": 1798787329.7387598,
+  "_last_success_at": 1798787329.7387598,
   "_collection_status": "ok",
   "_collection_errors": []
 };
