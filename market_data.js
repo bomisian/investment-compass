@@ -237,6 +237,42 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
+      "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
+      "datetime": 1798811641,
+      "headlineKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국산 자동차 판매 증가 - Reuters",
+      "summaryKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국 자동차 판매 증가 - 최신"
+    },
+    {
+      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "datetime": 1798806173,
+      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
+      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
+    },
+    {
+      "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
+      "summary": "Pope Leo urges Mozambique to protect Christians after deadly attacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
+      "datetime": 1798804904,
+      "headlineKo": "교황 레오, 치명적인 공격 이후 모잠비크에 기독교인들을 보호할 것을 촉구 - 로이터 통신",
+      "summaryKo": "교황 레오, 치명적인 공격 이후 모잠비크에 기독교인들을 보호할 것을 촉구 - 최신"
+    },
+    {
+      "headline": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
+      "summary": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+      "datetime": 1798803453,
+      "headlineKo": "인도의 마루티 스즈키(Maruti Suzuki)는 공급업체 화재 사고로 딜러 재고가 단 하루 만에 끝났다고 말했습니다 - Reuters",
+      "summaryKo": "인도의 마루티 스즈키(Maruti Suzuki)는 공급업체에서 화재가 발생한 가운데 딜러 재고가 단 하루 만에 끝났다고 밝혔습니다."
+    },
+    {
       "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
       "summary": "Indian shares end the week little changed; oil, Fed dent risk appetite Reuters",
       "source": "Reuters",
@@ -253,15 +289,6 @@ const MARKET_DATA = {
       "datetime": 1798797923,
       "headlineKo": "루피는 2027년 방어세로 시작하고 유가 하락 및 달러 우려로 하락 - Reuters",
       "summaryKo": "루피는 방어적인 상태로 2027년을 시작하고 유가 하락 및 달러 우려 Reuters"
-    },
-    {
-      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-      "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-      "datetime": 1798792951,
-      "headlineKo": "미국 정보기관은 쿠바가 트럼프가 언급한 미사일을 개발하고 있다는 사실을 발견하지 못했다고 소식통은 전했습니다.",
-      "summaryKo": "로이터통신은 미 정보당국이 트럼프 대통령이 언급한 쿠바가 미사일을 개발하고 있다는 사실을 발견하지 못했다고 전했다."
     },
     {
       "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
@@ -291,6 +318,24 @@ const MARKET_DATA = {
       "summaryKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 Reuters"
     },
     {
+      "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+      "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+      "datetime": 1798764417,
+      "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
+      "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
+    },
+    {
+      "headline": "Mary Bell, notorious British child killer, has died, BBC reports - Reuters",
+      "summary": "Mary Bell, notorious British child killer, has died, BBC reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRmWEhGc1ZiQnUtUkpZbmRjVl9Cd2s3MnNUZnBiY1dLM0hTVmVqY2ZlTmxISDBtSkVtQm5IcVl0a2xYcU5Kd24yckJKSjY3SHRrWHBYTk9sMHU2MWQzSFkwRGgtak9xejd2bENRNFAySDdLLTgzTjYySzRzYTE0R0NxOE0yamdBT25GUV94NGtLUGhIRENySkVyZVBPOHFUWVlMRlI0N3p0UQ?oc=5",
+      "datetime": 1798755660,
+      "headlineKo": "영국의 악명 높은 아동 살인범 메리 벨이 사망했다고 BBC가 보도했습니다.",
+      "summaryKo": "영국의 악명 높은 아동 살인범 메리 벨이 사망했다고 BBC가 로이터 통신을 통해 보도했습니다."
+    },
+    {
       "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
       "summary": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports Reuters",
       "source": "Reuters",
@@ -298,63 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798754740,
       "headlineKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다.",
       "summaryKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다."
-    },
-    {
-      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "datetime": 1798751893,
-      "headlineKo": "FAA, AI 기업 에어 스페이스 인텔리전스(Air Space Intelligence) 지분 인수 계약 체결",
-      "summaryKo": "FAA는 항공 여행을 개선하고 현재 인프라를 현대화하기 위해 항공 AI 회사와 계약을 체결했다고 목요일 발표했습니다."
-    },
-    {
-      "headline": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
-      "summary": "Oil top gainer among commodities in 2026, precious metals take a beating Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-      "datetime": 1798748477,
-      "headlineKo": "2026년 원자재 중 석유가 가장 많이 상승하고 귀금속이 압도당함 - Reuters",
-      "summaryKo": "2026년 원자재 중 석유가 가장 많이 상승하고 귀금속이 압도당했습니다."
-    },
-    {
-      "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-      "summary": "Oil surges 7% as Trump weighs resuming Iran strikes Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "datetime": 1798747395,
-      "headlineKo": "트럼프, 이란 공격 재개 검토에 유가 7% 급등 - 로이터",
-      "summaryKo": "트럼프, 이란 공습 재개 검토에 유가 7% 급등 - 로이터"
-    },
-    {
-      "headline": "Dollar posts best year in a decade - Reuters",
-      "summary": "Dollar posts best year in a decade Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
-      "datetime": 1798746761,
-      "headlineKo": "달러, 10년 만에 최고의 해 기록 - Reuters",
-      "summaryKo": "달러는 10년 만에 최고의 해를 기록했습니다."
-    },
-    {
-      "headline": "Palestinian US citizen detained by Israel begins hunger strike, family says - Reuters",
-      "summary": "Palestinian US citizen detained by Israel begins hunger strike, family says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaE5wdTZ0eXhrUlBrdTY0azljRVphOXJDZ1NsVk5rM05QcEhoUkZTcXN1SEptZWdxWGViVG9HaHBYdmw3M2VNTWZhZmxxNUUzTmtheTR6NDJRVkVGNk9HcDN2TksyaExUN1lvRVloQnRXSkNBUS12dVNrY1U0VWtnUUFEbFl6M05DZi03LVhXd2hRdW5FV2VPT1EwOTItZzNQNEE2YS1kNTlvN1hBb19FejdIT0pJX1NfWUF5OUxHcmh4ZFpyNzRj?oc=5",
-      "datetime": 1798746352,
-      "headlineKo": "이스라엘에 구금된 팔레스타인 미국 시민이 단식투쟁을 시작했다고 가족이 밝혔습니다.",
-      "summaryKo": "이스라엘에 구금된 팔레스타인 미국 시민이 단식투쟁을 시작했다고 가족이 밝혔습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798810714.9813395,
+  "_news_last_success_at": 1798814522.31273,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798810703.8849812,
-  "_updated_label": "2027-01-01 22:39",
-  "_last_attempt_at": 1798810703.8849812,
-  "_last_success_at": 1798810703.8849812,
+  "_fetched_at": 1798814495.3530817,
+  "_updated_label": "2027-01-01 23:42",
+  "_last_attempt_at": 1798814495.3530817,
+  "_last_success_at": 1798814495.3530817,
   "_collection_status": "ok",
   "_collection_errors": []
 };
