@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "datetime": 1798769427,
+      "headlineKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 맞이합니다 - Reuters",
+      "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
+    },
+    {
       "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
       "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
       "source": "Reuters",
@@ -244,15 +253,6 @@ const MARKET_DATA = {
       "datetime": 1798764417,
       "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
       "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
-    },
-    {
-      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
-      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-      "datetime": 1798759844,
-      "headlineKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 맞이합니다 - Reuters",
-      "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
     },
     {
       "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798771540.1811173,
+  "_news_last_success_at": 1798775336.4248848,
   "fgi": {
     "score": 40.7714285714286,
     "rating": "fear"
   },
-  "_fetched_at": 1798771531.568798,
-  "_updated_label": "2027-01-01 11:46",
-  "_last_attempt_at": 1798771531.568798,
-  "_last_success_at": 1798771531.568798,
+  "_fetched_at": 1798775329.0909734,
+  "_updated_label": "2027-01-01 12:49",
+  "_last_attempt_at": 1798775329.0909734,
+  "_last_success_at": 1798775329.0909734,
   "_collection_status": "ok",
   "_collection_errors": []
 };
