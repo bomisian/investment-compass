@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 내부자 거래 정밀 분석
 const INSIDER_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798828871.2410047,
+  "generatedAt": 1798830967.1975777,
   "records": {
     "QQQ": {
       "ticker": "QQQ",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -23,7 +23,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "SPY": {
       "ticker": "SPY",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -41,7 +41,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 6,
       "exerciseCount": 0,
@@ -146,7 +146,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -209,7 +209,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 54,
       "exerciseCount": 0,
@@ -654,11 +654,11 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
-      "saleCount": 79,
+      "saleCount": 84,
       "exerciseCount": 0,
-      "totalSaleValue": 38179254.07,
+      "totalSaleValue": 39243232.89,
       "peopleCount": 6,
       "repeatedSellers": [
         "Olivan Javier",
@@ -667,6 +667,76 @@ const INSIDER_ANALYSIS_DATA = {
       ],
       "simultaneous": true,
       "transactions": [
+        {
+          "name": "Olivan Javier",
+          "share": 408,
+          "transactionPrice": 725.77,
+          "transactionDate": "2026-12-28",
+          "filingDate": "2026-12-30",
+          "code": "S",
+          "filingId": "0000950103-26-020033",
+          "estimatedValue": 296114.16,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "Olivan Javier",
+          "share": 82,
+          "transactionPrice": 725.77,
+          "transactionDate": "2026-12-28",
+          "filingDate": "2026-12-30",
+          "code": "S",
+          "filingId": "0000950103-26-020033",
+          "estimatedValue": 59513.14,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "Olivan Javier",
+          "share": 57,
+          "transactionPrice": 725.77,
+          "transactionDate": "2026-12-28",
+          "filingDate": "2026-12-30",
+          "code": "S",
+          "filingId": "0000950103-26-020033",
+          "estimatedValue": 41368.89,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "Olivan Javier",
+          "share": 82,
+          "transactionPrice": 725.77,
+          "transactionDate": "2026-12-28",
+          "filingDate": "2026-12-30",
+          "code": "S",
+          "filingId": "0000950103-26-020033",
+          "estimatedValue": 59513.14,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
+        {
+          "name": "Olivan Javier",
+          "share": 837,
+          "transactionPrice": 725.77,
+          "transactionDate": "2026-12-28",
+          "filingDate": "2026-12-30",
+          "code": "S",
+          "filingId": "0000950103-26-020033",
+          "estimatedValue": 607469.49,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "Olivan Javier",
           "share": 408,
@@ -1016,76 +1086,6 @@ const INSIDER_ANALYSIS_DATA = {
           "title": "직책 데이터 없음",
           "ownershipRatio": null,
           "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "LI SUSAN J",
-          "share": 80,
-          "transactionPrice": 625.96,
-          "transactionDate": "2026-11-17",
-          "filingDate": "2026-11-19",
-          "code": "S",
-          "filingId": "0000950103-26-017904",
-          "estimatedValue": 50076.8,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "LI SUSAN J",
-          "share": 280,
-          "transactionPrice": 625.2964,
-          "transactionDate": "2026-11-17",
-          "filingDate": "2026-11-19",
-          "code": "S",
-          "filingId": "0000950103-26-017904",
-          "estimatedValue": 175082.99,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "LI SUSAN J",
-          "share": 610,
-          "transactionPrice": 624.1334,
-          "transactionDate": "2026-11-17",
-          "filingDate": "2026-11-19",
-          "code": "S",
-          "filingId": "0000950103-26-017904",
-          "estimatedValue": 380721.37,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "LI SUSAN J",
-          "share": 1229,
-          "transactionPrice": 623.1286,
-          "transactionDate": "2026-11-17",
-          "filingDate": "2026-11-19",
-          "code": "S",
-          "filingId": "0000950103-26-017904",
-          "estimatedValue": 765825.05,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
-        },
-        {
-          "name": "LI SUSAN J",
-          "share": 3269,
-          "transactionPrice": 622.1192,
-          "transactionDate": "2026-11-17",
-          "filingDate": "2026-11-19",
-          "code": "S",
-          "filingId": "0000950103-26-017904",
-          "estimatedValue": 2033707.66,
-          "transactionKind": "실제 매도",
-          "title": "직책 데이터 없음",
-          "ownershipRatio": null,
-          "nearEarnings": "실적일 연결 데이터 확인 필요"
         }
       ],
       "interpretation": "내부자 매도만으로 기업 전망 악화라고 판단할 수는 없습니다. 다만 주가가 크게 상승했고 여러 임원의 매도가 반복된다면 차익실현 가능성을 보여주는 보조 리스크로 해석할 수 있습니다.",
@@ -1097,11 +1097,11 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
-      "saleCount": 27,
+      "saleCount": 28,
       "exerciseCount": 0,
-      "totalSaleValue": 81436467.22,
+      "totalSaleValue": 82290182.42,
       "peopleCount": 5,
       "repeatedSellers": [
         "Newstead Jennifer",
@@ -1112,6 +1112,20 @@ const INSIDER_ANALYSIS_DATA = {
       ],
       "simultaneous": true,
       "transactions": [
+        {
+          "name": "Newstead Jennifer",
+          "share": 2480,
+          "transactionPrice": 344.24,
+          "transactionDate": "2026-12-29",
+          "filingDate": "2026-12-30",
+          "code": "S",
+          "filingId": "0001140361-26-049908",
+          "estimatedValue": 853715.2,
+          "transactionKind": "실제 매도",
+          "title": "직책 데이터 없음",
+          "ownershipRatio": null,
+          "nearEarnings": "실적일 연결 데이터 확인 필요"
+        },
         {
           "name": "Newstead Jennifer",
           "share": 2480,
@@ -1500,7 +1514,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -1563,7 +1577,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -1581,7 +1595,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 8,
       "exerciseCount": 0,
@@ -1715,7 +1729,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
@@ -2161,7 +2175,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 19,
       "exerciseCount": 0,
@@ -2449,7 +2463,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 52,
       "exerciseCount": 0,
@@ -2891,7 +2905,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 38,
       "exerciseCount": 0,
@@ -3333,7 +3347,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 34,
       "exerciseCount": 0,
@@ -3777,7 +3791,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 2,
       "exerciseCount": 0,
@@ -3824,7 +3838,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 8,
       "exerciseCount": 0,
@@ -3958,7 +3972,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -3991,7 +4005,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4430,7 +4444,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4448,7 +4462,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -4466,7 +4480,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -4529,7 +4543,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -4592,7 +4606,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 34,
       "exerciseCount": 0,
@@ -5035,7 +5049,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 11,
       "exerciseCount": 0,
@@ -5210,7 +5224,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 23,
       "exerciseCount": 0,
@@ -5555,7 +5569,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
@@ -6002,7 +6016,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -6443,7 +6457,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 10,
       "exerciseCount": 0,
@@ -6604,7 +6618,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6665,7 +6679,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6683,7 +6697,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 3,
       "exerciseCount": 0,
@@ -6744,7 +6758,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6833,7 +6847,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -6851,7 +6865,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 1,
       "exerciseCount": 0,
@@ -6884,7 +6898,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 10,
       "exerciseCount": 0,
@@ -7045,7 +7059,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7063,7 +7077,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 100,
       "exerciseCount": 0,
@@ -7507,7 +7521,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "특이 신호 없음",
       "saleCount": 0,
       "exerciseCount": 0,
@@ -7525,7 +7539,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "관찰",
       "saleCount": 4,
       "exerciseCount": 0,
@@ -7602,7 +7616,7 @@ const INSIDER_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1798828871.2410047,
+      "updatedAt": 1798830967.1975777,
       "level": "주의",
       "saleCount": 9,
       "exerciseCount": 0,

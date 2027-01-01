@@ -4,8 +4,8 @@
 const INSIDER_DATA = {
   "QQQ": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "SPY": {
     "transactions": [],
@@ -69,8 +69,8 @@ const INSIDER_DATA = {
         "filingId": "0000789019-26-000226"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "GOOGL": {
     "transactions": [
@@ -102,8 +102,8 @@ const INSIDER_DATA = {
         "filingId": "0001193125-26-442116"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "AMZN": {
     "transactions": [
@@ -594,11 +594,56 @@ const INSIDER_DATA = {
         "filingId": "0001936006-26-000028"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "META": {
     "transactions": [
+      {
+        "name": "Olivan Javier",
+        "share": 408,
+        "transactionPrice": 725.77,
+        "transactionDate": "2026-12-28",
+        "filingDate": "2026-12-30",
+        "code": "S",
+        "filingId": "0000950103-26-020033"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 725.77,
+        "transactionDate": "2026-12-28",
+        "filingDate": "2026-12-30",
+        "code": "S",
+        "filingId": "0000950103-26-020033"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 57,
+        "transactionPrice": 725.77,
+        "transactionDate": "2026-12-28",
+        "filingDate": "2026-12-30",
+        "code": "S",
+        "filingId": "0000950103-26-020033"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 82,
+        "transactionPrice": 725.77,
+        "transactionDate": "2026-12-28",
+        "filingDate": "2026-12-30",
+        "code": "S",
+        "filingId": "0000950103-26-020033"
+      },
+      {
+        "name": "Olivan Javier",
+        "share": 837,
+        "transactionPrice": 725.77,
+        "transactionDate": "2026-12-28",
+        "filingDate": "2026-12-30",
+        "code": "S",
+        "filingId": "0000950103-26-020033"
+      },
       {
         "name": "Olivan Javier",
         "share": 408,
@@ -1311,11 +1356,20 @@ const INSIDER_DATA = {
         "filingId": "0000950103-26-015324"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "AAPL": {
     "transactions": [
+      {
+        "name": "Newstead Jennifer",
+        "share": 2480,
+        "transactionPrice": 344.24,
+        "transactionDate": "2026-12-29",
+        "filingDate": "2026-12-30",
+        "code": "S",
+        "filingId": "0001140361-26-049908"
+      },
       {
         "name": "Newstead Jennifer",
         "share": 2480,
@@ -1560,8 +1614,8 @@ const INSIDER_DATA = {
         "filingId": "0001140361-26-039158"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "TSLA": {
     "transactions": [
@@ -1593,13 +1647,13 @@ const INSIDER_DATA = {
         "filingId": "0001104659-26-135696"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "ORCL": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "CRM": {
     "transactions": [
@@ -1676,8 +1730,8 @@ const INSIDER_DATA = {
         "filingId": "0001108524-26-000264"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "PLTR": {
     "transactions": [
@@ -2582,8 +2636,8 @@ const INSIDER_DATA = {
         "filingId": "0001705189-26-000019"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01",
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02",
     "_truncated": true,
     "_rows_total": 149
   },
@@ -2761,8 +2815,8 @@ const INSIDER_DATA = {
         "filingId": "0001696841-26-000016"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "AMD": {
     "transactions": [
@@ -3235,8 +3289,8 @@ const INSIDER_DATA = {
         "filingId": "0000002488-26-000184"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "AVGO": {
     "transactions": [
@@ -3583,8 +3637,8 @@ const INSIDER_DATA = {
         "filingId": "0001104659-26-137882"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "QCOM": {
     "transactions": [
@@ -3895,8 +3949,8 @@ const INSIDER_DATA = {
         "filingId": "0000804328-26-000103"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "ARM": {
     "transactions": [
@@ -3919,8 +3973,8 @@ const INSIDER_DATA = {
         "filingId": "0001973239-26-000144"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "MRVL": {
     "transactions": [
@@ -3997,8 +4051,8 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-065570"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "INTC": {
     "transactions": [
@@ -4012,8 +4066,8 @@ const INSIDER_DATA = {
         "filingId": "0000050863-26-000195"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "TSM": {
     "transactions": [
@@ -4918,8 +4972,8 @@ const INSIDER_DATA = {
         "filingId": "0001046179-26-000673"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01",
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02",
     "_truncated": true,
     "_rows_total": 101
   },
@@ -4930,8 +4984,8 @@ const INSIDER_DATA = {
   },
   "AMAT": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "LRCX": {
     "transactions": [
@@ -4963,8 +5017,8 @@ const INSIDER_DATA = {
         "filingId": "0001343600-26-000015"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "KLAC": {
     "transactions": [
@@ -4996,8 +5050,8 @@ const INSIDER_DATA = {
         "filingId": "0001193125-26-458307"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "MU": {
     "transactions": [
@@ -5308,8 +5362,8 @@ const INSIDER_DATA = {
         "filingId": "0001593199-26-000004"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "SNDK": {
     "transactions": [
@@ -5413,8 +5467,8 @@ const INSIDER_DATA = {
         "filingId": "0001242648-26-000049"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "WDC": {
     "transactions": [
@@ -5626,8 +5680,8 @@ const INSIDER_DATA = {
         "filingId": "0001266824-26-000217"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "ANET": {
     "transactions": [
@@ -6532,8 +6586,8 @@ const INSIDER_DATA = {
         "filingId": "0001596532-26-000299"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01",
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02",
     "_truncated": true,
     "_rows_total": 233
   },
@@ -6900,8 +6954,8 @@ const INSIDER_DATA = {
         "filingId": "0000899140-26-001276"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "LITE": {
     "transactions": [
@@ -6996,8 +7050,8 @@ const INSIDER_DATA = {
         "filingId": "0001489550-26-000016"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "GEV": {
     "transactions": [
@@ -7029,13 +7083,13 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-079346"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "CEG": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "VST": {
     "transactions": [
@@ -7067,8 +7121,8 @@ const INSIDER_DATA = {
         "filingId": "0001728553-26-000008"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "ETN": {
     "transactions": [
@@ -7118,13 +7172,13 @@ const INSIDER_DATA = {
         "filingId": "0001104659-26-129065"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "PWR": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "HUBB": {
     "transactions": [
@@ -7138,8 +7192,8 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-079332"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "VRT": {
     "transactions": [
@@ -7234,13 +7288,13 @@ const INSIDER_DATA = {
         "filingId": "0001628280-26-077115"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "MOD": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "STX": {
     "transactions": [
@@ -8145,15 +8199,15 @@ const INSIDER_DATA = {
         "filingId": "0001137789-26-000316"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01",
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02",
     "_truncated": true,
     "_rows_total": 111
   },
   "EME": {
     "transactions": [],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "FIX": {
     "transactions": [
@@ -8194,8 +8248,8 @@ const INSIDER_DATA = {
         "filingId": "0002141345-26-000006"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   },
   "BE": {
     "transactions": [
@@ -8281,7 +8335,7 @@ const INSIDER_DATA = {
         "filingId": "0001193125-26-445581"
       }
     ],
-    "_fetched_at": 1798758436.0418742,
-    "_updated_label": "2027-01-01"
+    "_fetched_at": 1798830914.79065,
+    "_updated_label": "2027-01-02"
   }
 };

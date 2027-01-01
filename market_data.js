@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+      "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "datetime": 1798824260,
+      "headlineKo": "미국 정보당국은 쿠바와 니카라과가 드론 시스템을 중국에 의존하고 있다고 밝혔습니다.",
+      "summaryKo": "쿠바, 니카라과, 드론 시스템 중국 의존"
+    },
+    {
+      "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+      "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+      "datetime": 1798819687,
+      "headlineKo": "사우디아라비아, 경제 압박에 따라 2027년 670억 달러 차입 계획 승인 - Reuters",
+      "summaryKo": "사우디아라비아, 경제 압박에 따라 2027년 670억 달러 차입 계획 승인 - 최신"
+    },
+    {
       "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
       "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798789303,
       "headlineKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - Reuters",
       "summaryKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - 최신"
-    },
-    {
-      "headline": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
-      "summary": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
-      "datetime": 1798772702,
-      "headlineKo": "트럼프 발언에 대만 총통 \"대만은 대만, 중국은 중국\" - 로이터",
-      "summaryKo": "트럼프 발언에 대만 총통 \"대만은 대만, 중국은 중국\""
-    },
-    {
-      "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
-      "summary": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-      "datetime": 1798769760,
-      "headlineKo": "트럼프, 공산당을 불법화한 냉전 시대 법을 활용해 연방 조사 촉구 - 로이터 통신",
-      "summaryKo": "트럼프, 공산당을 불법화한 냉전 시대 법을 활용해 연방 조사 촉구 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798826469.8266551,
+  "_news_last_success_at": 1798830976.6593332,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798826459.8616586,
-  "_updated_label": "2027-01-02 03:01",
-  "_last_attempt_at": 1798826459.8616586,
-  "_last_success_at": 1798826459.8616586,
+  "_fetched_at": 1798830967.326967,
+  "_updated_label": "2027-01-02 04:16",
+  "_last_attempt_at": 1798830967.326967,
+  "_last_success_at": 1798830967.326967,
   "_collection_status": "ok",
   "_collection_errors": []
 };

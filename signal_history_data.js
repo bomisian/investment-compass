@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798828871.1216397,
+  "generatedAt": 1798830914.661908,
   "records": {
     "AAPL": [
       {
@@ -45139,6 +45139,23 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "NVDA": [
       {
+        "changedAt": 1798830914.661908,
+        "dataAsOf": 1798825543,
+        "changes": [
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 3.33,
+            "after": 4.02
+          }
+        ],
+        "cause": "AI 컴퓨팅 수요 확대 가능성",
+        "newsHeadline": "Apple이 20억 대의 기기에 대한 통행료를 징수하는 동안 모두가 화려한 AI를 쫓고 있습니다. 저는 여전히 구매 중입니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=39b1ebebfea240c6d1a14edfeaca811f10d914accae516d1b6ef827efc165892",
+        "eventId": "2c2c0ae879f873e7995d",
+        "fingerprint": "{\"changes\": [{\"after\": 4.02, \"before\": 3.33, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"2c2c0ae879f873e7995d\"}"
+      },
+      {
         "changedAt": 1798828871.1216397,
         "dataAsOf": 1798825543,
         "changes": [
@@ -46488,29 +46505,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=d0a3d5b201929a955acecf8b5dfccd2c04f0d7970e7b702884ef023cadca1785",
         "eventId": "2067cd0190f93957b0e5",
         "fingerprint": "{\"changes\": [{\"after\": 2.8, \"before\": 2.28, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"2067cd0190f93957b0e5\"}"
-      },
-      {
-        "changedAt": 1797954488.8490665,
-        "dataAsOf": 1797945300,
-        "changes": [
-          {
-            "key": "valuationBurden",
-            "label": "밸류에이션 부담",
-            "before": -1.05,
-            "after": -2.45
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": 5,
-            "after": 2.28
-          }
-        ],
-        "cause": "AI 컴퓨팅 수요 확대 가능성",
-        "newsHeadline": "Customer Paradigm은 DesignRush 기능에 대한 AWS의 10억 달러 AI 투자에 대한 통찰력을 공유합니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=e9b78fecaef81cfaf12d07f3a1903f4afb924f0c979dd4f2de6f5d58f5fc6efb",
-        "eventId": "3905fe940822fabe53bd",
-        "fingerprint": "{\"changes\": [{\"after\": -2.45, \"before\": -1.05, \"key\": \"valuationBurden\", \"label\": \"밸류에이션 부담\"}, {\"after\": 2.28, \"before\": 5, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"3905fe940822fabe53bd\"}"
       }
     ],
     "ORCL": [
