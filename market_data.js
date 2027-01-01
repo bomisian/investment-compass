@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "datetime": 1798837113,
+      "headlineKo": "트럼프가 대규모 군사 공격을 고려함에 따라 영국은이란에서 대사관 직원을 철수합니다",
+      "summaryKo": "도널드 트럼프 미국 대통령이 금요일 국가안보팀과 만나 이란에 대해 논의할 예정이라고 미국 관리가 악시오스에 말했습니다."
+    },
+    {
       "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
       "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
       "source": "Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798797923,
       "headlineKo": "루피는 2027년 방어세로 시작하고 유가 하락 및 달러 우려로 하락 - Reuters",
       "summaryKo": "루피는 방어적인 상태로 2027년을 시작하고 유가 하락 및 달러 우려 Reuters"
-    },
-    {
-      "headline": "China vows countermeasures over US law banning Chinese cars - Reuters",
-      "summary": "China vows countermeasures over US law banning Chinese cars Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
-      "datetime": 1798792818,
-      "headlineKo": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐 - 로이터 통신",
-      "summaryKo": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐 - 로이터"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798835025.8701293,
+  "_news_last_success_at": 1798838947.0723639,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798835017.5565379,
-  "_updated_label": "2027-01-02 05:24",
-  "_last_attempt_at": 1798835017.5565379,
-  "_last_success_at": 1798835017.5565379,
+  "_fetched_at": 1798838938.8581998,
+  "_updated_label": "2027-01-02 06:29",
+  "_last_attempt_at": 1798838938.8581998,
+  "_last_success_at": 1798838938.8581998,
   "_collection_status": "ok",
   "_collection_errors": []
 };
