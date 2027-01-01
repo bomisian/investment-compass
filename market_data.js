@@ -336,25 +336,25 @@ const MARKET_DATA = {
       "summaryKo": "트레이더들은 인플레이션 위험이 증가함에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다."
     },
     {
-      "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
-      "summary": "Precious metals market report will not be published on Friday, Jan 1 Reuters",
+      "headline": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters",
+      "summary": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "datetime": 1798743825,
-      "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
-      "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
+      "datetime": 1798743715,
+      "headlineKo": "우크라이나 젤렌스키, 전 사령관 잘루즈니 영국 주재 대사 해임 - 로이터",
+      "summaryKo": "우크라이나 젤렌스키, 잘루즈니 전 사령관을 영국 주재 대사에서 해임 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798802656.1985228,
+  "_news_last_success_at": 1798806842.029757,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798802647.897241,
-  "_updated_label": "2027-01-01 20:24",
-  "_last_attempt_at": 1798802647.897241,
-  "_last_success_at": 1798802647.897241,
+  "_fetched_at": 1798806833.4970088,
+  "_updated_label": "2027-01-01 21:34",
+  "_last_attempt_at": 1798806833.4970088,
+  "_last_success_at": 1798806833.4970088,
   "_collection_status": "ok",
   "_collection_errors": []
 };

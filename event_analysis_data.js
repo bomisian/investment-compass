@@ -1,15 +1,15 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798804586.0301466,
+  "generatedAt": 1798806833.2364695,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1798804586.0301466,
-      "dataAsOf": 1798738963,
-      "signal": "중립·확인 대기",
-      "netScore": -1.89,
-      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
+      "updatedAt": 1798806833.2364695,
+      "dataAsOf": 1798783915,
+      "signal": "주의 강화",
+      "netScore": -3.77,
+      "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
@@ -18,8 +18,8 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": 1.05,
-          "level": "우호적"
+          "score": 0.53,
+          "level": "중립"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
@@ -38,13 +38,13 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -2.62,
+          "score": -3.67,
           "level": "주의"
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -0.7,
-          "level": "중립"
+          "score": -1.22,
+          "level": "주의"
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
@@ -53,6 +53,20 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "95448ee206bed8695413",
+          "headline": "Microsoft: 2027년 나의 최고 선택",
+          "eventLabel": "규제·소송·수출 제한",
+          "publishedAt": 1798783915,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=637bc59e0800fe1f2d0034cbbc885f3cb3b07ffd173dfac7fffbb63de841d99d",
+          "factorChanges": {
+            "businessRisk": -2,
+            "growth": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
+        },
         {
           "eventId": "4d6e757bb0071449ac5f",
           "headline": "마이크로소프트의 AI 책임자는 “우리가 보고 있는 것에 크게 충격을 받았습니다.” 이는 Microsoft의 AI 지출에 규제 위험을 추가합니다.",
@@ -151,12 +165,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 7,
+      "unverifiedEvidenceCount": 8,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798724744,
       "signal": "주의 강화",
       "netScore": -9.3,
@@ -320,11 +334,11 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798738202,
-      "signal": "중립·확인 대기",
-      "netScore": 0.55,
-      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
+      "signal": "우호적 변화",
+      "netScore": 3.56,
+      "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
@@ -333,12 +347,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": 3.32,
+          "score": 3.67,
           "level": "우호적"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -2.45,
+          "score": -1.4,
           "level": "주의"
         },
         "customerConcentration": {
@@ -353,13 +367,13 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -1.4,
-          "level": "주의"
+          "score": -0.87,
+          "level": "중립"
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -0.35,
-          "level": "중립"
+          "score": 1.05,
+          "level": "우호적"
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
@@ -380,6 +394,19 @@ const EVENT_ANALYSIS_DATA = {
             "valuationBurden": -1,
             "businessRisk": -1,
             "shortTermMomentum": -1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
+        {
+          "eventId": "abb925c39f138728ede3",
+          "headline": "Amazon.com(AMZN)의 데이터 센터 ROI 신뢰도가 자본 지출 우려를 상쇄합니다.",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798735344,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=4efff4be6f9a8a970e5f8f896e4df0ddac1e2ddbd75b6d05ddfb70778e362f50",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
         },
@@ -490,20 +517,6 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "1765b4cdc92af737ecf8",
-          "headline": "아마존이 원자력을 구매하는 동안 이 소규모 원자력 주식은 우라늄 자산을 구매하고 있습니다. 투자할 가치가 있나요?",
-          "eventLabel": "워런트·신주·희석 가능성",
-          "publishedAt": 1798559809,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=a7d69def593e80f2d4ce22ea448d10f1c27f45efbc59076afe55c5523fa9d9cb",
-          "factorChanges": {
-            "valuationBurden": -2,
-            "businessRisk": -1,
-            "shortTermMomentum": -2
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
@@ -512,7 +525,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798752027,
       "signal": "주의 강화",
       "netScore": -2.09,
@@ -634,7 +647,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798728451,
       "signal": "주의 강화",
       "netScore": -9.17,
@@ -771,7 +784,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798748768,
       "signal": "중립·확인 대기",
       "netScore": -0.14,
@@ -911,20 +924,20 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798739708,
-      "signal": "중립·확인 대기",
-      "netScore": -0.64,
-      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
+      "signal": "주의 강화",
+      "netScore": -2.04,
+      "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 1.22,
-          "level": "우호적"
+          "score": 0.87,
+          "level": "중립"
         },
         "growth": {
           "label": "성장성",
-          "score": 2.97,
+          "score": 2.27,
           "level": "우호적"
         },
         "valuationBurden": {
@@ -949,7 +962,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -1.05,
+          "score": -1.4,
           "level": "주의"
         },
         "insiderSignal": {
@@ -1057,33 +1070,19 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -2
           },
           "reason": "클라우드 수요와 자본 부담 동시 확대"
-        },
-        {
-          "eventId": "233fba2087d0c3e628ea",
-          "headline": "오라클 주식은 1986년 IPO 이후 최장 분기 손실 기록을 3일 만에 기록했습니다.",
-          "eventLabel": "장기 공급계약",
-          "publishedAt": 1798558716,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=e505638a8e9748627e27129870d7b0e12b4d1b4c856d685ca5940af988646838",
-          "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 8,
+      "unverifiedEvidenceCount": 7,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1798804586.0301466,
-      "dataAsOf": 1798555960,
-      "signal": "주의 강화",
-      "netScore": -2.31,
-      "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
+      "updatedAt": 1798806833.2364695,
+      "dataAsOf": 0,
+      "signal": "중립·확인 대기",
+      "netScore": 0.0,
+      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
@@ -1097,8 +1096,8 @@ const EVENT_ANALYSIS_DATA = {
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -1.05,
-          "level": "주의"
+          "score": 0.0,
+          "level": "중립"
         },
         "customerConcentration": {
           "label": "고객 집중도",
@@ -1112,13 +1111,13 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -0.52,
+          "score": 0.0,
           "level": "중립"
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -1.05,
-          "level": "주의"
+          "score": 0.0,
+          "level": "중립"
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
@@ -1126,29 +1125,14 @@ const EVENT_ANALYSIS_DATA = {
           "level": "중립"
         }
       },
-      "evidence": [
-        {
-          "eventId": "9d2549773ff7d04e4a17",
-          "headline": "Anthropic은 Salesforce를 구매할 예정입니까? Anthropic 시장 가치의 6%에 불과합니다.",
-          "eventLabel": "워런트·신주·희석 가능성",
-          "publishedAt": 1798555960,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=e1692bea605358c41f0b6871a9ca9b735af54d754dcdbf3b2770a6c272b11e01",
-          "factorChanges": {
-            "valuationBurden": -2,
-            "businessRisk": -1,
-            "shortTermMomentum": -2
-          },
-          "reason": "회사 실적과의 연결고리 확인"
-        }
-      ],
+      "evidence": [],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 1,
+      "unverifiedEvidenceCount": 0,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798734902,
       "signal": "중립·확인 대기",
       "netScore": -1.75,
@@ -1362,10 +1346,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1798804586.0301466,
-      "dataAsOf": 1798768621,
+      "updatedAt": 1798806833.2364695,
+      "dataAsOf": 1798798622,
       "signal": "중립·확인 대기",
-      "netScore": 1.28,
+      "netScore": 0.09,
       "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -1380,7 +1364,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -2.8,
+          "score": -3.85,
           "level": "주의"
         },
         "customerConcentration": {
@@ -1400,7 +1384,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 4.02,
+          "score": 3.67,
           "level": "우호적"
         },
         "insiderSignal": {
@@ -1410,6 +1394,32 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "d1605f29dacac31dd83b",
+          "headline": "트럼프 대통령의 포트폴리오는 브로드컴 주식을 매도하고 60% 이상 급등할 수 있는 AI 주식을 매입합니다",
+          "eventLabel": "애널리스트 목표주가 변경",
+          "publishedAt": 1798798622,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=2cd590e397ce32920a0adf585962406e8edff1789cfbc54403dca0e7453a1d6e",
+          "factorChanges": {
+            "shortTermMomentum": 1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
+        {
+          "eventId": "dc21e74ce8dd055ead3e",
+          "headline": "Nvidia 검사관은 소송에서 \"돈을 갚았습니다\"라고 주장합니다. 슈퍼마이크로는 잃을 것이 더 많다",
+          "eventLabel": "워런트·신주·희석 가능성",
+          "publishedAt": 1798794018,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=b92bbf82e6f3021c9630070c4bd35f1e8ca88eaf46517a6e163def6efda01864",
+          "factorChanges": {
+            "valuationBurden": -2,
+            "businessRisk": -1,
+            "shortTermMomentum": -2
+          },
+          "reason": "회사 실적과의 연결고리 확인"
+        },
         {
           "eventId": "0ec892dbc8d26030b6b8",
           "headline": "Quanta Services의 637억 달러 백로그 설명",
@@ -1530,54 +1540,26 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "사업·실적 연결 경로 확인 필요"
         },
         {
-          "eventId": "5489f87e827c3bc4ea4b",
-          "headline": "Jensen Huang의 Intel 베팅은 거의 150% 상승했습니다. 인텔의 8월 주식 매각에 참여한 투자자는 40% 하락했습니다. Nvidia가 더 나은 거래를 한 이유",
-          "eventLabel": "주요 고객 계약",
-          "publishedAt": 1798735151,
+          "eventId": "abb925c39f138728ede3",
+          "headline": "Amazon.com(AMZN)의 데이터 센터 ROI 신뢰도가 자본 지출 우려를 상쇄합니다.",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798735344,
           "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=fd689515e12e97fdfe8799a89953757c36292480d8f9d957b29aed40fba6a7f4",
+          "sourceUrl": "https://finnhub.io/api/news?id=4efff4be6f9a8a970e5f8f896e4df0ddac1e2ddbd75b6d05ddfb70778e362f50",
           "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
+            "growth": 1,
             "shortTermMomentum": 1
           },
-          "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "2dc26e10d248190f9f55",
-          "headline": "귀하의 '안전한' NRG 주식은 이제 Nvidia에서 하락합니다",
-          "eventLabel": "장기 공급계약",
-          "publishedAt": 1798731923,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=f0968104fc698b5c3a9e9661b9ab9b29eed1ef6e6105f86547e1fac93b50a827",
-          "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
-          "eventId": "b47243dcb6fba4023f3e",
-          "headline": "Google의 TPU 램프는 Google이 수익의 약 15~20%를 차지하는 Lumentum에게는 희소식입니다.",
-          "eventLabel": "실적 발표",
-          "publishedAt": 1798730453,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=7a769a9ba50567176146ad428ec898546ea4c5bcda51e58b52a1133256ef8e05",
-          "factorChanges": {
-            "growth": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
+          "reason": "AI 컴퓨팅 수요 확대 가능성"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 50,
+      "unverifiedEvidenceCount": 53,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798768621,
       "signal": "우호적 변화",
       "netScore": 4.23,
@@ -1718,6 +1700,19 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "AI 가속기·서버 경쟁 수요 확대 가능성"
         },
         {
+          "eventId": "abb925c39f138728ede3",
+          "headline": "Amazon.com(AMZN)의 데이터 센터 ROI 신뢰도가 자본 지출 우려를 상쇄합니다.",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798735344,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=4efff4be6f9a8a970e5f8f896e4df0ddac1e2ddbd75b6d05ddfb70778e362f50",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성"
+        },
+        {
           "eventId": "b6e1592f7677a43acaa4",
           "headline": "Broadcom은 OpenAI의 Jalapeño 칩을 위해 오라클에 최대 157억 달러를 빌려주는 데 동의한 것으로 알려졌습니다. 세레브라는 진짜 패자다",
           "eventLabel": "AI·데이터센터 투자 변화",
@@ -1770,29 +1765,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
-          "eventId": "ededba69e371db8f82f1",
-          "headline": "새로운 칩 커브와 Gemini AI 해킹으로 2026년이 마감되면서 기술 투자자들이 경계심을 갖게 됩니다.",
-          "eventLabel": "경쟁사 기술·시장 진입",
-          "publishedAt": 1798708656,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=03ca560acc04c8da9f2b9caa1913c9218d3f9002f7d9d3bdc8c2eb68a172c890",
-          "factorChanges": {
-            "competitiveRisk": -2,
-            "longTermCompetitiveness": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "AI 가속기·서버 경쟁 수요 확대 가능성"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 33,
+      "unverifiedEvidenceCount": 34,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798739708,
       "signal": "중립·확인 대기",
       "netScore": 1.19,
@@ -2013,7 +1994,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798731181,
       "signal": "중립·확인 대기",
       "netScore": -0.48,
@@ -2096,7 +2077,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798570521,
       "signal": "주의 강화",
       "netScore": -2.31,
@@ -2165,7 +2146,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798729331,
       "signal": "주의 강화",
       "netScore": -4.96,
@@ -2275,10 +2256,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798749842,
       "signal": "주의 강화",
-      "netScore": -3.09,
+      "netScore": -2.74,
       "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -2313,7 +2294,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -2.1,
+          "score": -1.75,
           "level": "주의"
         },
         "insiderSignal": {
@@ -2393,18 +2374,6 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "회사 실적과의 연결고리 확인"
         },
         {
-          "eventId": "06eac30b40360f2bdd73",
-          "headline": "월스트리트 랩: 분석가들은 SPCX, SHOP 및 ANT를 뒤로 물러남 – GEV, PANW, PEP Draw 다운그레이드",
-          "eventLabel": "애널리스트 목표주가 변경",
-          "publishedAt": 1798704128,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=29f019ff13bed8ccc0bbc91168e46da94418c3d442551dd07face3a7c6bd9e7c",
-          "factorChanges": {
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
           "eventId": "b7b69c0f62b91e993528",
           "headline": "Nvidia 대 SpaceX: 지금 1,000달러로 구매할 수 있는 더 나은 인공 지능(AI) 주식은 다음과 같습니다.",
           "eventLabel": "규제·소송·수출 제한",
@@ -2481,15 +2450,27 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "회사 실적과의 연결고리 확인"
+        },
+        {
+          "eventId": "1d8d8f6d798e041414c6",
+          "headline": "예측: 이 인공지능(AI) 메모리 주식은 2027년에 마이크론을 이길 것입니다",
+          "eventLabel": "애널리스트 목표주가 변경",
+          "publishedAt": 1798568222,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=70bbb625d1532e66fb3cbfca6ec8bb72d6c483793643f619ce1bdd5267e3e5f9",
+          "factorChanges": {
+            "shortTermMomentum": -1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
         }
       ],
       "confirmedEvidenceCount": 1,
-      "unverifiedEvidenceCount": 12,
+      "unverifiedEvidenceCount": 11,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798720442,
       "signal": "주의 강화",
       "netScore": -4.61,
@@ -2612,7 +2593,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798746104,
       "signal": "우호적 변화",
       "netScore": 3.01,
@@ -2777,7 +2758,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798732815,
       "signal": "중립·확인 대기",
       "netScore": 0.2,
@@ -2860,7 +2841,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798704217,
       "signal": "중립·확인 대기",
       "netScore": 0.14,
@@ -2943,7 +2924,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798641638,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -3012,15 +2993,15 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1798804586.0301466,
-      "dataAsOf": 1798768621,
+      "updatedAt": 1798806833.2364695,
+      "dataAsOf": 1798800361,
       "signal": "우호적 변화",
-      "netScore": 5.48,
+      "netScore": 5.83,
       "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 1.22,
+          "score": 1.57,
           "level": "우호적"
         },
         "growth": {
@@ -3060,6 +3041,20 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "92759a3f183b868eeea2",
+          "headline": "한 주요 조사 회사는 메모리 가격이 냉각되고 있다고 말합니다: 이것이 Micron을 매도하게 만들까요?",
+          "eventLabel": "장기 공급계약",
+          "publishedAt": 1798800361,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=e27c3616db47afe265f3b6ba50e2a4c759124c47ce10c5e1345e5b5dd049eb2d",
+          "factorChanges": {
+            "growth": 2,
+            "longTermCompetitiveness": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
+        },
         {
           "eventId": "0ec892dbc8d26030b6b8",
           "headline": "Quanta Services의 637억 달러 백로그 설명",
@@ -3153,6 +3148,19 @@ const EVENT_ANALYSIS_DATA = {
           "reason": "AI 서버 메모리 수요와 가격 강세"
         },
         {
+          "eventId": "abb925c39f138728ede3",
+          "headline": "Amazon.com(AMZN)의 데이터 센터 ROI 신뢰도가 자본 지출 우려를 상쇄합니다.",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798735344,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=4efff4be6f9a8a970e5f8f896e4df0ddac1e2ddbd75b6d05ddfb70778e362f50",
+          "factorChanges": {
+            "growth": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "AI 서버 메모리 수요와 가격 강세"
+        },
+        {
           "eventId": "5dc24ff6c7680c871f34",
           "headline": "분석가들이 방어하는 동안 마이크론은 2026년 최장 연속 손실을 노리고 있습니다. 저는 매수하고 있습니다.",
           "eventLabel": "장기 공급계약",
@@ -3191,46 +3199,18 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "AI 서버 메모리 수요와 가격 강세"
-        },
-        {
-          "eventId": "9ce310e34fdfea455934",
-          "headline": "Jim Cramer는 Apple의 2016년 매각이 주가 하락과 사업 실패를 혼동할 위험이 있음을 보여준다고 말했습니다.",
-          "eventLabel": "공급망 문제",
-          "publishedAt": 1798728451,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=2dfbebf834aadadfe7572564501fa71476777abc582939625ec9f057377df466",
-          "factorChanges": {
-            "businessRisk": -2,
-            "growth": -1,
-            "shortTermMomentum": -1
-          },
-          "reason": "메모리 ASP와 이익률 개선 가능성"
-        },
-        {
-          "eventId": "f31838afe7dc40eda3ba",
-          "headline": "UBS는 Micron이 2028년까지 주식의 약 40%를 다시 매입할 수 있다고 생각합니다. 환자 보유자는 결국 훨씬 더 많은 것을 소유하게 됩니다.",
-          "eventLabel": "워런트·신주·희석 가능성",
-          "publishedAt": 1798724859,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=e2d9ae72d1a01ef6c29d6124fff6caec71d35a0e642f69e26096876fa5b1bf47",
-          "factorChanges": {
-            "valuationBurden": -2,
-            "businessRisk": -1,
-            "shortTermMomentum": -2
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 36,
+      "unverifiedEvidenceCount": 38,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1798804586.0301466,
-      "dataAsOf": 1798726201,
+      "updatedAt": 1798806833.2364695,
+      "dataAsOf": 1798801862,
       "signal": "우호적 변화",
-      "netScore": 3.28,
+      "netScore": 2.02,
       "summary": "중요 뉴스가 성장 또는 경쟁력에 우호적으로 연결됩니다. 실제 공시 숫자로 확인될 때 신뢰도가 더 높아집니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -3240,12 +3220,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": 2.45,
+          "score": 2.1,
           "level": "우호적"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": 0.0,
+          "score": -0.35,
           "level": "중립"
         },
         "customerConcentration": {
@@ -3260,12 +3240,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": 0.0,
+          "score": -0.35,
           "level": "중립"
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": 0.52,
+          "score": 0.17,
           "level": "중립"
         },
         "insiderSignal": {
@@ -3275,6 +3255,21 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "d5cfb3f0676b0ac13456",
+          "headline": "마이크론 대 샌디스크: 2027년 AI 메모리 붐이 주요 테스트에 직면함에 따라 어떤 주식이 큰 승리를 거둘 수 있을까요?",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798801862,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=b02e31805a61eb78d695f34a391168ff34cc71361bb3f6119b176a00854d794b",
+          "factorChanges": {
+            "growth": -1,
+            "valuationBurden": -1,
+            "businessRisk": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
         {
           "eventId": "5ba1e75c19f33a854cf5",
           "headline": "샌디스크는 올해 급등하다가 70% 하락했다. 2027년에 다시 등반을 시작할 수 있는 이유는 다음과 같습니다.",
@@ -3345,25 +3340,25 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 5,
+      "unverifiedEvidenceCount": 6,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798731181,
-      "signal": "중립·확인 대기",
-      "netScore": -1.39,
-      "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
+      "signal": "주의 강화",
+      "netScore": -2.79,
+      "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 0.7,
+          "score": 0.35,
           "level": "중립"
         },
         "growth": {
           "label": "성장성",
-          "score": 0.88,
+          "score": 0.18,
           "level": "중립"
         },
         "valuationBurden": {
@@ -3388,8 +3383,8 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -0.87,
-          "level": "중립"
+          "score": -1.22,
+          "level": "주의"
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
@@ -3439,29 +3434,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -2
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "87e7ebe2ff6ffc706043",
-          "headline": "Western Digital 주식 투자자가 주목해야 할 한 가지 숫자",
-          "eventLabel": "장기 공급계약",
-          "publishedAt": 1798554623,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=15f1bc5501ed5bea719ad1c9959d78688cb142a00a8d6179e6459b3845568a41",
-          "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 4,
+      "unverifiedEvidenceCount": 3,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798752027,
       "signal": "주의 강화",
       "netScore": -3.78,
@@ -3544,7 +3525,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3598,7 +3579,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798730453,
       "signal": "중립·확인 대기",
       "netScore": -0.34,
@@ -3679,7 +3660,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798661289,
       "signal": "중립·확인 대기",
       "netScore": -0.48,
@@ -3762,7 +3743,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798640418,
       "signal": "중립·확인 대기",
       "netScore": -1.88,
@@ -3831,7 +3812,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798589528,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -3900,7 +3881,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798665356,
       "signal": "중립·확인 대기",
       "netScore": -1.26,
@@ -3969,7 +3950,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798768621,
       "signal": "중립·확인 대기",
       "netScore": 1.04,
@@ -4037,7 +4018,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4091,7 +4072,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798733102,
       "signal": "중립·확인 대기",
       "netScore": -1.88,
@@ -4160,7 +4141,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4214,7 +4195,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4268,7 +4249,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4322,7 +4303,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4376,7 +4357,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1798804586.0301466,
+      "updatedAt": 1798806833.2364695,
       "dataAsOf": 1798561735,
       "signal": "중립·확인 대기",
       "netScore": -1.88,
