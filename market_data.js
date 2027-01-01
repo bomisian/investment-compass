@@ -237,11 +237,20 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "datetime": 1798792951,
+      "headlineKo": "미국 정보기관은 쿠바가 트럼프가 언급한 미사일을 개발하고 있다는 사실을 발견하지 못했다고 소식통은 전했습니다.",
+      "summaryKo": "로이터통신은 미 정보당국이 트럼프 대통령이 언급한 쿠바가 미사일을 개발하고 있다는 사실을 발견하지 못했다고 전했다."
+    },
+    {
       "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
       "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-      "datetime": 1798779709,
+      "datetime": 1798790333,
       "headlineKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 맞이합니다 - Reuters",
       "summaryKo": "세계는 불꽃놀이와 평화의 희망으로 2027년을 환영합니다 - Reuters"
     },
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798744848,
       "headlineKo": "트레이더들은 인플레이션 위험이 높아짐에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다 - Reuters",
       "summaryKo": "트레이더들은 인플레이션 위험이 증가함에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다."
-    },
-    {
-      "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
-      "summary": "Precious metals market report will not be published on Friday, Jan 1 Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "datetime": 1798743825,
-      "headlineKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다 - Reuters",
-      "summaryKo": "귀금속 시장 보고서는 1월 1일 금요일에 발표되지 않습니다. Reuters"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798791190.794564,
+  "_news_last_success_at": 1798795037.180421,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798791182.419474,
-  "_updated_label": "2027-01-01 17:13",
-  "_last_attempt_at": 1798791182.419474,
-  "_last_success_at": 1798791182.419474,
+  "_fetched_at": 1798795028.9799762,
+  "_updated_label": "2027-01-01 18:17",
+  "_last_attempt_at": 1798795028.9799762,
+  "_last_success_at": 1798795028.9799762,
   "_collection_status": "ok",
   "_collection_errors": []
 };
