@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+      "summary": "Indian shares end the week little changed; oil, Fed dent risk appetite Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+      "datetime": 1798799314,
+      "headlineKo": "인도 주식은 거의 변하지 않은 채 이번 주를 마감합니다. 원유, Fed 덴트 위험 선호 - Reuters",
+      "summaryKo": "인도 주식은 거의 변하지 않은 채 이번 주를 마감합니다. 석유, 연준의 위험 선호 Reuters"
+    },
+    {
+      "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
+      "summary": "Rupee starts 2027 on the defensive, slips on oil and dollar worries Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+      "datetime": 1798797923,
+      "headlineKo": "루피는 2027년 방어세로 시작하고 유가 하락 및 달러 우려로 하락 - Reuters",
+      "summaryKo": "루피는 방어적인 상태로 2027년을 시작하고 유가 하락 및 달러 우려 Reuters"
+    },
+    {
+      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "datetime": 1798792951,
+      "headlineKo": "미국 정보기관은 쿠바가 트럼프가 언급한 미사일을 개발하고 있다는 사실을 발견하지 못했다고 소식통은 전했습니다.",
+      "summaryKo": "로이터통신은 미 정보당국이 트럼프 대통령이 언급한 쿠바가 미사일을 개발하고 있다는 사실을 발견하지 못했다고 전했다."
+    },
+    {
       "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
       "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
       "source": "Reuters",
@@ -255,13 +282,13 @@ const MARKET_DATA = {
       "summaryKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - 최신"
     },
     {
-      "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-      "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+      "headline": "South Korea exports post best year in more than half a century on AI boom - Reuters",
+      "summary": "South Korea exports post best year in more than half a century on AI boom Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-      "datetime": 1798764417,
-      "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
-      "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
+      "datetime": 1798765551,
+      "headlineKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 - 로이터",
+      "summaryKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 Reuters"
     },
     {
       "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798746352,
       "headlineKo": "이스라엘에 구금된 팔레스타인 미국 시민이 단식투쟁을 시작했다고 가족이 밝혔습니다.",
       "summaryKo": "이스라엘에 구금된 팔레스타인 미국 시민이 단식투쟁을 시작했다고 가족이 밝혔습니다."
-    },
-    {
-      "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-      "datetime": 1798745347,
-      "headlineKo": "올해 상위 및 하위 3개 주식 — 그리고 후발주가 다시 정상 궤도에 오르기 위해 필요한 것",
-      "summaryKo": "매주 주중에 Investing Club은 Homestretch를 출시합니다. 마지막 거래 시간에 맞춰 실행 가능한 오후 업데이트입니다."
-    },
-    {
-      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-      "summary": "Traders expect three Fed rate hikes by June as inflation risks rise Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-      "datetime": 1798744848,
-      "headlineKo": "트레이더들은 인플레이션 위험이 높아짐에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다 - Reuters",
-      "summaryKo": "트레이더들은 인플레이션 위험이 증가함에 따라 6월까지 연준이 세 차례 금리를 인상할 것으로 예상합니다."
-    },
-    {
-      "headline": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters",
-      "summary": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
-      "datetime": 1798743715,
-      "headlineKo": "우크라이나 젤렌스키, 전 사령관 잘루즈니 영국 주재 대사 해임 - 로이터",
-      "summaryKo": "우크라이나 젤렌스키, 잘루즈니 전 사령관을 영국 주재 대사에서 해임 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798806842.029757,
+  "_news_last_success_at": 1798810714.9813395,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798806833.4970088,
-  "_updated_label": "2027-01-01 21:34",
-  "_last_attempt_at": 1798806833.4970088,
-  "_last_success_at": 1798806833.4970088,
+  "_fetched_at": 1798810703.8849812,
+  "_updated_label": "2027-01-01 22:39",
+  "_last_attempt_at": 1798810703.8849812,
+  "_last_success_at": 1798810703.8849812,
   "_collection_status": "ok",
   "_collection_errors": []
 };
