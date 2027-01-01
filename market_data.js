@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
+      "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+      "datetime": 1798815915,
+      "headlineKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - Reuters",
+      "summaryKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - 최신"
+    },
+    {
       "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
       "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
       "source": "Reuters",
@@ -246,13 +255,22 @@ const MARKET_DATA = {
       "summaryKo": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국 자동차 판매 증가 - 최신"
     },
     {
-      "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-      "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
+      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-      "datetime": 1798809224,
-      "headlineKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - Reuters",
-      "summaryKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "datetime": 1798806173,
+      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
+      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
+    },
+    {
+      "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
+      "summary": "India cuts windfall tax on diesel exports to zero Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
+      "datetime": 1798805240,
+      "headlineKo": "인도, 디젤 수출에 대한 횡재세를 0으로 인하 - Reuters",
+      "summaryKo": "인도, 디젤 수출에 대한 횡재세를 0으로 인하 - 최신"
     },
     {
       "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
@@ -291,6 +309,15 @@ const MARKET_DATA = {
       "summaryKo": "루피는 방어적인 상태로 2027년을 시작하고 유가 하락 및 달러 우려 Reuters"
     },
     {
+      "headline": "China vows countermeasures over US law banning Chinese cars - Reuters",
+      "summary": "China vows countermeasures over US law banning Chinese cars Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+      "datetime": 1798792818,
+      "headlineKo": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐 - 로이터 통신",
+      "summaryKo": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐 - 로이터"
+    },
+    {
       "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
       "summary": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments Reuters",
       "source": "Reuters",
@@ -300,6 +327,15 @@ const MARKET_DATA = {
       "summaryKo": "Zelenskiy는 우크라이나 사람들에게 전쟁 성취에 자부심을 가지라고 말했습니다 - 최신"
     },
     {
+      "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+      "summary": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+      "datetime": 1798769760,
+      "headlineKo": "트럼프, 공산당을 불법화한 냉전 시대 법을 활용해 연방 조사 촉구 - 로이터 통신",
+      "summaryKo": "트럼프, 공산당을 불법화한 냉전 시대 법을 활용해 연방 조사 촉구 - 로이터"
+    },
+    {
       "headline": "South Korea exports post best year in more than half a century on AI boom - Reuters",
       "summary": "South Korea exports post best year in more than half a century on AI boom Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798765551,
       "headlineKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 - 로이터",
       "summaryKo": "한국 수출, AI 붐으로 반세기 만에 최고의 해 Reuters"
-    },
-    {
-      "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-      "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-      "datetime": 1798764417,
-      "headlineKo": "미국 주식, 4일 연속 하락세로 2026년 말 하락세 - Reuters",
-      "summaryKo": "미국 증시는 2026년 말까지 하락세를 보이며 4일 연속 하락했습니다."
-    },
-    {
-      "headline": "Mary Bell, notorious British child killer, has died, BBC reports - Reuters",
-      "summary": "Mary Bell, notorious British child killer, has died, BBC reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRmWEhGc1ZiQnUtUkpZbmRjVl9Cd2s3MnNUZnBiY1dLM0hTVmVqY2ZlTmxISDBtSkVtQm5IcVl0a2xYcU5Kd24yckJKSjY3SHRrWHBYTk9sMHU2MWQzSFkwRGgtak9xejd2bENRNFAySDdLLTgzTjYySzRzYTE0R0NxOE0yamdBT25GUV94NGtLUGhIRENySkVyZVBPOHFUWVlMRlI0N3p0UQ?oc=5",
-      "datetime": 1798755660,
-      "headlineKo": "영국의 악명 높은 아동 살인범 메리 벨이 사망했다고 BBC가 보도했습니다.",
-      "summaryKo": "영국의 악명 높은 아동 살인범 메리 벨이 사망했다고 BBC가 로이터 통신을 통해 보도했습니다."
-    },
-    {
-      "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
-      "summary": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
-      "datetime": 1798754740,
-      "headlineKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다.",
-      "summaryKo": "트럼프는 쿠바 드론이 플로리다 영지를 표적으로 삼을 수 있다는 이스라엘 정보에 대해 브리핑을 받았다고 NBC가 보도했다."
-    },
-    {
-      "headline": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
-      "summary": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
-      "datetime": 1798753424,
-      "headlineKo": "나이지리아, 쿠바에 대한 미국의 공격에 대한 발언 보도에 대해 유엔 대사를 소환 - 로이터",
-      "summaryKo": "나이지리아, 쿠바에 대한 미국의 공격에 대한 발언 보도에 대해 유엔 대사를 소환 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798818583.9125931,
+  "_news_last_success_at": 1798822521.0341773,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798818574.3582926,
-  "_updated_label": "2027-01-02 00:50",
-  "_last_attempt_at": 1798818574.3582926,
-  "_last_success_at": 1798818574.3582926,
+  "_fetched_at": 1798822509.8178613,
+  "_updated_label": "2027-01-02 01:55",
+  "_last_attempt_at": 1798822509.8178613,
+  "_last_success_at": 1798822509.8178613,
   "_collection_status": "ok",
   "_collection_errors": []
 };
