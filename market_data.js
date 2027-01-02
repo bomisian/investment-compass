@@ -237,6 +237,60 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+      "summary": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
+      "datetime": 1798865974,
+      "headlineKo": "펜타닐을 무기화하려는 이란의 노력은 지난 2월 미국-이스라엘의 공격 이후 시작됐다고 소식통은 전했습니다.",
+      "summaryKo": "펜타닐을 무기화하려는 이란의 노력은 2월 미국-이스라엘의 공격 이후 시작되었다고 소식통은 로이터에 말했습니다."
+    },
+    {
+      "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
+      "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+      "datetime": 1798865710,
+      "headlineKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 보도했습니다.",
+      "summaryKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 로이터 통신을 통해 보도했습니다."
+    },
+    {
+      "headline": "Dubai airport says some flights are delayed or cancelled - Reuters",
+      "summary": "Dubai airport says some flights are delayed or cancelled Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "datetime": 1798865659,
+      "headlineKo": "두바이 공항은 일부 항공편이 지연되거나 취소되었다고 밝혔습니다 - Reuters",
+      "summaryKo": "두바이 공항은 일부 항공편이 지연되거나 취소되었다고 밝혔습니다 - 최신"
+    },
+    {
+      "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+      "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "datetime": 1798864018,
+      "headlineKo": "이란에 대한 새로운 공격으로 유가에 새로운 상승 압력이 가해졌습니다 - Reuters",
+      "summaryKo": "이란에 대한 공격 재개로 유가 상승 압력 가중 - 로이터"
+    },
+    {
+      "headline": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+      "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798863823,
+      "headlineKo": "미국과 이스라엘, 갈등이 크게 고조된 이란에 대한 공습 개시 - 로이터 통신",
+      "summaryKo": "미국과 이스라엘, 분쟁이 크게 확대되면서이란에 대한 공습 시작 - 최신"
+    },
+    {
+      "headline": "Israel says Iran assault will take time - Reuters",
+      "summary": "Israel says Iran assault will take time Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+      "datetime": 1798863071,
+      "headlineKo": "이스라엘은이란 공격에 시간이 걸릴 것이라고 말했습니다-로이터",
+      "summaryKo": "이스라엘은이란의 공격에 시간이 걸릴 것이라고 말했습니다 - 최신"
+    },
+    {
       "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
       "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
       "source": "Reuters",
@@ -255,24 +309,6 @@ const MARKET_DATA = {
       "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 5발을 요격했으며 이에 대응할 권리가 있다고 밝혔습니다."
     },
     {
-      "headline": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-      "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798857819,
-      "headlineKo": "미국과 이스라엘, 갈등이 크게 고조된 이란에 대한 공습 개시 - 로이터 통신",
-      "summaryKo": "미국과 이스라엘, 분쟁이 크게 확대되면서이란에 대한 공습 시작 - 최신"
-    },
-    {
-      "headline": "Israel says Iran assault will take time - Reuters",
-      "summary": "Israel says Iran assault will take time Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
-      "datetime": 1798857223,
-      "headlineKo": "이스라엘은이란 공격에 시간이 걸릴 것이라고 말했습니다-로이터",
-      "summaryKo": "이스라엘은이란의 공격에 시간이 걸릴 것이라고 말했습니다 - 최신"
-    },
-    {
       "headline": "At least five killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
       "summary": "At least five killed in strikes on Iraq's Popular Mobilisation Forces Reuters",
       "source": "Reuters",
@@ -280,6 +316,15 @@ const MARKET_DATA = {
       "datetime": 1798857091,
       "headlineKo": "이라크 인민동원군 공습으로 최소 5명 사망 - 로이터 통신",
       "summaryKo": "이라크 민중동원군 공습으로 최소 5명 사망 - 로이터"
+    },
+    {
+      "headline": "Reuters | Breaking International News & Views - Reuters",
+      "summary": "Reuters | Breaking International News & Views Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+      "datetime": 1798852168,
+      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
+      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
     },
     {
       "headline": "At least six killed, dozens injured in Bangladesh violence, local media says - Reuters",
@@ -298,63 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798846303,
       "headlineKo": "트럼프, 미국이 이란을 미사일, 공중, 드론 공격으로 공격했다고 밝혔습니다 - 로이터",
       "summaryKo": "트럼프, 미국이 미사일, 공중, 드론 공격으로 이란을 공격했다고 밝혔습니다 - 최신"
-    },
-    {
-      "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-      "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-      "datetime": 1798845586,
-      "headlineKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 보도했습니다.",
-      "summaryKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 로이터 통신을 통해 보도했습니다."
-    },
-    {
-      "headline": "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-      "summary": "Hungarians hold candlelit vigil for slain Roma girl Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
-      "datetime": 1798845012,
-      "headlineKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 로이터 통신",
-      "summaryKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 최신"
-    },
-    {
-      "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
-      "summary": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
-      "datetime": 1798844174,
-      "headlineKo": "예멘 후티 반군 알 마시라 TV, 사우디 사나 북부 공습으로 11명 사망 - 로이터 통신",
-      "summaryKo": "예멘 후티 반도의 알 마시라 TV는 사나 북쪽에서 사우디 공습으로 11명이 사망했다고 보도했습니다."
-    },
-    {
-      "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
-      "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
-      "datetime": 1798843721,
-      "headlineKo": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시했다고 Axios 기자가 밝혔습니다 - Reuters",
-      "summaryKo": "미국, 이스라엘이이란에 대한 새로운 공격을 시작했다고 Axios 기자가 로이터 통신에 말했습니다."
-    },
-    {
-      "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
-      "summary": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-      "datetime": 1798843379,
-      "headlineKo": "러시아와 우크라이나는 새해 휴전이 만료되기 전에 수천 건의 위반을 서로 비난했습니다. - 로이터 통신",
-      "summaryKo": "러시아와 우크라이나는 새해 휴전이 만료되기 전에 수천 건의 위반을 서로 비난했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798866150.7137618,
+  "_news_last_success_at": 1798869956.4917705,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798866142.0517776,
-  "_updated_label": "2027-01-02 14:02",
-  "_last_attempt_at": 1798866142.0517776,
-  "_last_success_at": 1798866142.0517776,
+  "_fetched_at": 1798869943.6958706,
+  "_updated_label": "2027-01-02 15:06",
+  "_last_attempt_at": 1798869943.6958706,
+  "_last_success_at": 1798869943.6958706,
   "_collection_status": "ok",
   "_collection_errors": []
 };
