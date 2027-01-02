@@ -237,6 +237,60 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war - Reuters",
+      "summary": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798912050,
+      "headlineKo": "트럼프가 새로운 전쟁을 강행하겠다고 다짐하자 이란은 반격을 시작했다 - 로이터",
+      "summaryKo": "트럼프가 새로운 전쟁을 추진하겠다고 다짐하자 이란은 반격을 시작했다 - 로이터"
+    },
+    {
+      "headline": "Trump says Iranian Supreme Leader Khamenei is dead - Reuters",
+      "summary": "Trump says Iranian Supreme Leader Khamenei is dead Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREMyVzRLUnJYR1NlM3hUTkltLVZwd3d0SS1felhYcGJyX0g2b2NkdDlOV3daNVlVYjRIYVRXRmFCSFZ6SHlGN0tuYldYdHhQY18xcXNndTBfNlVKRk04dUI1aWdGZEpnbDBQMGhTZFdTRW9sZUliNnl0aENHTGtlVnFoZGtWTzk5bUpMT2JkZXFUZzVVa3hrWUNJS1dHdDFwSWxEdjFOQQ?oc=5",
+      "datetime": 1798911555,
+      "headlineKo": "트럼프 “이란 최고지도자 하메네이 사망했다” - 로이터",
+      "summaryKo": "트럼프 \"이란 최고지도자 하메네이 사망했다\" - 로이터"
+    },
+    {
+      "headline": "Iran says it struck British base in Cyprus as aerial threats intercepted - Reuters",
+      "summary": "Iran says it struck British base in Cyprus as aerial threats intercepted Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5",
+      "datetime": 1798911385,
+      "headlineKo": "이란은 공중 위협이 차단되자 키프로스의 영국 기지를 공격했다고 밝혔습니다.",
+      "summaryKo": "이란은 공중 위협이 요격하자 키프로스의 영국 기지를 공격했다고 밝혔습니다."
+    },
+    {
+      "headline": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+      "summary": "Stocks stumble into year-end as AI concerns mount. We're betting on two industry leaders.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+      "datetime": 1798910935,
+      "headlineKo": "월스트리트의 산타클로스 랠리는 어지럽지만 장기적으로 AI 주식 2개를 매수할 예정입니다.",
+      "summaryKo": "AI 우려가 커지면서 주가는 연말로 급락했다. 우리는 두 명의 업계 리더에게 베팅하고 있습니다."
+    },
+    {
+      "headline": "Burnham says UK, France and Germany aligned on Iran de-escalation - Reuters",
+      "summary": "Burnham says UK, France and Germany aligned on Iran de-escalation Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWRUT2djazc2bXRoRzFmemFyU1JrWDBwSlpaRUxHSUxhMm5PTlVtS0hMOHdqc2ZoOGJxMWFISVRhVXVCMUNHYmN6Y2l5UUlGUUtYZVdjUWtENkFNWnplZnJ0R3ljNGIwaHA3NFhNdFhpUHJuU2g2TmlWNGxvRnVUa2MweDBsMkt6anI5eFZUR3MxamYxWWxlVWFkcXJPcjJkUnE2cGtFc1RHQQ?oc=5",
+      "datetime": 1798907623,
+      "headlineKo": "Burnham은 영국, 프랑스, ​​​​독일이이란의 긴장 완화에 협력했다고 말했습니다 - Reuters",
+      "summaryKo": "Burnham은 영국, 프랑스, ​​​​독일이이란의 긴장 완화에 협력했다고 말했습니다 - 최신"
+    },
+    {
+      "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+      "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "datetime": 1798907300,
+      "headlineKo": "미국과 이스라엘의 이란 공습에 대한 반응 - 로이터",
+      "summaryKo": "미국과 이스라엘의 이란 공습에 대한 반응 Reuters"
+    },
+    {
       "headline": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit - Reuters",
       "summary": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit Reuters",
       "source": "Reuters",
@@ -244,15 +298,6 @@ const MARKET_DATA = {
       "datetime": 1798906663,
       "headlineKo": "이란, 걸프 석유 터미널 공격 위협, 사우디아라비아, 최대 규모의 정유소 공격 - 로이터 통신",
       "summaryKo": "이란, 걸프 석유 터미널 공격 위협, 사우디아라비아, 최대 정유소 타격 - 로이터"
-    },
-    {
-      "headline": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war - Reuters",
-      "summary": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798906298,
-      "headlineKo": "트럼프가 새로운 전쟁을 강행하겠다고 다짐하자 이란은 반격을 시작했다 - 로이터",
-      "summaryKo": "트럼프가 새로운 전쟁을 추진하겠다고 다짐하자 이란은 반격을 시작했다 - 로이터"
     },
     {
       "headline": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates - Reuters",
@@ -291,15 +336,6 @@ const MARKET_DATA = {
       "summaryKo": "심리학자 사브리나 로마노프(Sabrina Romanoff)는 “1월은 잘못된 긴박감을 조성한다”고 썼습니다. 새해에 정말로 변화를 이루기 위해서는 덜 하는 것이 중요하다고 그녀는 말합니다."
     },
     {
-      "headline": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base - Reuters",
-      "summary": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5",
-      "datetime": 1798901495,
-      "headlineKo": "키프로스, 이란 분쟁 중 공중 위협 차단하고 영국 공군 기지 근처 대피 명령 - 로이터 통신",
-      "summaryKo": "키프로스, 이란 분쟁 중 공중 위협을 차단하고 영국 공군 기지 근처 대피 명령 - 최신"
-    },
-    {
       "headline": "How many people have been killed in the renewed Iran war? - Reuters",
       "summary": "How many people have been killed in the renewed Iran war? Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798900908,
       "headlineKo": "다시 시작된 이란 전쟁에서 얼마나 많은 사람이 사망했나요? - 로이터",
       "summaryKo": "다시 시작된 이란 전쟁에서 얼마나 많은 사람이 사망했나요? 로이터"
-    },
-    {
-      "headline": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield - Reuters",
-      "summary": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5",
-      "datetime": 1798899256,
-      "headlineKo": "이란 레자에이의 정상 부상은 이란-이라크 전쟁 전장에서 시작됐다 - 로이터",
-      "summaryKo": "이란 레자에이의 정상 부상은 이란-이라크 전쟁터에서 시작됐다 - 로이터"
-    },
-    {
-      "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
-      "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
-      "datetime": 1798898471,
-      "headlineKo": "미국과 이스라엘의 이란 공습에 대한 반응 - 로이터",
-      "summaryKo": "미국과 이스라엘의 이란 공습에 대한 반응 Reuters"
-    },
-    {
-      "headline": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran - Reuters",
-      "summary": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5",
-      "datetime": 1798898085,
-      "headlineKo": "미국이 이란에 투하한 '모든 폭탄의 어머니' MOAB는 무엇인가 - 로이터",
-      "summaryKo": "미국이 이란에 투하한 '모든 폭탄의 어머니' MOAB는 무엇일까?"
-    },
-    {
-      "headline": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
-      "summary": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-      "datetime": 1798897344,
-      "headlineKo": "독점: 하메네이의 운명이 불분명함에 따라 이란 보안 수장들이 전쟁을 조종할 준비가 되어 있음 - 로이터 통신",
-      "summaryKo": "독점 : 하메네이의 운명이 불분명함에 따라이란의 보안 수장들이 전쟁을 조종 할 태세 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798909355.7932382,
+  "_news_last_success_at": 1798913203.7199981,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798909341.1049707,
-  "_updated_label": "2027-01-03 02:03",
-  "_last_attempt_at": 1798909341.1049707,
-  "_last_success_at": 1798909341.1049707,
+  "_fetched_at": 1798913189.8334334,
+  "_updated_label": "2027-01-03 03:07",
+  "_last_attempt_at": 1798913189.8334334,
+  "_last_success_at": 1798913189.8334334,
   "_collection_status": "ok",
   "_collection_errors": []
 };
