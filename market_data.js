@@ -241,9 +241,27 @@ const MARKET_DATA = {
       "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798883686,
+      "datetime": 1798887345,
       "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
       "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+    },
+    {
+      "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+      "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+      "datetime": 1798881256,
+      "headlineKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 지나쳐 버렸다 - 로이터",
+      "summaryKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 과거로 본다 - 로이터"
+    },
+    {
+      "headline": "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+      "summary": "US Embassy in Riyadh is hit, no casualties, WSJ reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
+      "datetime": 1798881127,
+      "headlineKo": "리야드 주재 미국 대사관이 공격을 받았으나 사상자는 없었다고 WSJ 보도 - Reuters",
+      "summaryKo": "리야드 주재 미국 대사관이 공격을 받았지만 사상자는 없다고 WSJ가 보도했습니다."
     },
     {
       "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
@@ -309,24 +327,6 @@ const MARKET_DATA = {
       "summaryKo": "미국 정보국장들은 이란이 화학무기 개발을 가속화하고 있다고 밝혔습니다."
     },
     {
-      "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
-      "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
-      "datetime": 1798876023,
-      "headlineKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 지나쳐 버렸다 - 로이터",
-      "summaryKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 과거로 본다 - 로이터"
-    },
-    {
-      "headline": "Reuters | Breaking International News & Views - Reuters",
-      "summary": "Reuters | Breaking International News & Views Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-      "datetime": 1798872306,
-      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
-      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
-    },
-    {
       "headline": "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
       "summary": "Abu Dhabi reports one person hurt by falling debris on building Reuters",
       "source": "Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798885655.586601,
+  "_news_last_success_at": 1798889473.595847,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798885644.3385985,
-  "_updated_label": "2027-01-02 19:28",
-  "_last_attempt_at": 1798885644.3385985,
-  "_last_success_at": 1798885644.3385985,
+  "_fetched_at": 1798889464.5731657,
+  "_updated_label": "2027-01-02 20:31",
+  "_last_attempt_at": 1798889464.5731657,
+  "_last_success_at": 1798889464.5731657,
   "_collection_status": "ok",
   "_collection_errors": []
 };
