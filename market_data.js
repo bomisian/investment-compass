@@ -241,18 +241,45 @@ const MARKET_DATA = {
       "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-      "datetime": 1798876318,
+      "datetime": 1798878716,
       "headlineKo": "이란에 대한 새로운 공격으로 유가에 새로운 상승 압력이 가해졌습니다 - Reuters",
       "summaryKo": "이란에 대한 공격 재개로 유가 상승 압력 가중 - 로이터"
+    },
+    {
+      "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+      "summary": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "datetime": 1798878200,
+      "headlineKo": "미국-이스라엘 공격, 이란 새 최고 지도자의 운명에 대한 의문 제기 - 로이터",
+      "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
+    },
+    {
+      "headline": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
+      "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "datetime": 1798878165,
+      "headlineKo": "미국-이란 적대행위 재개로 중동 전역 항공 여행 중단 - 로이터 통신",
+      "summaryKo": "미국-이란의 적대 행위 재개로 중동 전역의 항공 여행이 중단됨 Reuters"
     },
     {
       "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
       "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798876237,
+      "datetime": 1798876721,
       "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
       "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+    },
+    {
+      "headline": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
+      "summary": "US intelligence chiefs say Iran accelerating chemical weapons development Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+      "datetime": 1798876538,
+      "headlineKo": "美 정보국장 \"이란, 화학무기 개발 가속화\" - 로이터 통신",
+      "summaryKo": "미국 정보국장들은 이란이 화학무기 개발을 가속화하고 있다고 밝혔습니다."
     },
     {
       "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
@@ -264,13 +291,13 @@ const MARKET_DATA = {
       "summaryKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 과거로 본다 - 로이터"
     },
     {
-      "headline": "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
-      "summary": "US Intelligence chiefs say Iran accelerating chemical-weapons development Reuters",
+      "headline": "Reuters | Breaking International News & Views - Reuters",
+      "summary": "Reuters | Breaking International News & Views Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
-      "datetime": 1798871863,
-      "headlineKo": "미 정보국장 \"이란, 화학무기 개발 가속화\" - 로이터 통신",
-      "summaryKo": "미 정보국장 \"이란, 화학무기 개발 가속화\" - 중앙일보"
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+      "datetime": 1798872306,
+      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
+      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
     },
     {
       "headline": "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798865974,
       "headlineKo": "펜타닐을 무기화하려는 이란의 노력은 지난 2월 미국-이스라엘의 공격 이후 시작됐다고 소식통은 전했습니다.",
       "summaryKo": "펜타닐을 무기화하려는 이란의 노력은 2월 미국-이스라엘의 공격 이후 시작되었다고 소식통은 로이터에 말했습니다."
-    },
-    {
-      "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
-      "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-      "datetime": 1798865710,
-      "headlineKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 보도했습니다.",
-      "summaryKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 로이터 통신을 통해 보도했습니다."
-    },
-    {
-      "headline": "Dubai airport says some flights are delayed or cancelled - Reuters",
-      "summary": "Dubai airport says some flights are delayed or cancelled Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-      "datetime": 1798865659,
-      "headlineKo": "두바이 공항은 일부 항공편이 지연되거나 취소되었다고 밝혔습니다 - Reuters",
-      "summaryKo": "두바이 공항은 일부 항공편이 지연되거나 취소되었다고 밝혔습니다 - 최신"
-    },
-    {
-      "headline": "Israel says Iran assault will take time - Reuters",
-      "summary": "Israel says Iran assault will take time Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
-      "datetime": 1798863071,
-      "headlineKo": "이스라엘은이란 공격에 시간이 걸릴 것이라고 말했습니다-로이터",
-      "summaryKo": "이스라엘은이란의 공격에 시간이 걸릴 것이라고 말했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798878017.8983476,
+  "_news_last_success_at": 1798881855.5433576,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798878004.0649397,
-  "_updated_label": "2027-01-02 17:20",
-  "_last_attempt_at": 1798878004.0649397,
-  "_last_success_at": 1798878004.0649397,
+  "_fetched_at": 1798881842.915829,
+  "_updated_label": "2027-01-02 18:24",
+  "_last_attempt_at": 1798881842.915829,
+  "_last_success_at": 1798881842.915829,
   "_collection_status": "ok",
   "_collection_errors": []
 };
