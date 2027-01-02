@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+      "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798857819,
+      "headlineKo": "미국과 이스라엘, 갈등이 크게 고조된 이란에 대한 공습 개시 - 로이터 통신",
+      "summaryKo": "미국과 이스라엘, 분쟁이 크게 확대되면서이란에 대한 공습 시작 - 최신"
+    },
+    {
+      "headline": "Israel says Iran assault will take time - Reuters",
+      "summary": "Israel says Iran assault will take time Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+      "datetime": 1798857223,
+      "headlineKo": "이스라엘은이란 공격에 시간이 걸릴 것이라고 말했습니다-로이터",
+      "summaryKo": "이스라엘은이란의 공격에 시간이 걸릴 것이라고 말했습니다 - 최신"
+    },
+    {
+      "headline": "At least five killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+      "summary": "At least five killed in strikes on Iraq's Popular Mobilisation Forces Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "datetime": 1798857091,
+      "headlineKo": "이라크 인민동원군 공습으로 최소 5명 사망 - 로이터 통신",
+      "summaryKo": "이라크 민중동원군 공습으로 최소 5명 사망 - 로이터"
+    },
+    {
       "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
       "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
       "source": "Reuters",
@@ -246,31 +273,13 @@ const MARKET_DATA = {
       "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
     },
     {
-      "headline": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
-      "summary": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says Reuters",
+      "headline": "At least six killed, dozens injured in Bangladesh violence, local media says - Reuters",
+      "summary": "At least six killed, dozens injured in Bangladesh violence, local media says Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
-      "datetime": 1798853372,
-      "headlineKo": "이라크 인민동원군에 대한 공격으로 사람들이 사망했다고 합니다 - 로이터 통신",
-      "summaryKo": "이라크 인민동원군에 대한 공격으로 사람들이 사망했다고 로이터 통신이 밝혔습니다."
-    },
-    {
-      "headline": "Reuters | Breaking International News & Views - Reuters",
-      "summary": "Reuters | Breaking International News & Views Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-      "datetime": 1798852982,
-      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
-      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
-    },
-    {
-      "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
-      "summary": "US, Israel launch new airstrikes against Iran after months-long lull in fighting Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798849818,
-      "headlineKo": "미국과 이스라엘, 수개월 간의 전투 소강 이후 이란에 대한 새로운 공습 개시 - 로이터 통신",
-      "summaryKo": "미국과 이스라엘, 몇 달간 전투가 잠잠해진 ​​후 이란에 대한 새로운 공습 개시 - 로이터"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDB4NUlOV0dMNi1mc29jamxNRDhUaVg3amcxUUk4VHJVcHYxeWltcThMM2lHZkJRSktmeXZ0ZXd0Q1NBdDg2dGZwMDhwanBTUXJOZDBxbHFMNzZMVk1oZnVTUHd2TXNGS3YwUkFsV3ZBcUtkVnFUOXM4QVlkMllFbkhneDBPUVBIMWc4VDdnOElrMm5iRHo2eV9jb01jbnFSNjV4RHJiMkw5anpTV0Q4MHJTaUpiNWtxbVNqd2tOYnk?oc=5",
+      "datetime": 1798849013,
+      "headlineKo": "방글라데시 폭력 사태로 최소 6명이 사망하고 수십 명이 부상했다고 현지 언론이 전했습니다. - 로이터",
+      "summaryKo": "방글라데시 폭력 사태로 최소 6명이 사망하고 수십 명이 부상했다고 현지 언론이 전했습니다."
     },
     {
       "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798841702,
       "headlineKo": "번햄은 영국 정부가 외교관을 대피시키는 가운데 이란 회의를 개최했다고 블룸버그 통신이 보도했습니다. - 로이터 통신",
       "summaryKo": "Burnham은 영국 정부가 외교관을 대피시키는 동안이란 회의를 개최했다고 Bloomberg News는 Reuters를 보도했습니다."
-    },
-    {
-      "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
-      "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-      "datetime": 1798841546,
-      "headlineKo": "미국 정보당국은 쿠바와 니카라과가 드론 시스템을 중국에 의존하고 있다고 밝혔습니다.",
-      "summaryKo": "쿠바, 니카라과, 드론 시스템 중국 의존"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798858485.247638,
+  "_news_last_success_at": 1798862272.005919,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798858475.051072,
-  "_updated_label": "2027-01-02 11:55",
-  "_last_attempt_at": 1798858475.051072,
-  "_last_success_at": 1798858475.051072,
+  "_fetched_at": 1798862259.8070254,
+  "_updated_label": "2027-01-02 12:58",
+  "_last_attempt_at": 1798862259.8070254,
+  "_last_success_at": 1798862259.8070254,
   "_collection_status": "ok",
   "_collection_errors": []
 };
