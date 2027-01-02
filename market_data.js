@@ -237,13 +237,40 @@ const MARKET_DATA = {
   },
   "news": [
     {
-      "headline": "Blasts hit across Iran in apparent resumption of US strikes - Reuters",
-      "summary": "Blasts hit across Iran in apparent resumption of US strikes Reuters",
+      "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
+      "summary": "US, Israel launch new airstrikes against Iran after months-long lull in fighting Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798845973,
-      "headlineKo": "미국의 공습 재개로 이란 전역에 폭발 발생 - 로이터 통신",
-      "summaryKo": "미국의 공습 재개로 이란 전역에 폭발 발생 - 최신"
+      "datetime": 1798847503,
+      "headlineKo": "미국과 이스라엘, 수개월 간의 전투 소강 이후 이란에 대한 새로운 공습 개시 - 로이터 통신",
+      "summaryKo": "미국과 이스라엘, 몇 달간 전투가 잠잠해진 ​​후 이란에 대한 새로운 공습 개시 - 로이터"
+    },
+    {
+      "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
+      "summary": "Trump says US struck Iran in missile, aerial and drone attack Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+      "datetime": 1798846303,
+      "headlineKo": "트럼프, 미국이 이란을 미사일, 공중, 드론 공격으로 공격했다고 밝혔습니다 - 로이터",
+      "summaryKo": "트럼프, 미국이 미사일, 공중, 드론 공격으로 이란을 공격했다고 밝혔습니다 - 최신"
+    },
+    {
+      "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
+      "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+      "datetime": 1798845586,
+      "headlineKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 보도했습니다.",
+      "summaryKo": "이스라엘이 이란 최고지도자 모즈타바 하메네이를 암살하려 했다고 Axios가 로이터 통신을 통해 보도했습니다."
+    },
+    {
+      "headline": "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
+      "summary": "Hungarians hold candlelit vigil for slain Roma girl Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+      "datetime": 1798845012,
+      "headlineKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 로이터 통신",
+      "summaryKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 최신"
     },
     {
       "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
@@ -264,13 +291,22 @@ const MARKET_DATA = {
       "summaryKo": "미국, 이스라엘이이란에 대한 새로운 공격을 시작했다고 Axios 기자가 로이터 통신에 말했습니다."
     },
     {
-      "headline": "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
-      "summary": "Hungarians hold candlelit vigil for slain Roma girl Reuters",
+      "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
+      "summary": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
-      "datetime": 1798841769,
-      "headlineKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 로이터 통신",
-      "summaryKo": "헝가리인, 살해된 로마 소녀를 위한 촛불 집회 개최 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+      "datetime": 1798843379,
+      "headlineKo": "러시아와 우크라이나는 새해 휴전이 만료되기 전에 수천 건의 위반을 서로 비난했습니다. - 로이터 통신",
+      "summaryKo": "러시아와 우크라이나는 새해 휴전이 만료되기 전에 수천 건의 위반을 서로 비난했습니다."
+    },
+    {
+      "headline": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports - Reuters",
+      "summary": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
+      "datetime": 1798841702,
+      "headlineKo": "번햄은 영국 정부가 외교관을 대피시키는 가운데 이란 회의를 개최했다고 블룸버그 통신이 보도했습니다. - 로이터 통신",
+      "summaryKo": "Burnham은 영국 정부가 외교관을 대피시키는 동안이란 회의를 개최했다고 Bloomberg News는 Reuters를 보도했습니다."
     },
     {
       "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
@@ -300,61 +336,25 @@ const MARKET_DATA = {
       "summaryKo": "도널드 트럼프 미국 대통령이 금요일 국가안보팀과 만나 이란에 대해 논의할 예정이라고 미국 관리가 악시오스에 말했습니다."
     },
     {
-      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-      "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+      "headline": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
+      "summary": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "datetime": 1798833302,
-      "headlineKo": "트럼프 \"이란 공습에 임박한 일은 없다\"",
-      "summaryKo": "트럼프, 이란 공습에 '임박한 일은 없다'"
-    },
-    {
-      "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
-      "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
-      "datetime": 1798819687,
-      "headlineKo": "사우디아라비아, 경제 압박에 따라 2027년 670억 달러 차입 계획 승인 - Reuters",
-      "summaryKo": "사우디아라비아, 경제 압박에 따라 2027년 670억 달러 차입 계획 승인 - 최신"
-    },
-    {
-      "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
-      "summary": "PODCAST: British tobacco ban, Canada tariffs and AI hacking Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-      "datetime": 1798817971,
-      "headlineKo": "팟캐스트: 영국 담배 금지, 캐나다 관세 및 AI 해킹 - Reuters",
-      "summaryKo": "팟캐스트: 영국 담배 금지, 캐나다 관세 및 AI 해킹 Reuters"
-    },
-    {
-      "headline": "Pope warns against 'worship of power' in New Year homily - Reuters",
-      "summary": "Pope warns against 'worship of power' in New Year homily Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
-      "datetime": 1798816887,
-      "headlineKo": "교황, 신년 강론에서 '권력 숭배' 경고 - 로이터",
-      "summaryKo": "교황, 신년 강론에서 '권력 숭배' 경고 - 중앙일보"
-    },
-    {
-      "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-      "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-      "datetime": 1798815915,
-      "headlineKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - Reuters",
-      "summaryKo": "영국, 유럽 최초로 세대별 담배 판매 금지 시행 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+      "datetime": 1798827627,
+      "headlineKo": "이스라엘, 가자지구 공습으로 아이젠코트 치하에서 하루 최대 사망자 20명 사망 - 로이터 통신",
+      "summaryKo": "이스라엘, 가자지구 공습으로 하루 최대 사망자 20명 사망 - 로이터통신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798846560.5756023,
+  "_news_last_success_at": 1798850771.3738828,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798846544.7835267,
-  "_updated_label": "2027-01-02 08:36",
-  "_last_attempt_at": 1798846544.7835267,
-  "_last_success_at": 1798846544.7835267,
+  "_fetched_at": 1798850757.480029,
+  "_updated_label": "2027-01-02 09:46",
+  "_last_attempt_at": 1798850757.480029,
+  "_last_success_at": 1798850757.480029,
   "_collection_status": "ok",
   "_collection_errors": []
 };
