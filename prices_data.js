@@ -3023,10 +3023,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:08Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:23Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "SPY": {
     "dates": [
@@ -6049,10 +6049,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:09Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:23Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "MSFT": {
     "dates": [
@@ -9075,10 +9075,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:09Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:24Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "GOOGL": {
     "dates": [
@@ -12101,10 +12101,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:10Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:25Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "AMZN": {
     "dates": [
@@ -15127,10 +15127,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:11Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:25Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "META": {
     "dates": [
@@ -18153,10 +18153,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:11Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:26Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "AAPL": {
     "dates": [
@@ -21179,10 +21179,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:12Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:27Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "TSLA": {
     "dates": [
@@ -24205,10 +24205,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:13Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:27Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "ORCL": {
     "dates": [
@@ -27231,10 +27231,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:13Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:28Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "CRM": {
     "dates": [
@@ -30257,10 +30257,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:14Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:29Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "PLTR": {
     "dates": [
@@ -33283,10 +33283,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:14Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:29Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "NVDA": {
     "dates": [
@@ -36309,10 +36309,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:15Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:30Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "AMD": {
     "dates": [
@@ -39335,10 +39335,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:16Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:31Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "AVGO": {
     "dates": [
@@ -42361,10 +42361,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:16Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:31Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "QCOM": {
     "dates": [
@@ -45387,10 +45387,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:17Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:32Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "ARM": {
     "dates": [
@@ -48413,10 +48413,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:18Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:33Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "MRVL": {
     "dates": [
@@ -51439,10 +51439,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:19Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:33Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "INTC": {
     "dates": [
@@ -54465,10 +54465,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:19Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:34Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "TSM": {
     "dates": [
@@ -57491,10 +57491,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:20Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:35Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "ASML": {
     "dates": [
@@ -60517,10 +60517,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:21Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:35Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "AMAT": {
     "dates": [
@@ -63543,10 +63543,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:21Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:36Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "LRCX": {
     "dates": [
@@ -66569,10 +66569,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:22Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:37Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "KLAC": {
     "dates": [
@@ -69595,10 +69595,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:23Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:37Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "MU": {
     "dates": [
@@ -72621,10 +72621,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:23Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:38Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "SNDK": {
     "dates": [
@@ -75479,10 +75479,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:24Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:39Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "WDC": {
     "dates": [
@@ -78505,10 +78505,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:25Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:39Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "^VIX": {
     "dates": [
@@ -81549,10 +81549,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:36Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:50Z",
     "regularSessionEndTs": 1798838100,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "DIA": {
     "dates": [
@@ -84575,10 +84575,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:36Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:51Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "ANET": {
     "dates": [
@@ -87601,10 +87601,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:25Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:40Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "COHR": {
     "dates": [
@@ -90627,10 +90627,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:26Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:41Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "LITE": {
     "dates": [
@@ -93653,10 +93653,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:27Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:41Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "GEV": {
     "dates": [
@@ -96679,10 +96679,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:27Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:42Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "CEG": {
     "dates": [
@@ -99705,10 +99705,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:28Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:43Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "VST": {
     "dates": [
@@ -102731,10 +102731,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:29Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:43Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "ETN": {
     "dates": [
@@ -105757,10 +105757,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:29Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:44Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "PWR": {
     "dates": [
@@ -108783,10 +108783,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:30Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:45Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "HUBB": {
     "dates": [
@@ -111809,10 +111809,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:31Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:46Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "VRT": {
     "dates": [
@@ -114835,10 +114835,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:31Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:46Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "MOD": {
     "dates": [
@@ -117861,10 +117861,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:32Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:47Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "STX": {
     "dates": [
@@ -120887,10 +120887,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:33Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:48Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "EME": {
     "dates": [
@@ -123913,10 +123913,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:34Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:48Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "FIX": {
     "dates": [
@@ -126939,10 +126939,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:34Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:49Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "SOXX": {
     "dates": [
@@ -129965,10 +129965,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:37Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:52Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "BE": {
     "dates": [
@@ -132991,10 +132991,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:35Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:50Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "ICLN": {
     "dates": [
@@ -136017,10 +136017,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:37Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:52Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "IDRV": {
     "dates": [
@@ -139043,10 +139043,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:38Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:53Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "IGV": {
     "dates": [
@@ -142069,10 +142069,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:39Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:54Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "SMH": {
     "dates": [
@@ -145095,10 +145095,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:39Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:54Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "XLC": {
     "dates": [
@@ -148121,10 +148121,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:40Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:55Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "XLI": {
     "dates": [
@@ -151147,10 +151147,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:41Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:56Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "XLK": {
     "dates": [
@@ -154173,10 +154173,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:41Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:57Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "XLU": {
     "dates": [
@@ -157199,10 +157199,10 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:42Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:57Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   },
   "XLY": {
     "dates": [
@@ -160225,9 +160225,9 @@ const PRICES_DATA = {
     ],
     "lastBarSessionDate": "2026-12-31",
     "lastBarComplete": true,
-    "lastBarRetrievedAt": "2027-01-02T12:35:43Z",
+    "lastBarRetrievedAt": "2027-01-02T14:50:58Z",
     "regularSessionEndTs": 1798750800,
-    "_fetched_at": 1798893308.0659783,
-    "_updated_label": "2027-01-02 21:35"
+    "_fetched_at": 1798901422.7044969,
+    "_updated_label": "2027-01-02 23:50"
   }
 };

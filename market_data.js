@@ -237,13 +237,49 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+      "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "datetime": 1798898471,
+      "headlineKo": "미국과 이스라엘의 이란 공습에 대한 반응 - 로이터",
+      "summaryKo": "미국과 이스라엘의 이란 공습에 대한 반응 Reuters"
+    },
+    {
+      "headline": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "summary": "Trump restarts Iran war with massive strikes, says leader may have been killed Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798897777,
+      "headlineKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터 통신",
+      "summaryKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터"
+    },
+    {
+      "headline": "Middle East ports order vessels to leave after Iran threats - Reuters",
+      "summary": "Middle East ports order vessels to leave after Iran threats Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+      "datetime": 1798897465,
+      "headlineKo": "중동 항만, 이란 위협에 선박 떠나라고 명령 - 로이터",
+      "summaryKo": "이란 위협 후 중동 항구에서 선박 떠나라고 명령 - 최신"
+    },
+    {
       "headline": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
       "summary": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-      "datetime": 1798896165,
+      "datetime": 1798897344,
       "headlineKo": "독점: 하메네이의 운명이 불분명함에 따라 이란 보안 수장들이 전쟁을 조종할 준비가 되어 있음 - 로이터 통신",
       "summaryKo": "독점 : 하메네이의 운명이 불분명함에 따라이란의 보안 수장들이 전쟁을 조종 할 태세 - 최신"
+    },
+    {
+      "headline": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities - Reuters",
+      "summary": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "datetime": 1798897302,
+      "headlineKo": "미국-이란의 적대 행위 재개로 중동 항공 여행 혼란 심화 - 로이터 통신",
+      "summaryKo": "미국-이란의 적대 행위 재개로 중동 항공 여행 혼란 심화 - 최신"
     },
     {
       "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
@@ -264,31 +300,22 @@ const MARKET_DATA = {
       "summaryKo": "트럼프의 새로운 이란 공격은 민주당의 군사적 야망을 통제할 수 있는 힘을 시험한다 - 로이터"
     },
     {
-      "headline": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
-      "summary": "Trump restarts Iran war with massive strikes, says leader may have been killed Reuters",
+      "headline": "Oil price seen surging towards $100 after US attacks on Iran - Reuters",
+      "summary": "Oil price seen surging towards $100 after US attacks on Iran Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798893159,
-      "headlineKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터 통신",
-      "summaryKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "datetime": 1798892555,
+      "headlineKo": "미국의 이란 공격 이후 유가가 100달러까지 급등 - Reuters",
+      "summaryKo": "미국의 이란 공격 이후 유가는 100달러까지 급등"
     },
     {
-      "headline": "Middle East ports order vessels to leave after Iran threats - Reuters",
-      "summary": "Middle East ports order vessels to leave after Iran threats Reuters",
+      "headline": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
+      "summary": "Airlines cancel flights after US-Israeli strikes on Iran Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
-      "datetime": 1798892383,
-      "headlineKo": "중동 항만, 이란 위협에 선박 떠나라고 명령 - 로이터",
-      "summaryKo": "이란 위협 후 중동 항구에서 선박 떠나라고 명령 - 최신"
-    },
-    {
-      "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
-      "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
-      "datetime": 1798891983,
-      "headlineKo": "미국과 이스라엘의 이란 공습에 대한 반응 - 로이터",
-      "summaryKo": "미국과 이스라엘의 이란 공습에 대한 반응 Reuters"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+      "datetime": 1798892212,
+      "headlineKo": "미국-이스라엘, 이란 공격 후 항공사 항공편 취소 - 로이터",
+      "summaryKo": "미국-이스라엘이 이란을 공격한 후 항공사들이 항공편을 취소했습니다 - 최신"
     },
     {
       "headline": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
@@ -298,15 +325,6 @@ const MARKET_DATA = {
       "datetime": 1798889257,
       "headlineKo": "IAEA는 이란 이스파한 핵시설이 공격을 받았다고 밝혔습니다.",
       "summaryKo": "IAEA는 이란의 이스파한 핵시설이 공격을 받았다고 밝혔습니다."
-    },
-    {
-      "headline": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities - Reuters",
-      "summary": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-      "datetime": 1798888591,
-      "headlineKo": "미국-이란 적대행위 재개로 중동 항공여행 혼란 확산 - 로이터 통신",
-      "summaryKo": "미국-이란의 적대 행위 재개로 중동에 항공 여행 혼란 확산 - 최신"
     },
     {
       "headline": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say - Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798886449,
       "headlineKo": "에어프랑스, 이란 공습으로 중동 항공편 중단 - 로이터",
       "summaryKo": "에어 프랑스, ​​이란의 새로운 공격으로 중동 항공편 중단 - 최신"
-    },
-    {
-      "headline": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
-      "summary": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
-      "datetime": 1798884069,
-      "headlineKo": "벨기에, 미국-이스라엘-이란의 적대 행위 재개에 우려 표명하고 외교 촉구 - 로이터",
-      "summaryKo": "벨기에, 미국-이스라엘-이란의 적대 행위 재개에 대한 우려 표명, 외교 촉구 - 로이터"
-    },
-    {
-      "headline": "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
-      "summary": "US Embassy in Riyadh is hit, no casualties, WSJ reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
-      "datetime": 1798881127,
-      "headlineKo": "리야드 주재 미국 대사관이 공격을 받았으나 사상자는 없었다고 WSJ 보도 - Reuters",
-      "summaryKo": "리야드 주재 미국 대사관이 공격을 받았지만 사상자는 없다고 WSJ가 보도했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798897488.7985094,
+  "_news_last_success_at": 1798901394.6589487,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798897473.4746308,
-  "_updated_label": "2027-01-02 22:45",
-  "_last_attempt_at": 1798897473.4746308,
-  "_last_success_at": 1798897473.4746308,
+  "_fetched_at": 1798901382.8749025,
+  "_updated_label": "2027-01-02 23:50",
+  "_last_attempt_at": 1798901382.8749025,
+  "_last_success_at": 1798901382.8749025,
   "_collection_status": "ok",
   "_collection_errors": []
 };
