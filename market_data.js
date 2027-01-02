@@ -237,6 +237,51 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit - Reuters",
+      "summary": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+      "datetime": 1798906663,
+      "headlineKo": "이란, 걸프 석유 터미널 공격 위협, 사우디아라비아, 최대 규모의 정유소 공격 - 로이터 통신",
+      "summaryKo": "이란, 걸프 석유 터미널 공격 위협, 사우디아라비아, 최대 정유소 타격 - 로이터"
+    },
+    {
+      "headline": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war - Reuters",
+      "summary": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798906298,
+      "headlineKo": "트럼프가 새로운 전쟁을 강행하겠다고 다짐하자 이란은 반격을 시작했다 - 로이터",
+      "summaryKo": "트럼프가 새로운 전쟁을 추진하겠다고 다짐하자 이란은 반격을 시작했다 - 로이터"
+    },
+    {
+      "headline": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates - Reuters",
+      "summary": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5",
+      "datetime": 1798905911,
+      "headlineKo": "마크롱 프랑스 대통령, 중동 전쟁 격화에 따라 군함 키프로스 배치 명령 - 로이터 통신",
+      "summaryKo": "마크롱 프랑스 대통령, 중동 전쟁 격화에 따라 군함 키프로스 배치 명령 -로이터"
+    },
+    {
+      "headline": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
+      "summary": "Airlines cancel flights after US-Israeli strikes on Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+      "datetime": 1798903297,
+      "headlineKo": "미국-이스라엘, 이란 공격 후 항공사 항공편 취소 - 로이터",
+      "summaryKo": "미국-이스라엘이 이란을 공격한 후 항공사들이 항공편을 취소했습니다 - 최신"
+    },
+    {
+      "headline": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities - Reuters",
+      "summary": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "datetime": 1798902590,
+      "headlineKo": "미국-이란의 적대 행위 재개로 중동 항공 여행 혼란 심화 - 로이터 통신",
+      "summaryKo": "미국-이란의 적대 행위 재개로 중동 항공 여행 혼란 심화 - 최신"
+    },
+    {
       "headline": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
       "summary": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.",
       "source": "CNBC",
@@ -246,13 +291,22 @@ const MARKET_DATA = {
       "summaryKo": "심리학자 사브리나 로마노프(Sabrina Romanoff)는 “1월은 잘못된 긴박감을 조성한다”고 썼습니다. 새해에 정말로 변화를 이루기 위해서는 덜 하는 것이 중요하다고 그녀는 말합니다."
     },
     {
-      "headline": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
-      "summary": "Trump restarts Iran war with massive strikes, says leader may have been killed Reuters",
+      "headline": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base - Reuters",
+      "summary": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798901094,
-      "headlineKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터 통신",
-      "summaryKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5",
+      "datetime": 1798901495,
+      "headlineKo": "키프로스, 이란 분쟁 중 공중 위협 차단하고 영국 공군 기지 근처 대피 명령 - 로이터 통신",
+      "summaryKo": "키프로스, 이란 분쟁 중 공중 위협을 차단하고 영국 공군 기지 근처 대피 명령 - 최신"
+    },
+    {
+      "headline": "How many people have been killed in the renewed Iran war? - Reuters",
+      "summary": "How many people have been killed in the renewed Iran war? Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmpFa3g2d0FXTGx5dlBfSFExcnZfdFgyU0VRTThxc21iZ1ltU2MxU2xCNUk4MENUbEpqMlU2eDk4cmFqWXlnVkR3VnZjcnVkU1R2ek44bkxETGI0U0RLeHM1c29MX1FlSENFdjY5WlN3bHdyNlUxUElBTVdsbFJtWTRZdmZ1VFc3ZFRHQzM2SHRjbW4zQ3daSTRQRWVNNUY3TG5ya1NB?oc=5",
+      "datetime": 1798900908,
+      "headlineKo": "다시 시작된 이란 전쟁에서 얼마나 많은 사람이 사망했나요? - 로이터",
+      "summaryKo": "다시 시작된 이란 전쟁에서 얼마나 많은 사람이 사망했나요? 로이터"
     },
     {
       "headline": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield - Reuters",
@@ -282,15 +336,6 @@ const MARKET_DATA = {
       "summaryKo": "미국이 이란에 투하한 '모든 폭탄의 어머니' MOAB는 무엇일까?"
     },
     {
-      "headline": "Middle East ports order vessels to leave after Iran threats - Reuters",
-      "summary": "Middle East ports order vessels to leave after Iran threats Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
-      "datetime": 1798897490,
-      "headlineKo": "중동 항만, 이란 위협에 선박 떠나라고 명령 - 로이터",
-      "summaryKo": "이란 위협 후 중동 항구에서 선박 떠나라고 명령 - 최신"
-    },
-    {
       "headline": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
       "summary": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear Reuters",
       "source": "Reuters",
@@ -298,63 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798897344,
       "headlineKo": "독점: 하메네이의 운명이 불분명함에 따라 이란 보안 수장들이 전쟁을 조종할 준비가 되어 있음 - 로이터 통신",
       "summaryKo": "독점 : 하메네이의 운명이 불분명함에 따라이란의 보안 수장들이 전쟁을 조종 할 태세 - 최신"
-    },
-    {
-      "headline": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities - Reuters",
-      "summary": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-      "datetime": 1798897302,
-      "headlineKo": "미국-이란의 적대 행위 재개로 중동 항공 여행 혼란 심화 - 로이터 통신",
-      "summaryKo": "미국-이란의 적대 행위 재개로 중동 항공 여행 혼란 심화 - 최신"
-    },
-    {
-      "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
-      "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
-      "datetime": 1798893310,
-      "headlineKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 지나쳐 버렸다 - 로이터",
-      "summaryKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 과거로 본다 - 로이터"
-    },
-    {
-      "headline": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
-      "summary": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
-      "datetime": 1798893265,
-      "headlineKo": "트럼프의 새로운 이란 공격은 군사적 야망을 통제할 수 있는 민주당의 힘을 시험한다 - 로이터",
-      "summaryKo": "트럼프의 새로운 이란 공격은 민주당의 군사적 야망을 통제할 수 있는 힘을 시험한다 - 로이터"
-    },
-    {
-      "headline": "Oil price seen surging towards $100 after US attacks on Iran - Reuters",
-      "summary": "Oil price seen surging towards $100 after US attacks on Iran Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-      "datetime": 1798892555,
-      "headlineKo": "미국의 이란 공격 이후 유가가 100달러까지 급등 - Reuters",
-      "summaryKo": "미국의 이란 공격 이후 유가는 100달러까지 급등"
-    },
-    {
-      "headline": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
-      "summary": "Airlines cancel flights after US-Israeli strikes on Iran Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
-      "datetime": 1798892212,
-      "headlineKo": "미국-이스라엘, 이란 공격 후 항공사 항공편 취소 - 로이터",
-      "summaryKo": "미국-이스라엘이 이란을 공격한 후 항공사들이 항공편을 취소했습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798905541.9926858,
+  "_news_last_success_at": 1798909355.7932382,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798905531.4581635,
-  "_updated_label": "2027-01-03 00:59",
-  "_last_attempt_at": 1798905531.4581635,
-  "_last_success_at": 1798905531.4581635,
+  "_fetched_at": 1798909341.1049707,
+  "_updated_label": "2027-01-03 02:03",
+  "_last_attempt_at": 1798909341.1049707,
+  "_last_success_at": 1798909341.1049707,
   "_collection_status": "ok",
   "_collection_errors": []
 };
