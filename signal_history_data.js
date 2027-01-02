@@ -1,7 +1,7 @@
 // 자동 생성 파일 - 관심종목 분석 변경 이력
 const SIGNAL_HISTORY_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798871916.5835004,
+  "generatedAt": 1798874137.1475313,
   "records": {
     "AAPL": [
       {
@@ -37114,6 +37114,35 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "META": [
       {
+        "changedAt": 1798874137.1475313,
+        "dataAsOf": 1798837501,
+        "changes": [
+          {
+            "key": "growth",
+            "label": "성장성",
+            "before": 0.35,
+            "after": -0.17
+          },
+          {
+            "key": "businessRisk",
+            "label": "사업 리스크",
+            "before": -3.32,
+            "after": -3.67
+          },
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": -1.05,
+            "after": -1.92
+          }
+        ],
+        "cause": "회사 실적과의 연결고리 확인",
+        "newsHeadline": "의견: Dan Niles의 “메타는 AI 붕괴로부터 이익을 얻을 수 있습니다.” 그의 다른 2027년 추천 상품은 다음과 같습니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=865f9888a7174b410d5099269a43ce9553144bad71d1a12a8baefa8a78b6cea5",
+        "eventId": "8fff8e51e9c9ba8c7509",
+        "fingerprint": "{\"changes\": [{\"after\": -0.17, \"before\": 0.35, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -3.67, \"before\": -3.32, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -1.92, \"before\": -1.05, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"8fff8e51e9c9ba8c7509\"}"
+      },
+      {
         "changedAt": 1798850756.9955149,
         "dataAsOf": 1798837501,
         "changes": [
@@ -38991,29 +39020,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
         "eventId": "24be9a893565de24f2e2",
         "fingerprint": "{\"changes\": [{\"after\": -1.75, \"before\": -2.27, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -2.97, \"before\": -4.02, \"key\": \"businessRisk\", \"label\": \"사업 리스크\"}, {\"after\": -2.45, \"before\": -3.33, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"24be9a893565de24f2e2\"}"
-      },
-      {
-        "changedAt": 1797098912.8792644,
-        "dataAsOf": 1797064569,
-        "changes": [
-          {
-            "key": "growth",
-            "label": "성장성",
-            "before": -1.92,
-            "after": -2.27
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": -2.97,
-            "after": -3.33
-          }
-        ],
-        "cause": "사업·실적 연결 경로 확인 필요",
-        "newsHeadline": "의견: “AI 거래의 전성기는 이제 백미러에 있습니다.” Nvidia 보유자 여러분, 스스로를 보호하세요",
-        "newsUrl": "https://finnhub.io/api/news?id=ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
-        "eventId": "24be9a893565de24f2e2",
-        "fingerprint": "{\"changes\": [{\"after\": -2.27, \"before\": -1.92, \"key\": \"growth\", \"label\": \"성장성\"}, {\"after\": -3.33, \"before\": -2.97, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"24be9a893565de24f2e2\"}"
       }
     ],
     "MOD": [
@@ -45109,6 +45115,23 @@ const SIGNAL_HISTORY_DATA = {
     ],
     "NVDA": [
       {
+        "changedAt": 1798874137.1475313,
+        "dataAsOf": 1798867202,
+        "changes": [
+          {
+            "key": "shortTermMomentum",
+            "label": "단기 뉴스 모멘텀",
+            "before": 4.72,
+            "after": 3.33
+          }
+        ],
+        "cause": "회사 실적과의 연결고리 확인",
+        "newsHeadline": "예측: Jensen Huang이 2027년 말까지 다시 Nvidia의 CEO로 사임할 것입니다.",
+        "newsUrl": "https://finnhub.io/api/news?id=c92efea2daef8f68be83a51cc6860e18c12a6108cb52a3b3525879626c6ce09a",
+        "eventId": "8fb9260e6b5b9282a168",
+        "fingerprint": "{\"changes\": [{\"after\": 3.33, \"before\": 4.72, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"8fb9260e6b5b9282a168\"}"
+      },
+      {
         "changedAt": 1798852767.9496899,
         "dataAsOf": 1798828584,
         "changes": [
@@ -46458,29 +46481,6 @@ const SIGNAL_HISTORY_DATA = {
         "newsUrl": "https://finnhub.io/api/news?id=783aed6a430e85add39ef5a1cdd055fe3d11e6deba103ee7a21f41b237e753a5",
         "eventId": "a962d0bc0d39bf8fb89b",
         "fingerprint": "{\"changes\": [{\"after\": 2.97, \"before\": 3.5, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"a962d0bc0d39bf8fb89b\"}"
-      },
-      {
-        "changedAt": 1797979212.7971961,
-        "dataAsOf": 1797970752,
-        "changes": [
-          {
-            "key": "longTermCompetitiveness",
-            "label": "장기 사업 경쟁력",
-            "before": 2.8,
-            "after": 3.32
-          },
-          {
-            "key": "shortTermMomentum",
-            "label": "단기 뉴스 모멘텀",
-            "before": 2.27,
-            "after": 3.5
-          }
-        ],
-        "cause": "AI 컴퓨팅 수요 확대 가능성",
-        "newsHeadline": "Intel은 Nvidia가 실패함에 따라 220억 달러 규모의 AI 칩 기회를 포착합니다.",
-        "newsUrl": "https://finnhub.io/api/news?id=fc5596c7372200318a5e6421e4cb1488ed65e4c147ea06210057cda6ea18b4b9",
-        "eventId": "1a589dd4f3725d2f6be2",
-        "fingerprint": "{\"changes\": [{\"after\": 3.32, \"before\": 2.8, \"key\": \"longTermCompetitiveness\", \"label\": \"장기 사업 경쟁력\"}, {\"after\": 3.5, \"before\": 2.27, \"key\": \"shortTermMomentum\", \"label\": \"단기 뉴스 모멘텀\"}], \"eventId\": \"1a589dd4f3725d2f6be2\"}"
       }
     ],
     "ORCL": [

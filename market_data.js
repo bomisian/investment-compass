@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+      "summary": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+      "datetime": 1798870603,
+      "headlineKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했으며 대응할 권리가 있다고 밝혔습니다.",
+      "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했다고 밝혔으며 이에 대응할 권리가 있다고 로이터통신이 보도했다."
+    },
+    {
+      "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798869278,
+      "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
+      "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+    },
+    {
+      "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+      "summary": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "datetime": 1798866889,
+      "headlineKo": "이라크 민중동원군 공습으로 최소 10명 사망 - 로이터 통신",
+      "summaryKo": "이라크 민중동원군 공습으로 최소 10명 사망 - 로이터"
+    },
+    {
       "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
       "summary": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say Reuters",
       "source": "Reuters",
@@ -268,18 +295,9 @@ const MARKET_DATA = {
       "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-      "datetime": 1798864018,
+      "datetime": 1798864796,
       "headlineKo": "이란에 대한 새로운 공격으로 유가에 새로운 상승 압력이 가해졌습니다 - Reuters",
       "summaryKo": "이란에 대한 공격 재개로 유가 상승 압력 가중 - 로이터"
-    },
-    {
-      "headline": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-      "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798863823,
-      "headlineKo": "미국과 이스라엘, 갈등이 크게 고조된 이란에 대한 공습 개시 - 로이터 통신",
-      "summaryKo": "미국과 이스라엘, 분쟁이 크게 확대되면서이란에 대한 공습 시작 - 최신"
     },
     {
       "headline": "Israel says Iran assault will take time - Reuters",
@@ -298,24 +316,6 @@ const MARKET_DATA = {
       "datetime": 1798859955,
       "headlineKo": "미국-이스라엘 공격, 이란 새 최고 지도자의 운명에 대한 의문 제기 - 로이터 통신",
       "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
-    },
-    {
-      "headline": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond - Reuters",
-      "summary": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
-      "datetime": 1798858895,
-      "headlineKo": "사우디아라비아는 이란에서 발사된 미사일 5발을 요격했으며 대응할 권리가 있다고 밝혔습니다.",
-      "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 5발을 요격했으며 이에 대응할 권리가 있다고 밝혔습니다."
-    },
-    {
-      "headline": "At least five killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-      "summary": "At least five killed in strikes on Iraq's Popular Mobilisation Forces Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
-      "datetime": 1798857091,
-      "headlineKo": "이라크 인민동원군 공습으로 최소 5명 사망 - 로이터 통신",
-      "summaryKo": "이라크 민중동원군 공습으로 최소 5명 사망 - 로이터"
     },
     {
       "headline": "Reuters | Breaking International News & Views - Reuters",
@@ -346,15 +346,15 @@ const MARKET_DATA = {
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798869956.4917705,
+  "_news_last_success_at": 1798874150.2981608,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798869943.6958706,
-  "_updated_label": "2027-01-02 15:06",
-  "_last_attempt_at": 1798869943.6958706,
-  "_last_success_at": 1798869943.6958706,
+  "_fetched_at": 1798874137.4008393,
+  "_updated_label": "2027-01-02 16:16",
+  "_last_attempt_at": 1798874137.4008393,
+  "_last_success_at": 1798874137.4008393,
   "_collection_status": "ok",
   "_collection_errors": []
 };
