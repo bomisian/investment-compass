@@ -237,6 +237,15 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798883686,
+      "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
+      "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+    },
+    {
       "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
       "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
       "source": "Reuters",
@@ -244,6 +253,24 @@ const MARKET_DATA = {
       "datetime": 1798878716,
       "headlineKo": "이란에 대한 새로운 공격으로 유가에 새로운 상승 압력이 가해졌습니다 - Reuters",
       "summaryKo": "이란에 대한 공격 재개로 유가 상승 압력 가중 - 로이터"
+    },
+    {
+      "headline": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
+      "summary": "One killed, 12 injured by debris from air defence interception in Dubai, media office says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+      "datetime": 1798878272,
+      "headlineKo": "두바이에서 방공요격으로 인한 잔해로 인해 1명이 사망하고 12명이 부상했다고 언론사에서 밝혔습니다. - 로이터 통신",
+      "summaryKo": "두바이 대공방어 중 잔해로 인해 1명이 사망하고 12명이 부상했다고 언론 매체가 로이터에 밝혔습니다."
+    },
+    {
+      "headline": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
+      "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "datetime": 1798878205,
+      "headlineKo": "미국-이란 적대행위 재개로 중동 전역 항공 여행 중단 - 로이터 통신",
+      "summaryKo": "미국-이란의 적대 행위 재개로 중동 전역의 항공 여행이 중단됨 Reuters"
     },
     {
       "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
@@ -255,22 +282,22 @@ const MARKET_DATA = {
       "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
     },
     {
-      "headline": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
-      "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters",
+      "headline": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
+      "summary": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-      "datetime": 1798878165,
-      "headlineKo": "미국-이란 적대행위 재개로 중동 전역 항공 여행 중단 - 로이터 통신",
-      "summaryKo": "미국-이란의 적대 행위 재개로 중동 전역의 항공 여행이 중단됨 Reuters"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+      "datetime": 1798878132,
+      "headlineKo": "미군, 해운회사에 대한 호르무즈 환승 지원 중단했다고 Bloomberg News 보도 - Reuters",
+      "summaryKo": "미군, 해운회사에 대한 호르무즈 환승 지원 중단"
     },
     {
-      "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
+      "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+      "summary": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798876721,
-      "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
-      "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "datetime": 1798876725,
+      "headlineKo": "유엔감시기구 IAEA는 이란이 포르도 핵시설에 대한 공격을 확인했다고 밝혔습니다.",
+      "summaryKo": "유엔감시기구 IAEA는 이란이 포르도우 핵시설에 대한 공격을 확인했다고 밝혔습니다."
     },
     {
       "headline": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
@@ -309,15 +336,6 @@ const MARKET_DATA = {
       "summaryKo": "아부다비, 건물 잔해 떨어져 1명 부상 - 중앙일보"
     },
     {
-      "headline": "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters",
-      "summary": "UN watchdog IAEA seeks nuclear safety information from Iran Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
-      "datetime": 1798870666,
-      "headlineKo": "UN 감시기관 IAEA, 이란으로부터 핵 안전 정보 요청 - 로이터",
-      "summaryKo": "UN 감시기관 IAEA, 이란으로부터 핵 안전 정보 요청 - 로이터"
-    },
-    {
       "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
       "summary": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond Reuters",
       "source": "Reuters",
@@ -325,36 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798870603,
       "headlineKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했으며 대응할 권리가 있다고 밝혔습니다.",
       "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했다고 밝혔으며 이에 대응할 권리가 있다고 로이터통신이 보도했다."
-    },
-    {
-      "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
-      "summary": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
-      "datetime": 1798866889,
-      "headlineKo": "이라크 민중동원군 공습으로 최소 10명 사망 - 로이터 통신",
-      "summaryKo": "이라크 민중동원군 공습으로 최소 10명 사망 - 로이터"
-    },
-    {
-      "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-      "summary": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
-      "datetime": 1798865974,
-      "headlineKo": "펜타닐을 무기화하려는 이란의 노력은 지난 2월 미국-이스라엘의 공격 이후 시작됐다고 소식통은 전했습니다.",
-      "summaryKo": "펜타닐을 무기화하려는 이란의 노력은 2월 미국-이스라엘의 공격 이후 시작되었다고 소식통은 로이터에 말했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798881855.5433576,
+  "_news_last_success_at": 1798885655.586601,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798881842.915829,
-  "_updated_label": "2027-01-02 18:24",
-  "_last_attempt_at": 1798881842.915829,
-  "_last_success_at": 1798881842.915829,
+  "_fetched_at": 1798885644.3385985,
+  "_updated_label": "2027-01-02 19:28",
+  "_last_attempt_at": 1798885644.3385985,
+  "_last_success_at": 1798885644.3385985,
   "_collection_status": "ok",
   "_collection_errors": []
 };
