@@ -1,11 +1,11 @@
 // 자동 생성 파일 - 중요 뉴스의 기업분석 반영
 const EVENT_ANALYSIS_DATA = {
   "schemaVersion": 1,
-  "generatedAt": 1798897473.011938,
+  "generatedAt": 1798899497.450579,
   "records": {
     "MSFT": {
       "ticker": "MSFT",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798852980,
       "signal": "주의 강화",
       "netScore": -8.18,
@@ -157,10 +157,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "updatedAt": 1798897473.011938,
-      "dataAsOf": 1798831203,
+      "updatedAt": 1798899497.450579,
+      "dataAsOf": 1798882792,
       "signal": "주의 강화",
-      "netScore": -9.65,
+      "netScore": -10.0,
       "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -170,12 +170,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "growth": {
           "label": "성장성",
-          "score": -0.7,
-          "level": "중립"
+          "score": -1.05,
+          "level": "주의"
         },
         "valuationBurden": {
           "label": "밸류에이션 부담",
-          "score": -1.05,
+          "score": -1.4,
           "level": "주의"
         },
         "customerConcentration": {
@@ -190,7 +190,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "businessRisk": {
           "label": "사업 리스크",
-          "score": -3.32,
+          "score": -3.67,
           "level": "주의"
         },
         "shortTermMomentum": {
@@ -200,11 +200,26 @@ const EVENT_ANALYSIS_DATA = {
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
-          "score": -1.4,
-          "level": "주의"
+          "score": -0.7,
+          "level": "중립"
         }
       },
       "evidence": [
+        {
+          "eventId": "057bda70980c313463d0",
+          "headline": "Tesla의 두 번째 최악의 해는 Gary Black에 따르면 Robotaxi Rivals의 \"거대한 빙산\"에서 비롯되었습니다.",
+          "eventLabel": "AI·데이터센터 투자 변화",
+          "publishedAt": 1798882792,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=411eb3daaf646d7ca2987b8742d522bf4e8ee5908137b179c90433f3bdfb3293",
+          "factorChanges": {
+            "growth": -1,
+            "valuationBurden": -1,
+            "businessRisk": -1,
+            "shortTermMomentum": -1
+          },
+          "reason": "사업·실적 연결 경로 확인 필요"
+        },
         {
           "eventId": "6290f193377c3652ca31",
           "headline": "Oracle vs. Alphabet: 향후 3년 동안 소유하기에 더 나은 AI 클라우드 주식은 무엇입니까?",
@@ -301,19 +316,6 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "29c54ed47ca20d7601e7",
-          "headline": "Bill Ackman은 Palantir 보안 책임자가 Google Gemini AI 해킹 후 팁을 게시하면서 '대규모 글로벌 사이버 보안 문제'를 표시합니다 — CRWD, PANW, OKTA Inch Higher",
-          "eventLabel": "내부자 매도",
-          "publishedAt": 1798613066,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=66045a8c2b7a48c98feda2776f4147880c6a14268c45bcf87afe9cd94d655b41",
-          "factorChanges": {
-            "insiderSignal": -2,
-            "shortTermMomentum": -1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 0,
@@ -322,7 +324,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMZN": {
       "ticker": "AMZN",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798887781,
       "signal": "중립·확인 대기",
       "netScore": -1.33,
@@ -528,7 +530,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "META": {
       "ticker": "META",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798837501,
       "signal": "주의 강화",
       "netScore": -5.17,
@@ -679,7 +681,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AAPL": {
       "ticker": "AAPL",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798807861,
       "signal": "주의 강화",
       "netScore": -6.3,
@@ -791,20 +793,20 @@ const EVENT_ANALYSIS_DATA = {
     },
     "TSLA": {
       "ticker": "TSLA",
-      "updatedAt": 1798897473.011938,
-      "dataAsOf": 1798800361,
+      "updatedAt": 1798899497.450579,
+      "dataAsOf": 1798887600,
       "signal": "중립·확인 대기",
-      "netScore": -1.19,
+      "netScore": 1.61,
       "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 1.22,
+          "score": 1.92,
           "level": "우호적"
         },
         "growth": {
           "label": "성장성",
-          "score": 1.4,
+          "score": 2.8,
           "level": "우호적"
         },
         "valuationBurden": {
@@ -829,7 +831,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -0.87,
+          "score": -0.17,
           "level": "중립"
         },
         "insiderSignal": {
@@ -839,6 +841,34 @@ const EVENT_ANALYSIS_DATA = {
         }
       },
       "evidence": [
+        {
+          "eventId": "7a4df795184db7eb5149",
+          "headline": "Musk는 SpaceX 메가 딜이 무너진 후 Tesla에 대한 새로운 계획이 필요합니다",
+          "eventLabel": "주요 고객 계약",
+          "publishedAt": 1798887600,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=eda213f26e096197784887bc4bb4e392edc0487fcecc302d73d0f9feef04064e",
+          "factorChanges": {
+            "growth": 2,
+            "longTermCompetitiveness": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
+        },
+        {
+          "eventId": "6c6bc0b5715816fc6fcd",
+          "headline": "Gary Black은 Tesla Bulls를 타이타닉 선장과 비교하고 Robotaxi의 성공만으로는 TSLA 주식을 절약하기에 충분하지 않다고 말합니다 — '거대한 빙산을 본 적이 없습니다'",
+          "eventLabel": "장기 공급계약",
+          "publishedAt": 1798883762,
+          "verificationStatus": "needs_confirmation",
+          "sourceUrl": "https://finnhub.io/api/news?id=980d6848f04854e2a92c49382d33419a9e35c41169cd0e7890145ee4e5f52ca7",
+          "factorChanges": {
+            "growth": 2,
+            "longTermCompetitiveness": 1,
+            "shortTermMomentum": 1
+          },
+          "reason": "회사 실적과의 연결고리 확인"
+        },
         {
           "eventId": "7fbb57cfd0742f24dbf8",
           "headline": "$29,990의 Cybercab이 $29,990의 Tesla 주식보다 더 나은 투자입니까?",
@@ -925,12 +955,12 @@ const EVENT_ANALYSIS_DATA = {
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 6,
+      "unverifiedEvidenceCount": 8,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "ORCL": {
       "ticker": "ORCL",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798831203,
       "signal": "중립·확인 대기",
       "netScore": -0.36,
@@ -1098,7 +1128,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CRM": {
       "ticker": "CRM",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -1152,10 +1182,10 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PLTR": {
       "ticker": "PLTR",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798734902,
       "signal": "중립·확인 대기",
-      "netScore": -0.55,
+      "netScore": 0.36,
       "summary": "뉴스 방향이 엇갈리거나 확인 강도가 낮아 기존 장기 판단을 바꿀 근거가 아직 부족합니다.",
       "factors": {
         "longTermCompetitiveness": {
@@ -1190,12 +1220,12 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -1.22,
-          "level": "주의"
+          "score": -0.87,
+          "level": "중립"
         },
         "insiderSignal": {
           "label": "내부자 거래 신호",
-          "score": -0.7,
+          "score": 0.0,
           "level": "중립"
         }
       },
@@ -1331,28 +1361,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": 1
           },
           "reason": "회사 실적과의 연결고리 확인"
-        },
-        {
-          "eventId": "29c54ed47ca20d7601e7",
-          "headline": "Bill Ackman은 Palantir 보안 책임자가 Google Gemini AI 해킹 후 팁을 게시하면서 '대규모 글로벌 사이버 보안 문제'를 표시합니다 — CRWD, PANW, OKTA Inch Higher",
-          "eventLabel": "내부자 매도",
-          "publishedAt": 1798613066,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=66045a8c2b7a48c98feda2776f4147880c6a14268c45bcf87afe9cd94d655b41",
-          "factorChanges": {
-            "insiderSignal": -2,
-            "shortTermMomentum": -1
-          },
-          "reason": "사업·실적 연결 경로 확인 필요"
         }
       ],
       "confirmedEvidenceCount": 0,
-      "unverifiedEvidenceCount": 11,
+      "unverifiedEvidenceCount": 10,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "NVDA": {
       "ticker": "NVDA",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798867202,
       "signal": "중립·확인 대기",
       "netScore": -1.45,
@@ -1568,7 +1585,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMD": {
       "ticker": "AMD",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798828357,
       "signal": "우호적 변화",
       "netScore": 3.71,
@@ -1781,7 +1798,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AVGO": {
       "ticker": "AVGO",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798875302,
       "signal": "주의 강화",
       "netScore": -4.27,
@@ -2001,7 +2018,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "QCOM": {
       "ticker": "QCOM",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798731181,
       "signal": "중립·확인 대기",
       "netScore": -0.48,
@@ -2084,7 +2101,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ARM": {
       "ticker": "ARM",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -2138,7 +2155,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798729331,
       "signal": "주의 강화",
       "netScore": -4.96,
@@ -2248,20 +2265,20 @@ const EVENT_ANALYSIS_DATA = {
     },
     "INTC": {
       "ticker": "INTC",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798818317,
       "signal": "주의 강화",
-      "netScore": -4.7,
+      "netScore": -6.1,
       "summary": "경쟁·고객·재무 관련 위험 뉴스가 늘었습니다. 장기 경쟁력 훼손 여부는 다음 실적과 공시로 분리해 확인합니다.",
       "factors": {
         "longTermCompetitiveness": {
           "label": "장기 사업 경쟁력",
-          "score": 1.22,
-          "level": "우호적"
+          "score": 0.87,
+          "level": "중립"
         },
         "growth": {
           "label": "성장성",
-          "score": 2.27,
+          "score": 1.57,
           "level": "우호적"
         },
         "valuationBurden": {
@@ -2286,7 +2303,7 @@ const EVENT_ANALYSIS_DATA = {
         },
         "shortTermMomentum": {
           "label": "단기 뉴스 모멘텀",
-          "score": -2.45,
+          "score": -2.8,
           "level": "주의"
         },
         "insiderSignal": {
@@ -2442,29 +2459,15 @@ const EVENT_ANALYSIS_DATA = {
             "shortTermMomentum": -1
           },
           "reason": "사업·실적 연결 경로 확인 필요"
-        },
-        {
-          "eventId": "72e0845debce7f8774ca",
-          "headline": "인텔(INTC)은 미국 칩 공급 보안의 중심입니다.",
-          "eventLabel": "주요 고객 계약",
-          "publishedAt": 1798611099,
-          "verificationStatus": "needs_confirmation",
-          "sourceUrl": "https://finnhub.io/api/news?id=cfa2f7b82ade2199e826a67c649382389aa1802b3effad324940a19a495ba343",
-          "factorChanges": {
-            "growth": 2,
-            "longTermCompetitiveness": 1,
-            "shortTermMomentum": 1
-          },
-          "reason": "회사 실적과의 연결고리 확인"
         }
       ],
       "confirmedEvidenceCount": 1,
-      "unverifiedEvidenceCount": 11,
+      "unverifiedEvidenceCount": 10,
       "notice": "뉴스 오버레이는 검증된 장기 눌림목 점수와 별개입니다. 확인 필요 뉴스는 35% 가중치만 반영합니다."
     },
     "TSM": {
       "ticker": "TSM",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798818317,
       "signal": "주의 강화",
       "netScore": -9.23,
@@ -2615,7 +2618,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ASML": {
       "ticker": "ASML",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798746104,
       "signal": "우호적 변화",
       "netScore": 3.01,
@@ -2780,7 +2783,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "AMAT": {
       "ticker": "AMAT",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798732815,
       "signal": "중립·확인 대기",
       "netScore": -1.06,
@@ -2877,7 +2880,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LRCX": {
       "ticker": "LRCX",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798704217,
       "signal": "중립·확인 대기",
       "netScore": 0.14,
@@ -2960,7 +2963,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "KLAC": {
       "ticker": "KLAC",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798641638,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -3029,7 +3032,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MU": {
       "ticker": "MU",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798854061,
       "signal": "우호적 변화",
       "netScore": 5.27,
@@ -3244,7 +3247,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "SNDK": {
       "ticker": "SNDK",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798876801,
       "signal": "우호적 변화",
       "netScore": 6.43,
@@ -3384,7 +3387,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "WDC": {
       "ticker": "WDC",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798731181,
       "signal": "중립·확인 대기",
       "netScore": -0.48,
@@ -3467,7 +3470,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ANET": {
       "ticker": "ANET",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798752027,
       "signal": "주의 강화",
       "netScore": -3.78,
@@ -3550,7 +3553,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "COHR": {
       "ticker": "COHR",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798816723,
       "signal": "중립·확인 대기",
       "netScore": -1.26,
@@ -3619,7 +3622,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "LITE": {
       "ticker": "LITE",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798730453,
       "signal": "중립·확인 대기",
       "netScore": -0.34,
@@ -3700,7 +3703,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "GEV": {
       "ticker": "GEV",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798661289,
       "signal": "중립·확인 대기",
       "netScore": 1.4,
@@ -3769,7 +3772,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "CEG": {
       "ticker": "CEG",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798640418,
       "signal": "중립·확인 대기",
       "netScore": -1.88,
@@ -3838,7 +3841,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VST": {
       "ticker": "VST",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -3892,7 +3895,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "ETN": {
       "ticker": "ETN",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798665356,
       "signal": "중립·확인 대기",
       "netScore": -1.26,
@@ -3961,7 +3964,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "PWR": {
       "ticker": "PWR",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798768621,
       "signal": "중립·확인 대기",
       "netScore": 1.04,
@@ -4029,7 +4032,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "HUBB": {
       "ticker": "HUBB",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4083,7 +4086,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "VRT": {
       "ticker": "VRT",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 1798733102,
       "signal": "중립·확인 대기",
       "netScore": -1.88,
@@ -4152,7 +4155,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "MOD": {
       "ticker": "MOD",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4206,7 +4209,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "STX": {
       "ticker": "STX",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4260,7 +4263,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "EME": {
       "ticker": "EME",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4314,7 +4317,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "FIX": {
       "ticker": "FIX",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
@@ -4368,7 +4371,7 @@ const EVENT_ANALYSIS_DATA = {
     },
     "BE": {
       "ticker": "BE",
-      "updatedAt": 1798897473.011938,
+      "updatedAt": 1798899497.450579,
       "dataAsOf": 0,
       "signal": "중립·확인 대기",
       "netScore": 0.0,
