@@ -237,6 +237,24 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+      "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "datetime": 1798859955,
+      "headlineKo": "미국-이스라엘 공격, 이란 새 최고 지도자의 운명에 대한 의문 제기 - 로이터 통신",
+      "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
+    },
+    {
+      "headline": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond - Reuters",
+      "summary": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+      "datetime": 1798858895,
+      "headlineKo": "사우디아라비아는 이란에서 발사된 미사일 5발을 요격했으며 대응할 권리가 있다고 밝혔습니다.",
+      "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 5발을 요격했으며 이에 대응할 권리가 있다고 밝혔습니다."
+    },
+    {
       "headline": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
       "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Reuters",
       "source": "Reuters",
@@ -262,15 +280,6 @@ const MARKET_DATA = {
       "datetime": 1798857091,
       "headlineKo": "이라크 인민동원군 공습으로 최소 5명 사망 - 로이터 통신",
       "summaryKo": "이라크 민중동원군 공습으로 최소 5명 사망 - 로이터"
-    },
-    {
-      "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-      "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-      "datetime": 1798854004,
-      "headlineKo": "미국-이스라엘 공격, 이란 새 최고 지도자의 운명에 대한 의문 제기 - 로이터 통신",
-      "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
     },
     {
       "headline": "At least six killed, dozens injured in Bangladesh violence, local media says - Reuters",
@@ -334,27 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798843379,
       "headlineKo": "러시아와 우크라이나는 새해 휴전이 만료되기 전에 수천 건의 위반을 서로 비난했습니다. - 로이터 통신",
       "summaryKo": "러시아와 우크라이나는 새해 휴전이 만료되기 전에 수천 건의 위반을 서로 비난했습니다."
-    },
-    {
-      "headline": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports - Reuters",
-      "summary": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
-      "datetime": 1798841702,
-      "headlineKo": "번햄은 영국 정부가 외교관을 대피시키는 가운데 이란 회의를 개최했다고 블룸버그 통신이 보도했습니다. - 로이터 통신",
-      "summaryKo": "Burnham은 영국 정부가 외교관을 대피시키는 동안이란 회의를 개최했다고 Bloomberg News는 Reuters를 보도했습니다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798862272.005919,
+  "_news_last_success_at": 1798866150.7137618,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798862259.8070254,
-  "_updated_label": "2027-01-02 12:58",
-  "_last_attempt_at": 1798862259.8070254,
-  "_last_success_at": 1798862259.8070254,
+  "_fetched_at": 1798866142.0517776,
+  "_updated_label": "2027-01-02 14:02",
+  "_last_attempt_at": 1798866142.0517776,
+  "_last_success_at": 1798866142.0517776,
   "_collection_status": "ok",
   "_collection_errors": []
 };
