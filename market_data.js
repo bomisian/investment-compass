@@ -237,6 +237,60 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+      "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "datetime": 1798876318,
+      "headlineKo": "이란에 대한 새로운 공격으로 유가에 새로운 상승 압력이 가해졌습니다 - Reuters",
+      "summaryKo": "이란에 대한 공격 재개로 유가 상승 압력 가중 - 로이터"
+    },
+    {
+      "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798876237,
+      "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
+      "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+    },
+    {
+      "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+      "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+      "datetime": 1798876023,
+      "headlineKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 지나쳐 버렸다 - 로이터",
+      "summaryKo": "쿠바와 이란에 대한 공격으로 트럼프는 자신의 유산에 대한 위험을 과거로 본다 - 로이터"
+    },
+    {
+      "headline": "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
+      "summary": "US Intelligence chiefs say Iran accelerating chemical-weapons development Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+      "datetime": 1798871863,
+      "headlineKo": "미 정보국장 \"이란, 화학무기 개발 가속화\" - 로이터 통신",
+      "summaryKo": "미 정보국장 \"이란, 화학무기 개발 가속화\" - 중앙일보"
+    },
+    {
+      "headline": "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
+      "summary": "Abu Dhabi reports one person hurt by falling debris on building Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3h1VnpkdUhMeWV6NDJyeXVzeDlyYWQ3VjltYjNzWk1iQTRyNXNJMTZ0ano4b2s2S3dNdVAwYkgyV2haekFQRzJoRGJKRkZVNVVCakNRUGpVVzB3MGtjV1lnOEI2TEhEMTBJNXREbUE3dlZsNUpjYWVOVDV4bGR1bjRDWlhsanN6cU92Z3o3ZGNkUHZCUkg3RlFQTDVRRkpXZjdxZEpWUHhfUXh2Z1l6TTF1bTI?oc=5",
+      "datetime": 1798871664,
+      "headlineKo": "아부다비, 건물 잔해 떨어져 1명 부상 - Reuters",
+      "summaryKo": "아부다비, 건물 잔해 떨어져 1명 부상 - 중앙일보"
+    },
+    {
+      "headline": "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters",
+      "summary": "UN watchdog IAEA seeks nuclear safety information from Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "datetime": 1798870666,
+      "headlineKo": "UN 감시기관 IAEA, 이란으로부터 핵 안전 정보 요청 - 로이터",
+      "summaryKo": "UN 감시기관 IAEA, 이란으로부터 핵 안전 정보 요청 - 로이터"
+    },
+    {
       "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
       "summary": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond Reuters",
       "source": "Reuters",
@@ -244,15 +298,6 @@ const MARKET_DATA = {
       "datetime": 1798870603,
       "headlineKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했으며 대응할 권리가 있다고 밝혔습니다.",
       "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했다고 밝혔으며 이에 대응할 권리가 있다고 로이터통신이 보도했다."
-    },
-    {
-      "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798869278,
-      "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
-      "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
     },
     {
       "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
@@ -291,15 +336,6 @@ const MARKET_DATA = {
       "summaryKo": "두바이 공항은 일부 항공편이 지연되거나 취소되었다고 밝혔습니다 - 최신"
     },
     {
-      "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-      "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-      "datetime": 1798864796,
-      "headlineKo": "이란에 대한 새로운 공격으로 유가에 새로운 상승 압력이 가해졌습니다 - Reuters",
-      "summaryKo": "이란에 대한 공격 재개로 유가 상승 압력 가중 - 로이터"
-    },
-    {
       "headline": "Israel says Iran assault will take time - Reuters",
       "summary": "Israel says Iran assault will take time Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798863071,
       "headlineKo": "이스라엘은이란 공격에 시간이 걸릴 것이라고 말했습니다-로이터",
       "summaryKo": "이스라엘은이란의 공격에 시간이 걸릴 것이라고 말했습니다 - 최신"
-    },
-    {
-      "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-      "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-      "datetime": 1798859955,
-      "headlineKo": "미국-이스라엘 공격, 이란 새 최고 지도자의 운명에 대한 의문 제기 - 로이터 통신",
-      "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
-    },
-    {
-      "headline": "Reuters | Breaking International News & Views - Reuters",
-      "summary": "Reuters | Breaking International News & Views Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-      "datetime": 1798852168,
-      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
-      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
-    },
-    {
-      "headline": "At least six killed, dozens injured in Bangladesh violence, local media says - Reuters",
-      "summary": "At least six killed, dozens injured in Bangladesh violence, local media says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDB4NUlOV0dMNi1mc29jamxNRDhUaVg3amcxUUk4VHJVcHYxeWltcThMM2lHZkJRSktmeXZ0ZXd0Q1NBdDg2dGZwMDhwanBTUXJOZDBxbHFMNzZMVk1oZnVTUHd2TXNGS3YwUkFsV3ZBcUtkVnFUOXM4QVlkMllFbkhneDBPUVBIMWc4VDdnOElrMm5iRHo2eV9jb01jbnFSNjV4RHJiMkw5anpTV0Q4MHJTaUpiNWtxbVNqd2tOYnk?oc=5",
-      "datetime": 1798849013,
-      "headlineKo": "방글라데시 폭력 사태로 최소 6명이 사망하고 수십 명이 부상했다고 현지 언론이 전했습니다. - 로이터",
-      "summaryKo": "방글라데시 폭력 사태로 최소 6명이 사망하고 수십 명이 부상했다고 현지 언론이 전했습니다."
-    },
-    {
-      "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
-      "summary": "Trump says US struck Iran in missile, aerial and drone attack Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-      "datetime": 1798846303,
-      "headlineKo": "트럼프, 미국이 이란을 미사일, 공중, 드론 공격으로 공격했다고 밝혔습니다 - 로이터",
-      "summaryKo": "트럼프, 미국이 미사일, 공중, 드론 공격으로 이란을 공격했다고 밝혔습니다 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798874150.2981608,
+  "_news_last_success_at": 1798878017.8983476,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798874137.4008393,
-  "_updated_label": "2027-01-02 16:16",
-  "_last_attempt_at": 1798874137.4008393,
-  "_last_success_at": 1798874137.4008393,
+  "_fetched_at": 1798878004.0649397,
+  "_updated_label": "2027-01-02 17:20",
+  "_last_attempt_at": 1798878004.0649397,
+  "_last_success_at": 1798878004.0649397,
   "_collection_status": "ok",
   "_collection_errors": []
 };
