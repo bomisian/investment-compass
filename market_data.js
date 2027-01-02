@@ -237,11 +237,38 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+      "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "datetime": 1798854004,
+      "headlineKo": "미국-이스라엘 공격, 이란 새 최고 지도자의 운명에 대한 의문 제기 - 로이터 통신",
+      "summaryKo": "미국-이스라엘 공격, 이란의 새 최고 지도자의 운명에 대한 의문 제기 - 최신"
+    },
+    {
+      "headline": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
+      "summary": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "datetime": 1798853372,
+      "headlineKo": "이라크 인민동원군에 대한 공격으로 사람들이 사망했다고 합니다 - 로이터 통신",
+      "summaryKo": "이라크 인민동원군에 대한 공격으로 사람들이 사망했다고 로이터 통신이 밝혔습니다."
+    },
+    {
+      "headline": "Reuters | Breaking International News & Views - Reuters",
+      "summary": "Reuters | Breaking International News & Views Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+      "datetime": 1798852982,
+      "headlineKo": "로이터 | 속보 국제 뉴스 및 견해 - 로이터",
+      "summaryKo": "로이터 | 속보 국제 뉴스 및 견해 로이터"
+    },
+    {
       "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
       "summary": "US, Israel launch new airstrikes against Iran after months-long lull in fighting Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798847503,
+      "datetime": 1798849818,
       "headlineKo": "미국과 이스라엘, 수개월 간의 전투 소강 이후 이란에 대한 새로운 공습 개시 - 로이터 통신",
       "summaryKo": "미국과 이스라엘, 몇 달간 전투가 잠잠해진 ​​후 이란에 대한 새로운 공습 개시 - 로이터"
     },
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798841546,
       "headlineKo": "미국 정보당국은 쿠바와 니카라과가 드론 시스템을 중국에 의존하고 있다고 밝혔습니다.",
       "summaryKo": "쿠바, 니카라과, 드론 시스템 중국 의존"
-    },
-    {
-      "headline": "At least 29 members of Colombian armed group killed in bombing, president says - Reuters",
-      "summary": "At least 29 members of Colombian armed group killed in bombing, president says Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
-      "datetime": 1798839583,
-      "headlineKo": "대통령 \"폭탄 테러로 최소 29명 사망\" - 로이터 통신",
-      "summaryKo": "콜롬비아 무장단체 테러로 최소 29명 사망, 대통령 \"로이터 통신\""
-    },
-    {
-      "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "datetime": 1798837113,
-      "headlineKo": "트럼프가 대규모 군사 공격을 고려함에 따라 영국은이란에서 대사관 직원을 철수합니다",
-      "summaryKo": "도널드 트럼프 미국 대통령이 금요일 국가안보팀과 만나 이란에 대해 논의할 예정이라고 미국 관리가 악시오스에 말했습니다."
-    },
-    {
-      "headline": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
-      "summary": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-      "datetime": 1798827627,
-      "headlineKo": "이스라엘, 가자지구 공습으로 아이젠코트 치하에서 하루 최대 사망자 20명 사망 - 로이터 통신",
-      "summaryKo": "이스라엘, 가자지구 공습으로 하루 최대 사망자 20명 사망 - 로이터통신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798854665.6620016,
+  "_news_last_success_at": 1798858485.247638,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798854658.2506502,
-  "_updated_label": "2027-01-02 10:51",
-  "_last_attempt_at": 1798854658.2506502,
-  "_last_success_at": 1798854658.2506502,
+  "_fetched_at": 1798858475.051072,
+  "_updated_label": "2027-01-02 11:55",
+  "_last_attempt_at": 1798858475.051072,
+  "_last_success_at": 1798858475.051072,
   "_collection_status": "ok",
   "_collection_errors": []
 };
