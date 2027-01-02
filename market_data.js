@@ -237,6 +237,33 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
+      "summary": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+      "datetime": 1798902001,
+      "headlineKo": "크게 성공한 사람들은 '덜 일함으로써' 더 많은 것을 성취한다고 하버드에서 훈련받은 심리학자는 말합니다.",
+      "summaryKo": "심리학자 사브리나 로마노프(Sabrina Romanoff)는 “1월은 잘못된 긴박감을 조성한다”고 썼습니다. 새해에 정말로 변화를 이루기 위해서는 덜 하는 것이 중요하다고 그녀는 말합니다."
+    },
+    {
+      "headline": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "summary": "Trump restarts Iran war with massive strikes, says leader may have been killed Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "datetime": 1798901094,
+      "headlineKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터 통신",
+      "summaryKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터"
+    },
+    {
+      "headline": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield - Reuters",
+      "summary": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5",
+      "datetime": 1798899256,
+      "headlineKo": "이란 레자에이의 정상 부상은 이란-이라크 전쟁 전장에서 시작됐다 - 로이터",
+      "summaryKo": "이란 레자에이의 정상 부상은 이란-이라크 전쟁터에서 시작됐다 - 로이터"
+    },
+    {
       "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
       "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
       "source": "Reuters",
@@ -246,20 +273,20 @@ const MARKET_DATA = {
       "summaryKo": "미국과 이스라엘의 이란 공습에 대한 반응 Reuters"
     },
     {
-      "headline": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
-      "summary": "Trump restarts Iran war with massive strikes, says leader may have been killed Reuters",
+      "headline": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran - Reuters",
+      "summary": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798897777,
-      "headlineKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터 통신",
-      "summaryKo": "트럼프, 대규모 공습으로 이란 전쟁 재개…\"지도자가 사망했을 수도 있다\" - 로이터"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5",
+      "datetime": 1798898085,
+      "headlineKo": "미국이 이란에 투하한 '모든 폭탄의 어머니' MOAB는 무엇인가 - 로이터",
+      "summaryKo": "미국이 이란에 투하한 '모든 폭탄의 어머니' MOAB는 무엇일까?"
     },
     {
       "headline": "Middle East ports order vessels to leave after Iran threats - Reuters",
       "summary": "Middle East ports order vessels to leave after Iran threats Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
-      "datetime": 1798897465,
+      "datetime": 1798897490,
       "headlineKo": "중동 항만, 이란 위협에 선박 떠나라고 명령 - 로이터",
       "summaryKo": "이란 위협 후 중동 항구에서 선박 떠나라고 명령 - 최신"
     },
@@ -316,45 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798892212,
       "headlineKo": "미국-이스라엘, 이란 공격 후 항공사 항공편 취소 - 로이터",
       "summaryKo": "미국-이스라엘이 이란을 공격한 후 항공사들이 항공편을 취소했습니다 - 최신"
-    },
-    {
-      "headline": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
-      "summary": "IAEA says Iran's Isfahan nuclear complex was hit in attacks Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
-      "datetime": 1798889257,
-      "headlineKo": "IAEA는 이란 이스파한 핵시설이 공격을 받았다고 밝혔습니다.",
-      "summaryKo": "IAEA는 이란의 이스파한 핵시설이 공격을 받았다고 밝혔습니다."
-    },
-    {
-      "headline": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say - Reuters",
-      "summary": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUm1NcUMxSW9odDFSbTBYVWxOeGZ5S1FOcTIwMlFIQzdSX1o5dlNzN0lGbUQwMW5vaGJRWjZTOWNONnQ5em5OOXJ2b05zaE5BeG80TC1hcU1YdE54QTJxWVJ6ajNtN1R2dmpiOVJfSXl5SWU5Vk1fU1hiRl9JbzNkSmdEYng0VmQtcDliZ29KZ296Q3dOdl9FM3RtYlVlTTlIRmxFY24wejFZRHVBZ1RvcVNUQmw2UXdJUlRrY282WVVGYzgtY0JR?oc=5",
-      "datetime": 1798887609,
-      "headlineKo": "미국 래퍼 카니예 웨스트(Kanye West)의 아부다비 콘서트가 열리지 않을 것이라고 주최측이 밝혔다 - 로이터",
-      "summaryKo": "미국 래퍼 카니예 웨스트(Kanye West)의 아부다비 콘서트가 개최되지 않을 것이라고 주최측이 밝혔습니다."
-    },
-    {
-      "headline": "Air France halts Middle East flights following new Iran strikes - Reuters",
-      "summary": "Air France halts Middle East flights following new Iran strikes Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5",
-      "datetime": 1798886449,
-      "headlineKo": "에어프랑스, 이란 공습으로 중동 항공편 중단 - 로이터",
-      "summaryKo": "에어 프랑스, ​​이란의 새로운 공격으로 중동 항공편 중단 - 최신"
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798901394.6589487,
+  "_news_last_success_at": 1798905541.9926858,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798901382.8749025,
-  "_updated_label": "2027-01-02 23:50",
-  "_last_attempt_at": 1798901382.8749025,
-  "_last_success_at": 1798901382.8749025,
+  "_fetched_at": 1798905531.4581635,
+  "_updated_label": "2027-01-03 00:59",
+  "_last_attempt_at": 1798905531.4581635,
+  "_last_success_at": 1798905531.4581635,
   "_collection_status": "ok",
   "_collection_errors": []
 };
