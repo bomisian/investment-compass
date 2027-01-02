@@ -237,13 +237,58 @@ const MARKET_DATA = {
   },
   "news": [
     {
+      "headline": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
+      "summary": "IAEA says Iran's Isfahan nuclear complex was hit in attacks Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+      "datetime": 1798889257,
+      "headlineKo": "IAEA는 이란 이스파한 핵시설이 공격을 받았다고 밝혔습니다.",
+      "summaryKo": "IAEA는 이란의 이스파한 핵시설이 공격을 받았다고 밝혔습니다."
+    },
+    {
       "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
       "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "datetime": 1798887345,
+      "datetime": 1798889214,
       "headlineKo": "미국과 이스라엘, 10개월 간의 전쟁 대규모 확대로 이란 공습 - 로이터",
       "summaryKo": "미국과 이스라엘, 10개월간 지속된 전쟁의 대대적인 확대로 이란 공격 - 최신"
+    },
+    {
+      "headline": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities - Reuters",
+      "summary": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "datetime": 1798888591,
+      "headlineKo": "미국-이란 적대행위 재개로 중동 항공여행 혼란 확산 - 로이터 통신",
+      "summaryKo": "미국-이란의 적대 행위 재개로 중동에 항공 여행 혼란 확산 - 최신"
+    },
+    {
+      "headline": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+      "summary": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+      "datetime": 1798887899,
+      "headlineKo": "트럼프의 새로운 이란 공격은 군사적 야망을 통제할 수 있는 민주당의 힘을 시험한다 - 로이터",
+      "summaryKo": "트럼프의 새로운 이란 공격은 민주당의 군사적 야망을 통제할 수 있는 힘을 시험한다 - 로이터"
+    },
+    {
+      "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+      "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "datetime": 1798887703,
+      "headlineKo": "미국과 이스라엘의 이란 공습에 대한 반응 - 로이터",
+      "summaryKo": "미국과 이스라엘의 이란 공습에 대한 반응 Reuters"
+    },
+    {
+      "headline": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
+      "summary": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
+      "datetime": 1798884069,
+      "headlineKo": "벨기에, 미국-이스라엘-이란의 적대 행위 재개에 우려 표명하고 외교 촉구 - 로이터",
+      "summaryKo": "벨기에, 미국-이스라엘-이란의 적대 행위 재개에 대한 우려 표명, 외교 촉구 - 로이터"
     },
     {
       "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
@@ -282,15 +327,6 @@ const MARKET_DATA = {
       "summaryKo": "두바이 대공방어 중 잔해로 인해 1명이 사망하고 12명이 부상했다고 언론 매체가 로이터에 밝혔습니다."
     },
     {
-      "headline": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
-      "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-      "datetime": 1798878205,
-      "headlineKo": "미국-이란 적대행위 재개로 중동 전역 항공 여행 중단 - 로이터 통신",
-      "summaryKo": "미국-이란의 적대 행위 재개로 중동 전역의 항공 여행이 중단됨 Reuters"
-    },
-    {
       "headline": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
       "summary": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters",
       "source": "Reuters",
@@ -307,54 +343,18 @@ const MARKET_DATA = {
       "datetime": 1798878132,
       "headlineKo": "미군, 해운회사에 대한 호르무즈 환승 지원 중단했다고 Bloomberg News 보도 - Reuters",
       "summaryKo": "미군, 해운회사에 대한 호르무즈 환승 지원 중단"
-    },
-    {
-      "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
-      "summary": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
-      "datetime": 1798876725,
-      "headlineKo": "유엔감시기구 IAEA는 이란이 포르도 핵시설에 대한 공격을 확인했다고 밝혔습니다.",
-      "summaryKo": "유엔감시기구 IAEA는 이란이 포르도우 핵시설에 대한 공격을 확인했다고 밝혔습니다."
-    },
-    {
-      "headline": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
-      "summary": "US intelligence chiefs say Iran accelerating chemical weapons development Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
-      "datetime": 1798876538,
-      "headlineKo": "美 정보국장 \"이란, 화학무기 개발 가속화\" - 로이터 통신",
-      "summaryKo": "미국 정보국장들은 이란이 화학무기 개발을 가속화하고 있다고 밝혔습니다."
-    },
-    {
-      "headline": "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
-      "summary": "Abu Dhabi reports one person hurt by falling debris on building Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3h1VnpkdUhMeWV6NDJyeXVzeDlyYWQ3VjltYjNzWk1iQTRyNXNJMTZ0ano4b2s2S3dNdVAwYkgyV2haekFQRzJoRGJKRkZVNVVCakNRUGpVVzB3MGtjV1lnOEI2TEhEMTBJNXREbUE3dlZsNUpjYWVOVDV4bGR1bjRDWlhsanN6cU92Z3o3ZGNkUHZCUkg3RlFQTDVRRkpXZjdxZEpWUHhfUXh2Z1l6TTF1bTI?oc=5",
-      "datetime": 1798871664,
-      "headlineKo": "아부다비, 건물 잔해 떨어져 1명 부상 - Reuters",
-      "summaryKo": "아부다비, 건물 잔해 떨어져 1명 부상 - 중앙일보"
-    },
-    {
-      "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
-      "summary": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
-      "datetime": 1798870603,
-      "headlineKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했으며 대응할 권리가 있다고 밝혔습니다.",
-      "summaryKo": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했다고 밝혔으며 이에 대응할 권리가 있다고 로이터통신이 보도했다."
     }
   ],
   "_news_collection_status": "ok",
-  "_news_last_success_at": 1798889473.595847,
+  "_news_last_success_at": 1798893279.8122447,
   "fgi": {
     "score": 40.6857142857143,
     "rating": "fear"
   },
-  "_fetched_at": 1798889464.5731657,
-  "_updated_label": "2027-01-02 20:31",
-  "_last_attempt_at": 1798889464.5731657,
-  "_last_success_at": 1798889464.5731657,
+  "_fetched_at": 1798893266.2804406,
+  "_updated_label": "2027-01-02 21:35",
+  "_last_attempt_at": 1798893266.2804406,
+  "_last_success_at": 1798893266.2804406,
   "_collection_status": "ok",
   "_collection_errors": []
 };
